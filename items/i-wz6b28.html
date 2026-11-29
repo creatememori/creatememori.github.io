@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="11 月 23 日发布：LlamaIndex 把 4B 文档视觉模型 OCRia-1 蒸馏成 8.1M 参数的 CPU 解析管线，跑在开源 LiteParse 里，单核每页 426 毫秒、1…">
+<meta name="description" content="LlamaIndex 把 4B 文档视觉模型 OCRia-1 蒸馏成仅 8.1M 参数的 CPU 解析管线 OCRia-nano-1：单核每页 426 毫秒、16 核每秒 27.8 页，ParseBench-2 得分 59.2，超过 Indra 与 Marker。">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="theme-color" content="#0C0B11">
 <link rel="canonical" href="https://creatememori.blog/items/i-wz6b28.html">
@@ -16,18 +16,17 @@
 <meta property="og:site_name" content="创忆录 MEMORI">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:title" content="OCRia-nano-1——8.1M 参数的 CPU 文档解析管线：单核每页 426 毫秒，ParseBench-2 59.2 超 Marker 与 Indra｜前沿追踪 · 创忆录">
-<meta property="og:description" content="11 月 23 日发布：LlamaIndex 把 4B 文档视觉模型 OCRia-1 蒸馏成 8.1M 参数的 CPU 解析管线，跑在开源 LiteParse 里，单核每页 426 毫秒、1…">
+<meta property="og:description" content="LlamaIndex 把 4B 文档视觉模型 OCRia-1 蒸馏成仅 8.1M 参数的 CPU 解析管线 OCRia-nano-1：单核每页 426 毫秒、16 核每秒 27.8 页，ParseBench-2 得分 59.2，超过 Indra 与 Marker。">
 <meta property="og:url" content="https://creatememori.blog/items/i-wz6b28.html">
-<meta property="og:image" content="https://creatememori.blog/og-cover.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="OCRia-nano-1——8.1M 参数的 CPU 文档解析管线：单核每页 426 毫秒，ParseBench-2 59.2 超 Marker 与 Indra 预览图">
+<meta property="og:image" content="https://cdn-thumbnails.huggingface.co/social-thumbnails/models/llamaindex/OCRia-nano-1.png">
+
+<meta property="og:image:alt" content="OCRia-nano-1——8.1M 参数的 CPU 文档解析管线：单核每页 426 毫秒，ParseBench-2 59.2 超 Marker 与 Indra 的官方预览图">
 <meta property="article:published_time" content="2026-11-29T12:00:00+08:00"><meta property="article:modified_time" content="2026-11-29T12:00:00+08:00">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="OCRia-nano-1——8.1M 参数的 CPU 文档解析管线：单核每页 426 毫秒，ParseBench-2 59.2 超 Marker 与 Indra｜前沿追踪 · 创忆录">
-<meta name="twitter:description" content="11 月 23 日发布：LlamaIndex 把 4B 文档视觉模型 OCRia-1 蒸馏成 8.1M 参数的 CPU 解析管线，跑在开源 LiteParse 里，单核每页 426 毫秒、1…">
-<meta name="twitter:image" content="https://creatememori.blog/og-cover.png">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://creatememori.blog/#organization","name":"创忆录 MEMORI","alternateName":"创忆录","url":"https://creatememori.blog/","logo":{"@type":"ImageObject","url":"https://creatememori.blog/logo.png","width":128,"height":128},"sameAs":["https://github.com/creatememori/creatememori.github.io"]},{"@type":"WebSite","@id":"https://creatememori.blog/#website","url":"https://creatememori.blog/","name":"创忆录 MEMORI","alternateName":"创忆录","inLanguage":"zh-CN","potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://creatememori.blog/library.html?q={search_term_string}"},"query-input":"required name=search_term_string"},"publisher":{"@id":"https://creatememori.blog/#organization"}},{"@type":"Article","@id":"https://creatememori.blog/items/i-wz6b28.html#article","headline":"OCRia-nano-1——8.1M 参数的 CPU 文档解析管线：单核每页 426 毫秒，ParseBench-2 59.2 超 Marker 与 Indra","description":"11 月 23 日发布：LlamaIndex 把 4B 文档视觉模型 OCRia-1 蒸馏成 8.1M 参数的 CPU 解析管线，跑在开源 LiteParse 里，单核每页 426 毫秒、1…","datePublished":"2026-11-29T12:00:00+08:00","dateModified":"2026-11-29T12:00:00+08:00","author":{"@id":"https://creatememori.blog/#organization"},"publisher":{"@id":"https://creatememori.blog/#organization"},"image":"https://creatememori.blog/og-cover.png","mainEntityOfPage":"https://creatememori.blog/items/i-wz6b28.html","articleSection":"前沿追踪","keywords":["前沿追踪","Hugging Face 论文速递","高"],"isPartOf":{"@id":"https://creatememori.blog/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://creatememori.blog/"},{"@type":"ListItem","position":2,"name":"资源库","item":"https://creatememori.blog/library.html"},{"@type":"ListItem","position":3,"name":"前沿追踪","item":"https://creatememori.blog/c/frontier.html"},{"@type":"ListItem","position":4,"name":"OCRia-nano-1——8.1M 参数的 CPU 文档解析管线：单核每页 426 毫秒，ParseBench-2 59.2 超 Marker 与 Indra","item":"https://creatememori.blog/items/i-wz6b28.html"}]}]}</script>
+<meta name="twitter:description" content="LlamaIndex 把 4B 文档视觉模型 OCRia-1 蒸馏成仅 8.1M 参数的 CPU 解析管线 OCRia-nano-1：单核每页 426 毫秒、16 核每秒 27.8 页，ParseBench-2 得分 59.2，超过 Indra 与 Marker。">
+<meta name="twitter:image" content="https://cdn-thumbnails.huggingface.co/social-thumbnails/models/llamaindex/OCRia-nano-1.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://creatememori.blog/#organization","name":"创忆录 MEMORI","alternateName":"创忆录","url":"https://creatememori.blog/","logo":{"@type":"ImageObject","url":"https://creatememori.blog/logo.png","width":128,"height":128},"sameAs":["https://github.com/creatememori/creatememori.github.io"]},{"@type":"WebSite","@id":"https://creatememori.blog/#website","url":"https://creatememori.blog/","name":"创忆录 MEMORI","alternateName":"创忆录","inLanguage":"zh-CN","potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://creatememori.blog/library.html?q={search_term_string}"},"query-input":"required name=search_term_string"},"publisher":{"@id":"https://creatememori.blog/#organization"}},{"@type":"Article","@id":"https://creatememori.blog/items/i-wz6b28.html#article","headline":"OCRia-nano-1——8.1M 参数的 CPU 文档解析管线：单核每页 426 毫秒，ParseBench-2 59.2 超 Marker 与 Indra","description":"LlamaIndex 把 4B 文档视觉模型 OCRia-1 蒸馏成仅 8.1M 参数的 CPU 解析管线 OCRia-nano-1：单核每页 426 毫秒、16 核每秒 27.8 页，ParseBench-2 得分 59.2，超过 Indra 与 Marker。","datePublished":"2026-11-29T12:00:00+08:00","dateModified":"2026-11-29T12:00:00+08:00","author":{"@id":"https://creatememori.blog/#organization"},"publisher":{"@id":"https://creatememori.blog/#organization"},"image":"https://cdn-thumbnails.huggingface.co/social-thumbnails/models/llamaindex/OCRia-nano-1.png","mainEntityOfPage":"https://creatememori.blog/items/i-wz6b28.html","articleSection":"前沿追踪","keywords":["前沿追踪","Hugging Face 论文速递","高"],"isPartOf":{"@id":"https://creatememori.blog/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://creatememori.blog/"},{"@type":"ListItem","position":2,"name":"资源库","item":"https://creatememori.blog/library.html"},{"@type":"ListItem","position":3,"name":"前沿追踪","item":"https://creatememori.blog/c/frontier.html"},{"@type":"ListItem","position":4,"name":"OCRia-nano-1——8.1M 参数的 CPU 文档解析管线：单核每页 426 毫秒，ParseBench-2 59.2 超 Marker 与 Indra","item":"https://creatememori.blog/items/i-wz6b28.html"}]}]}</script>
 </head>
 <body style="--accent:#4E5D78">
 <a class="skip-link" href="#main">跳到正文</a>
@@ -51,7 +50,7 @@
   <header class="detail-hero">
     <div class="detail-kicker"><a href="/c/frontier.html">前沿追踪</a><span>Hugging Face 论文速递</span><em>MEMORI DETAIL / 006</em></div>
     <h1>OCRia-nano-1——8.1M 参数的 CPU 文档解析管线：单核每页 426 毫秒，ParseBench-2 59.2 超 Marker 与 Indra</h1>
-    <p class="detail-summary">11 月 23 日发布：LlamaIndex 把 4B 文档视觉模型 OCRia-1 蒸馏成 8.1M 参数的 CPU 解析管线，跑在开源 LiteParse 里，单核每页 426 毫秒、1…</p>
+    <p class="detail-summary">LlamaIndex 把 4B 文档视觉模型 OCRia-1 蒸馏成仅 8.1M 参数的 CPU 解析管线 OCRia-nano-1：单核每页 426 毫秒、16 核每秒 27.8 页，ParseBench-2 得分 59.2，超过 Indra 与 Marker。</p>
     <div class="detail-meta">
       <span class="status status-ok">有效</span>
       <span>11-29 · 中午</span>
@@ -60,24 +59,27 @@
       <a href="https://huggingface.co/llamaindex/OCRia-nano-1" target="_blank" rel="noopener noreferrer">原始来源 ↗</a>
     </div>
   </header>
-  <div class="detail-art" aria-hidden="true"><span>前沿追踪</span><b>Hugging Face 论文速递</b><small>ARCHIVE / 006</small></div>
+  <figure class="detail-cover">
+  <img src="https://cdn-thumbnails.huggingface.co/social-thumbnails/models/llamaindex/OCRia-nano-1.png" alt="OCRia-nano-1——8.1M 参数的 CPU 文档解析管线：单核每页 426 毫秒，ParseBench-2 59.2 超 Marker 与 Indra 的官方预览图" loading="eager" fetchpriority="high" decoding="async" referrerpolicy="no-referrer">
+  <figcaption><span>huggingface.co</span></figcaption>
+</figure>
   <div class="detail-columns">
-    <div class="detail-content"><p class="detail-lead">11 月 23 日发布：LlamaIndex 把 4B 文档视觉模型 OCRia-1 蒸馏成 8.1M 参数的 CPU 解析管线，跑在开源 LiteParse 里，单核每页 426 毫秒、16 核每秒 27.8 页，ParseBench-2 59.2 分，超 Indra（55.1）与 Marker（52.5）。注意：权重为 Open RAIL-M 变体许可，年收入/融资超 200 万美元的商业使用需另购许可；图表转表格与重度手写仍是短板。</p>
+    <div class="detail-content"><p class="detail-lead">OCRia-nano-1 是 LlamaIndex 在 11 月 23 日发布的文档解析管线：把 40 亿参数的文档视觉模型 OCRia-1 蒸馏成只有 8.1M 参数的小模型，跑在开源的 LiteParse 里。它不需要 GPU，单核每页 426 毫秒，16 核每秒能处理 27.8 页，在 ParseBench-2 上拿到 59.2 分，超过 Indra 的 55.1 与 Marker 的 52.5。</p>
 <section class="detail-block detail-highlights">
       <h2>先看这几点</h2>
-      <ul><li>注意：权重为 Open RAIL-M 变体许可，年收入/融资超 200 万美元的商业使用需另购许可；</li><li>图表转表格与重度手写仍是短板。</li><li>归类在「前沿追踪 / Hugging Face 论文速递」，11-29 中午收录。</li><li>原始入口在 huggingface.co，收录时标记为「有效」。</li></ul>
+      <ul><li>8.1M 参数，CPU 即可运行</li><li>单核每页 426 毫秒，16 核每秒 27.8 页</li><li>ParseBench-2 59.2 分，超 Indra 与 Marker</li><li>基于开源 LiteParse</li><li>11 月 23 日发布</li></ul>
     </section>
-<p>前沿更新最容易被“首发”“最强”“颠覆”带走。这个分类保留发布日期、来源和官方口径，把“已经发生的事实”和“厂商自报的数字”分开写。 这条具体落在「Hugging Face 论文速递」，不是单独的一条链接，而是放回主题脉络里一起看。</p>
-<p>适合开发者、研究者与内容创作者做趋势判断。先看论文、代码和可复现实验，再看二手解读；涉及跑分、价格和可用范围时，回到原始页面核对。</p>
+<p>文档解析的痛点一直是成本与速度：大模型效果好但要 GPU，小工具便宜却容易错版式。把 4B 模型蒸馏到 8.1M 参数并保持基准领先，意味着普通服务器甚至单机就能批量处理文档。对需要解析大量 PDF、财报、论文或合同的团队来说，这直接降低了部署门槛。</p>
+<p>适合做 RAG、文档问答、企业知识库的开发者，也适合需要批量处理扫描件与 PDF 的数据团队。对个人用户而言，如果只是偶尔解析几页文档，现成的在线工具更省事；批量场景才值得专门部署这条管线。</p>
 <section class="detail-block detail-steps">
       <h2>怎么用</h2>
-      <ol><li>01 先看原始论文、仓库或官方博客，不看二手摘要</li><li>02 区分厂商自报、第三方复现与社区反馈</li><li>03 记录发布日期与版本，避免旧闻当新闻</li></ol>
+      <ol><li>到 Hugging Face 查看 llamaindex/OCRia-nano-1 的模型卡与许可</li><li>按 LiteParse 的说明部署管线</li><li>先用自己的典型文档测一轮，重点看表格与版式还原</li><li>确认效果达标后再接入批量处理流程</li></ol>
     </section>
+<p>蒸馏这个做法本身也值得留意：先用 40 亿参数的大模型当老师，再把能力压缩进 8.1M 的小模型，换来的是部署成本的大幅下降。没有 GPU 的团队也能在普通 CPU 服务器上跑，批量解析不再是少数人的能力。对预算有限但文档量大的小团队来说，这种取舍比单纯追高分更有实际意义。</p>
 <aside class="detail-callout callout-warn">
       <small>别忽略这一条</small>
-      <p>原站的额度、截止时间、可用地区或授权条款可能随时变化。收录状态只能代表整理时的判断，正式使用前请再核对一次原始页面。</p>
-    </aside>
-<p>如果这条和你的项目相关，建议先把它放进「前沿追踪」的待验证清单：先确认原始入口能打开，再用最小成本试一次。需要继续找同类资源时，从详情页右侧的同主题推荐或分类页继续浏览。</p></div>
+      <p>注意：权重采用 Open RAIL-M 变体许可，年收入或融资超过 200 万美元的商业使用需要另购许可。图表转表格与重度手写仍是它的短板，这两类文档不要指望一次解析到位。</p>
+    </aside></div>
     <aside class="detail-aside">
       <div class="detail-aside-card">
         <small>收录信息</small>

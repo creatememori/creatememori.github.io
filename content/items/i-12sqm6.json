@@ -1,46 +1,52 @@
 {
-  "summary": "今日 GitHub 日榜涨星 400+ 的开源工具（MIT，9 月 23 日上线）：一个界面列出本机 30+ 个编程 Agent（Claude Code、Codex、Gemini CLI、O…",
   "blocks": [
     {
-      "type": "lead",
-      "text": "今日 GitHub 日榜涨星 400+ 的开源工具（MIT，9 月 23 日上线）：一个界面列出本机 30+ 个编程 Agent（Claude Code、Codex、Gemini CLI、OpenCode、Cursor 等）各自用的模型，点一下就换，改的是各 Agent 自己的配置文件；背后是本机 127.0.0.1:3425 的本地网关，在 OpenAI、Anthropic、Gemini 协议之间互译，所以 Claude Code 可以跑 Kimi、Codex 可以跑 DeepSeek；已登录的 Claude、ChatGPT、Copilot 订阅可共享给所有 Agent 用，一个账号额度用完自动切下一个。注意：免费开源，密钥与订阅都留在本机、不经过任何中转服务；Windows、macOS、Linux 均可用；它只改模型配置、不替你买用量，模型费用仍按你自己的订阅或 API Key 计费。"
+      "text": "magpie 今日在 GitHub 日榜涨星 400+，是一个 MIT 开源工具，9 月 23 日上线。它的作用是一个界面列出本机 30 多个编程 Agent 各自用的模型，点一下就换，改的是各 Agent 自己的配置文件。",
+      "type": "lead"
     },
     {
-      "type": "highlights",
+      "text": "背后是本机 127.0.0.1:3425 的本地网关，在 OpenAI、Anthropic、Gemini 协议之间互译，所以 Claude Code 可以跑 Kimi，Codex 可以跑 DeepSeek。已登录的 Claude、ChatGPT、Copilot 订阅可共享给所有 Agent 用，一个账号额度用完自动切下一个。",
+      "type": "paragraph"
+    },
+    {
+      "items": [
+        "一个界面管理 30+ 编程 Agent 的模型",
+        "点一下切换，改各 Agent 自己的配置文件",
+        "本地网关做协议互译",
+        "订阅可共享、额度用完自动切换"
+      ],
       "title": "先看这几点",
+      "type": "highlights"
+    },
+    {
       "items": [
-        "背后是本机 127.0.0.1:3425 的本地网关，在 OpenAI、Anthropic、Gemini 协议之间互译，所以 Claude Code 可以跑 Kimi、Codex 可以跑 DeepSeek；",
-        "已登录的 Claude、ChatGPT、Copilot 订阅可共享给所有 Agent 用，一个账号额度用完自动切下一个。",
-        "归类在「AI 实战 / AI 编程助手」，11-29 中午收录。",
-        "原始入口在 github.com，收录时标记为「有效」。"
-      ]
-    },
-    {
-      "type": "paragraph",
-      "text": "这里收的是能动手的 AI：模型、API、Agent 框架、自动化工作流、提示词方法和本地部署方案。每一条尽量保留运行条件、额度、依赖和失败边界。 这条具体落在「AI 编程助手」，不是单独的一条链接，而是放回主题脉络里一起看。"
-    },
-    {
-      "type": "paragraph",
-      "text": "适合独立开发者、内容创作者与小团队。先做最小验证，再谈规模化；涉及数据、隐私和付费调用时，先算清成本与权限，别让一次演示变成长期账单。"
-    },
-    {
-      "type": "steps",
+        "安装后打开界面，查看各 Agent 当前模型",
+        "点一下切换到想用的模型",
+        "确认切换后 Agent 正常工作",
+        "多账号时留意自动切换的顺序"
+      ],
       "title": "怎么用",
-      "items": [
-        "01 先用最小任务验证输入、输出和失败情况",
-        "02 核对额度、速率限制、数据去向与商用条款",
-        "03 把提示词、模型版本和依赖固定下来再复用"
-      ]
+      "type": "steps"
     },
     {
-      "type": "callout",
-      "tone": "warn",
+      "text": "免费开源，密钥与订阅都留在本机、不经过任何中转服务；Windows、macOS、Linux 均可用。它只改模型配置、不替你买用量，模型费用仍按你自己的订阅或 API Key 计费。",
       "title": "别忽略这一条",
-      "text": "原站的额度、截止时间、可用地区或授权条款可能随时变化。收录状态只能代表整理时的判断，正式使用前请再核对一次原始页面。"
+      "tone": "warn",
+      "type": "callout"
     },
     {
       "type": "paragraph",
-      "text": "如果这条和你的项目相关，建议先把它放进「AI 实战」的待验证清单：先确认原始入口能打开，再用最小成本试一次。需要继续找同类资源时，从详情页右侧的同主题推荐或分类页继续浏览。"
+      "text": "多 Agent 混用的团队里，模型配置散落在各个工具的配置文件里，换模型要逐个改，改完还容易不一致。magpie 把这些配置收到一个界面里，切换变成一次点击，配置漂移的问题也随之减少。本地网关的设计值得注意：协议互译发生在 127.0.0.1:3425，不经过中转服务，密钥与订阅留在本机，这对有合规要求的团队比较友好。但网关只是搬运工，模型本身的能力差异不会因为换了入口而消失，关键任务换模型后仍要跑一次真实任务验证。"
+    },
+    {
+      "text": "适合同时用多个编程 Agent 的开发者，尤其是想在不同模型之间对比效果、或想把一个订阅共享给多个 Agent 的人。坑在于切换模型不等于切换能力，不同模型的代码能力有差别，换模型后要实测；费用仍按自己的订阅或 Key 计费，切换不会省钱。",
+      "type": "paragraph"
     }
-  ]
+  ],
+  "cover": {
+    "alt": "magpie——一个地方管所有编程 Agent 的模型：Claude Code 也能跑 Kimi 的官方预览图",
+    "credit": "github.com",
+    "src": "https://opengraph.githubassets.com/d43a5edaf7ef3ae6e1209afb0541d1890f976219cc86968c9a2e324b1e6db212/yetone/magpie"
+  },
+  "summary": "magpie 是今日 GitHub 日榜涨星 400+ 的开源工具，一个界面管理本机 30 多个编程 Agent 各自用的模型，点一下就换，还能跨模型、跨订阅共享额度。"
 }
