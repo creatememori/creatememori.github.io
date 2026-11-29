@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="11 月 27 日发布：基于 Qwen3.8-27B，27.36B 参数、262,144 tokens 上下文，整模型可部署在单块 80GB 显卡（A100/H100/A800）上做私有 A…">
+<meta name="description" content="为 Agent 任务而调的开源模型：27B 参数、262K 上下文，整模型可装进单块 80GB 显卡做私有部署，工具调用是它的主攻方向。">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="theme-color" content="#0C0B11">
 <link rel="canonical" href="https://creatememori.blog/items/i-1vitgmn.html">
@@ -16,18 +16,18 @@
 <meta property="og:site_name" content="创忆录 MEMORI">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:title" content="OpenCSG Agentic-27B-V2——Agent 专用开源模型单卡可跑：27B 参数、262K 上下文，工具调用为生产而生｜前端·AI · 创忆录">
-<meta property="og:description" content="11 月 27 日发布：基于 Qwen3.8-27B，27.36B 参数、262,144 tokens 上下文，整模型可部署在单块 80GB 显卡（A100/H100/A800）上做私有 A…">
+<meta property="og:description" content="为 Agent 任务而调的开源模型：27B 参数、262K 上下文，整模型可装进单块 80GB 显卡做私有部署，工具调用是它的主攻方向。">
 <meta property="og:url" content="https://creatememori.blog/items/i-1vitgmn.html">
-<meta property="og:image" content="https://creatememori.blog/og-cover.png">
+<meta property="og:image" content="https://cdn-thumbnails.huggingface.co/social-thumbnails/models/opencsg/Agentic-27B-V2.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="OpenCSG Agentic-27B-V2——Agent 专用开源模型单卡可跑：27B 参数、262K 上下文，工具调用为生产而生 预览图">
+<meta property="og:image:alt" content="OpenCSG Agentic-27B-V2——Agent 专用开源模型单卡可跑：27B 参数、262K 上下文，工具调用为生产而生 的官方预览图">
 <meta property="article:published_time" content="2026-11-29T08:00:00+08:00"><meta property="article:modified_time" content="2026-11-29T08:00:00+08:00">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="OpenCSG Agentic-27B-V2——Agent 专用开源模型单卡可跑：27B 参数、262K 上下文，工具调用为生产而生｜前端·AI · 创忆录">
-<meta name="twitter:description" content="11 月 27 日发布：基于 Qwen3.8-27B，27.36B 参数、262,144 tokens 上下文，整模型可部署在单块 80GB 显卡（A100/H100/A800）上做私有 A…">
-<meta name="twitter:image" content="https://creatememori.blog/og-cover.png">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://creatememori.blog/#organization","name":"创忆录 MEMORI","alternateName":"创忆录","url":"https://creatememori.blog/","logo":{"@type":"ImageObject","url":"https://creatememori.blog/logo.png","width":128,"height":128},"sameAs":["https://github.com/creatememori/creatememori.github.io"]},{"@type":"WebSite","@id":"https://creatememori.blog/#website","url":"https://creatememori.blog/","name":"创忆录 MEMORI","alternateName":"创忆录","inLanguage":"zh-CN","potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://creatememori.blog/library.html?q={search_term_string}"},"query-input":"required name=search_term_string"},"publisher":{"@id":"https://creatememori.blog/#organization"}},{"@type":"Article","@id":"https://creatememori.blog/items/i-1vitgmn.html#article","headline":"OpenCSG Agentic-27B-V2——Agent 专用开源模型单卡可跑：27B 参数、262K 上下文，工具调用为生产而生","description":"11 月 27 日发布：基于 Qwen3.8-27B，27.36B 参数、262,144 tokens 上下文，整模型可部署在单块 80GB 显卡（A100/H100/A800）上做私有 A…","datePublished":"2026-11-29T08:00:00+08:00","dateModified":"2026-11-29T08:00:00+08:00","author":{"@id":"https://creatememori.blog/#organization"},"publisher":{"@id":"https://creatememori.blog/#organization"},"image":"https://creatememori.blog/og-cover.png","mainEntityOfPage":"https://creatememori.blog/items/i-1vitgmn.html","articleSection":"前端·AI","keywords":["前端·AI","工具与框架动态","高"],"isPartOf":{"@id":"https://creatememori.blog/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://creatememori.blog/"},{"@type":"ListItem","position":2,"name":"资源库","item":"https://creatememori.blog/library.html"},{"@type":"ListItem","position":3,"name":"前端·AI","item":"https://creatememori.blog/c/frontend-ai.html"},{"@type":"ListItem","position":4,"name":"OpenCSG Agentic-27B-V2——Agent 专用开源模型单卡可跑：27B 参数、262K 上下文，工具调用为生产而生","item":"https://creatememori.blog/items/i-1vitgmn.html"}]}]}</script>
+<meta name="twitter:description" content="为 Agent 任务而调的开源模型：27B 参数、262K 上下文，整模型可装进单块 80GB 显卡做私有部署，工具调用是它的主攻方向。">
+<meta name="twitter:image" content="https://cdn-thumbnails.huggingface.co/social-thumbnails/models/opencsg/Agentic-27B-V2.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://creatememori.blog/#organization","name":"创忆录 MEMORI","alternateName":"创忆录","url":"https://creatememori.blog/","logo":{"@type":"ImageObject","url":"https://creatememori.blog/logo.png","width":128,"height":128},"sameAs":["https://github.com/creatememori/creatememori.github.io"]},{"@type":"WebSite","@id":"https://creatememori.blog/#website","url":"https://creatememori.blog/","name":"创忆录 MEMORI","alternateName":"创忆录","inLanguage":"zh-CN","potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://creatememori.blog/library.html?q={search_term_string}"},"query-input":"required name=search_term_string"},"publisher":{"@id":"https://creatememori.blog/#organization"}},{"@type":"Article","@id":"https://creatememori.blog/items/i-1vitgmn.html#article","headline":"OpenCSG Agentic-27B-V2——Agent 专用开源模型单卡可跑：27B 参数、262K 上下文，工具调用为生产而生","description":"为 Agent 任务而调的开源模型：27B 参数、262K 上下文，整模型可装进单块 80GB 显卡做私有部署，工具调用是它的主攻方向。","datePublished":"2026-11-29T08:00:00+08:00","dateModified":"2026-11-29T08:00:00+08:00","author":{"@id":"https://creatememori.blog/#organization"},"publisher":{"@id":"https://creatememori.blog/#organization"},"image":"https://cdn-thumbnails.huggingface.co/social-thumbnails/models/opencsg/Agentic-27B-V2.png","mainEntityOfPage":"https://creatememori.blog/items/i-1vitgmn.html","articleSection":"前端·AI","keywords":["前端·AI","工具与框架动态","高"],"isPartOf":{"@id":"https://creatememori.blog/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://creatememori.blog/"},{"@type":"ListItem","position":2,"name":"资源库","item":"https://creatememori.blog/library.html"},{"@type":"ListItem","position":3,"name":"前端·AI","item":"https://creatememori.blog/c/frontend-ai.html"},{"@type":"ListItem","position":4,"name":"OpenCSG Agentic-27B-V2——Agent 专用开源模型单卡可跑：27B 参数、262K 上下文，工具调用为生产而生","item":"https://creatememori.blog/items/i-1vitgmn.html"}]}]}</script>
 </head>
 <body style="--accent:#2F8F83">
 <a class="skip-link" href="#main">跳到正文</a>
@@ -51,7 +51,7 @@
   <header class="detail-hero">
     <div class="detail-kicker"><a href="/c/frontend-ai.html">前端·AI</a><span>工具与框架动态</span><em>MEMORI DETAIL / 033</em></div>
     <h1>OpenCSG Agentic-27B-V2——Agent 专用开源模型单卡可跑：27B 参数、262K 上下文，工具调用为生产而生</h1>
-    <p class="detail-summary">11 月 27 日发布：基于 Qwen3.8-27B，27.36B 参数、262,144 tokens 上下文，整模型可部署在单块 80GB 显卡（A100/H100/A800）上做私有 A…</p>
+    <p class="detail-summary">为 Agent 任务而调的开源模型：27B 参数、262K 上下文，整模型可装进单块 80GB 显卡做私有部署，工具调用是它的主攻方向。</p>
     <div class="detail-meta">
       <span class="status status-ok">有效</span>
       <span>11-29 · 早</span>
@@ -60,24 +60,26 @@
       <a href="https://huggingface.co/opencsg/Agentic-27B-V2" target="_blank" rel="noopener noreferrer">原始来源 ↗</a>
     </div>
   </header>
-  <div class="detail-art" aria-hidden="true"><span>前端·AI</span><b>工具与框架动态</b><small>ARCHIVE / 033</small></div>
+  <figure class="detail-cover">
+  <img src="https://cdn-thumbnails.huggingface.co/social-thumbnails/models/opencsg/Agentic-27B-V2.png" alt="OpenCSG Agentic-27B-V2——Agent 专用开源模型单卡可跑：27B 参数、262K 上下文，工具调用为生产而生 的官方预览图" loading="eager" fetchpriority="high" decoding="async" referrerpolicy="no-referrer">
+  <figcaption><span>huggingface.co</span></figcaption>
+</figure>
   <div class="detail-columns">
-    <div class="detail-content"><p class="detail-lead">11 月 27 日发布：基于 Qwen3.8-27B，27.36B 参数、262,144 tokens 上下文，整模型可部署在单块 80GB 显卡（A100/H100/A800）上做私有 Agent 监督循环；厂商自测 AutomationBench 25/60（60 题留出集），为工具选择、参数构造与结果核验而调。注意：权重可下载，但商用（含拿它训练或提供 API 服务）须邮件申请 OpenCSG 许可；分数为厂商自报。</p>
+    <div class="detail-content"><p class="detail-lead">通用大模型能聊天、能写代码，但让它当 Agent 去调工具时，选错工具、参数填错、结果不核验的问题就容易冒出来。Agentic-27B-V2 是 OpenCSG 针对这个场景做的专用模型：从训练目标上就为工具选择、参数构造与结果核验而调，而不是把通用能力顺带用上。</p>
 <section class="detail-block detail-highlights">
       <h2>先看这几点</h2>
-      <ul><li>厂商自测 AutomationBench 25/60（60 题留出集），为工具选择、参数构造与结果核验而调。</li><li>注意：权重可下载，但商用（含拿它训练或提供 API 服务）须邮件申请 OpenCSG 许可；</li><li>归类在「前端·AI / 工具与框架动态」，11-29 早收录。</li><li>原始入口在 huggingface.co，收录时标记为「有效」。</li></ul>
+      <ul><li>27.36B 参数、262,144 tokens 上下文</li><li>整模型可部署在单块 80GB 显卡上</li><li>面向私有 Agent 监督循环的部署方式</li><li>厂商自测 AutomationBench 25/60</li></ul>
     </section>
-<p>前端和 AI 的交叉已经不只是在编辑器里补全一行代码。这个分类关注 Agent 如何接进构建、测试、预览和部署，也关注框架、运行时与浏览器能力的新变化。 这条具体落在「工具与框架动态」，不是单独的一条链接，而是放回主题脉络里一起看。</p>
-<p>适合前端工程师、独立开发者和技术负责人。先判断它解决的是哪一段流程，再看维护成本、团队迁移代价和失败回滚；演示很顺，不等于生产可用。</p>
+<p>它的部署形态是亮点之一：整模型可以装进单块 80GB 显卡，在 A100、H100、A800 这类卡上跑私有部署。对想把 Agent 放在自己机房或云上、不想把工具调用经过第三方服务的人来说，单卡可跑意味着部署成本与运维复杂度都低了一个量级，试错的代价也更小。对想自己搭 Agent 监督循环的团队来说，这种部署形态也意味着不用为多卡集群做额外规划。</p>
+<p>数字要按厂商自报来理解：AutomationBench 上 25/60 的成绩出自 60 题的留出集，厂商自己测的分数，未经独立复核，参考时留一点余地。授权上也要留意：权重可以下载，但商用——包括拿它训练或提供 API 服务——需要发邮件申请 OpenCSG 的许可，个人研究与商业使用是两条线，选型前先把这条线划清楚，免得用起来才发现越界。</p>
 <section class="detail-block detail-steps">
       <h2>怎么用</h2>
-      <ol><li>01 先定位它改变的是开发、构建、测试还是部署</li><li>02 看维护者、Issue 活跃度与最小可复现示例</li><li>03 生产接入前准备回滚、权限与成本边界</li></ol>
+      <ol><li>到 Hugging Face 页面查看模型卡片与权重下载方式</li><li>确认本机或服务器有单块 80GB 显存的显卡</li><li>按官方指引把整模型部署起来，接入自己的 Agent 监督循环</li><li>先在小范围任务上验证工具选择与参数构造的表现，再扩大使用</li></ol>
     </section>
 <aside class="detail-callout callout-warn">
-      <small>别忽略这一条</small>
-      <p>原站的额度、截止时间、可用地区或授权条款可能随时变化。收录状态只能代表整理时的判断，正式使用前请再核对一次原始页面。</p>
-    </aside>
-<p>如果这条和你的项目相关，建议先把它放进「前端·AI」的待验证清单：先确认原始入口能打开，再用最小成本试一次。需要继续找同类资源时，从详情页右侧的同主题推荐或分类页继续浏览。</p></div>
+      <small>注意</small>
+      <p>商用之前先发邮件申请许可：权重可下载不等于可以随意商用，拿它训练或对外提供 API 服务都在许可范围之外。</p>
+    </aside></div>
     <aside class="detail-aside">
       <div class="detail-aside-card">
         <small>收录信息</small>

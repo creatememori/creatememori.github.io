@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="11 月 25 日发布：Search API 与 Context API 加 snapshot_as_of 参数，只返回截止时间前抓取的页面快照，适合回测预测、财报前复盘、给评测钉住同一时间…">
+<meta name="description" content="给搜索加个时间截止点，让 Agent 查“过去的网页”：Search API 与 Context API 加 snapshot_as_of 参数，最多回看 365 天。">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="theme-color" content="#0C0B11">
 <link rel="canonical" href="https://creatememori.blog/items/i-n2luni.html">
@@ -16,18 +16,18 @@
 <meta property="og:site_name" content="创忆录 MEMORI">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:title" content="Perplexity Time Machine——让 Agent 查“过去的网页”：给搜索加个时间截止点，最多回看 365 天｜AI 实战 · 创忆录">
-<meta property="og:description" content="11 月 25 日发布：Search API 与 Context API 加 snapshot_as_of 参数，只返回截止时间前抓取的页面快照，适合回测预测、财报前复盘、给评测钉住同一时间…">
+<meta property="og:description" content="给搜索加个时间截止点，让 Agent 查“过去的网页”：Search API 与 Context API 加 snapshot_as_of 参数，最多回看 365 天。">
 <meta property="og:url" content="https://creatememori.blog/items/i-n2luni.html">
-<meta property="og:image" content="https://creatememori.blog/og-cover.png">
+<meta property="og:image" content="https://cdn.sanity.io/images/aqo64vfr/production/e4faee5b384f4c4ad7b37e5a2426149361b434e7-1920x1080.png?rect=0,36,1920,1008&amp;w=1200&amp;h=630&amp;fm=jpg&amp;q=80&amp;fit=crop">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Perplexity Time Machine——让 Agent 查“过去的网页”：给搜索加个时间截止点，最多回看 365 天 预览图">
+<meta property="og:image:alt" content="Perplexity Time Machine——让 Agent 查“过去的网页”：给搜索加个时间截止点，最多回看 365 天 的官方预览图">
 <meta property="article:published_time" content="2026-11-29T08:00:00+08:00"><meta property="article:modified_time" content="2026-11-29T08:00:00+08:00">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Perplexity Time Machine——让 Agent 查“过去的网页”：给搜索加个时间截止点，最多回看 365 天｜AI 实战 · 创忆录">
-<meta name="twitter:description" content="11 月 25 日发布：Search API 与 Context API 加 snapshot_as_of 参数，只返回截止时间前抓取的页面快照，适合回测预测、财报前复盘、给评测钉住同一时间…">
-<meta name="twitter:image" content="https://creatememori.blog/og-cover.png">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://creatememori.blog/#organization","name":"创忆录 MEMORI","alternateName":"创忆录","url":"https://creatememori.blog/","logo":{"@type":"ImageObject","url":"https://creatememori.blog/logo.png","width":128,"height":128},"sameAs":["https://github.com/creatememori/creatememori.github.io"]},{"@type":"WebSite","@id":"https://creatememori.blog/#website","url":"https://creatememori.blog/","name":"创忆录 MEMORI","alternateName":"创忆录","inLanguage":"zh-CN","potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://creatememori.blog/library.html?q={search_term_string}"},"query-input":"required name=search_term_string"},"publisher":{"@id":"https://creatememori.blog/#organization"}},{"@type":"Article","@id":"https://creatememori.blog/items/i-n2luni.html#article","headline":"Perplexity Time Machine——让 Agent 查“过去的网页”：给搜索加个时间截止点，最多回看 365 天","description":"11 月 25 日发布：Search API 与 Context API 加 snapshot_as_of 参数，只返回截止时间前抓取的页面快照，适合回测预测、财报前复盘、给评测钉住同一时间…","datePublished":"2026-11-29T08:00:00+08:00","dateModified":"2026-11-29T08:00:00+08:00","author":{"@id":"https://creatememori.blog/#organization"},"publisher":{"@id":"https://creatememori.blog/#organization"},"image":"https://creatememori.blog/og-cover.png","mainEntityOfPage":"https://creatememori.blog/items/i-n2luni.html","articleSection":"AI 实战","keywords":["AI 实战","AI 搜索与知识库","高"],"isPartOf":{"@id":"https://creatememori.blog/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://creatememori.blog/"},{"@type":"ListItem","position":2,"name":"资源库","item":"https://creatememori.blog/library.html"},{"@type":"ListItem","position":3,"name":"AI 实战","item":"https://creatememori.blog/c/ai-workflows.html"},{"@type":"ListItem","position":4,"name":"Perplexity Time Machine——让 Agent 查“过去的网页”：给搜索加个时间截止点，最多回看 365 天","item":"https://creatememori.blog/items/i-n2luni.html"}]}]}</script>
+<meta name="twitter:description" content="给搜索加个时间截止点，让 Agent 查“过去的网页”：Search API 与 Context API 加 snapshot_as_of 参数，最多回看 365 天。">
+<meta name="twitter:image" content="https://cdn.sanity.io/images/aqo64vfr/production/e4faee5b384f4c4ad7b37e5a2426149361b434e7-1920x1080.png?rect=0,36,1920,1008&amp;w=1200&amp;h=630&amp;fm=jpg&amp;q=80&amp;fit=crop">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://creatememori.blog/#organization","name":"创忆录 MEMORI","alternateName":"创忆录","url":"https://creatememori.blog/","logo":{"@type":"ImageObject","url":"https://creatememori.blog/logo.png","width":128,"height":128},"sameAs":["https://github.com/creatememori/creatememori.github.io"]},{"@type":"WebSite","@id":"https://creatememori.blog/#website","url":"https://creatememori.blog/","name":"创忆录 MEMORI","alternateName":"创忆录","inLanguage":"zh-CN","potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://creatememori.blog/library.html?q={search_term_string}"},"query-input":"required name=search_term_string"},"publisher":{"@id":"https://creatememori.blog/#organization"}},{"@type":"Article","@id":"https://creatememori.blog/items/i-n2luni.html#article","headline":"Perplexity Time Machine——让 Agent 查“过去的网页”：给搜索加个时间截止点，最多回看 365 天","description":"给搜索加个时间截止点，让 Agent 查“过去的网页”：Search API 与 Context API 加 snapshot_as_of 参数，最多回看 365 天。","datePublished":"2026-11-29T08:00:00+08:00","dateModified":"2026-11-29T08:00:00+08:00","author":{"@id":"https://creatememori.blog/#organization"},"publisher":{"@id":"https://creatememori.blog/#organization"},"image":"https://cdn.sanity.io/images/aqo64vfr/production/e4faee5b384f4c4ad7b37e5a2426149361b434e7-1920x1080.png?rect=0,36,1920,1008&w=1200&h=630&fm=jpg&q=80&fit=crop","mainEntityOfPage":"https://creatememori.blog/items/i-n2luni.html","articleSection":"AI 实战","keywords":["AI 实战","AI 搜索与知识库","高"],"isPartOf":{"@id":"https://creatememori.blog/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://creatememori.blog/"},{"@type":"ListItem","position":2,"name":"资源库","item":"https://creatememori.blog/library.html"},{"@type":"ListItem","position":3,"name":"AI 实战","item":"https://creatememori.blog/c/ai-workflows.html"},{"@type":"ListItem","position":4,"name":"Perplexity Time Machine——让 Agent 查“过去的网页”：给搜索加个时间截止点，最多回看 365 天","item":"https://creatememori.blog/items/i-n2luni.html"}]}]}</script>
 </head>
 <body style="--accent:#6B5BD6">
 <a class="skip-link" href="#main">跳到正文</a>
@@ -51,7 +51,7 @@
   <header class="detail-hero">
     <div class="detail-kicker"><a href="/c/ai-workflows.html">AI 实战</a><span>AI 搜索与知识库</span><em>MEMORI DETAIL / 041</em></div>
     <h1>Perplexity Time Machine——让 Agent 查“过去的网页”：给搜索加个时间截止点，最多回看 365 天</h1>
-    <p class="detail-summary">11 月 25 日发布：Search API 与 Context API 加 snapshot_as_of 参数，只返回截止时间前抓取的页面快照，适合回测预测、财报前复盘、给评测钉住同一时间…</p>
+    <p class="detail-summary">给搜索加个时间截止点，让 Agent 查“过去的网页”：Search API 与 Context API 加 snapshot_as_of 参数，最多回看 365 天。</p>
     <div class="detail-meta">
       <span class="status status-ok">有效</span>
       <span>11-29 · 早</span>
@@ -60,24 +60,26 @@
       <a href="https://www.perplexity.ai/hub/blog/freeze-the-web-with-perplexity-time-machine" target="_blank" rel="noopener noreferrer">原始来源 ↗</a>
     </div>
   </header>
-  <div class="detail-art" aria-hidden="true"><span>AI 实战</span><b>AI 搜索与知识库</b><small>ARCHIVE / 041</small></div>
+  <figure class="detail-cover">
+  <img src="https://cdn.sanity.io/images/aqo64vfr/production/e4faee5b384f4c4ad7b37e5a2426149361b434e7-1920x1080.png?rect=0,36,1920,1008&amp;w=1200&amp;h=630&amp;fm=jpg&amp;q=80&amp;fit=crop" alt="Perplexity Time Machine——让 Agent 查“过去的网页”：给搜索加个时间截止点，最多回看 365 天 的官方预览图" loading="eager" fetchpriority="high" decoding="async" referrerpolicy="no-referrer">
+  <figcaption><span>perplexity.ai</span></figcaption>
+</figure>
   <div class="detail-columns">
-    <div class="detail-content"><p class="detail-lead">11 月 25 日发布：Search API 与 Context API 加 snapshot_as_of 参数，只返回截止时间前抓取的页面快照，适合回测预测、财报前复盘、给评测钉住同一时间点；与 Exa Snapshot 对比，带日期的结果占比 98.8%–99.5%、事后信息泄漏率低于 0.5%。注意：按量付费 API（搜索 $5/千次、读全文 $1/千次 URL），无历史附加费；默认每类 API 限 50 次 Time Machine 请求，超了报 429。</p>
+    <div class="detail-content"><p class="detail-lead">Agent 做研究时最怕“用未来的信息回答过去的问题”：查某次财报前的市场预期，搜到的却是财报后的复盘。Perplexity 在 11 月 25 日发布的 Time Machine 解决的就是这个问题——Search API 与 Context API 加一个 snapshot_as_of 参数，只返回截止时间前抓取的页面快照，最多回看 365 天。</p>
 <section class="detail-block detail-highlights">
       <h2>先看这几点</h2>
-      <ul><li>与 Exa Snapshot 对比，带日期的结果占比 98.8%–99.5%、事后信息泄漏率低于 0.5%。</li><li>注意：按量付费 API（搜索 $5/千次、读全文 $1/千次 URL），无历史附加费；</li><li>归类在「AI 实战 / AI 搜索与知识库」，11-29 早收录。</li><li>原始入口在 perplexity.ai，收录时标记为「有效」。</li></ul>
+      <ul><li>snapshot_as_of 参数钉住时间点，只返回截止前抓取的快照</li><li>最多回看 365 天，适合回测预测与财报前复盘</li><li>与 Exa Snapshot 对比，带日期的结果占比 98.8%–99.5%</li><li>事后信息泄漏率低于 0.5%</li></ul>
     </section>
-<p>这里收的是能动手的 AI：模型、API、Agent 框架、自动化工作流、提示词方法和本地部署方案。每一条尽量保留运行条件、额度、依赖和失败边界。 这条具体落在「AI 搜索与知识库」，不是单独的一条链接，而是放回主题脉络里一起看。</p>
-<p>适合独立开发者、内容创作者与小团队。先做最小验证，再谈规模化；涉及数据、隐私和付费调用时，先算清成本与权限，别让一次演示变成长期账单。</p>
+<p>它的典型用法有三种：回测预测模型时，把搜索钉在预测发出之前，避免结果里混进事后信息；财报前复盘时，只看财报发布前市场说了什么；给评测钉住同一时间点，让不同模型在同一份“过去”上比较。官方与 Exa Snapshot 的对比显示，带日期的结果占比在 98.8% 到 99.5% 之间，事后信息泄漏率低于 0.5%。对做研究和评测的人来说，时间点钉得住，结果才可复现：同样的查询在不同时间跑，得到的是同一份过去，而不是被新内容悄悄改写的结果。</p>
+<p>价格按量计费：搜索每千次 5 美元，读全文每千个 URL 1 美元，没有历史附加费。但要注意默认限额：每类 API 默认只有 50 次 Time Machine 请求，超过会报 429。正式做回测之前，先确认自己的用量规划，必要时提前申请提额，别等到跑批量任务时才被限流打断。先用小批量请求验证返回的快照确实落在截止时间之前，确认无误再跑大批量任务。</p>
 <section class="detail-block detail-steps">
       <h2>怎么用</h2>
-      <ol><li>01 先用最小任务验证输入、输出和失败情况</li><li>02 核对额度、速率限制、数据去向与商用条款</li><li>03 把提示词、模型版本和依赖固定下来再复用</li></ol>
+      <ol><li>在 Search API 或 Context API 请求里加上 snapshot_as_of 参数</li><li>把截止时间设在需要回看的那个时间点，最多回看 365 天</li><li>检查返回结果是否都是截止时间前的页面快照</li><li>批量任务前先确认默认 50 次的限额，必要时提前申请提额</li></ol>
     </section>
 <aside class="detail-callout callout-warn">
-      <small>别忽略这一条</small>
-      <p>原站的额度、截止时间、可用地区或授权条款可能随时变化。收录状态只能代表整理时的判断，正式使用前请再核对一次原始页面。</p>
-    </aside>
-<p>如果这条和你的项目相关，建议先把它放进「AI 实战」的待验证清单：先确认原始入口能打开，再用最小成本试一次。需要继续找同类资源时，从详情页右侧的同主题推荐或分类页继续浏览。</p></div>
+      <small>注意</small>
+      <p>每类 API 默认只有 50 次 Time Machine 请求，超了报 429；跑批量回测前先确认限额，必要时提前申请提额。</p>
+    </aside></div>
     <aside class="detail-aside">
       <div class="detail-aside-card">
         <small>收录信息</small>

@@ -1,46 +1,48 @@
 {
-  "summary": "11 月 16 日建库、11 月 25 日登 This Week In React：Node.js TSC 成员 James Snell 写的 Agent Skill 集，教 Claude …",
+  "summary": "Node.js 官方成员给编程 Agent 的补课包：18 项模型训练数据之后才出的新特性，每条都按官方文档定稿、可运行示例逐一验证。",
+  "cover": {
+    "src": "https://opengraph.githubassets.com/72d7ac5de01cf4d6227d0e73781e34e4fc57f0b3163f46adc8430106bacf78de/jasnell/node-skills",
+    "alt": "node-skills——Node.js 官方成员给编程 Agent 的补课包：新特性不再靠模型记忆 的官方预览图",
+    "credit": "github.com"
+  },
   "blocks": [
     {
       "type": "lead",
-      "text": "11 月 16 日建库、11 月 25 日登 This Week In React：Node.js TSC 成员 James Snell 写的 Agent Skill 集，教 Claude Code / opencode 掌握模型训练数据之后才出的 Node 新特性——node:sqlite、类型剥离、require(esm)、node:ffi、QUIC 等 18 项；每条按官方文档定稿、可运行示例逐一验证。MIT 开源。"
+      "text": "大模型写 Node 代码时有个老毛病：它只会训练数据里有的东西，模型截止之后才出的新特性，它要么不知道，要么凭印象编一个。node-skills 就是为补这个缺口做的技能集：由 Node.js 技术指导委员会成员 James Snell 编写，教 Claude Code 与 opencode 掌握那些新特性。"
     },
     {
       "type": "highlights",
       "title": "先看这几点",
       "items": [
-        "每条按官方文档定稿、可运行示例逐一验证。",
-        "MIT 开源。",
-        "归类在「前端·AI / 工具与框架动态」，11-29 早收录。",
-        "原始入口在 github.com，收录时标记为「有效」。"
+        "覆盖 node:sqlite、类型剥离、require(esm)、node:ffi、QUIC 等 18 项新特性",
+        "每条按官方文档定稿，不凭印象写",
+        "可运行示例逐一验证过",
+        "面向 Claude Code 与 opencode 的 Agent Skill 集"
       ]
     },
     {
       "type": "paragraph",
-      "text": "前端和 AI 的交叉已经不只是在编辑器里补全一行代码。这个分类关注 Agent 如何接进构建、测试、预览和部署，也关注框架、运行时与浏览器能力的新变化。 这条具体落在「工具与框架动态」，不是单独的一条链接，而是放回主题脉络里一起看。"
+      "text": "它的价值不在数量，而在可信度。每一条技能都按官方文档定稿，又用可运行的示例逐一验证过，Agent 照着写出来的代码不容易出现看着像、跑不起来的问题。对经常让 Agent 写 Node 后端、又总要返工修它编出来的旧写法的人来说，这套补课包能直接减少来回纠正的次数，把时间还给真正的业务逻辑。对带新人或带团队的人来说，这套技能集也能帮 Agent 输出更符合当前 Node 写法的代码，减少人工纠错。"
     },
     {
       "type": "paragraph",
-      "text": "适合前端工程师、独立开发者和技术负责人。先判断它解决的是哪一段流程，再看维护成本、团队迁移代价和失败回滚；演示很顺，不等于生产可用。"
+      "text": "要注意它的适用范围：它补的是模型训练数据之后的新特性，覆盖的是列出的 18 项，不是 Node 的全部新内容；用之前先看一下清单里有没有你正用的那几项。另外它面向的是 Claude Code 与 opencode 这类支持 Skill 的 Agent，用别的工具时要先确认是否支持同样的加载方式。"
     },
     {
       "type": "steps",
       "title": "怎么用",
       "items": [
-        "01 先定位它改变的是开发、构建、测试还是部署",
-        "02 看维护者、Issue 活跃度与最小可复现示例",
-        "03 生产接入前准备回滚、权限与成本边界"
+        "打开仓库，看 18 项新特性的清单里有没有你需要的",
+        "按指引把技能集装进 Claude Code 或 opencode",
+        "让 Agent 处理涉及新特性的任务，观察它是否用了正确的新写法",
+        "遇到跑不通的地方，对照官方文档与可运行示例核对"
       ]
     },
     {
       "type": "callout",
-      "tone": "warn",
-      "title": "别忽略这一条",
-      "text": "原站的额度、截止时间、可用地区或授权条款可能随时变化。收录状态只能代表整理时的判断，正式使用前请再核对一次原始页面。"
-    },
-    {
-      "type": "paragraph",
-      "text": "如果这条和你的项目相关，建议先把它放进「前端·AI」的待验证清单：先确认原始入口能打开，再用最小成本试一次。需要继续找同类资源时，从详情页右侧的同主题推荐或分类页继续浏览。"
+      "tone": "tip",
+      "title": "提示",
+      "text": "先从一两个你最常用的新特性试起，比如 node:sqlite 或类型剥离，确认 Agent 的写法确实变了，再把整套技能集纳入日常流程。"
     }
   ]
 }

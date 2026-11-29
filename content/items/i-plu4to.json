@@ -1,46 +1,48 @@
 {
-  "summary": "11 月 25 日发布：Cloudflare 仪表盘一个开关，自动创建 AI Search 实例、抓取建索引，Agent 在 /.well-known/search 用关键词或自然语言查站内…",
+  "summary": "在 Cloudflare 仪表盘开个开关，就能给网站装上 Agent 专用搜索：自动建索引，搜索端点挂在自己的域名下。",
+  "cover": {
+    "src": "https://blog.cloudflare.com/search-for-agents/1200",
+    "alt": "Cloudflare Search for Agents——一键给网站装上 Agent 专用搜索：开个开关，Cloudflare 自动建索引、把搜索端点挂到你自己的域名下 的官方预览图",
+    "credit": "blog.cloudflare.com"
+  },
   "blocks": [
     {
       "type": "lead",
-      "text": "11 月 25 日发布：Cloudflare 仪表盘一个开关，自动创建 AI Search 实例、抓取建索引，Agent 在 /.well-known/search 用关键词或自然语言查站内内容，结果返回 Markdown 而非生成答案；还支持新的 HTTP QUERY 方法。注意：免费档可用（有限额），用量按 AI Search 计费。"
+      "text": "网站想让 AI Agent 来查站内内容，过去要自己搭一套检索接口。Cloudflare 在 11 月 25 日发布的 Search for Agents 把这件事压缩成一个开关：在仪表盘打开它，Cloudflare 自动创建 AI Search 实例、抓取并建立索引，搜索端点就挂在你自己的域名下。"
     },
     {
       "type": "highlights",
       "title": "先看这几点",
       "items": [
-        "还支持新的 HTTP QUERY 方法。",
-        "注意：免费档可用（有限额），用量按 AI Search 计费",
-        "归类在「AI 实战 / AI 搜索与知识库」，11-29 早收录。",
-        "原始入口在 blog.cloudflare.com，收录时标记为「有效」。"
+        "仪表盘一个开关，自动创建 AI Search 实例并抓取建索引",
+        "搜索端点在 /.well-known/search，挂在自己的域名下",
+        "支持关键词或自然语言查询，结果返回 Markdown 而非生成答案",
+        "还支持新的 HTTP QUERY 方法"
       ]
     },
     {
       "type": "paragraph",
-      "text": "这里收的是能动手的 AI：模型、API、Agent 框架、自动化工作流、提示词方法和本地部署方案。每一条尽量保留运行条件、额度、依赖和失败边界。 这条具体落在「AI 搜索与知识库」，不是单独的一条链接，而是放回主题脉络里一起看。"
+      "text": "这个设计的巧妙之处在于“返回 Markdown 而非生成答案”：Agent 拿到的是站内原文片段，自己再决定怎么用，避免了中间层幻觉带来的信息失真。对内容型网站来说，这相当于给 Agent 开了一扇结构化的门，而不是让它去爬 HTML 猜结构。端点放在 /.well-known/search 这个约定位置，Agent 按规范就能找到。对站长来说，这也是一种新的被发现方式：以前要等搜索引擎收录，现在 Agent 可以直接按规范找到站内内容并引用原文。"
     },
     {
       "type": "paragraph",
-      "text": "适合独立开发者、内容创作者与小团队。先做最小验证，再谈规模化；涉及数据、隐私和付费调用时，先算清成本与权限，别让一次演示变成长期账单。"
+      "text": "费用方面，免费档可用，但有额度限制，用量按 AI Search 计费。接入前先想清楚索引范围：哪些页面希望被 Agent 检索、哪些不希望，提前在抓取设置里处理好。另外它支持新的 HTTP QUERY 方法，接入时按官方文档确认自己的客户端是否支持这种请求方式。免费档的额度对中小站点一般够用，先开起来跑一段时间，观察实际用量再决定是否升级。"
     },
     {
       "type": "steps",
       "title": "怎么用",
       "items": [
-        "01 先用最小任务验证输入、输出和失败情况",
-        "02 核对额度、速率限制、数据去向与商用条款",
-        "03 把提示词、模型版本和依赖固定下来再复用"
+        "登录 Cloudflare 仪表盘，找到 Search for Agents 开关并打开",
+        "等它自动创建 AI Search 实例、完成抓取建索引",
+        "在 /.well-known/search 下用关键词或自然语言测试查询",
+        "确认返回的 Markdown 内容符合预期，再对外开放给 Agent"
       ]
     },
     {
       "type": "callout",
-      "tone": "warn",
-      "title": "别忽略这一条",
-      "text": "原站的额度、截止时间、可用地区或授权条款可能随时变化。收录状态只能代表整理时的判断，正式使用前请再核对一次原始页面。"
-    },
-    {
-      "type": "paragraph",
-      "text": "如果这条和你的项目相关，建议先把它放进「AI 实战」的待验证清单：先确认原始入口能打开，再用最小成本试一次。需要继续找同类资源时，从详情页右侧的同主题推荐或分类页继续浏览。"
+      "tone": "tip",
+      "title": "提示",
+      "text": "先确认索引范围再开：哪些页面希望被 Agent 检索、哪些不希望，提前在抓取设置里处理好。"
     }
   ]
 }
