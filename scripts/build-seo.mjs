@@ -1360,13 +1360,48 @@ const updateLanding = (data) => {
   if (rangeLabel) {
     updated = updated.replace(/(id="noticeRange">)2026\.11\.16—[^<]+</, `$1${rangeLabel}<`);
   }
-  for (const entry of data.categoryCounts) {
-    const name = entry.name.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-    updated = updated.replace(
-      new RegExp(`(\\{ name:'${name}', count:)\\d+( \\})`),
-      `$1${entry.count}$2`,
-    );
+  /* 2026-11-29 改名盲区修复：JSON-LD Things 列表与 fallbackData 分类计数数组此前构建不自动更新，
+     分类改名时旧名行会被静默跳过，只能靠手工改。以下改为每次构建时按 CAT_ORDER 顺序从
+     data.categoryCounts 实时重建整个数组/列表，改名、改数、增减分类都自动生效。 */
+  const aboutThings = data.categoryCounts
+    .map((entry) => `        { "@type": "Thing", "name": "${entry.name}" }`)
+    .join(',\n');
+  updated = updated.replace(
+    /("about": \[)[\s\S]*?(\n      \],)/,
+    `$1\n${aboutThings}$2`,
+  );
+  /* fallbackData 分类计数数组：整块重建（每行 3 条，与现有格式一致），替代此前按分类名逐条正则匹配 */
+  const fallbackCatLines = [];
+  for (let index = 0; index < data.categoryCounts.length; index += 3) {
+    fallbackCatLines.push(data.categoryCounts.slice(index, index + 3)
+      .map((entry) => `{ name:'${entry.name}', count:${entry.count} }`).join(','));
   }
+  updated = updated.replace(
+    /(categories: \[)[\s\S]*?(\n      \],\n      dates: \[\])/,
+    `$1\n        ${fallbackCatLines.join(',\n        ')}$2`,
+  );
+  /* 2026-11-29 SEO：站内导航结构化数据，帮助搜索引擎识别主要入口与分类页。
+     先删上次构建生成的节点（若有），再在 FAQPage 节点前插入新节点，重复构建不重复。 */
+  const navEntries = [
+    { name: '资源库', url: `${SITE}/library.html` },
+    ...data.categoryCounts.map((entry) => ({ name: entry.name, url: `${SITE}${categoryHref(entry.name)}` })),
+    { name: '每日更新', url: `${SITE}/updates/` },
+  ];
+  const navNode = [
+    '    {',
+    '      "@type": "ItemList",',
+    '      "@id": "https://creatememori.blog/#sitenav",',
+    '      "name": "创忆录站内导航",',
+    '      "itemListElement": [',
+    ...navEntries.map((entry, index) => `        { "@type": "SiteNavigationElement", "position": ${index + 1}, "name": "${entry.name}", "url": "${entry.url}" }${index + 1 < navEntries.length ? ',' : ''}`),
+    '      ]',
+    '    }',
+  ].join('\n');
+  updated = updated.replace(/    \{\n      "@type": "ItemList",\n      "@id": "https:\/\/creatememori\.blog\/#sitenav",[\s\S]*?\n    \},\n/, '');
+  updated = updated.replace(
+    /(    \{\n      "@type": "FAQPage",)/,
+    `${navNode},\n$1`,
+  );
   return updated;
 };
 
