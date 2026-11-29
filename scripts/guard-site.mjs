@@ -120,7 +120,7 @@ check('介绍页 RSS 发现链接', landing.includes('rel="alternate" type="appl
 
 const categoryFiles = categories.map((name) => {
   const slug = {
-    '免费资源': 'free-resources', '网页动效': 'web-motion', '排版网站': 'typography',
+    '免费资源': 'free-resources', '网页动效': 'web-motion', '网站设计': 'typography',
     'YouTube 选题': 'youtube-topics', '前端·AI': 'frontend-ai', 'AI 实战': 'ai-workflows',
     '黑科技工具': 'tools', '视频创作': 'video-creation', '科学可视化': 'sci-vis',
     '学习成长': 'learning', '设计素材': 'design-assets', '前沿追踪': 'frontier',

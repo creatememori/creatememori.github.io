@@ -19,7 +19,7 @@ window.MEMORI_DEMO = {
         "slug": "web-motion"
       },
       {
-        "name": "排版网站",
+        "name": "网站设计",
         "count": 149,
         "slug": "typography"
       },
@@ -213,9 +213,9 @@ window.MEMORI_DEMO = {
       "detail": "/items/i-11m7qx7.html"
     },
     {
-      "id": "i-1gy9ajp",
+      "id": "i-2uplxe",
       "title": "Studio René Bieder——柏林独立字库，Campton 与 Neue Magnat 的出处",
-      "cat": "排版网站",
+      "cat": "网站设计",
       "sub": "独立字库",
       "date": "11-29",
       "period": "早",
@@ -225,7 +225,7 @@ window.MEMORI_DEMO = {
       "url": "https://www.renebieder.com/",
       "deadline": "",
       "deadlineDays": null,
-      "detail": "/items/i-1gy9ajp.html"
+      "detail": "/items/i-2uplxe.html"
     },
     {
       "id": "i-1vbu7r9",
@@ -393,9 +393,9 @@ window.MEMORI_DEMO = {
       "detail": "/items/i-1lg6sg.html"
     },
     {
-      "id": "i-gpx97r",
+      "id": "i-1l012to",
       "title": "Newlyn——伦敦品牌字体专家，Tate 与本田标志背后的字库",
-      "cat": "排版网站",
+      "cat": "网站设计",
       "sub": "独立字库",
       "date": "11-29",
       "period": "早",
@@ -405,7 +405,7 @@ window.MEMORI_DEMO = {
       "url": "https://newlyn.com/",
       "deadline": "",
       "deadlineDays": null,
-      "detail": "/items/i-gpx97r.html"
+      "detail": "/items/i-1l012to.html"
     },
     {
       "id": "i-9irsop",
@@ -573,9 +573,9 @@ window.MEMORI_DEMO = {
       "detail": "/items/i-k3aesw.html"
     },
     {
-      "id": "i-160hscd",
+      "id": "i-1aqfzei",
       "title": "GRANSHAN——非拉丁字体设计大赛，13 届、345 款获奖字体",
-      "cat": "排版网站",
+      "cat": "网站设计",
       "sub": "字体社群与杂志",
       "date": "11-29",
       "period": "早",
@@ -585,7 +585,7 @@ window.MEMORI_DEMO = {
       "url": "https://granshan.com/",
       "deadline": "",
       "deadlineDays": null,
-      "detail": "/items/i-160hscd.html"
+      "detail": "/items/i-1aqfzei.html"
     },
     {
       "id": "i-1j5mi50",
@@ -753,9 +753,9 @@ window.MEMORI_DEMO = {
       "detail": "/items/i-160ozfp.html"
     },
     {
-      "id": "i-lnra8i",
+      "id": "i-1739ajp",
       "title": "Fontra——浏览器里画可变字体，开源免费的字体编辑器",
-      "cat": "排版网站",
+      "cat": "网站设计",
       "sub": "排版工具",
       "date": "11-29",
       "period": "早",
@@ -765,7 +765,7 @@ window.MEMORI_DEMO = {
       "url": "https://fontra.xyz",
       "deadline": "",
       "deadlineDays": null,
-      "detail": "/items/i-lnra8i.html"
+      "detail": "/items/i-1739ajp.html"
     },
     {
       "id": "i-ldmys1",
@@ -933,9 +933,9 @@ window.MEMORI_DEMO = {
       "detail": "/items/i-wfskzl.html"
     },
     {
-      "id": "i-154kc6f",
+      "id": "i-1wwtxak",
       "title": "DSType——葡萄牙独立字库，1994 年创立、30 多年历史",
-      "cat": "排版网站",
+      "cat": "网站设计",
       "sub": "字体资源库",
       "date": "11-29",
       "period": "早",
@@ -945,7 +945,7 @@ window.MEMORI_DEMO = {
       "url": "https://www.dstype.com/",
       "deadline": "",
       "deadlineDays": null,
-      "detail": "/items/i-154kc6f.html"
+      "detail": "/items/i-1wwtxak.html"
     },
     {
       "id": "i-1civ7xk",
@@ -1113,9 +1113,9 @@ window.MEMORI_DEMO = {
       "detail": "/items/i-5t8usm.html"
     },
     {
-      "id": "i-k4w1as",
+      "id": "i-gu8j6f",
       "title": "Gradient Type——挪威卑尔根的独立字库与设计工作室",
-      "cat": "排版网站",
+      "cat": "网站设计",
       "sub": "字体资源库",
       "date": "11-29",
       "period": "早",
@@ -1125,7 +1125,7 @@ window.MEMORI_DEMO = {
       "url": "https://www.wearegradient.net/",
       "deadline": "",
       "deadlineDays": null,
-      "detail": "/items/i-k4w1as.html"
+      "detail": "/items/i-gu8j6f.html"
     },
     {
       "id": "i-1g1b4ma",
@@ -1293,9 +1293,9 @@ window.MEMORI_DEMO = {
       "detail": "/items/i-salh11.html"
     },
     {
-      "id": "i-1yc7xpg",
+      "id": "i-1syy42v",
       "title": "Blackletra——巴西圣保罗字库，2012 年创立",
-      "cat": "排版网站",
+      "cat": "网站设计",
       "sub": "字体资源库",
       "date": "11-29",
       "period": "早",
@@ -1305,7 +1305,7 @@ window.MEMORI_DEMO = {
       "url": "https://blackletra.com/",
       "deadline": "",
       "deadlineDays": null,
-      "detail": "/items/i-1yc7xpg.html"
+      "detail": "/items/i-1syy42v.html"
     },
     {
       "id": "i-1tmqw4z",
@@ -1473,9 +1473,9 @@ window.MEMORI_DEMO = {
       "detail": "/items/i-wvs3jy.html"
     },
     {
-      "id": "i-15kk8f6",
+      "id": "i-cyazsl",
       "title": "Briefcase Type Foundry——捷克字库，刚换了新站",
-      "cat": "排版网站",
+      "cat": "网站设计",
       "sub": "字体资源库",
       "date": "11-29",
       "period": "早",
@@ -1485,7 +1485,7 @@ window.MEMORI_DEMO = {
       "url": "https://briefcasetype.com/",
       "deadline": "",
       "deadlineDays": null,
-      "detail": "/items/i-15kk8f6.html"
+      "detail": "/items/i-cyazsl.html"
     },
     {
       "id": "i-bnt5oz",

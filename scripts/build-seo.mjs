@@ -81,12 +81,12 @@ const CATEGORY_META = {
     related: ['前端·AI', '设计素材', '科学可视化'],
     accent: '#3D7BFF',
   },
-  '排版网站': {
+  '网站设计': {
     slug: 'typography',
     kicker: 'TYPE & LAYOUT',
-    h1: '排版网站｜{count} 条字体、字库与试排工具',
-    title: '排版网站｜{count} 条字体、字库、试排与独立排版工具 · 创忆录',
-    desc: '创忆录排版网站分类收录 {count} 条字体、字库、试排工具、独立字库与排版参考；找标题字与正文字体时，先看授权、字符集和实际试排。',
+    h1: '网站设计｜{count} 条字体、字库与试排工具',
+    title: '网站设计｜{count} 条字体、字库、试排与独立排版工具 · 创忆录',
+    desc: '创忆录网站设计分类收录 {count} 条字体、字库、试排工具、独立字库与排版参考；找标题字与正文字体时，先看授权、字符集和实际试排。',
     lead: '字体、字库、试排工具与排版参考。找标题字与正文字体，不只收藏，还要能下载、能试排、能确认授权。',
     intro: [
       '这里不是一份“好看字体清单”，而是排版工作会用到的入口：独立字库、免费字体、试排工具、字符集检查、版式参考与中文排版实践。',
@@ -249,7 +249,7 @@ const CATEGORY_META = {
       ['02', '检查格式、分辨率、分层与字体是否齐全'],
       ['03', '保留来源页与授权说明，方便项目交付核查'],
     ],
-    related: ['排版网站', '网页动效', '视频创作'],
+    related: ['网站设计', '网页动效', '视频创作'],
     accent: '#A45C9E',
   },
   '前沿追踪': {
@@ -635,7 +635,7 @@ ${jsonld ? `<script type="application/ld+json">${safeJson}</script>` : ''}
         <div><strong>关于</strong><a href="https://github.com/creatememori/creatememori.github.io" target="_blank" rel="noopener noreferrer">GitHub 仓库</a><a href="/library.html#aboutHeading">关于资源库</a><a href="/library.html#allHead">全部条目</a></div>
       </div>
     </div>
-    <div class="foot-cats" aria-label="全部分类">${['免费资源', '网页动效', '排版网站', 'YouTube 选题', '前端·AI', 'AI 实战', '黑科技工具', '视频创作', '科学可视化', '学习成长', '设计素材', '前沿追踪'].map((name) => `<a href="${categoryHref(name)}">${esc(name)}</a>`).join('')}</div>
+    <div class="foot-cats" aria-label="全部分类">${['免费资源', '网页动效', '网站设计', 'YouTube 选题', '前端·AI', 'AI 实战', '黑科技工具', '视频创作', '科学可视化', '学习成长', '设计素材', '前沿追踪'].map((name) => `<a href="${categoryHref(name)}">${esc(name)}</a>`).join('')}</div>
     <div class="foot-base"><span>© 2026 创忆录 · MEMORI ARCHIVE</span><span>数据来自资源库 · 分类页与更新日志由构建脚本生成</span></div>
   </div>
 </footer>
@@ -925,7 +925,7 @@ ${breadcrumbHtml(breadcrumbs)}
 const categoryIndexPage = (data) => {
   currentCategory = null;
   const canonical = `${SITE}/c/`;
-  const description = `创忆录的 12 个主题分类：免费资源、网页动效、排版网站、YouTube 选题、前端·AI、AI 实战、黑科技工具、视频创作、科学可视化、学习成长、设计素材与前沿追踪。每个分类页都保留独立介绍、完整条目与来源。`;
+  const description = `创忆录的 12 个主题分类：免费资源、网页动效、网站设计、YouTube 选题、前端·AI、AI 实战、黑科技工具、视频创作、科学可视化、学习成长、设计素材与前沿追踪。每个分类页都保留独立介绍、完整条目与来源。`;
   const body = `<div class="shell">
 ${breadcrumbHtml([['首页', '/'], ['资源库', '/library.html'], ['分类索引', '/c/']])}
 <section class="page-hero">
