@@ -5368,5 +5368,145 @@
     "src": "https://nekos.best/api/v2/neko/d824f79b-2dfb-4430-a1e1-50e23d850c3e.png",
     "alt": "二次元装饰插图",
     "credit": "装饰插图（来源：nekos.best，SFW）"
+  },
+  "i-cus4ua": {
+    "src": "https://webfpv.org/front/og.jpg?v=ea9f4cab",
+    "alt": "WebFPV——浏览器里的 FPV 无人机模拟器 的官方预览图",
+    "credit": "webfpv.org"
+  },
+  "i-aral7q": {
+    "src": "https://voicecursor.ai/og-image.png",
+    "alt": "Voice Cursor——开口就能操作电脑：语音转成排版好的文字，还能跨应用执行任务 的官方预览图",
+    "credit": "voicecursor.ai"
+  },
+  "i-1jm06fz": {
+    "src": "https://t-scriptor.app/brand/og.jpg",
+    "alt": "T-Scriptor——课堂录音本机转文字：免费档录音转写不限量，还给总结与考试题 的官方预览图",
+    "credit": "t-scriptor.app"
+  },
+  "i-dhhdsj": {
+    "src": "https://opengraph.githubassets.com/0571c94e9d1fe0c86b76792f9463f926acd5efb77ae3977c93a69513037358c6/taskcue/taskcue",
+    "alt": "Taskcue——免费开源的编程 Agent 看板：Claude Code 和 Codex 会话拼一屏，哪个卡住等你一眼看到 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-1rn53xc": {
+    "src": "https://satellitemap.space/og-preview-v2.jpg",
+    "alt": "Satellitemap.space——3 万多颗卫星实时追踪 的官方预览图",
+    "credit": "satellitemap.space"
+  },
+  "i-rfsdo9": {
+    "src": "https://satellitemap.space/og-preview-v2.jpg",
+    "alt": "Satellitemap.space——3 万多颗卫星实时追踪：Starlink 与在轨卫星、碎片全在 3D 地球仪上跑 的官方预览图",
+    "credit": "satellitemap.space"
+  },
+  "i-1xwog14": {
+    "src": "https://opengraph.githubassets.com/268d4526e8971d3cd3befa0ce13b93817cce7ead26c2140fbe74c6c6c85cf050/pocketbase/pocketbase/issues/7872",
+    "alt": "PocketBase 搬离 GitHub——单文件后端换自家 forge，Go 导入路径全改 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-p2eool": {
+    "src": "https://banners.pluginboutique.com/zzld7xuhax247n2kxqwdpjg6zq9y",
+    "alt": "Scaler Detector——免费到 12 月 7 日：音频/MIDI 和弦检测，购物车 $0 领 的官方预览图",
+    "credit": "pluginboutique.com"
+  },
+  "i-13cz609": {
+    "src": "https://nextcloud.com/c/uploads/2026/11/Euro-Office-comes-to-your-desktop-with-the-Nextcloud-Office-app.png",
+    "alt": "Nextcloud Office Desktop——免费开源办公套件：离线能用，不用注册账号 的官方预览图",
+    "credit": "nextcloud.com"
+  },
+  "i-ol9e8t": {
+    "src": "https://opengraph.githubassets.com/3ee4eb591c122fbe71e7407b2a6c540069fbab89634379b83539a1d94b699a51/anomalyco/opencode-rune",
+    "alt": "OpenCode Rune——编程助手桌面端用 Rust 重写：不要 Electron，官方称快 10–100 倍 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-l9nls1": {
+    "src": "https://www.gforcesoftware.com/wp-content/uploads/2023/12/axxess-hero-01-1190x952-1.webp",
+    "alt": "GForce Axxess + M-Tron Select 2——黑五免费领两款合成器/键盘音色，免费到 12 月 1 日 的官方预览图",
+    "credit": "gforcesoftware.com"
+  },
+  "i-1k5lirc": {
+    "src": "https://voicecursor.ai/og-image.png",
+    "alt": "Voice Cursor——开口就能操作电脑：语音转成排版好的文字，还能跨应用执行任务 的官方预览图",
+    "credit": "voicecursor.ai"
+  },
+  "i-qerhwf": {
+    "src": "https://skillland.io/og/home",
+    "alt": "Skillland——装技能前先看评分：58 项检查给 Agent 技能打分，4,462 个热门技能已收录 的官方预览图",
+    "credit": "skillland.io"
+  },
+  "i-1l1bx0": {
+    "src": "https://guibai.dev/a/7707532087125311498/og.png",
+    "alt": "Faking Fluid——Lusion 流体屏效的 three.js 复刻：不用流体求解器，鼠标划过画面就弯曲晕染 的官方预览图",
+    "credit": "guibai.dev"
+  },
+  "i-3h6ixo": {
+    "src": "https://opengraph.githubassets.com/153ad3fb46f11607f83876611b0d621064721503594d4e27dc2ebade656bd4b5/cth9191/animate",
+    "alt": "animate——Claude Code 插件：单 canvas 程序化动画，7 种手绘风一次成片 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-59l1fl": {
+    "src": "https://erasevideoai.com/og.jpg",
+    "alt": "EraseVideo AI——视频里的硬字幕、贴纸、旧 Logo 一键擦掉：AI 逐帧重建被遮住的像素，只改遮罩区域、其余画面与原音频原样保留，最高 1080p 的官方预览图",
+    "credit": "erasevideoai.com"
+  },
+  "i-ak8vdz": {
+    "src": "https://opus55video.com/og.png",
+    "alt": "Opus 55 Video——让 Claude Opus 5.5 当动效设计师：说句话或贴个产品链接，AI 把每一帧写成代码、浏览器逐帧渲染出 1080p 的 MP4，文字不糊、配色精准，还带配乐音效，横竖方三种画幅一次出片 的官方预览图",
+    "credit": "opus55video.com"
+  },
+  "i-1airmj6": {
+    "src": "https://contentin.io/share-image.png",
+    "alt": "ContentIn for Agents——让 Claude 帮你发 LinkedIn：按你的写作风格起草排期，发布前你确认 的官方预览图",
+    "credit": "contentin.io"
+  },
+  "i-1b4gupx": {
+    "src": "https://opengraph.githubassets.com/07ef4665ee4ac5e477b214b1825184fc2f4017355e3ffac7b90fb14183386687/venthewise/frame-motion",
+    "alt": "frame-motion——不依赖任何厂商的 Agent 动效 skill：HTML 写场景，逐帧精确渲染成 MP4 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-148eixe": {
+    "src": "https://malspark.com/blog/malicious-gguf-models-hugging-face/cover.png",
+    "alt": "GGUF 恶意模型——5 个 Hugging Face 模型藏 Windows 木马与投毒模板，披露前已被下载 2,428 次 的官方预览图",
+    "credit": "malspark.com"
+  },
+  "i-1jkju0r": {
+    "src": "https://hexcolors.co/og-default.png",
+    "alt": "HexColors——18 个免费配色工具一次齐：调色板、Tailwind 色阶、渐变、对比度全有 的官方预览图",
+    "credit": "hexcolors.co"
+  },
+  "i-y6c6x6": {
+    "src": "https://opengraph.githubassets.com/2308fb93100914594e21bf6a1fff27b8567d3e1b82e8a408d659135d1b93f655/NightFurySL2001/fontra-curvekit",
+    "alt": "fontra-curvekit 0.1——给 Fontra 加剪刀与主控兼容：画可变字体少走弯路 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-1nsl02b": {
+    "src": "https://codecrunchglobal.vercel.app/assets/brand/c1-og-image.png",
+    "alt": "Code Crunch PRG 111——15 周免费 Python 训练营：540 小时、每周一个能进作品集的项目 的官方预览图",
+    "credit": "codecrunchglobal.vercel.app"
+  },
+  "i-1drevly": {
+    "src": "https://the-decoder.com/wp-content/uploads/2026/11/gemini-4-neon__blog-header__sm.width-1600.format-webp.webp",
+    "alt": "DeepMind Agent 掌控算力——AI Agent 自主调度部分算力、为下一代 Gemini 跑实验 的官方预览图",
+    "credit": "the-decoder.com"
+  },
+  "i-11ryo6l": {
+    "src": "https://guptadeepak.com/ebooks/ai-agents-practical-guide/opengraph-image",
+    "alt": "AI Agents: A Practical Guide——12 章免费实战电子书，11 月 9 日刚更新：从零手写 Agent 循环讲到工具调用、记忆、RAG、护栏与生产部署 的官方预览图",
+    "credit": "guptadeepak.com"
+  },
+  "i-9e4yce": {
+    "src": "https://cdn.tiro.com/_1200x630_crop_center-center_82_none/tiro-social-media-card.png?mtime=1718842603",
+    "alt": "Tiro Typeworks——多文种字体专家，20 多种文字系统的字体都做过 的官方预览图",
+    "credit": "tiro.com"
+  },
+  "i-1pkk4oc": {
+    "src": "https://kodivo.dev/images/og-image.png?v=20261117",
+    "alt": "Kodivo——一张卡片学会 PHP 与 AI 编程助手：已发布章节全部免费，不用绑卡不用订阅 的官方预览图",
+    "credit": "kodivo.dev"
+  },
+  "i-eiy257": {
+    "src": "https://veluna-colors.vercel.app/og-image.png",
+    "alt": "Veluna Colors——一色生出 Tailwind 11 阶色板：按 Tailwind 手调曲线校准，还能接 MCP 让 AI 直接调色 的官方预览图",
+    "credit": "veluna-colors.vercel.app"
   }
 }
