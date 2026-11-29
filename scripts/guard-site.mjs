@@ -179,6 +179,29 @@ check('demo-data 演示 96 条', demoMeta?.items?.length === 96, `demoItems=${de
 check('demo-data 分类带 slug', demoMeta?.meta?.categories?.every((entry) => entry.slug), 'categories');
 check('demo-data 每条带详情地址', demoMeta?.items?.every((entry) => /^\/items\/[^/]+\.html$/.test(entry.detail || '')), 'detail path');
 
+/* 2026-11-29 SEO：无 JS 静态快照文案必须与 demo-data 的最新数据一致（此前长期滞后在 11.26/110） */
+const demoShort = (() => {
+  const match = String(demoMeta?.meta?.sourceUpdated || '').match(/(\d{4})-(\d{2})-(\d{2})T(\d{2}):(\d{2})/);
+  return match ? `${match[2]}.${match[3]} · ${match[4]}:${match[5]}` : '';
+})();
+const demoRangeLabel = demoMeta?.meta?.rangeStart && demoMeta?.meta?.rangeEnd
+  ? `2026.${String(demoMeta.meta.rangeStart).replace('-', '.')}—${String(demoMeta.meta.rangeEnd).replace('-', '.')}`
+  : '';
+check('介绍页静态快照时间与最新数据一致', demoShort && landing.includes(`资源库 ${demoShort} 更新`) && landing.includes(`id="faqSync">${demoShort}<`), `short=${demoShort}`);
+check('介绍页静态子分类数与最新数据一致', landing.includes(`id="metricSubs">${demoMeta?.meta?.subCount}<`) && landing.includes(`id="featureSubCount">${demoMeta?.meta?.subCount}<`), `sub=${demoMeta?.meta?.subCount}`);
+check('介绍页静态快照说明与最新数据一致', demoRangeLabel && demoShort && landing.includes(`数据来自创忆录 ${demoRangeLabel} · ${demoShort} 快照`), `range=${demoRangeLabel}`);
+check('介绍页静态日历范围与最新数据一致', demoMeta?.meta?.rangeStart && demoMeta?.meta?.rangeEnd && landing.includes(`推送节奏 · ${demoMeta.meta.rangeStart} — ${demoMeta.meta.rangeEnd} · 按日期统计`), `range=${demoMeta?.meta?.rangeStart} — ${demoMeta?.meta?.rangeEnd}`);
+check('介绍页与资源库模板不含旧分类关键词排版字体', !landing.includes('排版字体') && !landing.includes('排版网站') && !library.slice(0, library.indexOf('var ITEMS=')).includes('排版字体') && !library.slice(0, library.indexOf('var ITEMS=')).includes('排版网站'), 'template');
+
+/* 2026-11-29 SEO：分类/每日页 ItemList 必须指向详情页 URL，不能是页面内锚点 */
+let fragmentItemLists = 0;
+for (const dir of ['c', 'updates']) {
+  for (const name of fs.readdirSync(filePath(dir)).filter((entry) => entry.endsWith('.html'))) {
+    if (/"url":"https:\/\/creatememori\.blog\/(c|updates)\/[^"]*#i-/.test(read(`${dir}/${name}`))) fragmentItemLists += 1;
+  }
+}
+check('分类/每日页 ItemList 指向详情页而非页面锚点', fragmentItemLists === 0, `bad=${fragmentItemLists}`);
+
 const detailIds = items.map(itemId);
 const detailJsonNames = fs.readdirSync(filePath('content/items')).filter((name) => name.endsWith('.json'));
 const detailPageNames = fs.readdirSync(filePath('items')).filter((name) => name.endsWith('.html'));
@@ -187,7 +210,15 @@ check('详情 HTML 数量与 ITEMS 一致', detailPageNames.length === total, `p
 let missingDetailPages = 0;
 let badDetailCanonical = 0;
 let badDetailArticle = 0;
+let badDetailModified = 0;
 let fallbackDetailPages = 0;
+/* 2026-11-29 SEO：详情页 dateModified 应为条目自身收录时间，而非全站最新时间 */
+const PERIOD_TIME = { 早: '08:00:00', 中午: '12:00:00', 晚: '20:00:00' };
+const expectedModified = new Map(items.map((entry) => {
+  const match = String(entry[2]).match(/^(\d{1,2})-(\d{1,2})$/);
+  const iso = match ? `${new Date().getFullYear()}-${match[1].padStart(2, '0')}-${match[2].padStart(2, '0')}` : '';
+  return [itemId(entry), `${iso}T${PERIOD_TIME[entry[3]] || '20:00:00'}+08:00`];
+}));
 for (const id of detailIds) {
   if (!exists(`items/${id}.html`)) {
     missingDetailPages += 1;
@@ -197,10 +228,12 @@ for (const id of detailIds) {
   if (!page.includes(`<link rel="canonical" href="https://creatememori.blog/items/${id}.html">`)) badDetailCanonical += 1;
   if (!page.includes('"@type":"Article"') || !page.includes('<h1>')) badDetailArticle += 1;
   if (page.includes('当前详情内容尚未补充')) fallbackDetailPages += 1;
+  if (!page.includes(`"dateModified":"${expectedModified.get(id)}"`)) badDetailModified += 1;
 }
 check('详情页文件全部存在', missingDetailPages === 0, `missing=${missingDetailPages}`);
 check('详情页 canonical 全部正确', badDetailCanonical === 0, `bad=${badDetailCanonical}`);
 check('详情页 Article 结构化数据全部存在', badDetailArticle === 0, `bad=${badDetailArticle}`);
+check('详情页 dateModified 为条目自身收录时间', badDetailModified === 0, `bad=${badDetailModified}`);
 check('详情页没有退化为占位页', fallbackDetailPages === 0, `fallback=${fallbackDetailPages}`);
 check('sitemap 含全部详情页', count(sitemap, /<loc>https:\/\/creatememori\.blog\/items\//g) === total, `count=${count(sitemap, /<loc>https:\/\/creatememori\.blog\/items\//g)}`);
 check('sitemap URL 数 >= 976', count(sitemap, /<url>/g) >= 976, `count=${count(sitemap, /<url>/g)}`);

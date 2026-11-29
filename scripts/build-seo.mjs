@@ -566,6 +566,8 @@ const breadcrumbHtml = (entries) => `<nav class="breadcrumbs" aria-label="面包
 
 const pageShell = ({ title, description, canonical, body, jsonld, modified, published, ogType = 'website', robots = 'index,follow,max-image-preview:large', image = ogImage, imageAlt = '创忆录 MEMORI：免费资源、AI 工具与设计灵感库' }) => {
   const safeJson = jsonld ? JSON.stringify(jsonld).replace(/</g, '\\u003c') : '';
+  /* 2026-11-29 SEO：只有默认 og 封面（实测 1200×630）才标注尺寸；外链封面尺寸未知，不写错尺寸 */
+  const ogDims = image === ogImage ? '<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">' : '';
   const canonicalTag = canonical ? `<link rel="canonical" href="${esc(canonical)}">` : '';
   const dateTags = [
     published ? `<meta property="article:published_time" content="${esc(published)}">` : '',
@@ -592,8 +594,7 @@ ${canonicalTag}
 <meta property="og:description" content="${esc(description)}">
 <meta property="og:url" content="${esc(canonical || `${SITE}/`)}">
 <meta property="og:image" content="${esc(image)}">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
+${ogDims}
 <meta property="og:image:alt" content="${esc(imageAlt)}">
 ${dateTags}
 <meta name="twitter:card" content="summary_large_image">
@@ -784,7 +785,7 @@ ${breadcrumbHtml([['首页', '/'], ['资源库', '/library.html'], [item.cat, ca
         headline: item.title,
         description: summary,
         datePublished: createdAt(item.dateIso, item.period),
-        dateModified: data.sourceUpdated,
+        dateModified: createdAt(item.dateIso, item.period),
         author: { '@id': `${SITE}/#organization` },
         publisher: { '@id': `${SITE}/#organization` },
         image: coverSrc,
@@ -802,7 +803,7 @@ ${breadcrumbHtml([['首页', '/'], ['资源库', '/library.html'], [item.cat, ca
     canonical,
     body,
     jsonld,
-    modified: data.sourceUpdated,
+    modified: createdAt(item.dateIso, item.period),
     published: createdAt(item.dateIso, item.period),
     ogType: 'article',
     image: coverSrc,
@@ -905,7 +906,7 @@ ${breadcrumbHtml(breadcrumbs)}
           '@type': 'ListItem',
           position: index + 1,
           name: item.title,
-          url: `${canonical}#${item.id}`,
+          url: `${SITE}${itemHref(item)}`,
         })),
       },
       breadcrumbObject(breadcrumbs),
@@ -1092,7 +1093,7 @@ ${PERIOD_ORDER.filter((period) => day.items.some((item) => item.period === perio
       '@type': 'ListItem',
       position: i + 1,
       name: item.title,
-      url: `${canonical}#${item.id}`,
+      url: `${SITE}${itemHref(item)}`,
     })),
   };
   const jsonld = {
@@ -1329,6 +1330,12 @@ const updateLanding = (data) => {
   const rangeLabel = rangeStart && rangeEnd
     ? `2026.${rangeStart.replace('-', '.')}—${rangeEnd.replace('-', '.')}`
     : null;
+  /* 2026-11-29 SEO：无 JS 时的静态文案（快照时间/子分类数/日历范围）此前只在运行时由 demo-data.js
+     重写，爬虫与无 JS 访问一直看到 11.26/110 等旧快照；以下格式与运行时 renderStats 保持一致。 */
+  const sourceShort = (() => {
+    const match = String(data.sourceUpdated || '').match(/(\d{4})-(\d{2})-(\d{2})T(\d{2}):(\d{2})/);
+    return match ? `${match[2]}.${match[3]} · ${match[4]}:${match[5]}` : '';
+  })();
   let updated = source
     .replace(/(<div class="feature-proof category-proof" id="categoryProof">)[\s\S]*?(<\/div>)/, `$1${proof}$2`)
     .replace(/(<meta property="article:modified_time" content=")[^"]+(">)/, `$1${data.sourceUpdated}$2`)
@@ -1340,6 +1347,12 @@ const updateLanding = (data) => {
        也随构建更新，否则 Bing 索引一直读到旧数；模式按任意数字匹配，下次构建仍有效 */
     .replace(/12 大类、\d+\+? 条/g, `12 大类、${data.total} 条`)
     /* 首屏 SSR 数字（运行时 renderStats 会再覆盖一遍，构建先写对，爬虫不跑 JS 也能看到正确数字） */
+    /* 2026-11-29 SEO：无 JS 静态快照文案也随构建刷新（此前只在运行时重写，爬虫一直读到旧快照） */
+    .replace(/(<span class="snapshot" id="snapshot">)[^<]*(<\/span>)/, `$1资源库 ${sourceShort} 更新$2`)
+    .replace(/(<span id="faqSync">)[^<]*(<\/span>)/, `$1${sourceShort}$2`)
+    .replace(/(id="metricSubs">)\d+</, `$1${data.subCount}<`)
+    .replace(/(id="featureSubCount">)\d+</, `$1${data.subCount}<`)
+    .replace(/(推送节奏 · )\d{2}-\d{2} — \d{2}-\d{2}( · 按日期统计)/, `$1${rangeStart} — ${rangeEnd}$2`)
     .replace(/(id="noticeTotal">)\d+</, `$1${data.total}<`)
     .replace(/(id="noticeActive">)\d+</, `$1${data.active}<`)
     .replace(/(id="noticeShort">)\d+</, `$1${data.total}<`)
@@ -1359,6 +1372,7 @@ const updateLanding = (data) => {
     .replace(/(rangeStart: ')[^']+(')/, `$1${rangeStart}$2`);
   if (rangeLabel) {
     updated = updated.replace(/(id="noticeRange">)2026\.11\.16—[^<]+</, `$1${rangeLabel}<`);
+    updated = updated.replace(/(<p class="snapshot-note" id="snapshotNote">)[^<]*(<\/p>)/, `$1数据来自创忆录 ${rangeLabel} · ${sourceShort} 快照；资源库更新后自动重建。$2`);
   }
   /* 2026-11-29 改名盲区修复：JSON-LD Things 列表与 fallbackData 分类计数数组此前构建不自动更新，
      分类改名时旧名行会被静默跳过，只能靠手工改。以下改为每次构建时按 CAT_ORDER 顺序从
