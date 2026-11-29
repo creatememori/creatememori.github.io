@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="11 月 28 日登 Hacker News 首页：Tesseracted Labs 的 LLM.OS 把 Zig 推理引擎编译成 WebAssembly（首发约 52KB，现版页面约 76…">
+<meta name="description" content="数十 KB 的 Zig 编译 WebAssembly 引擎，让 Qwen3.5-2B 在浏览器标签页里本地跑，不用服务器、GPU 或 API key。">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="theme-color" content="#0C0B11">
 <link rel="canonical" href="https://creatememori.blog/items/i-pdlbss.html">
@@ -16,18 +16,17 @@
 <meta property="og:site_name" content="创忆录 MEMORI">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:title" content="LLM.OS——数十 KB 的 Zig 编译 WebAssembly 引擎让 Qwen3.5-2B 在浏览器标签页里本地跑｜前端·AI · 创忆录">
-<meta property="og:description" content="11 月 28 日登 Hacker News 首页：Tesseracted Labs 的 LLM.OS 把 Zig 推理引擎编译成 WebAssembly（首发约 52KB，现版页面约 76…">
+<meta property="og:description" content="数十 KB 的 Zig 编译 WebAssembly 引擎，让 Qwen3.5-2B 在浏览器标签页里本地跑，不用服务器、GPU 或 API key。">
 <meta property="og:url" content="https://creatememori.blog/items/i-pdlbss.html">
-<meta property="og:image" content="https://creatememori.blog/og-cover.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="LLM.OS——数十 KB 的 Zig 编译 WebAssembly 引擎让 Qwen3.5-2B 在浏览器标签页里本地跑 预览图">
+<meta property="og:image" content="https://nekos.best/api/v2/neko/74e3d8b4-1847-43e7-bb4c-0284a2c4ba1b.png">
+
+<meta property="og:image:alt" content="装饰插图：二次元风格插画">
 <meta property="article:published_time" content="2026-11-29T20:00:00+08:00"><meta property="article:modified_time" content="2026-11-29T20:00:00+08:00">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="LLM.OS——数十 KB 的 Zig 编译 WebAssembly 引擎让 Qwen3.5-2B 在浏览器标签页里本地跑｜前端·AI · 创忆录">
-<meta name="twitter:description" content="11 月 28 日登 Hacker News 首页：Tesseracted Labs 的 LLM.OS 把 Zig 推理引擎编译成 WebAssembly（首发约 52KB，现版页面约 76…">
-<meta name="twitter:image" content="https://creatememori.blog/og-cover.png">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://creatememori.blog/#organization","name":"创忆录 MEMORI","alternateName":"创忆录","url":"https://creatememori.blog/","logo":{"@type":"ImageObject","url":"https://creatememori.blog/logo.png","width":128,"height":128},"sameAs":["https://github.com/creatememori/creatememori.github.io"]},{"@type":"WebSite","@id":"https://creatememori.blog/#website","url":"https://creatememori.blog/","name":"创忆录 MEMORI","alternateName":"创忆录","inLanguage":"zh-CN","potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://creatememori.blog/library.html?q={search_term_string}"},"query-input":"required name=search_term_string"},"publisher":{"@id":"https://creatememori.blog/#organization"}},{"@type":"Article","@id":"https://creatememori.blog/items/i-pdlbss.html#article","headline":"LLM.OS——数十 KB 的 Zig 编译 WebAssembly 引擎让 Qwen3.5-2B 在浏览器标签页里本地跑","description":"11 月 28 日登 Hacker News 首页：Tesseracted Labs 的 LLM.OS 把 Zig 推理引擎编译成 WebAssembly（首发约 52KB，现版页面约 76…","datePublished":"2026-11-29T20:00:00+08:00","dateModified":"2026-11-29T20:00:00+08:00","author":{"@id":"https://creatememori.blog/#organization"},"publisher":{"@id":"https://creatememori.blog/#organization"},"image":"https://creatememori.blog/og-cover.png","mainEntityOfPage":"https://creatememori.blog/items/i-pdlbss.html","articleSection":"前端·AI","keywords":["前端·AI","工具与框架动态","高"],"isPartOf":{"@id":"https://creatememori.blog/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://creatememori.blog/"},{"@type":"ListItem","position":2,"name":"资源库","item":"https://creatememori.blog/library.html"},{"@type":"ListItem","position":3,"name":"前端·AI","item":"https://creatememori.blog/c/frontend-ai.html"},{"@type":"ListItem","position":4,"name":"LLM.OS——数十 KB 的 Zig 编译 WebAssembly 引擎让 Qwen3.5-2B 在浏览器标签页里本地跑","item":"https://creatememori.blog/items/i-pdlbss.html"}]}]}</script>
+<meta name="twitter:description" content="数十 KB 的 Zig 编译 WebAssembly 引擎，让 Qwen3.5-2B 在浏览器标签页里本地跑，不用服务器、GPU 或 API key。">
+<meta name="twitter:image" content="https://nekos.best/api/v2/neko/74e3d8b4-1847-43e7-bb4c-0284a2c4ba1b.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://creatememori.blog/#organization","name":"创忆录 MEMORI","alternateName":"创忆录","url":"https://creatememori.blog/","logo":{"@type":"ImageObject","url":"https://creatememori.blog/logo.png","width":128,"height":128},"sameAs":["https://github.com/creatememori/creatememori.github.io"]},{"@type":"WebSite","@id":"https://creatememori.blog/#website","url":"https://creatememori.blog/","name":"创忆录 MEMORI","alternateName":"创忆录","inLanguage":"zh-CN","potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://creatememori.blog/library.html?q={search_term_string}"},"query-input":"required name=search_term_string"},"publisher":{"@id":"https://creatememori.blog/#organization"}},{"@type":"Article","@id":"https://creatememori.blog/items/i-pdlbss.html#article","headline":"LLM.OS——数十 KB 的 Zig 编译 WebAssembly 引擎让 Qwen3.5-2B 在浏览器标签页里本地跑","description":"数十 KB 的 Zig 编译 WebAssembly 引擎，让 Qwen3.5-2B 在浏览器标签页里本地跑，不用服务器、GPU 或 API key。","datePublished":"2026-11-29T20:00:00+08:00","dateModified":"2026-11-29T20:00:00+08:00","author":{"@id":"https://creatememori.blog/#organization"},"publisher":{"@id":"https://creatememori.blog/#organization"},"image":"https://nekos.best/api/v2/neko/74e3d8b4-1847-43e7-bb4c-0284a2c4ba1b.png","mainEntityOfPage":"https://creatememori.blog/items/i-pdlbss.html","articleSection":"前端·AI","keywords":["前端·AI","工具与框架动态","高"],"isPartOf":{"@id":"https://creatememori.blog/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://creatememori.blog/"},{"@type":"ListItem","position":2,"name":"资源库","item":"https://creatememori.blog/library.html"},{"@type":"ListItem","position":3,"name":"前端·AI","item":"https://creatememori.blog/c/frontend-ai.html"},{"@type":"ListItem","position":4,"name":"LLM.OS——数十 KB 的 Zig 编译 WebAssembly 引擎让 Qwen3.5-2B 在浏览器标签页里本地跑","item":"https://creatememori.blog/items/i-pdlbss.html"}]}]}</script>
 </head>
 <body style="--accent:#2F8F83">
 <a class="skip-link" href="#main">跳到正文</a>
@@ -51,7 +50,7 @@
   <header class="detail-hero">
     <div class="detail-kicker"><a href="/c/frontend-ai.html">前端·AI</a><span>工具与框架动态</span><em>MEMORI DETAIL / 014</em></div>
     <h1>LLM.OS——数十 KB 的 Zig 编译 WebAssembly 引擎让 Qwen3.5-2B 在浏览器标签页里本地跑</h1>
-    <p class="detail-summary">11 月 28 日登 Hacker News 首页：Tesseracted Labs 的 LLM.OS 把 Zig 推理引擎编译成 WebAssembly（首发约 52KB，现版页面约 76…</p>
+    <p class="detail-summary">数十 KB 的 Zig 编译 WebAssembly 引擎，让 Qwen3.5-2B 在浏览器标签页里本地跑，不用服务器、GPU 或 API key。</p>
     <div class="detail-meta">
       <span class="status status-ok">有效</span>
       <span>11-29 · 晚</span>
@@ -60,24 +59,27 @@
       <a href="https://tesseracted.com/experiments-llm-os/" target="_blank" rel="noopener noreferrer">原始来源 ↗</a>
     </div>
   </header>
-  <div class="detail-art" aria-hidden="true"><span>前端·AI</span><b>工具与框架动态</b><small>ARCHIVE / 014</small></div>
+  <figure class="detail-cover">
+  <img src="https://nekos.best/api/v2/neko/74e3d8b4-1847-43e7-bb4c-0284a2c4ba1b.png" alt="装饰插图：二次元风格插画" loading="eager" fetchpriority="high" decoding="async" referrerpolicy="no-referrer">
+  <figcaption><span>nekos.best（装饰插图）</span></figcaption>
+</figure>
   <div class="detail-columns">
-    <div class="detail-content"><p class="detail-lead">11 月 28 日登 Hacker News 首页：Tesseracted Labs 的 LLM.OS 把 Zig 推理引擎编译成 WebAssembly（首发约 52KB，现版页面约 76KB），下载量化权重进浏览器缓存后直接在 CPU 上逐 token 生成，不用服务器、GPU 或 API key，Qwen3.5-2B 在 M3 Max 上约 39 tok/s；还附无网络的 Wasm Python 沙箱供模型写代码算数。注意：源码尚未公开；小模型会自信地答错，仅作演示；Qwen3.5 与 llama.cpp 的直接对比尚未测。</p>
+    <div class="detail-content"><p class="detail-lead">LLM.OS 是 Tesseracted Labs 的一个实验：把 Zig 推理引擎编译成 WebAssembly，首发约 52KB，现版页面约 76KB。下载量化权重进浏览器缓存后，直接在 CPU 上逐 token 生成，不用服务器、GPU 或 API key。Qwen3.5-2B 在 M3 Max 上约 39 tok/s。11 月 28 日登上 Hacker News 首页。</p>
 <section class="detail-block detail-highlights">
       <h2>先看这几点</h2>
-      <ul><li>还附无网络的 Wasm Python 沙箱供模型写代码算数。</li><li>注意：源码尚未公开；</li><li>归类在「前端·AI / 工具与框架动态」，11-29 晚收录。</li><li>原始入口在 tesseracted.com，收录时标记为「有效」。</li></ul>
+      <ul><li>推理引擎只有数十 KB，编译成 WebAssembly 在浏览器里跑。</li><li>Qwen3.5-2B 在浏览器本地跑，不用服务器、GPU 或 API key。</li><li>M3 Max 上约 39 tok/s，权重下载后进浏览器缓存。</li><li>还附无网络的 Wasm Python 沙箱，供模型写代码算数。</li></ul>
     </section>
-<p>前端和 AI 的交叉已经不只是在编辑器里补全一行代码。这个分类关注 Agent 如何接进构建、测试、预览和部署，也关注框架、运行时与浏览器能力的新变化。 这条具体落在「工具与框架动态」，不是单独的一条链接，而是放回主题脉络里一起看。</p>
-<p>适合前端工程师、独立开发者和技术负责人。先判断它解决的是哪一段流程，再看维护成本、团队迁移代价和失败回滚；演示很顺，不等于生产可用。</p>
+<p>它值得看在“小”上：几十 KB 的引擎就能在浏览器标签页里跑起一个 2B 模型，说明本地推理的门槛正在快速下降。不用服务器、不用 API key，意味着演示成本很低，打开网页就能试。这类实验的意义不只是跑通一个模型，而是验证了浏览器也能成为推理的运行环境。对前端开发者来说，它还提供了一个思路：推理不一定非要走服务器，浏览器本身就能承担一部分计算。以后类似的演示可能会越来越多，模型越来越小、引擎越来越轻，网页里直接跑模型会从新奇变成常见。先看懂这个实验，再去看同类项目会容易很多。</p>
+<p>适合对浏览器端 AI、WebAssembly、本地推理感兴趣的前端与 AI 开发者，也适合想直观感受“模型在浏览器里跑”的人。要注意源码尚未公开，小模型会自信地答错，仅作演示；Qwen3.5 与 llama.cpp 的直接对比尚未测，不要拿它当选型依据。</p>
 <section class="detail-block detail-steps">
       <h2>怎么用</h2>
-      <ol><li>01 先定位它改变的是开发、构建、测试还是部署</li><li>02 看维护者、Issue 活跃度与最小可复现示例</li><li>03 生产接入前准备回滚、权限与成本边界</li></ol>
+      <ol><li>打开实验页面，等量化权重下载进浏览器缓存。</li><li>提一个简单问题，看逐 token 生成的速度与效果。</li><li>再试一次让模型写代码算数，用附带的 Wasm Python 沙箱验证。</li><li>换几个问题，观察小模型在哪些问题上会答错。</li></ol>
     </section>
 <aside class="detail-callout callout-warn">
-      <small>别忽略这一条</small>
-      <p>原站的额度、截止时间、可用地区或授权条款可能随时变化。收录状态只能代表整理时的判断，正式使用前请再核对一次原始页面。</p>
+      <small>仅作演示，别当结论</small>
+      <p>源码尚未公开，小模型会自信地答错，仅作演示。Qwen3.5 与 llama.cpp 的直接对比尚未测，性能数字以页面说明为准，不要据此做技术选型。</p>
     </aside>
-<p>如果这条和你的项目相关，建议先把它放进「前端·AI」的待验证清单：先确认原始入口能打开，再用最小成本试一次。需要继续找同类资源时，从详情页右侧的同主题推荐或分类页继续浏览。</p></div>
+<blockquote class="detail-quote"><p>引擎只有几十 KB 的时候，问题就从“能不能跑”变成了“跑起来能干什么”。</p><footer>创忆录整理</footer></blockquote></div>
     <aside class="detail-aside">
       <div class="detail-aside-card">
         <small>收录信息</small>

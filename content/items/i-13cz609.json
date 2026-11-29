@@ -1,46 +1,53 @@
 {
-  "summary": "Nextcloud 11 月 13 日发布的免费开源桌面办公套件（Euro-Office 引擎，AGPLv3）：文档、表格、演示与 PDF 编辑全包，Windows/macOS/Linux …",
+  "summary": "Nextcloud 免费开源桌面办公套件：文档、表格、演示与 PDF 编辑全包，本地离线直接编辑，不用注册账号。",
+  "cover": {
+    "src": "https://nextcloud.com/c/uploads/2026/11/Euro-Office-comes-to-your-desktop-with-the-Nextcloud-Office-app.png",
+    "alt": "Nextcloud Office Desktop——免费开源办公套件：离线能用，不用注册账号 的官方预览图",
+    "credit": "nextcloud.com"
+  },
   "blocks": [
     {
       "type": "lead",
-      "text": "Nextcloud 11 月 13 日发布的免费开源桌面办公套件（Euro-Office 引擎，AGPLv3）：文档、表格、演示与 PDF 编辑全包，Windows/macOS/Linux 都有，本地离线直接编辑、不用 Nextcloud 账号。注意：11 月 27 日登 Hacker News 首页；macOS 目前只有 Apple Silicon 版，实时协同仍需接 Nextcloud 服务器。"
+      "text": "Nextcloud Office Desktop 是 Nextcloud 在 11 月 13 日发布的免费开源桌面办公套件，基于 Euro-Office 引擎、AGPLv3 开源协议。文档、表格、演示与 PDF 编辑全包，Windows、macOS、Linux 都有，本地离线直接编辑，不用 Nextcloud 账号。11 月 27 日登上 Hacker News 首页。"
     },
     {
       "type": "highlights",
       "title": "先看这几点",
       "items": [
-        "注意：11 月 27 日登 Hacker News 首页；",
-        "macOS 目前只有 Apple Silicon 版，实时协同仍需接 Nextcloud 服务器。",
-        "归类在「免费资源 / 效率神器」，11-29 晚收录。",
-        "原始入口在 nextcloud.com，收录时标记为「有效」。"
+        "免费开源，AGPLv3 协议，基于 Euro-Office 引擎。",
+        "文档、表格、演示与 PDF 编辑全包。",
+        "Windows、macOS、Linux 都有。",
+        "本地离线直接编辑，不用注册 Nextcloud 账号。"
       ]
     },
     {
       "type": "paragraph",
-      "text": "这里收的是“现在打开还能用”的免费资源：模型额度、API 试用、开源软件、限时课程、设计工具与学生包。不是把“免费”当标题，而是把额度、期限、绑卡要求和失效状态一起写清楚。 这条具体落在「效率神器」，不是单独的一条链接，而是放回主题脉络里一起看。"
+      "text": "它值得留意在“离线能用、不用账号”这两点。很多在线办公套件要先登录、联网才能用，Nextcloud Office Desktop 反过来：装好就能在本地编辑，对不想把文档放云端、或者网络不稳定的人很友好。开源协议是 AGPLv3，代码可以自己查看，长期使用的顾虑也少一些。对个人用户来说，换办公套件最大的顾虑往往是格式兼容：别人发来的文档能不能正常打开、改完发回去会不会乱。建议先拿几份常用的文档、表格实际打开改一改，确认排版没问题再正式换过去，别等到交材料那天才发现格式走了样。"
     },
     {
       "type": "paragraph",
-      "text": "适合想低成本试新工具、做副业验证或给学生项目找资源的人。看到“限时”先看截止日；看到“免费额度”先看用量上限；重要资料先导出，别把免费当永久。"
+      "text": "适合想找免费开源办公套件的人，尤其是不想注册账号、不想依赖云端的人；也适合 Linux 用户，市面上好用的原生办公套件本来就不多。需要多人实时协同的人要注意：实时协同仍需接 Nextcloud 服务器，单机版做不到。"
     },
     {
       "type": "steps",
       "title": "怎么用",
       "items": [
-        "01 先看截止日、是否自动续费、是否需要绑卡",
-        "02 核对免费额度、速率限制、商用条款与地区限制",
-        "03 优先选有官方定价页或文档可查的项目"
+        "去官网确认自己系统的安装包，macOS 目前只有 Apple Silicon 版。",
+        "下载安装后直接打开一个本地文档试编辑。",
+        "分别试一次表格、演示与 PDF 编辑，确认功能够用。",
+        "需要协同办公时，再考虑接 Nextcloud 服务器。"
       ]
     },
     {
       "type": "callout",
       "tone": "warn",
-      "title": "别忽略这一条",
-      "text": "原站的额度、截止时间、可用地区或授权条款可能随时变化。收录状态只能代表整理时的判断，正式使用前请再核对一次原始页面。"
+      "title": "macOS 版本有限制",
+      "text": "macOS 目前只有 Apple Silicon 版，Intel Mac 用户暂时装不上。实时协同仍需接 Nextcloud 服务器，单机使用时不要指望在线协同功能。安装前先确认自己的系统版本。"
     },
     {
-      "type": "paragraph",
-      "text": "如果这条和你的项目相关，建议先把它放进「免费资源」的待验证清单：先确认原始入口能打开，再用最小成本试一次。需要继续找同类资源时，从详情页右侧的同主题推荐或分类页继续浏览。"
+      "type": "quote",
+      "text": "办公套件好不好用，不看功能列表有多长，看离线打开一个文档要几步。",
+      "source": "创忆录整理"
     }
   ]
 }

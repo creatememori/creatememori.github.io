@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="11 月 26 日发布：Fontra 字体编辑器的开源插件（MIT）：Scissors 剪开/合并轮廓、Matchmaker 并排显示各字重母版并自动对齐节点与起始点、Curve Point…">
+<meta name="description" content="Fontra 的开源插件，给字体编辑器加上剪刀、母版对齐与弯曲笔画，专治可变字体插值时的轮廓不兼容。">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="theme-color" content="#0C0B11">
 <link rel="canonical" href="https://creatememori.blog/items/i-y6c6x6.html">
@@ -16,18 +16,17 @@
 <meta property="og:site_name" content="创忆录 MEMORI">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:title" content="fontra-curvekit 0.1——给 Fontra 加剪刀与主控兼容：画可变字体少走弯路｜设计素材 · 创忆录">
-<meta property="og:description" content="11 月 26 日发布：Fontra 字体编辑器的开源插件（MIT）：Scissors 剪开/合并轮廓、Matchmaker 并排显示各字重母版并自动对齐节点与起始点、Curve Point…">
+<meta property="og:description" content="Fontra 的开源插件，给字体编辑器加上剪刀、母版对齐与弯曲笔画，专治可变字体插值时的轮廓不兼容。">
 <meta property="og:url" content="https://creatememori.blog/items/i-y6c6x6.html">
-<meta property="og:image" content="https://creatememori.blog/og-cover.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="fontra-curvekit 0.1——给 Fontra 加剪刀与主控兼容：画可变字体少走弯路 预览图">
+<meta property="og:image" content="https://opengraph.githubassets.com/2308fb93100914594e21bf6a1fff27b8567d3e1b82e8a408d659135d1b93f655/NightFurySL2001/fontra-curvekit">
+
+<meta property="og:image:alt" content="fontra-curvekit 0.1——给 Fontra 加剪刀与主控兼容：画可变字体少走弯路 的官方预览图">
 <meta property="article:published_time" content="2026-11-29T20:00:00+08:00"><meta property="article:modified_time" content="2026-11-29T20:00:00+08:00">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="fontra-curvekit 0.1——给 Fontra 加剪刀与主控兼容：画可变字体少走弯路｜设计素材 · 创忆录">
-<meta name="twitter:description" content="11 月 26 日发布：Fontra 字体编辑器的开源插件（MIT）：Scissors 剪开/合并轮廓、Matchmaker 并排显示各字重母版并自动对齐节点与起始点、Curve Point…">
-<meta name="twitter:image" content="https://creatememori.blog/og-cover.png">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://creatememori.blog/#organization","name":"创忆录 MEMORI","alternateName":"创忆录","url":"https://creatememori.blog/","logo":{"@type":"ImageObject","url":"https://creatememori.blog/logo.png","width":128,"height":128},"sameAs":["https://github.com/creatememori/creatememori.github.io"]},{"@type":"WebSite","@id":"https://creatememori.blog/#website","url":"https://creatememori.blog/","name":"创忆录 MEMORI","alternateName":"创忆录","inLanguage":"zh-CN","potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://creatememori.blog/library.html?q={search_term_string}"},"query-input":"required name=search_term_string"},"publisher":{"@id":"https://creatememori.blog/#organization"}},{"@type":"Article","@id":"https://creatememori.blog/items/i-y6c6x6.html#article","headline":"fontra-curvekit 0.1——给 Fontra 加剪刀与主控兼容：画可变字体少走弯路","description":"11 月 26 日发布：Fontra 字体编辑器的开源插件（MIT）：Scissors 剪开/合并轮廓、Matchmaker 并排显示各字重母版并自动对齐节点与起始点、Curve Point…","datePublished":"2026-11-29T20:00:00+08:00","dateModified":"2026-11-29T20:00:00+08:00","author":{"@id":"https://creatememori.blog/#organization"},"publisher":{"@id":"https://creatememori.blog/#organization"},"image":"https://creatememori.blog/og-cover.png","mainEntityOfPage":"https://creatememori.blog/items/i-y6c6x6.html","articleSection":"设计素材","keywords":["设计素材","字体工具","中"],"isPartOf":{"@id":"https://creatememori.blog/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://creatememori.blog/"},{"@type":"ListItem","position":2,"name":"资源库","item":"https://creatememori.blog/library.html"},{"@type":"ListItem","position":3,"name":"设计素材","item":"https://creatememori.blog/c/design-assets.html"},{"@type":"ListItem","position":4,"name":"fontra-curvekit 0.1——给 Fontra 加剪刀与主控兼容：画可变字体少走弯路","item":"https://creatememori.blog/items/i-y6c6x6.html"}]}]}</script>
+<meta name="twitter:description" content="Fontra 的开源插件，给字体编辑器加上剪刀、母版对齐与弯曲笔画，专治可变字体插值时的轮廓不兼容。">
+<meta name="twitter:image" content="https://opengraph.githubassets.com/2308fb93100914594e21bf6a1fff27b8567d3e1b82e8a408d659135d1b93f655/NightFurySL2001/fontra-curvekit">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://creatememori.blog/#organization","name":"创忆录 MEMORI","alternateName":"创忆录","url":"https://creatememori.blog/","logo":{"@type":"ImageObject","url":"https://creatememori.blog/logo.png","width":128,"height":128},"sameAs":["https://github.com/creatememori/creatememori.github.io"]},{"@type":"WebSite","@id":"https://creatememori.blog/#website","url":"https://creatememori.blog/","name":"创忆录 MEMORI","alternateName":"创忆录","inLanguage":"zh-CN","potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://creatememori.blog/library.html?q={search_term_string}"},"query-input":"required name=search_term_string"},"publisher":{"@id":"https://creatememori.blog/#organization"}},{"@type":"Article","@id":"https://creatememori.blog/items/i-y6c6x6.html#article","headline":"fontra-curvekit 0.1——给 Fontra 加剪刀与主控兼容：画可变字体少走弯路","description":"Fontra 的开源插件，给字体编辑器加上剪刀、母版对齐与弯曲笔画，专治可变字体插值时的轮廓不兼容。","datePublished":"2026-11-29T20:00:00+08:00","dateModified":"2026-11-29T20:00:00+08:00","author":{"@id":"https://creatememori.blog/#organization"},"publisher":{"@id":"https://creatememori.blog/#organization"},"image":"https://opengraph.githubassets.com/2308fb93100914594e21bf6a1fff27b8567d3e1b82e8a408d659135d1b93f655/NightFurySL2001/fontra-curvekit","mainEntityOfPage":"https://creatememori.blog/items/i-y6c6x6.html","articleSection":"设计素材","keywords":["设计素材","字体工具","中"],"isPartOf":{"@id":"https://creatememori.blog/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://creatememori.blog/"},{"@type":"ListItem","position":2,"name":"资源库","item":"https://creatememori.blog/library.html"},{"@type":"ListItem","position":3,"name":"设计素材","item":"https://creatememori.blog/c/design-assets.html"},{"@type":"ListItem","position":4,"name":"fontra-curvekit 0.1——给 Fontra 加剪刀与主控兼容：画可变字体少走弯路","item":"https://creatememori.blog/items/i-y6c6x6.html"}]}]}</script>
 </head>
 <body style="--accent:#A45C9E">
 <a class="skip-link" href="#main">跳到正文</a>
@@ -51,7 +50,7 @@
   <header class="detail-hero">
     <div class="detail-kicker"><a href="/c/design-assets.html">设计素材</a><span>字体工具</span><em>MEMORI DETAIL / 033</em></div>
     <h1>fontra-curvekit 0.1——给 Fontra 加剪刀与主控兼容：画可变字体少走弯路</h1>
-    <p class="detail-summary">11 月 26 日发布：Fontra 字体编辑器的开源插件（MIT）：Scissors 剪开/合并轮廓、Matchmaker 并排显示各字重母版并自动对齐节点与起始点、Curve Point…</p>
+    <p class="detail-summary">Fontra 的开源插件，给字体编辑器加上剪刀、母版对齐与弯曲笔画，专治可变字体插值时的轮廓不兼容。</p>
     <div class="detail-meta">
       <span class="status status-ok">有效</span>
       <span>11-29 · 晚</span>
@@ -60,24 +59,27 @@
       <a href="https://github.com/NightFurySL2001/fontra-curvekit" target="_blank" rel="noopener noreferrer">原始来源 ↗</a>
     </div>
   </header>
-  <div class="detail-art" aria-hidden="true"><span>设计素材</span><b>字体工具</b><small>ARCHIVE / 033</small></div>
+  <figure class="detail-cover">
+  <img src="https://opengraph.githubassets.com/2308fb93100914594e21bf6a1fff27b8567d3e1b82e8a408d659135d1b93f655/NightFurySL2001/fontra-curvekit" alt="fontra-curvekit 0.1——给 Fontra 加剪刀与主控兼容：画可变字体少走弯路 的官方预览图" loading="eager" fetchpriority="high" decoding="async" referrerpolicy="no-referrer">
+  <figcaption><span>github.com</span></figcaption>
+</figure>
   <div class="detail-columns">
-    <div class="detail-content"><p class="detail-lead">11 月 26 日发布：Fontra 字体编辑器的开源插件（MIT）：Scissors 剪开/合并轮廓、Matchmaker 并排显示各字重母版并自动对齐节点与起始点、Curve Point 弯曲笔画；解决可变字体插值时轮廓不兼容的老大难问题。注意：0.1 首版、暂无正式 release，只面向自己画字体的用户。</p>
+    <div class="detail-content"><p class="detail-lead">11 月 26 日发布的 fontra-curvekit 0.1，是 Fontra 字体编辑器的开源插件（MIT 协议）。它补了三样东西：Scissors 用来剪开与合并轮廓，Matchmaker 并排显示各字重母版并自动对齐节点与起始点，Curve Point 可以弯曲笔画。目标很聚焦：解决可变字体插值时轮廓不兼容这个老大难问题。</p>
+<p>为什么这事值得字体设计师留意：可变字体要求不同字重的轮廓在节点数量、顺序、起始点上严格对应，稍有偏差插值就会出错，手工对齐又繁琐又容易漏。Matchmaker 把各字重母版并排显示、自动对齐节点与起始点，等于把最枯燥的那部分检查自动化了；Scissors 与 Curve Point 则补齐了日常修轮廓的手感。对自己画字体的用户来说，这三个功能正好卡在痛点上。</p>
 <section class="detail-block detail-highlights">
       <h2>先看这几点</h2>
-      <ul><li>解决可变字体插值时轮廓不兼容的老大难问题。</li><li>注意：0.1 首版、暂无正式 release，只面向自己画字体的用户</li><li>归类在「设计素材 / 字体工具」，11-29 晚收录。</li><li>原始入口在 github.com，收录时标记为「有效」。</li></ul>
+      <ul><li>Fontra 字体编辑器的开源插件，MIT 协议</li><li>Scissors：剪开/合并轮廓；Matchmaker：并排母版、自动对齐节点与起始点</li><li>Curve Point：弯曲笔画，修轮廓更顺手</li><li>专治可变字体插值时的轮廓不兼容</li></ul>
     </section>
-<p>这里收的是能直接进入设计流程的素材：图标库、插画包、纹理、3D 模型、样机、版式模板与灵感参考。重点不是“好看”，而是拿下来之后能不能用。 这条具体落在「字体工具」，不是单独的一条链接，而是放回主题脉络里一起看。</p>
-<p>适合品牌、UI、电商与内容设计。先看授权、署名、再分发和商用限制；再好的素材，授权不清也不能进正式项目。用之前保留来源页和授权说明，方便后续核查。</p>
 <section class="detail-block detail-steps">
       <h2>怎么用</h2>
-      <ol><li>01 先确认商用、署名、再分发与改作权限</li><li>02 检查格式、分辨率、分层与字体是否齐全</li><li>03 保留来源页与授权说明，方便项目交付核查</li></ol>
+      <ol><li>打开 GitHub 仓库 NightFurySL2001/fontra-curvekit 读 README</li><li>按说明在 Fontra 里安装插件</li><li>用 Matchmaker 检查各字重母版的节点与起始点对齐</li><li>用 Scissors、Curve Point 修轮廓，再验证插值结果</li></ol>
     </section>
+<p>适合谁：只面向自己画字体的用户——用 Fontra 做可变字体、被轮廓兼容问题折腾过的人。普通用户、只用现成字体的设计师用不上它，这一点仓库也说得很直白。</p>
+<p>对可变字体作者来说，轮廓兼容是最容易被低估的坑：设计时看着没问题，一到插值就报错，返工成本很高。把对齐检查自动化之后，至少能把这类问题前置到设计阶段发现，而不是等到导出字体、测试插值时才暴露。这也是这个插件最实在的价值。</p>
 <aside class="detail-callout callout-warn">
-      <small>别忽略这一条</small>
-      <p>原站的额度、截止时间、可用地区或授权条款可能随时变化。收录状态只能代表整理时的判断，正式使用前请再核对一次原始页面。</p>
-    </aside>
-<p>如果这条和你的项目相关，建议先把它放进「设计素材」的待验证清单：先确认原始入口能打开，再用最小成本试一次。需要继续找同类资源时，从详情页右侧的同主题推荐或分类页继续浏览。</p></div>
+      <small>注意</small>
+      <p>这是 0.1 首版，暂无正式 release。尝鲜可以，关键项目上先在副本里验证，别直接上生产字体文件。</p>
+    </aside></div>
     <aside class="detail-aside">
       <div class="detail-aside-card">
         <small>收录信息</small>

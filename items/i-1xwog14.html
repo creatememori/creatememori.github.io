@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="10 月 26 日作者归档 GitHub 仓库、11 月 28 日登 Hacker News 首页：维护者 Gani Georgiev 把开发迁到自写的单人 forge BugStage（g…">
+<meta name="description" content="PocketBase 正式搬离 GitHub，开发迁到作者自写的单人 forge，新版本只在新站发布，Go 导入路径也改了。">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="theme-color" content="#0C0B11">
 <link rel="canonical" href="https://creatememori.blog/items/i-1xwog14.html">
@@ -16,18 +16,17 @@
 <meta property="og:site_name" content="创忆录 MEMORI">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:title" content="PocketBase 搬离 GitHub——单文件后端换自家 forge，Go 导入路径全改｜前端·AI · 创忆录">
-<meta property="og:description" content="10 月 26 日作者归档 GitHub 仓库、11 月 28 日登 Hacker News 首页：维护者 Gani Georgiev 把开发迁到自写的单人 forge BugStage（g…">
+<meta property="og:description" content="PocketBase 正式搬离 GitHub，开发迁到作者自写的单人 forge，新版本只在新站发布，Go 导入路径也改了。">
 <meta property="og:url" content="https://creatememori.blog/items/i-1xwog14.html">
-<meta property="og:image" content="https://creatememori.blog/og-cover.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="PocketBase 搬离 GitHub——单文件后端换自家 forge，Go 导入路径全改 预览图">
+<meta property="og:image" content="https://opengraph.githubassets.com/268d4526e8971d3cd3befa0ce13b93817cce7ead26c2140fbe74c6c6c85cf050/pocketbase/pocketbase/issues/7872">
+
+<meta property="og:image:alt" content="PocketBase 搬离 GitHub——单文件后端换自家 forge，Go 导入路径全改 的官方预览图">
 <meta property="article:published_time" content="2026-11-29T20:00:00+08:00"><meta property="article:modified_time" content="2026-11-29T20:00:00+08:00">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="PocketBase 搬离 GitHub——单文件后端换自家 forge，Go 导入路径全改｜前端·AI · 创忆录">
-<meta name="twitter:description" content="10 月 26 日作者归档 GitHub 仓库、11 月 28 日登 Hacker News 首页：维护者 Gani Georgiev 把开发迁到自写的单人 forge BugStage（g…">
-<meta name="twitter:image" content="https://creatememori.blog/og-cover.png">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://creatememori.blog/#organization","name":"创忆录 MEMORI","alternateName":"创忆录","url":"https://creatememori.blog/","logo":{"@type":"ImageObject","url":"https://creatememori.blog/logo.png","width":128,"height":128},"sameAs":["https://github.com/creatememori/creatememori.github.io"]},{"@type":"WebSite","@id":"https://creatememori.blog/#website","url":"https://creatememori.blog/","name":"创忆录 MEMORI","alternateName":"创忆录","inLanguage":"zh-CN","potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://creatememori.blog/library.html?q={search_term_string}"},"query-input":"required name=search_term_string"},"publisher":{"@id":"https://creatememori.blog/#organization"}},{"@type":"Article","@id":"https://creatememori.blog/items/i-1xwog14.html#article","headline":"PocketBase 搬离 GitHub——单文件后端换自家 forge，Go 导入路径全改","description":"10 月 26 日作者归档 GitHub 仓库、11 月 28 日登 Hacker News 首页：维护者 Gani Georgiev 把开发迁到自写的单人 forge BugStage（g…","datePublished":"2026-11-29T20:00:00+08:00","dateModified":"2026-11-29T20:00:00+08:00","author":{"@id":"https://creatememori.blog/#organization"},"publisher":{"@id":"https://creatememori.blog/#organization"},"image":"https://creatememori.blog/og-cover.png","mainEntityOfPage":"https://creatememori.blog/items/i-1xwog14.html","articleSection":"前端·AI","keywords":["前端·AI","工具与框架动态","高"],"isPartOf":{"@id":"https://creatememori.blog/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://creatememori.blog/"},{"@type":"ListItem","position":2,"name":"资源库","item":"https://creatememori.blog/library.html"},{"@type":"ListItem","position":3,"name":"前端·AI","item":"https://creatememori.blog/c/frontend-ai.html"},{"@type":"ListItem","position":4,"name":"PocketBase 搬离 GitHub——单文件后端换自家 forge，Go 导入路径全改","item":"https://creatememori.blog/items/i-1xwog14.html"}]}]}</script>
+<meta name="twitter:description" content="PocketBase 正式搬离 GitHub，开发迁到作者自写的单人 forge，新版本只在新站发布，Go 导入路径也改了。">
+<meta name="twitter:image" content="https://opengraph.githubassets.com/268d4526e8971d3cd3befa0ce13b93817cce7ead26c2140fbe74c6c6c85cf050/pocketbase/pocketbase/issues/7872">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://creatememori.blog/#organization","name":"创忆录 MEMORI","alternateName":"创忆录","url":"https://creatememori.blog/","logo":{"@type":"ImageObject","url":"https://creatememori.blog/logo.png","width":128,"height":128},"sameAs":["https://github.com/creatememori/creatememori.github.io"]},{"@type":"WebSite","@id":"https://creatememori.blog/#website","url":"https://creatememori.blog/","name":"创忆录 MEMORI","alternateName":"创忆录","inLanguage":"zh-CN","potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://creatememori.blog/library.html?q={search_term_string}"},"query-input":"required name=search_term_string"},"publisher":{"@id":"https://creatememori.blog/#organization"}},{"@type":"Article","@id":"https://creatememori.blog/items/i-1xwog14.html#article","headline":"PocketBase 搬离 GitHub——单文件后端换自家 forge，Go 导入路径全改","description":"PocketBase 正式搬离 GitHub，开发迁到作者自写的单人 forge，新版本只在新站发布，Go 导入路径也改了。","datePublished":"2026-11-29T20:00:00+08:00","dateModified":"2026-11-29T20:00:00+08:00","author":{"@id":"https://creatememori.blog/#organization"},"publisher":{"@id":"https://creatememori.blog/#organization"},"image":"https://opengraph.githubassets.com/268d4526e8971d3cd3befa0ce13b93817cce7ead26c2140fbe74c6c6c85cf050/pocketbase/pocketbase/issues/7872","mainEntityOfPage":"https://creatememori.blog/items/i-1xwog14.html","articleSection":"前端·AI","keywords":["前端·AI","工具与框架动态","高"],"isPartOf":{"@id":"https://creatememori.blog/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://creatememori.blog/"},{"@type":"ListItem","position":2,"name":"资源库","item":"https://creatememori.blog/library.html"},{"@type":"ListItem","position":3,"name":"前端·AI","item":"https://creatememori.blog/c/frontend-ai.html"},{"@type":"ListItem","position":4,"name":"PocketBase 搬离 GitHub——单文件后端换自家 forge，Go 导入路径全改","item":"https://creatememori.blog/items/i-1xwog14.html"}]}]}</script>
 </head>
 <body style="--accent:#2F8F83">
 <a class="skip-link" href="#main">跳到正文</a>
@@ -51,7 +50,7 @@
   <header class="detail-hero">
     <div class="detail-kicker"><a href="/c/frontend-ai.html">前端·AI</a><span>工具与框架动态</span><em>MEMORI DETAIL / 016</em></div>
     <h1>PocketBase 搬离 GitHub——单文件后端换自家 forge，Go 导入路径全改</h1>
-    <p class="detail-summary">10 月 26 日作者归档 GitHub 仓库、11 月 28 日登 Hacker News 首页：维护者 Gani Georgiev 把开发迁到自写的单人 forge BugStage（g…</p>
+    <p class="detail-summary">PocketBase 正式搬离 GitHub，开发迁到作者自写的单人 forge，新版本只在新站发布，Go 导入路径也改了。</p>
     <div class="detail-meta">
       <span class="status status-ok">有效</span>
       <span>11-29 · 晚</span>
@@ -60,24 +59,27 @@
       <a href="https://github.com/pocketbase/pocketbase/issues/7872" target="_blank" rel="noopener noreferrer">原始来源 ↗</a>
     </div>
   </header>
-  <div class="detail-art" aria-hidden="true"><span>前端·AI</span><b>工具与框架动态</b><small>ARCHIVE / 016</small></div>
+  <figure class="detail-cover">
+  <img src="https://opengraph.githubassets.com/268d4526e8971d3cd3befa0ce13b93817cce7ead26c2140fbe74c6c6c85cf050/pocketbase/pocketbase/issues/7872" alt="PocketBase 搬离 GitHub——单文件后端换自家 forge，Go 导入路径全改 的官方预览图" loading="eager" fetchpriority="high" decoding="async" referrerpolicy="no-referrer">
+  <figcaption><span>github.com</span></figcaption>
+</figure>
   <div class="detail-columns">
-    <div class="detail-content"><p class="detail-lead">10 月 26 日作者归档 GitHub 仓库、11 月 28 日登 Hacker News 首页：维护者 Gani Georgiev 把开发迁到自写的单人 forge BugStage（ganigeorgiev.com/pocketbase），GitHub 不再维护，原因是受够了 LLM 垃圾内容；新版本只在新站发布，Go 导入路径改为 ganigeorgiev.com/pocketbase/pocketbase。注意：已部署的旧版不受影响，但要继续收安全更新须去新站重新订阅；v0.40.6 是 GitHub 上的最后一个版本。</p>
+    <div class="detail-content"><p class="detail-lead">10 月 26 日，维护者 Gani Georgiev 归档了 PocketBase 的 GitHub 仓库；11 月 28 日，这条消息登上 Hacker News 首页。开发已迁到他自写的单人 forge BugStage，新站地址是 ganigeorgiev.com/pocketbase，GitHub 不再维护，原因是受够了 LLM 生成的垃圾内容。</p>
+<p>PocketBase 是很受欢迎的单文件后端：一个可执行文件就带数据库、认证、文件存储和后台管理，很多独立开发者和小项目靠它快速起后端。这次搬家不影响已经部署的旧版本，但要继续收到安全更新，就必须去新站重新订阅。对很多独立开发者来说，PocketBase 的吸引力正在于“一个文件就是后端”，部署和备份都简单。这次搬家不改变这个定位，变的是获取更新的渠道，旧用户需要主动去新站订阅，否则会悄悄掉队。</p>
 <section class="detail-block detail-highlights">
       <h2>先看这几点</h2>
-      <ul><li>新版本只在新站发布，Go 导入路径改为 ganigeorgiev.com/pocketbase/pocketbase。</li><li>注意：已部署的旧版不受影响，但要继续收安全更新须去新站重新订阅；</li><li>归类在「前端·AI / 工具与框架动态」，11-29 晚收录。</li><li>原始入口在 github.com，收录时标记为「有效」。</li></ul>
+      <ul><li>GitHub 仓库已归档，不再维护</li><li>新版本只在 BugStage 新站发布</li><li>Go 导入路径改为 ganigeorgiev.com/pocketbase/pocketbase</li><li>v0.40.6 是 GitHub 上的最后一个版本</li></ul>
     </section>
-<p>前端和 AI 的交叉已经不只是在编辑器里补全一行代码。这个分类关注 Agent 如何接进构建、测试、预览和部署，也关注框架、运行时与浏览器能力的新变化。 这条具体落在「工具与框架动态」，不是单独的一条链接，而是放回主题脉络里一起看。</p>
-<p>适合前端工程师、独立开发者和技术负责人。先判断它解决的是哪一段流程，再看维护成本、团队迁移代价和失败回滚；演示很顺，不等于生产可用。</p>
 <section class="detail-block detail-steps">
-      <h2>怎么用</h2>
-      <ol><li>01 先定位它改变的是开发、构建、测试还是部署</li><li>02 看维护者、Issue 活跃度与最小可复现示例</li><li>03 生产接入前准备回滚、权限与成本边界</li></ol>
+      <h2>怎么办</h2>
+      <ol><li>去新站 ganigeorgiev.com/pocketbase 订阅更新通知</li><li>新项目按新导入路径写 Go 代码</li><li>旧项目先确认当前版本，再规划迁移与更新节奏</li></ol>
     </section>
 <aside class="detail-callout callout-warn">
-      <small>别忽略这一条</small>
-      <p>原站的额度、截止时间、可用地区或授权条款可能随时变化。收录状态只能代表整理时的判断，正式使用前请再核对一次原始页面。</p>
+      <small>别拖</small>
+      <p>已部署的旧版可以继续跑，但不再有安全更新；长期运行的生产项目要尽早安排迁移，不要拖到出安全问题才动手。</p>
     </aside>
-<p>如果这条和你的项目相关，建议先把它放进「前端·AI」的待验证清单：先确认原始入口能打开，再用最小成本试一次。需要继续找同类资源时，从详情页右侧的同主题推荐或分类页继续浏览。</p></div>
+<p>这件事也提醒了一点：依赖单人维护的项目，渠道变化的成本最终由用户承担。订阅新站、更新导入路径、确认版本，这些事都不难，但都需要主动做。正在用 PocketBase 跑生产服务的人，最好现在就排进待办清单，不要等到需要安全更新时才发现自己还在旧渠道。</p>
+<p>适合正在用或打算用 PocketBase 的独立开发者与小团队；也适合关心开源项目治理的人——一个热门项目因为 LLM 垃圾内容搬离 GitHub，本身就是值得留意的信号，说明垃圾内容已经真实影响到了维护者的日常。</p></div>
     <aside class="detail-aside">
       <div class="detail-aside-card">
         <small>收录信息</small>
