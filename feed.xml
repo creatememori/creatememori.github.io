@@ -5,10 +5,50 @@
   <link>https://creatememori.blog/updates/</link>
   <description>创忆录每天新增的免费资源、AI 工具、网页动效、设计素材与前沿情报。</description>
   <language>zh-CN</language>
-  <lastBuildDate>Sun, 29 Nov 2026 00:00:00 GMT</lastBuildDate>
+  <lastBuildDate>Sun, 29 Nov 2026 04:00:00 GMT</lastBuildDate>
   <generator>MEMORI build-seo</generator>
   <image><url>https://creatememori.blog/logo.png</url><title>创忆录 MEMORI</title><link>https://creatememori.blog/</link></image>
   <atom:link href="https://creatememori.blog/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>NOVA——一句话建站、做应用还包上线：免费档每天有额度，免费地址直接发布</title>
+    <link>https://creatememori.blog/items/i-19ir44s.html</link>
+    <guid isPermaLink="true">https://creatememori.blog/items/i-19ir44s.html</guid>
+    <pubDate>Sun, 29 Nov 2026 04:00:00 GMT</pubDate>
+    <category>免费资源</category>
+    <description><![CDATA[11 月 27 日 Product Hunt 上线：说句话就能建网站、做应用、写文档表格，自己检查、自己修 bug，一键发布到免费地址（带 HTTPS），也能接自己的域名；免费档每天有额度（上线帖称 40 积分/天），160+ 模型可选，还带 CLI 与 MCP 接入。注意：免费档额度按天算，大项目可能不够；官网未展开免费档是否需绑卡，注册时以页面为准。]]></description>
+  </item>
+  <item>
+    <title>Botpress——免费给网站装 AI 客服：每月 100 次对话，3 个 Agent 免绑卡</title>
+    <link>https://creatememori.blog/items/i-1ws8l5l.html</link>
+    <guid isPermaLink="true">https://creatememori.blog/items/i-1ws8l5l.html</guid>
+    <pubDate>Sun, 29 Nov 2026 04:00:00 GMT</pubDate>
+    <category>免费资源</category>
+    <description><![CDATA[网站 AI 客服/聊天机器人搭建平台：免费档每月 100 次对话、3 个 AI Agent、3 个座位、100MB 知识库，可接网站与 WhatsApp；免费档硬上限，超量不自动续费（官网对比表 Free 档自动续费一栏为空，11 月 27 日第三方核查亦称硬上限）。注意：白标、自定义域名要付费；匿名会话每次都单独计数。]]></description>
+  </item>
+  <item>
+    <title>GetMCP Solo——免费把任何带 API 的应用变成 MCP 服务器：1 个服务器、每月 1,000 次调用</title>
+    <link>https://creatememori.blog/items/i-w0g3db.html</link>
+    <guid isPermaLink="true">https://creatememori.blog/items/i-w0g3db.html</guid>
+    <pubDate>Sun, 29 Nov 2026 04:00:00 GMT</pubDate>
+    <category>免费资源</category>
+    <description><![CDATA[把任何带 API 的应用变成 MCP 服务器，让 Claude、ChatGPT 直接读写你的日历、CRM、邮箱：免费 Solo 档永久免费、不用绑卡，1 个 MCP 服务器、最多 10 个工具、每月 1,000 次调用。注意：这是自托管软件，要装在自己的 PHP 8.3 主机或 WordPress 上，不是开箱即用的云服务；黑五终身版 12 月 15 日截止是付费档，与免费 Solo 无关。]]></description>
+  </item>
+  <item>
+    <title>Orwellix——免费 AI 写作助手：每月 25 积分、5,000 语法字符，永久免费不用绑卡</title>
+    <link>https://creatememori.blog/items/i-1yncfa7.html</link>
+    <guid isPermaLink="true">https://creatememori.blog/items/i-1yncfa7.html</guid>
+    <pubDate>Sun, 29 Nov 2026 04:00:00 GMT</pubDate>
+    <category>免费资源</category>
+    <description><![CDATA[AI 写作助手：改写、润色、语法检查，免费档 $0 永久、不用绑卡，每月 25 个 AI 积分（约 25 次快速问答或 12 次 Agent 改写）、5,000 语法字符、最多存 10 篇文档。注意：千万别点 7 天 Pro/Premium 试用——试用要绑卡，第 8 天自动扣费（Pro $276/年），只用免费档就不要碰试用按钮；免费档不含查重与客服。]]></description>
+  </item>
+  <item>
+    <title>Xevon Tools——127 个免费在线小工具一次齐：PDF、图片、开发、SEO 全在浏览器本地跑</title>
+    <link>https://creatememori.blog/items/i-zmlisa.html</link>
+    <guid isPermaLink="true">https://creatememori.blog/items/i-zmlisa.html</guid>
+    <pubDate>Sun, 29 Nov 2026 04:00:00 GMT</pubDate>
+    <category>免费资源</category>
+    <description><![CDATA[127+ 个免费在线小工具一次齐：PDF 合并压缩、图片压缩转换、JSON 格式化、SEO 检查、取色、计算器等 8 大类，全部在浏览器本地跑，文件不上传、无账号、无水印、无每日上限。注意：都是轻量小工具，复杂需求（如 OCR、大文件批量处理）仍需专业软件。]]></description>
+  </item>
   <item>
     <title>Faradium——免费虚拟化学与物理实验室：31 个引导实验带步骤清单，120 多种真实试剂随手混随手加热</title>
     <link>https://creatememori.blog/items/i-1bp6u25.html</link>
@@ -368,46 +408,6 @@
     <pubDate>Sat, 28 Nov 2026 12:00:00 GMT</pubDate>
     <category>YouTube 选题</category>
     <description><![CDATA[建议标题「167 家免费模型 API 一站查完：每天更新，标明要不要绑卡」。打开 freellmapi.link，按「免绑卡 / 永久免费」筛选，点进供应商官网按站内链接再核对一次额度再领。注意：额度数字以各家官网为准、变得很快；站内明确标了中转网关警告，别把敏感内容发给中转]]></description>
-  </item>
-  <item>
-    <title>Design Lounge——免费给 AI 编程助手装设计品味：600+ 真实 UI 设计 + 免费 MCP</title>
-    <link>https://creatememori.blog/items/i-1g1b4ma.html</link>
-    <guid isPermaLink="true">https://creatememori.blog/items/i-1g1b4ma.html</guid>
-    <pubDate>Sat, 28 Nov 2026 12:00:00 GMT</pubDate>
-    <category>YouTube 选题</category>
-    <description><![CDATA[建议标题「免费给 AI 编程助手装设计品味：600+ 真实 UI 设计 + 免费 MCP」。打开 designlounge.live，一条命令装 MCP（npx -y design-lounge-mcp@latest），接 Claude Code、Cursor、Codex 或 VS Code，Agent 按设计库的配色字体配方出图。注意：完全免费，设计稿可商用]]></description>
-  </item>
-  <item>
-    <title>Koru——免费开源的离线笔记工作台：笔记文档文件任务一体，AI 助手当标签页直接改你的文档</title>
-    <link>https://creatememori.blog/items/i-1tmqw4z.html</link>
-    <guid isPermaLink="true">https://creatememori.blog/items/i-1tmqw4z.html</guid>
-    <pubDate>Sat, 28 Nov 2026 12:00:00 GMT</pubDate>
-    <category>YouTube 选题</category>
-    <description><![CDATA[建议标题「免费开源的离线笔记工作台：AI 助手当标签页，直接改你的文档」。打开 koru.do 下载对应系统的原生应用（Windows、macOS、Linux），笔记、文档、文件与任务放一个离线工作区，Claude、Codex、Gemini 等 AI 助手以标签页接入、走本地 MCP 读写工作区。注意：本体免费、不同步也能用；Koru Cloud 9.99 美元/月可选，移动端还在开发中]]></description>
-  </item>
-  <item>
-    <title>spelunkr.tv——免费的另类电视台：38 个频道 24 小时轮播互联网档案馆里被遗忘的老视频</title>
-    <link>https://creatememori.blog/items/i-bnt5oz.html</link>
-    <guid isPermaLink="true">https://creatememori.blog/items/i-bnt5oz.html</guid>
-    <pubDate>Sat, 28 Nov 2026 12:00:00 GMT</pubDate>
-    <category>YouTube 选题</category>
-    <description><![CDATA[建议标题「免费的另类电视台：4,571 小时公共领域老视频，随便当无脸视频 B-roll」。打开 spelunkr.tv 按频道主题挑（动画、自然、老广告、电脑编年史等），24 小时轮播、免账号直接看，找到的片段可当 B-roll 或选题灵感。注意：素材来自 Internet Archive 的公共领域馆藏，商用前自行确认具体片段的版权状态]]></description>
-  </item>
-  <item>
-    <title>AV1 Video Encoder GUI——免费开源的 Windows 版 AV1 编码图形界面：六种编码器一次配好、并行压片，不用记命令行</title>
-    <link>https://creatememori.blog/items/i-juydvn.html</link>
-    <guid isPermaLink="true">https://creatememori.blog/items/i-juydvn.html</guid>
-    <pubDate>Sat, 28 Nov 2026 12:00:00 GMT</pubDate>
-    <category>黑科技工具</category>
-    <description><![CDATA[11 月 24 日发 v4.4.5、MIT 开源，现 1.1k 星、今日登 GitHub 趋势榜：aomenc、rav1e、SVT-AV1、NVENC、Quick Sync 与 VP9 六种编码器一次配好、支持并行编码，图形界面里完成转码设置。注意：仅 Windows；NVENC 与 Quick Sync 需对应硬件。]]></description>
-  </item>
-  <item>
-    <title>Koru——免费开源的离线笔记工作台：笔记文档文件任务一体，AI 助手当标签页直接改你的文档</title>
-    <link>https://creatememori.blog/items/i-gu1uk5.html</link>
-    <guid isPermaLink="true">https://creatememori.blog/items/i-gu1uk5.html</guid>
-    <pubDate>Sat, 28 Nov 2026 12:00:00 GMT</pubDate>
-    <category>黑科技工具</category>
-    <description><![CDATA[11 月 23 日上线、Rust 原生：Windows、macOS、Linux 均有原生应用，笔记、文档、文件与任务放一个离线工作区；Claude、Codex、Gemini、Grok、Copilot、OpenCode 等 AI 助手以标签页接入，走本地 MCP 读写工作区；设备间点对点端到端加密同步，不用云；本地语音听写也免费。注意：Koru Cloud 9.99 美元/月可选（100GB 存储加云端 MCP 与 API），不同步也完全能用；移动端还在开发中。]]></description>
   </item>
 </channel>
 </rss>

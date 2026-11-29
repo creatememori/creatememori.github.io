@@ -1,16 +1,16 @@
 window.MEMORI_DEMO = {
   "meta": {
     "sourceUrl": "https://creatememori.blog/library.html",
-    "sourceUpdated": "2026-11-29T08:00:00+08:00",
-    "total": 1279,
-    "active": 1252,
+    "sourceUpdated": "2026-11-29T12:00:00+08:00",
+    "total": 1284,
+    "active": 1257,
     "activePct": 98,
     "subCount": 124,
     "categoryCount": 12,
     "categories": [
       {
         "name": "免费资源",
-        "count": 105,
+        "count": 110,
         "slug": "free-resources"
       },
       {
@@ -163,14 +163,14 @@ window.MEMORI_DEMO = {
       },
       {
         "date": "11-29",
-        "count": 44,
+        "count": 49,
         "morning": 44,
-        "noon": 0,
+        "noon": 5,
         "evening": 0
       }
     ],
     "statusCounts": {
-      "有效": 1252,
+      "有效": 1257,
       "未核实": 9,
       "已过期": 10,
       "即将过期": 7,
@@ -183,19 +183,19 @@ window.MEMORI_DEMO = {
   },
   "items": [
     {
-      "id": "i-1jhrtyj",
-      "title": "Luciole Mono——免费等宽字体：视障友好字体 Luciole 的等宽版，终端和代码编辑器里 0 和 O、I 和 l 绝不混淆",
+      "id": "i-19ir44s",
+      "title": "NOVA——一句话建站、做应用还包上线：免费档每天有额度，免费地址直接发布",
       "cat": "免费资源",
-      "sub": "效率神器",
+      "sub": "AI 编程助手",
       "date": "11-29",
-      "period": "早",
-      "heat": "中",
+      "period": "中午",
+      "heat": "高",
       "status": "有效",
-      "desc": "11 月 28 日上线：4 个 TTF（常规/粗体/斜体/粗斜体）在官网直接下载，免注册免账号，Linux/macOS/Windows 都能装，11pt（15px）最清晰。注意：是 Luciole 的独立衍生项目，非原作者出品",
-      "url": "https://scriptor-pro.github.io/luciole-mono/",
+      "desc": "11 月 27 日 Product Hunt 上线：说句话就能建网站、做应用、写文档表格，自己检查、自己修 bug，一键发布到免费地址（带 HTTPS），也能接自己的域名；免费档每天有额度（上线帖称 40 积分/天），160+ 模型可选，还带 CLI 与 MCP 接入。注意：免费档额度按天算，大项目可能不够；官网未展开免费档是否需绑卡，注册时以页面为准。",
+      "url": "https://runnova.ai",
       "deadline": "",
       "deadlineDays": null,
-      "detail": "/items/i-1jhrtyj.html"
+      "detail": "/items/i-19ir44s.html"
     },
     {
       "id": "i-11m7qx7",
@@ -363,19 +363,19 @@ window.MEMORI_DEMO = {
       "detail": "/items/i-qo5vld.html"
     },
     {
-      "id": "i-1ainb4m",
-      "title": "FireVoice——免费开源语音工作室：自己的 GPU 上跑语音听写加配音克隆，不上传、不按字计费",
+      "id": "i-1ws8l5l",
+      "title": "Botpress——免费给网站装 AI 客服：每月 100 次对话，3 个 Agent 免绑卡",
       "cat": "免费资源",
-      "sub": "AI 绘画/视频/音乐生成",
+      "sub": "AI 工作流自动化",
       "date": "11-29",
-      "period": "早",
+      "period": "中午",
       "heat": "高",
       "status": "有效",
-      "desc": "11 月 24 日 Show HN：15 个语音引擎、100 个声音，听写进任意 App（说一句 Hey FireVoice 就开写，自动去口头禅、断句加标点），还能文本转语音、声音克隆、多人对话、配音和字幕，全程离线。注意：MIT 开源，Windows/macOS/Linux 都有，需自备 GPU，配置要求以 GitHub 为准",
-      "url": "https://firevoice.fabwaseem.com",
+      "desc": "网站 AI 客服/聊天机器人搭建平台：免费档每月 100 次对话、3 个 AI Agent、3 个座位、100MB 知识库，可接网站与 WhatsApp；免费档硬上限，超量不自动续费（官网对比表 Free 档自动续费一栏为空，11 月 27 日第三方核查亦称硬上限）。注意：白标、自定义域名要付费；匿名会话每次都单独计数。",
+      "url": "https://botpress.com/pricing",
       "deadline": "",
       "deadlineDays": null,
-      "detail": "/items/i-1ainb4m.html"
+      "detail": "/items/i-1ws8l5l.html"
     },
     {
       "id": "i-1lg6sg",
@@ -543,19 +543,19 @@ window.MEMORI_DEMO = {
       "detail": "/items/i-5r21lo.html"
     },
     {
-      "id": "i-27yu2k",
-      "title": "Taskcue——免费开源的编程 Agent 看板：Claude Code 和 Codex 会话拼一屏，哪个卡住等你一眼看到",
+      "id": "i-w0g3db",
+      "title": "GetMCP Solo——免费把任何带 API 的应用变成 MCP 服务器：1 个服务器、每月 1,000 次调用",
       "cat": "免费资源",
-      "sub": "AI 编程助手",
+      "sub": "AI 工作流自动化",
       "date": "11-29",
-      "period": "早",
-      "heat": "高",
+      "period": "中午",
+      "heat": "中",
       "status": "有效",
-      "desc": "11 月 23 日 Show HN：每个项目一个框、每个会话一张卡，状态一目了然，还能在一页里回话、批复；每轮结束用你自己的 Agent 读一遍回复判断要不要你出面。注意：AGPL-3.0 开源，本地运行、不卖 AI 用量、不碰你的账号密码，需 Node.js 22+ 与已登录的 Claude Code 或 Codex",
-      "url": "https://github.com/taskcue/taskcue",
+      "desc": "把任何带 API 的应用变成 MCP 服务器，让 Claude、ChatGPT 直接读写你的日历、CRM、邮箱：免费 Solo 档永久免费、不用绑卡，1 个 MCP 服务器、最多 10 个工具、每月 1,000 次调用。注意：这是自托管软件，要装在自己的 PHP 8.3 主机或 WordPress 上，不是开箱即用的云服务；黑五终身版 12 月 15 日截止是付费档，与免费 Solo 无关。",
+      "url": "https://getmcp.com/black-friday-2026/",
       "deadline": "",
       "deadlineDays": null,
-      "detail": "/items/i-27yu2k.html"
+      "detail": "/items/i-w0g3db.html"
     },
     {
       "id": "i-k3aesw",
@@ -723,19 +723,19 @@ window.MEMORI_DEMO = {
       "detail": "/items/i-1s8ypzf.html"
     },
     {
-      "id": "i-1v2pjdp",
-      "title": "Stacktrace——免费给编程 Agent 上护栏：实时盯着每次工具调用，泄露密钥、删库跑路前拦下来",
+      "id": "i-1yncfa7",
+      "title": "Orwellix——免费 AI 写作助手：每月 25 积分、5,000 语法字符，永久免费不用绑卡",
       "cat": "免费资源",
-      "sub": "AI 编程助手",
+      "sub": "效率神器",
       "date": "11-29",
-      "period": "早",
-      "heat": "高",
+      "period": "中午",
+      "heat": "中",
       "status": "有效",
-      "desc": "11 月 5 日 YC 上线、11 月 28 日登 Product Hunt：接 Claude Code、Codex、Cursor、Devin，21 条默认检测规则（密钥外泄、破坏性操作、费用失控等），可拦截、要求审批或纠偏，记录留在本机。注意：Team 档免费、不限用户数，每月 200 session-hours（只计模型实际跑的时间），免绑卡；主动纠偏等高级功能在企业版",
-      "url": "https://stacktrace.ai/",
+      "desc": "AI 写作助手：改写、润色、语法检查，免费档 $0 永久、不用绑卡，每月 25 个 AI 积分（约 25 次快速问答或 12 次 Agent 改写）、5,000 语法字符、最多存 10 篇文档。注意：千万别点 7 天 Pro/Premium 试用——试用要绑卡，第 8 天自动扣费（Pro $276/年），只用免费档就不要碰试用按钮；免费档不含查重与客服。",
+      "url": "https://orwellix.com/pricing",
       "deadline": "",
       "deadlineDays": null,
-      "detail": "/items/i-1v2pjdp.html"
+      "detail": "/items/i-1yncfa7.html"
     },
     {
       "id": "i-160ozfp",
@@ -903,19 +903,19 @@ window.MEMORI_DEMO = {
       "detail": "/items/i-lri6eo.html"
     },
     {
-      "id": "i-ddruhm",
-      "title": "Slopie——免费 3D 滑雪地图：69 国 4,000+ 雪场雪道缆车全上真地形，浏览器免账号直接看",
+      "id": "i-zmlisa",
+      "title": "Xevon Tools——127 个免费在线小工具一次齐：PDF、图片、开发、SEO 全在浏览器本地跑",
       "cat": "免费资源",
       "sub": "效率神器",
-      "date": "11-28",
-      "period": "晚",
-      "heat": "高",
+      "date": "11-29",
+      "period": "中午",
+      "heat": "中",
       "status": "有效",
-      "desc": "11 月 12 日上线、11 月 28 日登 Product Hunt：全球 69 个国家 4,000 多家滑雪场的每条雪道与缆车都画在真实地形 3D 图上，浏览器打开 slopie.app/map 免账号直接看，还能按雪道难度颜色、等高线与山顶山脚天气查雪场。注意：整张 3D 地图与滑雪记录永久免费、无广告；Pro $24.99/年（先试 1 周免费）只加逐条滑行分析、16 天预报与粉雪提醒；暂无安卓 App，安卓先用浏览器版",
-      "url": "https://slopie.app/",
+      "desc": "127+ 个免费在线小工具一次齐：PDF 合并压缩、图片压缩转换、JSON 格式化、SEO 检查、取色、计算器等 8 大类，全部在浏览器本地跑，文件不上传、无账号、无水印、无每日上限。注意：都是轻量小工具，复杂需求（如 OCR、大文件批量处理）仍需专业软件。",
+      "url": "https://www.xevontools.com/",
       "deadline": "",
       "deadlineDays": null,
-      "detail": "/items/i-ddruhm.html"
+      "detail": "/items/i-zmlisa.html"
     },
     {
       "id": "i-wfskzl",
@@ -1083,19 +1083,19 @@ window.MEMORI_DEMO = {
       "detail": "/items/i-60toyu.html"
     },
     {
-      "id": "i-9b9aj1",
-      "title": "OpenAI Codex 学生 $100——美加在校大学生领 2,500 额度：免绑卡，12 个月内用完",
+      "id": "i-1jhrtyj",
+      "title": "Luciole Mono——免费等宽字体：视障友好字体 Luciole 的等宽版，终端和代码编辑器里 0 和 O、I 和 l 绝不混淆",
       "cat": "免费资源",
-      "sub": "学生与开发者计划",
-      "date": "11-28",
-      "period": "晚",
-      "heat": "高",
+      "sub": "效率神器",
+      "date": "11-29",
+      "period": "早",
+      "heat": "中",
       "status": "有效",
-      "desc": "OpenAI 官方学生计划：在读于美加授学位大学的学生，用大学邮箱经 SheerID 验证后，ChatGPT 账号自动到账 $100（2,500 credits）Codex 额度，免费版 ChatGPT 账号也能领。注意：仅限美加在校生、每人一次；额度是 ChatGPT 积分、只能在 Codex 里用、不是 API 额度，领到后 12 个月过期",
-      "url": "https://developers.openai.com/community/students",
+      "desc": "11 月 28 日上线：4 个 TTF（常规/粗体/斜体/粗斜体）在官网直接下载，免注册免账号，Linux/macOS/Windows 都能装，11pt（15px）最清晰。注意：是 Luciole 的独立衍生项目，非原作者出品",
+      "url": "https://scriptor-pro.github.io/luciole-mono/",
       "deadline": "",
       "deadlineDays": null,
-      "detail": "/items/i-9b9aj1.html"
+      "detail": "/items/i-1jhrtyj.html"
     },
     {
       "id": "i-5t8usm",
@@ -1263,19 +1263,19 @@ window.MEMORI_DEMO = {
       "detail": "/items/i-1malms1.html"
     },
     {
-      "id": "i-1wu1383",
-      "title": "Wender Desktop——100% 免费的设计画布：接 Storybook 真组件做原型，Mac 本地存文件、零订阅零座位费",
+      "id": "i-1ainb4m",
+      "title": "FireVoice——免费开源语音工作室：自己的 GPU 上跑语音听写加配音克隆，不上传、不按字计费",
       "cat": "免费资源",
-      "sub": "效率神器",
-      "date": "11-28",
-      "period": "晚",
+      "sub": "AI 绘画/视频/音乐生成",
+      "date": "11-29",
+      "period": "早",
       "heat": "高",
       "status": "有效",
-      "desc": "11 月 28 日登 Product Hunt：macOS 15+ 原生应用，接上项目的 Storybook 就能用真实组件拼界面，也能直接改 HTML 帧、接 Claude Code 或 Codex 等 MCP 编程助手边设计边改码，文件存本地 .wender、可进 Git。注意：下载与使用完全免费、无订阅无座位费；AI 助手走自己的订阅、另无 Wender AI 点数；团队协作须自备 Cloudflare 账号、托管存储费由 Cloudflare 直接收",
-      "url": "https://www.wenderapp.com/",
+      "desc": "11 月 24 日 Show HN：15 个语音引擎、100 个声音，听写进任意 App（说一句 Hey FireVoice 就开写，自动去口头禅、断句加标点），还能文本转语音、声音克隆、多人对话、配音和字幕，全程离线。注意：MIT 开源，Windows/macOS/Linux 都有，需自备 GPU，配置要求以 GitHub 为准",
+      "url": "https://firevoice.fabwaseem.com",
       "deadline": "",
       "deadlineDays": null,
-      "detail": "/items/i-1wu1383.html"
+      "detail": "/items/i-1ainb4m.html"
     },
     {
       "id": "i-salh11",
@@ -1443,19 +1443,19 @@ window.MEMORI_DEMO = {
       "detail": "/items/i-l9809o.html"
     },
     {
-      "id": "i-1gpwsy1",
-      "title": "Customer.io Startup Program——创业公司免费 12 个月：30,000 用户画像 + 全套 Essentials 邮件短信推送",
+      "id": "i-27yu2k",
+      "title": "Taskcue——免费开源的编程 Agent 看板：Claude Code 和 Codex 会话拼一屏，哪个卡住等你一眼看到",
       "cat": "免费资源",
-      "sub": "效率神器",
-      "date": "11-28",
-      "period": "晚",
-      "heat": "中",
+      "sub": "AI 编程助手",
+      "date": "11-29",
+      "period": "早",
+      "heat": "高",
       "status": "有效",
-      "desc": "官方创业计划：融资不到 $1,000 万、从未用过 Customer.io 的新创公司申请通过后，Journeys、Data Pipelines、邮件短信推送与 AI Agent 全套 Essentials 功能免费最多 12 个月，含 30,000 个用户画像（约值 $3,900）。注意：多家 11 月核实称 Startup 账号须绑卡，超 30,000 画像按 $0.007/个自动扣费；官网创业计划页未提绑卡，申请时以页面提示为准；名单须自有渠道获得、买来的名单直接失去资格；到期前会通知并给专属毕业优惠",
-      "url": "https://customer.io/solutions/startups",
+      "desc": "11 月 23 日 Show HN：每个项目一个框、每个会话一张卡，状态一目了然，还能在一页里回话、批复；每轮结束用你自己的 Agent 读一遍回复判断要不要你出面。注意：AGPL-3.0 开源，本地运行、不卖 AI 用量、不碰你的账号密码，需 Node.js 22+ 与已登录的 Claude Code 或 Codex",
+      "url": "https://github.com/taskcue/taskcue",
       "deadline": "",
       "deadlineDays": null,
-      "detail": "/items/i-1gpwsy1.html"
+      "detail": "/items/i-27yu2k.html"
     },
     {
       "id": "i-wvs3jy",
