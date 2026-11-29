@@ -220,9 +220,9 @@
   "credit": "github.com"
  },
  "i-1iyt2od": {
-  "src": "https://www.testsprite.com/framerusercontent/images/hMEbxGbRjpi0xFeUtHcSz6AT93c.png",
-  "alt": "TestSprite 4.0——AI 测试员：每月免费 150 credits，改完代码自动全量回归 的官方预览图",
-  "credit": "testsprite.com"
+  "src": "https://ph-files.imgix.net/2f5eeba0-3517-43ba-b590-0afb24c505b0.png",
+  "alt": "TestSprite 4.0 的官方产品图：Easiest AI Agent For Software Testing，配测试仪表盘截图",
+  "credit": "Product Hunt（TestSprite 官方图）"
  },
  "i-152wb1g": {
   "src": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
@@ -245,9 +245,9 @@
   "credit": "everdust.ai"
  },
  "i-1i6k8oh": {
-  "src": "https://www.testsprite.com/framerusercontent/images/hMEbxGbRjpi0xFeUtHcSz6AT93c.png",
-  "alt": "TestSprite 4.0——AI 测试员：每月免费 150 credits，改完代码自动全量回归 的官方预览图",
-  "credit": "testsprite.com"
+  "src": "https://ph-files.imgix.net/2f5eeba0-3517-43ba-b590-0afb24c505b0.png",
+  "alt": "TestSprite 4.0 的官方产品图：Easiest AI Agent For Software Testing，配测试仪表盘截图",
+  "credit": "Product Hunt（TestSprite 官方图）"
  },
  "i-1ce9m0b": {
   "src": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
@@ -1805,8 +1805,8 @@
   "credit": "binarydose.in"
  },
  "i-1qnppc3": {
-  "src": "https://animdock.com/assets/og-image.png",
-  "alt": "Animdock——浏览器里的免费动效模板 + 免版税素材 + 59 个本地工具 的官方预览图",
+  "src": "https://animdock.com/assets/thumbs/neon-maze.webp?v=17",
+  "alt": "Animdock 霓虹迷宫动效模板预览：彩色霓虹线条迷宫",
   "credit": "animdock.com"
  },
  "i-sysdmv": {
@@ -5208,5 +5208,10 @@
   "src": "https://nekos.best/api/v2/neko/0c9c8a16-992a-4592-816d-b5c9fda09cb2.png",
   "alt": "Luciole Mono——免费等宽字体：视障友好字体 Luciole 的等宽版，终端和代码编辑器里 0 和 O、I 和（装饰插图）",
   "credit": "nekos.best（装饰插图）"
+ },
+ "i-aljxqj": {
+  "src": "https://opengraph.githubassets.com/64aa309dfdd07cfbd41eaeb5a9c5679d784c6a8d17ae8c976f47f11060214724/AleksandrHovhannisyan/fluid-type-scale-calculator",
+  "alt": "Fluid Type Scale Calculator 的 GitHub 仓库卡片：用 CSS clamp 生成流式字号变量",
+  "credit": "GitHub（fluid-type-scale-calculator 仓库）"
  }
 }
