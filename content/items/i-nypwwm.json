@@ -1,46 +1,48 @@
 {
-  "summary": "11 月 25 日发布：MCP 服务器提供的 Skill 进入 beta，在 / 菜单里显示为 server:skill；",
+  "summary": "Claude Code 2.1.332：MCP 服务器也能提供 Skill，新增 Skill 加载时拦截 shell 命令的钩子，Sonnet 5.5 成 Foundry 默认。",
+  "cover": {
+    "src": "https://nekos.best/api/v2/neko/cd7abb11-28b8-4bdb-a899-4ffc3bf98e83.png",
+    "alt": "Claude Code 2.1.332——MCP 服务器也能提供 Skill，Sonnet 5.5 成 Foundry 默认 的装饰插图",
+    "credit": "装饰插图（nekos.best）"
+  },
   "blocks": [
     {
       "type": "lead",
-      "text": "11 月 25 日发布：MCP 服务器提供的 Skill 进入 beta，在 / 菜单里显示为 server:skill；新增 PreSkillShellCommand 钩子，可在 Skill 加载时拦截内联 shell 命令；Microsoft Foundry 默认模型改为 Sonnet 5.5，sonnet/opus 别名同步指向 5.5 系列；另有 93 项 bug 修复。"
+      "text": "Claude Code 2.1.332 于 11 月 25 日发布：MCP 服务器提供的 Skill 进入 beta，在 / 菜单里显示为 server:skill；新增 PreSkillShellCommand 钩子，可在 Skill 加载时拦截内联 shell 命令；Microsoft Foundry 默认模型改为 Sonnet 5.5，sonnet 与 opus 别名同步指向 5.5 系列；另有 93 项 bug 修复。"
     },
     {
       "type": "highlights",
       "title": "先看这几点",
       "items": [
-        "新增 PreSkillShellCommand 钩子，可在 Skill 加载时拦截内联 shell 命令；",
-        "Microsoft Foundry 默认模型改为 Sonnet 5.5，sonnet/opus 别名同步指向 5.5 系列；",
-        "归类在「前端·AI / 工具与框架动态」，11-30 晚收录。",
-        "原始入口在 code.claude.com，收录时标记为「有效」。"
+        "MCP 服务器提供的 Skill 进入 beta",
+        "新增 PreSkillShellCommand 钩子，可拦截内联 shell 命令",
+        "Foundry 默认模型改为 Sonnet 5.5",
+        "另有 93 项 bug 修复"
       ]
     },
     {
       "type": "paragraph",
-      "text": "前端和 AI 的交叉已经不只是在编辑器里补全一行代码。这个分类关注 Agent 如何接进构建、测试、预览和部署，也关注框架、运行时与浏览器能力的新变化。 这条具体落在「工具与框架动态」，不是单独的一条链接，而是放回主题脉络里一起看。"
+      "text": "这次更新里最值得留意的是 MCP 服务器也能提供 Skill：以前 Skill 主要来自本地配置，现在远端 MCP 服务器也能把 Skill 递进来，并在 / 菜单里显示出来。这意味着团队可以把一套 Skill 放在服务器上共享，而不是每人各自维护一份，各自的版本还容易跑偏。配合新增的钩子，在 Skill 加载时拦截内联 shell 命令，安全上也多了一道关：Skill 里夹带的命令不再是加载即执行，而是先过一道检查。另一个值得看的点是默认模型的变化：Microsoft Foundry 默认模型改为 Sonnet 5.5，别名同步指向 5.5 系列。对在 Foundry 上跑 Claude Code 的用户来说，升级后先确认自己的调用走的是哪个模型，别凭印象以为还是旧版本。"
     },
     {
       "type": "paragraph",
-      "text": "适合前端工程师、独立开发者和技术负责人。先判断它解决的是哪一段流程，再看维护成本、团队迁移代价和失败回滚；演示很顺，不等于生产可用。"
+      "text": "适合日常用 Claude Code 的开发者，尤其是自己搭 MCP 服务器、或在团队里共享 Skill 的人。用 Microsoft Foundry 的用户也值得看一眼：默认模型已改为 Sonnet 5.5，别名同步指向 5.5 系列。以前每人维护一份 Skill 的做法，时间一长很容易出现版本不一致，服务器统一提供正好解决了这个问题。93 项 bug 修复则属于常规打磨：升级后如果之前遇到过小毛病，可以顺手验证一下是否已经修好。另外，MCP 服务器 Skill 仍是 beta，行为可能还会调整，先在小范围试用再推广到全团队更稳妥。"
     },
     {
       "type": "steps",
       "title": "怎么用",
       "items": [
-        "01 先定位它改变的是开发、构建、测试还是部署",
-        "02 看维护者、Issue 活跃度与最小可复现示例",
-        "03 生产接入前准备回滚、权限与成本边界"
+        "升级到 2.1.332，打开 / 菜单看 server:skill",
+        "确认 MCP 服务器提供的 Skill 是否已列出",
+        "需要的话配好 PreSkillShellCommand 钩子",
+        "Foundry 用户确认默认模型已是 Sonnet 5.5"
       ]
     },
     {
       "type": "callout",
-      "tone": "warn",
-      "title": "别忽略这一条",
-      "text": "原站的额度、截止时间、可用地区或授权条款可能随时变化。收录状态只能代表整理时的判断，正式使用前请再核对一次原始页面。"
-    },
-    {
-      "type": "paragraph",
-      "text": "如果这条和你的项目相关，建议先把它放进「前端·AI」的待验证清单：先确认原始入口能打开，再用最小成本试一次。需要继续找同类资源时，从详情页右侧的同主题推荐或分类页继续浏览。"
+      "tone": "info",
+      "title": "提示",
+      "text": "完整改动见官方 changelog；MCP 服务器 Skill 仍是 beta，行为可能还会调整。"
     }
   ]
 }

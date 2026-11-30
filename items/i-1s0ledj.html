@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="11 月 25 日提交 arXiv 的《Solve Vision with Code》：同一批视觉推理题，视频模型靠逐帧去噪最高只拿 67.0%，而写代码的 Agent 直接编程序渲染答案—…">
+<meta name="description" content="11 月 25 日提交 arXiv 的论文：同一批视觉推理题，写代码的 Agent 拿下 92.3%，领先视频模型 22 个点以上。">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="theme-color" content="#0C0B11">
 <link rel="canonical" href="https://creatememori.blog/items/i-1s0ledj.html">
@@ -16,18 +16,17 @@
 <meta property="og:site_name" content="创忆录 MEMORI">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:title" content="论文：写代码的 Agent 比视频模型更会视觉推理｜前沿追踪 · 创忆录">
-<meta property="og:description" content="11 月 25 日提交 arXiv 的《Solve Vision with Code》：同一批视觉推理题，视频模型靠逐帧去噪最高只拿 67.0%，而写代码的 Agent 直接编程序渲染答案—…">
+<meta property="og:description" content="11 月 25 日提交 arXiv 的论文：同一批视觉推理题，写代码的 Agent 拿下 92.3%，领先视频模型 22 个点以上。">
 <meta property="og:url" content="https://creatememori.blog/items/i-1s0ledj.html">
-<meta property="og:image" content="https://creatememori.blog/og-cover.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="论文：写代码的 Agent 比视频模型更会视觉推理 预览图">
+<meta property="og:image" content="https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png">
+
+<meta property="og:image:alt" content="论文：写代码的 Agent 比视频模型更会视觉推理 的官方预览图">
 <meta property="article:published_time" content="2026-11-30T20:00:00+08:00"><meta property="article:modified_time" content="2026-11-30T20:00:00+08:00">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="论文：写代码的 Agent 比视频模型更会视觉推理｜前沿追踪 · 创忆录">
-<meta name="twitter:description" content="11 月 25 日提交 arXiv 的《Solve Vision with Code》：同一批视觉推理题，视频模型靠逐帧去噪最高只拿 67.0%，而写代码的 Agent 直接编程序渲染答案—…">
-<meta name="twitter:image" content="https://creatememori.blog/og-cover.png">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://creatememori.blog/#organization","name":"创忆录 MEMORI","alternateName":"创忆录","url":"https://creatememori.blog/","logo":{"@type":"ImageObject","url":"https://creatememori.blog/logo.png","width":128,"height":128},"sameAs":["https://github.com/creatememori/creatememori.github.io"]},{"@type":"WebSite","@id":"https://creatememori.blog/#website","url":"https://creatememori.blog/","name":"创忆录 MEMORI","alternateName":"创忆录","inLanguage":"zh-CN","potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://creatememori.blog/library.html?q={search_term_string}"},"query-input":"required name=search_term_string"},"publisher":{"@id":"https://creatememori.blog/#organization"}},{"@type":"Article","@id":"https://creatememori.blog/items/i-1s0ledj.html#article","headline":"论文：写代码的 Agent 比视频模型更会视觉推理","description":"11 月 25 日提交 arXiv 的《Solve Vision with Code》：同一批视觉推理题，视频模型靠逐帧去噪最高只拿 67.0%，而写代码的 Agent 直接编程序渲染答案—…","datePublished":"2026-11-30T20:00:00+08:00","dateModified":"2026-11-30T20:00:00+08:00","author":{"@id":"https://creatememori.blog/#organization"},"publisher":{"@id":"https://creatememori.blog/#organization"},"image":"https://creatememori.blog/og-cover.png","mainEntityOfPage":"https://creatememori.blog/items/i-1s0ledj.html","articleSection":"前沿追踪","keywords":["前沿追踪","Hugging Face 论文速递","高"],"isPartOf":{"@id":"https://creatememori.blog/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://creatememori.blog/"},{"@type":"ListItem","position":2,"name":"资源库","item":"https://creatememori.blog/library.html"},{"@type":"ListItem","position":3,"name":"前沿追踪","item":"https://creatememori.blog/c/frontier.html"},{"@type":"ListItem","position":4,"name":"论文：写代码的 Agent 比视频模型更会视觉推理","item":"https://creatememori.blog/items/i-1s0ledj.html"}]}]}</script>
+<meta name="twitter:description" content="11 月 25 日提交 arXiv 的论文：同一批视觉推理题，写代码的 Agent 拿下 92.3%，领先视频模型 22 个点以上。">
+<meta name="twitter:image" content="https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://creatememori.blog/#organization","name":"创忆录 MEMORI","alternateName":"创忆录","url":"https://creatememori.blog/","logo":{"@type":"ImageObject","url":"https://creatememori.blog/logo.png","width":128,"height":128},"sameAs":["https://github.com/creatememori/creatememori.github.io"]},{"@type":"WebSite","@id":"https://creatememori.blog/#website","url":"https://creatememori.blog/","name":"创忆录 MEMORI","alternateName":"创忆录","inLanguage":"zh-CN","potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://creatememori.blog/library.html?q={search_term_string}"},"query-input":"required name=search_term_string"},"publisher":{"@id":"https://creatememori.blog/#organization"}},{"@type":"Article","@id":"https://creatememori.blog/items/i-1s0ledj.html#article","headline":"论文：写代码的 Agent 比视频模型更会视觉推理","description":"11 月 25 日提交 arXiv 的论文：同一批视觉推理题，写代码的 Agent 拿下 92.3%，领先视频模型 22 个点以上。","datePublished":"2026-11-30T20:00:00+08:00","dateModified":"2026-11-30T20:00:00+08:00","author":{"@id":"https://creatememori.blog/#organization"},"publisher":{"@id":"https://creatememori.blog/#organization"},"image":"https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png","mainEntityOfPage":"https://creatememori.blog/items/i-1s0ledj.html","articleSection":"前沿追踪","keywords":["前沿追踪","Hugging Face 论文速递","高"],"isPartOf":{"@id":"https://creatememori.blog/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://creatememori.blog/"},{"@type":"ListItem","position":2,"name":"资源库","item":"https://creatememori.blog/library.html"},{"@type":"ListItem","position":3,"name":"前沿追踪","item":"https://creatememori.blog/c/frontier.html"},{"@type":"ListItem","position":4,"name":"论文：写代码的 Agent 比视频模型更会视觉推理","item":"https://creatememori.blog/items/i-1s0ledj.html"}]}]}</script>
 </head>
 <body style="--accent:#4E5D78">
 <a class="skip-link" href="#main">跳到正文</a>
@@ -51,7 +50,7 @@
   <header class="detail-hero">
     <div class="detail-kicker"><a href="/c/frontier.html">前沿追踪</a><span>Hugging Face 论文速递</span><em>MEMORI DETAIL / 026</em></div>
     <h1>论文：写代码的 Agent 比视频模型更会视觉推理</h1>
-    <p class="detail-summary">11 月 25 日提交 arXiv 的《Solve Vision with Code》：同一批视觉推理题，视频模型靠逐帧去噪最高只拿 67.0%，而写代码的 Agent 直接编程序渲染答案—…</p>
+    <p class="detail-summary">11 月 25 日提交 arXiv 的论文：同一批视觉推理题，写代码的 Agent 拿下 92.3%，领先视频模型 22 个点以上。</p>
     <div class="detail-meta">
       <span class="status status-ok">有效</span>
       <span>11-30 · 晚</span>
@@ -60,24 +59,26 @@
       <a href="https://arxiv.org/abs/2611.34813" target="_blank" rel="noopener noreferrer">原始来源 ↗</a>
     </div>
   </header>
-  <div class="detail-art" aria-hidden="true"><span>前沿追踪</span><b>Hugging Face 论文速递</b><small>ARCHIVE / 026</small></div>
+  <figure class="detail-cover">
+  <img src="https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png" alt="论文：写代码的 Agent 比视频模型更会视觉推理 的官方预览图" loading="eager" fetchpriority="high" decoding="async" referrerpolicy="no-referrer">
+  <figcaption><span>arxiv.org</span></figcaption>
+</figure>
   <div class="detail-columns">
-    <div class="detail-content"><p class="detail-lead">11 月 25 日提交 arXiv 的《Solve Vision with Code》：同一批视觉推理题，视频模型靠逐帧去噪最高只拿 67.0%，而写代码的 Agent 直接编程序渲染答案——Codex（GPT-6 Astra）92.3%、Claude Code（Fable 5.1）89.4%、Gemini CLI（Gemini 3.1 Pro）89.3%，领先最强视频模型 22 个点以上；开源权重模型里 GLM-5 的 57.2% 也超过除 RL 训练外的全部视频模型。结论：能算出来的视觉推理，程序合成目前比视频生成可靠得多。注意：预印本，未经同行评审。</p>
+    <div class="detail-content"><p class="detail-lead">11 月 25 日提交 arXiv 的《Solve Vision with Code》：同一批视觉推理题，视频模型靠逐帧去噪只拿 67.0%，而写代码的 Agent 直接编程序渲染答案——Codex（GPT-6 Astra）92.3%、Claude Code（Fable 5.1）89.4%、Gemini CLI（Gemini 3.1 Pro）89.3%，领先视频模型 22 个点以上；开源权重模型里 GLM-5 的 57.2% 也超过除 RL 训练外的全部视频模型。</p>
 <section class="detail-block detail-highlights">
       <h2>先看这几点</h2>
-      <ul><li>开源权重模型里 GLM-5 的 57.2% 也超过除 RL 训练外的全部视频模型。</li><li>结论：能算出来的视觉推理，程序合成目前比视频生成可靠得多。</li><li>归类在「前沿追踪 / Hugging Face 论文速递」，11-30 晚收录。</li><li>原始入口在 arxiv.org，收录时标记为「有效」。</li></ul>
+      <ul><li>写代码的 Agent 拿下 92.3%</li><li>视频模型靠逐帧去噪只拿 67.0%</li><li>领先视频模型 22 个点以上</li><li>开源权重模型里 GLM-5 的 57.2% 也超过多数视频模型</li></ul>
     </section>
-<p>前沿更新最容易被“首发”“最强”“颠覆”带走。这个分类保留发布日期、来源和官方口径，把“已经发生的事实”和“厂商自报的数字”分开写。 这条具体落在「Hugging Face 论文速递」，不是单独的一条链接，而是放回主题脉络里一起看。</p>
-<p>适合开发者、研究者与内容创作者做趋势判断。先看论文、代码和可复现实验，再看二手解读；涉及跑分、价格和可用范围时，回到原始页面核对。</p>
+<p>这篇论文的结论很直接：能算出来的视觉推理，程序合成目前比视频生成可靠得多。视频模型要一帧一帧去噪出答案，误差容易累积；而写代码的 Agent 是编程序把答案渲染出来，每一步都可检查、可复现。22 个点的差距不算小，说明在视觉推理这件事上，代码这条路目前走得更稳。这个结论对技术选型有直接意义：能算出来的问题，用代码算比用视频生成更可靠，因为每一步都可检查、可复现。反过来，视频模型的优势在于处理那些难以形式化、只能靠直觉判断的画面问题，两条路各有适用范围，不是简单的谁取代谁。</p>
+<p>适合关注 AI 编程 Agent、视觉推理与多模态模型的研究者与开发者，也适合做技术选型的人：如果手头的问题能转化成程序再渲染，代码 Agent 可能是比视频模型更可靠的选择。读的时候注意：这是预印本，未经同行评审。结论针对论文里的同一批视觉推理题，引用时别把它推广到所有视觉任务上。开源权重模型里 GLM-5 的 57.2% 也值得留意：它超过了除 RL 训练外的全部视频模型，说明开源模型在这条路上同样有竞争力。</p>
 <section class="detail-block detail-steps">
       <h2>怎么用</h2>
-      <ol><li>01 先看原始论文、仓库或官方博客，不看二手摘要</li><li>02 区分厂商自报、第三方复现与社区反馈</li><li>03 记录发布日期与版本，避免旧闻当新闻</li></ol>
+      <ol><li>打开 arXiv 页面，看论文全文与实验设置</li><li>对照同一批视觉推理题上各模型的得分</li><li>看 Codex、Claude Code、Gemini CLI 各自的解题方式</li><li>结合自己的任务判断：能不能转化成程序再渲染</li></ol>
     </section>
 <aside class="detail-callout callout-warn">
-      <small>别忽略这一条</small>
-      <p>原站的额度、截止时间、可用地区或授权条款可能随时变化。收录状态只能代表整理时的判断，正式使用前请再核对一次原始页面。</p>
-    </aside>
-<p>如果这条和你的项目相关，建议先把它放进「前沿追踪」的待验证清单：先确认原始入口能打开，再用最小成本试一次。需要继续找同类资源时，从详情页右侧的同主题推荐或分类页继续浏览。</p></div>
+      <small>注意</small>
+      <p>这是 11 月 25 日提交的预印本，未经同行评审；结论针对论文里的同一批视觉推理题，不宜直接推广到所有视觉任务。</p>
+    </aside></div>
     <aside class="detail-aside">
       <div class="detail-aside-card">
         <small>收录信息</small>

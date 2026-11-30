@@ -1,46 +1,48 @@
 {
-  "summary": "11 月 24 日发布：可选 stdio MCP 服务器默认懒启动，首次调用工具时才拉起；",
+  "summary": "Codex CLI 0.172.0：MCP 服务懒启动、斜杠命令 Tab 补全，resume 不再丢沙箱权限，是以启动延迟与打磨为主的版本。",
+  "cover": {
+    "src": "https://opengraph.githubassets.com/5b0227cd27c481fa506dae2af50ff0a248d998e45104f60947c9c7cf6c3a23f2/openai/codex/releases/tag/rust-v0.172.0",
+    "alt": "Codex CLI 0.172.0——MCP 服务懒启动、斜杠命令 Tab 补全，resume 不再丢沙箱权限 的官方预览图",
+    "credit": "github.com"
+  },
   "blocks": [
     {
       "type": "lead",
-      "text": "11 月 24 日发布：可选 stdio MCP 服务器默认懒启动，首次调用工具时才拉起；斜杠命令支持 Tab 补全参数（如 /mcp lo 补全为 /mcp login）；App Server 客户端可选 Amazon Bedrock Runtime；codex exec resume 恢复已保存的沙箱权限、工作目录与 workspace roots，远程会话跨系统保留路径。注意：启动延迟与打磨为主的版本，模型目录未变。"
+      "text": "Codex CLI 0.172.0 于 11 月 24 日发布：可选 stdio MCP 服务器默认懒启动，首次调用工具时才拉起；斜杠命令支持 Tab 补全参数，如 /mcp lo 补全为 /mcp login；App Server 客户端可选 Amazon Bedrock Runtime；codex exec resume 恢复已保存的沙箱权限、工作目录与 workspace roots，远程会话跨系统保留路径。"
     },
     {
       "type": "highlights",
       "title": "先看这几点",
       "items": [
-        "斜杠命令支持 Tab 补全参数（如 /mcp lo 补全为 /mcp login）；",
-        "App Server 客户端可选 Amazon Bedrock Runtime；",
-        "归类在「前端·AI / 工具与框架动态」，11-30 晚收录。",
-        "原始入口在 github.com，收录时标记为「有效」。"
+        "MCP 服务器懒启动，首次调用时才拉起",
+        "斜杠命令支持 Tab 补全参数",
+        "App Server 客户端可选 Amazon Bedrock Runtime",
+        "resume 恢复沙箱权限、工作目录与 workspace roots"
       ]
     },
     {
       "type": "paragraph",
-      "text": "前端和 AI 的交叉已经不只是在编辑器里补全一行代码。这个分类关注 Agent 如何接进构建、测试、预览和部署，也关注框架、运行时与浏览器能力的新变化。 这条具体落在「工具与框架动态」，不是单独的一条链接，而是放回主题脉络里一起看。"
+      "text": "这是一个以启动延迟与打磨为主的版本，改动都不大，但都落在日常高频操作上：MCP 服务器懒启动省掉了每次启动时的等待；斜杠命令 Tab 补全让 /mcp login 这类命令不用全拼；resume 恢复沙箱权限与工作目录，则修掉了远程会话跨系统时容易踩的坑。模型目录未变，想尝鲜新模型的人可以等下一版。MCP 服务器懒启动省掉的是每次启动时的等待：配的服务器越多，启动时拉起的成本越高，懒启动让不用的服务器先歇着，首次调用工具时才拉起。斜杠命令 Tab 补全则是高频操作上的小改进：/mcp login 这类命令不用全拼，敲几个字母一补全就行。resume 恢复沙箱权限与工作目录，修掉的是远程会话跨系统时容易踩的坑：以前恢复会话后权限丢了，还得手动再配一遍。"
     },
     {
       "type": "paragraph",
-      "text": "适合前端工程师、独立开发者和技术负责人。先判断它解决的是哪一段流程，再看维护成本、团队迁移代价和失败回滚；演示很顺，不等于生产可用。"
+      "text": "适合日常用 Codex CLI 的开发者，尤其是配了多个 MCP 服务器、或经常用 codex exec resume 恢复会话的人。远程会话跨系统保留路径的改进，对多机协作的用户比较实用。App Server 客户端可选 Amazon Bedrock Runtime，对已经在用 Bedrock 的团队来说，等于多了一条接入路径。模型目录未变，想尝鲜新模型的人可以等下一版。"
     },
     {
       "type": "steps",
       "title": "怎么用",
       "items": [
-        "01 先定位它改变的是开发、构建、测试还是部署",
-        "02 看维护者、Issue 活跃度与最小可复现示例",
-        "03 生产接入前准备回滚、权限与成本边界"
+        "升级到 0.172.0，确认 MCP 服务器改为懒启动",
+        "试试斜杠命令 Tab 补全，如 /mcp lo",
+        "用 codex exec resume 恢复一次会话，确认权限与目录都在",
+        "需要 Bedrock 的话，在 App Server 客户端里选 Amazon Bedrock Runtime"
       ]
     },
     {
       "type": "callout",
-      "tone": "warn",
-      "title": "别忽略这一条",
-      "text": "原站的额度、截止时间、可用地区或授权条款可能随时变化。收录状态只能代表整理时的判断，正式使用前请再核对一次原始页面。"
-    },
-    {
-      "type": "paragraph",
-      "text": "如果这条和你的项目相关，建议先把它放进「前端·AI」的待验证清单：先确认原始入口能打开，再用最小成本试一次。需要继续找同类资源时，从详情页右侧的同主题推荐或分类页继续浏览。"
+      "tone": "info",
+      "title": "提示",
+      "text": "这是打磨为主的版本，模型目录未变；完整改动见 GitHub 发布页。"
     }
   ]
 }

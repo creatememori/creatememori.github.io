@@ -1,46 +1,48 @@
 {
-  "summary": "2026-11-30 今日发布：用开源 OpenWorker Harness SDK 给 LLM 包一层循环、工具、护栏与记忆，做出能整理文件的 Agent。",
+  "summary": "DeepLearning.AI 今日新出的免费短课：用开源 OpenWorker SDK 手搓文件整理 Agent，再加护栏与记忆。",
+  "cover": {
+    "src": "https://learn.deeplearning.ai/assets/dlai-logo-square.png",
+    "alt": "Agent Harness Engineering——DeepLearning.AI 今日新出的免费短课：用开源 OpenWorker SDK 手搓文件整理 Agent，再加护栏与记忆 的官方预览图",
+    "credit": "learn.deeplearning.ai"
+  },
   "blocks": [
     {
       "type": "lead",
-      "text": "2026-11-30 今日发布：用开源 OpenWorker Harness SDK 给 LLM 包一层循环、工具、护栏与记忆，做出能整理文件的 Agent。注意：与 11 月 22 日分享的 walkinglabs《Learn Harness Engineering》开源课不是同一门课；动手需自备模型 API Key，费用自理。"
+      "text": "Agent Harness Engineering 是 DeepLearning.AI 今日新出的免费短课：用开源 OpenWorker Harness SDK 给 LLM 包一层循环、工具、护栏与记忆，做出能整理文件的 Agent。2026-11-30 今日发布。"
     },
     {
       "type": "highlights",
       "title": "先看这几点",
       "items": [
-        "注意：与 11 月 22 日分享的 walkinglabs《Learn Harness Engineering》开源课不是同一门课；",
-        "动手需自备模型 API Key，费用自理。",
-        "归类在「学习成长 / 免费课程平台」，11-30 晚收录。",
-        "原始入口在 learn.deeplearning.ai，收录时标记为「有效」。"
+        "DeepLearning.AI 今日新出的免费短课",
+        "用开源 OpenWorker Harness SDK 手搓 Agent",
+        "给 LLM 包一层循环、工具、护栏与记忆",
+        "动手做出能整理文件的 Agent"
       ]
     },
     {
       "type": "paragraph",
-      "text": "不是所有“免费课”都值得花时间。这个分类优先收结构完整、能跟着做、有练习或项目产出的学习资料，并尽量标出难度、语言、时长和前置要求。 这条具体落在「免费课程平台」，不是单独的一条链接，而是放回主题脉络里一起看。"
+      "text": "Agent 开发里有个关键概念叫 harness：给大模型包一层循环、工具、护栏与记忆，让它从一次问答变成能持续干活的 Agent。这门短课直接拿整理文件这个具体任务开刀，用开源 OpenWorker Harness SDK 一步步搭出来，比只讲概念的课更容易上手。对想从调 API 进阶到做 Agent 的人来说，这是一条比较短的路。课程的落点很具体：不是先讲一堆抽象概念再让你自己拼，而是对着整理文件这个任务，把循环怎么转、工具怎么接、护栏怎么拦、记忆怎么存，一个一个搭出来。学完之后，换一个任务——比如整理下载文件夹、归档会议记录——思路可以直接复用，因为 harness 的结构是相通的，变的是任务本身，而不是那层壳。"
     },
     {
       "type": "paragraph",
-      "text": "适合想补一项具体技能的人。先定一个可交付的小目标，再选课；看大纲、更新时间和作业，不要只收藏标题。学完把结果做成可展示的作品，比看完进度条更重要。"
+      "text": "适合已经会调大模型 API、想动手做 Agent 的开发者，也适合对 Agent 架构感兴趣的学习者。注意它与 11 月 22 日分享的 walkinglabs《Learn Harness Engineering》开源课不是同一门课，别混淆。已经在用大模型 API 写小工具的人最适合先看：你会发现很多以前靠提示词硬凑的功能，包一层 harness 之后会稳定得多。完全没调过 API 的新手可以先补一下调用基础，否则跟着做容易卡在配置上。学之前确认自己有模型 API Key，调用费用自理，别等到动手那一步才发现没准备好。"
     },
     {
       "type": "steps",
       "title": "怎么用",
       "items": [
-        "01 先看大纲、更新时间与是否带练习",
-        "02 确认语言、难度、时长和前置要求",
-        "03 用一个可交付的小项目检验学习结果"
+        "打开课程页面，从第一课开始",
+        "按课程用 OpenWorker Harness SDK 搭循环与工具",
+        "给 Agent 加上护栏与记忆",
+        "跑通文件整理任务，再换自己的场景试试"
       ]
     },
     {
       "type": "callout",
       "tone": "warn",
-      "title": "别忽略这一条",
-      "text": "原站的额度、截止时间、可用地区或授权条款可能随时变化。收录状态只能代表整理时的判断，正式使用前请再核对一次原始页面。"
-    },
-    {
-      "type": "paragraph",
-      "text": "如果这条和你的项目相关，建议先把它放进「学习成长」的待验证清单：先确认原始入口能打开，再用最小成本试一次。需要继续找同类资源时，从详情页右侧的同主题推荐或分类页继续浏览。"
+      "title": "注意",
+      "text": "动手需自备模型 API Key，费用自理；课程免费，模型调用按各家计费，具体以课程页面为准。"
     }
   ]
 }

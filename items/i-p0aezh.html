@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="11 月 30 日 Product Hunt 上线：本机跑 Slack、GitHub、Stripe、Linear 等 20 多个第三方 API 的有状态仿真器，Agent 调它就跟调真 AP…">
+<meta name="description" content="本地跑的 API 仿真器：不用真调 Slack、Stripe 也能测 Agent，20 多个第三方 API 的有状态仿真，还能预设数据、注入故障。">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="theme-color" content="#0C0B11">
 <link rel="canonical" href="https://creatememori.blog/items/i-p0aezh.html">
@@ -16,18 +16,17 @@
 <meta property="og:site_name" content="创忆录 MEMORI">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:title" content="Rystic——本地跑的 API 仿真器：不用真调 Slack、Stripe 也能测 Agent｜AI 实战 · 创忆录">
-<meta property="og:description" content="11 月 30 日 Product Hunt 上线：本机跑 Slack、GitHub、Stripe、Linear 等 20 多个第三方 API 的有状态仿真器，Agent 调它就跟调真 AP…">
+<meta property="og:description" content="本地跑的 API 仿真器：不用真调 Slack、Stripe 也能测 Agent，20 多个第三方 API 的有状态仿真，还能预设数据、注入故障。">
 <meta property="og:url" content="https://creatememori.blog/items/i-p0aezh.html">
-<meta property="og:image" content="https://creatememori.blog/og-cover.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Rystic——本地跑的 API 仿真器：不用真调 Slack、Stripe 也能测 Agent 预览图">
+<meta property="og:image" content="https://www.rystic.ai/opengraph-image?97fcab376a608b46">
+
+<meta property="og:image:alt" content="Rystic——本地跑的 API 仿真器：不用真调 Slack、Stripe 也能测 Agent 的官方预览图">
 <meta property="article:published_time" content="2026-11-30T20:00:00+08:00"><meta property="article:modified_time" content="2026-11-30T20:00:00+08:00">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Rystic——本地跑的 API 仿真器：不用真调 Slack、Stripe 也能测 Agent｜AI 实战 · 创忆录">
-<meta name="twitter:description" content="11 月 30 日 Product Hunt 上线：本机跑 Slack、GitHub、Stripe、Linear 等 20 多个第三方 API 的有状态仿真器，Agent 调它就跟调真 AP…">
-<meta name="twitter:image" content="https://creatememori.blog/og-cover.png">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://creatememori.blog/#organization","name":"创忆录 MEMORI","alternateName":"创忆录","url":"https://creatememori.blog/","logo":{"@type":"ImageObject","url":"https://creatememori.blog/logo.png","width":128,"height":128},"sameAs":["https://github.com/creatememori/creatememori.github.io"]},{"@type":"WebSite","@id":"https://creatememori.blog/#website","url":"https://creatememori.blog/","name":"创忆录 MEMORI","alternateName":"创忆录","inLanguage":"zh-CN","potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://creatememori.blog/library.html?q={search_term_string}"},"query-input":"required name=search_term_string"},"publisher":{"@id":"https://creatememori.blog/#organization"}},{"@type":"Article","@id":"https://creatememori.blog/items/i-p0aezh.html#article","headline":"Rystic——本地跑的 API 仿真器：不用真调 Slack、Stripe 也能测 Agent","description":"11 月 30 日 Product Hunt 上线：本机跑 Slack、GitHub、Stripe、Linear 等 20 多个第三方 API 的有状态仿真器，Agent 调它就跟调真 AP…","datePublished":"2026-11-30T20:00:00+08:00","dateModified":"2026-11-30T20:00:00+08:00","author":{"@id":"https://creatememori.blog/#organization"},"publisher":{"@id":"https://creatememori.blog/#organization"},"image":"https://creatememori.blog/og-cover.png","mainEntityOfPage":"https://creatememori.blog/items/i-p0aezh.html","articleSection":"AI 实战","keywords":["AI 实战","AI 工作流自动化","高"],"isPartOf":{"@id":"https://creatememori.blog/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://creatememori.blog/"},{"@type":"ListItem","position":2,"name":"资源库","item":"https://creatememori.blog/library.html"},{"@type":"ListItem","position":3,"name":"AI 实战","item":"https://creatememori.blog/c/ai-workflows.html"},{"@type":"ListItem","position":4,"name":"Rystic——本地跑的 API 仿真器：不用真调 Slack、Stripe 也能测 Agent","item":"https://creatememori.blog/items/i-p0aezh.html"}]}]}</script>
+<meta name="twitter:description" content="本地跑的 API 仿真器：不用真调 Slack、Stripe 也能测 Agent，20 多个第三方 API 的有状态仿真，还能预设数据、注入故障。">
+<meta name="twitter:image" content="https://www.rystic.ai/opengraph-image?97fcab376a608b46">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://creatememori.blog/#organization","name":"创忆录 MEMORI","alternateName":"创忆录","url":"https://creatememori.blog/","logo":{"@type":"ImageObject","url":"https://creatememori.blog/logo.png","width":128,"height":128},"sameAs":["https://github.com/creatememori/creatememori.github.io"]},{"@type":"WebSite","@id":"https://creatememori.blog/#website","url":"https://creatememori.blog/","name":"创忆录 MEMORI","alternateName":"创忆录","inLanguage":"zh-CN","potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://creatememori.blog/library.html?q={search_term_string}"},"query-input":"required name=search_term_string"},"publisher":{"@id":"https://creatememori.blog/#organization"}},{"@type":"Article","@id":"https://creatememori.blog/items/i-p0aezh.html#article","headline":"Rystic——本地跑的 API 仿真器：不用真调 Slack、Stripe 也能测 Agent","description":"本地跑的 API 仿真器：不用真调 Slack、Stripe 也能测 Agent，20 多个第三方 API 的有状态仿真，还能预设数据、注入故障。","datePublished":"2026-11-30T20:00:00+08:00","dateModified":"2026-11-30T20:00:00+08:00","author":{"@id":"https://creatememori.blog/#organization"},"publisher":{"@id":"https://creatememori.blog/#organization"},"image":"https://www.rystic.ai/opengraph-image?97fcab376a608b46","mainEntityOfPage":"https://creatememori.blog/items/i-p0aezh.html","articleSection":"AI 实战","keywords":["AI 实战","AI 工作流自动化","高"],"isPartOf":{"@id":"https://creatememori.blog/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://creatememori.blog/"},{"@type":"ListItem","position":2,"name":"资源库","item":"https://creatememori.blog/library.html"},{"@type":"ListItem","position":3,"name":"AI 实战","item":"https://creatememori.blog/c/ai-workflows.html"},{"@type":"ListItem","position":4,"name":"Rystic——本地跑的 API 仿真器：不用真调 Slack、Stripe 也能测 Agent","item":"https://creatememori.blog/items/i-p0aezh.html"}]}]}</script>
 </head>
 <body style="--accent:#6B5BD6">
 <a class="skip-link" href="#main">跳到正文</a>
@@ -51,7 +50,7 @@
   <header class="detail-hero">
     <div class="detail-kicker"><a href="/c/ai-workflows.html">AI 实战</a><span>AI 工作流自动化</span><em>MEMORI DETAIL / 019</em></div>
     <h1>Rystic——本地跑的 API 仿真器：不用真调 Slack、Stripe 也能测 Agent</h1>
-    <p class="detail-summary">11 月 30 日 Product Hunt 上线：本机跑 Slack、GitHub、Stripe、Linear 等 20 多个第三方 API 的有状态仿真器，Agent 调它就跟调真 AP…</p>
+    <p class="detail-summary">本地跑的 API 仿真器：不用真调 Slack、Stripe 也能测 Agent，20 多个第三方 API 的有状态仿真，还能预设数据、注入故障。</p>
     <div class="detail-meta">
       <span class="status status-ok">有效</span>
       <span>11-30 · 晚</span>
@@ -60,24 +59,26 @@
       <a href="https://rystic.ai" target="_blank" rel="noopener noreferrer">原始来源 ↗</a>
     </div>
   </header>
-  <div class="detail-art" aria-hidden="true"><span>AI 实战</span><b>AI 工作流自动化</b><small>ARCHIVE / 019</small></div>
+  <figure class="detail-cover">
+  <img src="https://www.rystic.ai/opengraph-image?97fcab376a608b46" alt="Rystic——本地跑的 API 仿真器：不用真调 Slack、Stripe 也能测 Agent 的官方预览图" loading="eager" fetchpriority="high" decoding="async" referrerpolicy="no-referrer">
+  <figcaption><span>rystic.ai</span></figcaption>
+</figure>
   <div class="detail-columns">
-    <div class="detail-content"><p class="detail-lead">11 月 30 日 Product Hunt 上线：本机跑 Slack、GitHub、Stripe、Linear 等 20 多个第三方 API 的有状态仿真器，Agent 调它就跟调真 API 一样，还能预设数据、注入故障、回放录好的市场行情；免费档每月 10 小时，需注册，Pro 89.99 美元/月。</p>
+    <div class="detail-content"><p class="detail-lead">Rystic 是一个本地跑的 API 仿真器：本机跑 Slack、GitHub、Stripe、Linear 等 20 多个第三方 API 的有状态仿真器，Agent 调它就跟调真 API 一样，还能预设数据、注入故障、回放录好的市场行情。11 月 30 日 Product Hunt 上线。</p>
 <section class="detail-block detail-highlights">
       <h2>先看这几点</h2>
-      <ul><li>免费档每月 10 小时，需注册，Pro 89.99 美元/月</li><li>归类在「AI 实战 / AI 工作流自动化」，11-30 晚收录。</li><li>原始入口在 rystic.ai，收录时标记为「有效」。</li></ul>
+      <ul><li>20 多个第三方 API 的有状态仿真器</li><li>Agent 调它就跟调真 API 一样</li><li>能预设数据、注入故障、回放市场行情</li><li>免费档每月 10 小时，需注册</li></ul>
     </section>
-<p>这里收的是能动手的 AI：模型、API、Agent 框架、自动化工作流、提示词方法和本地部署方案。每一条尽量保留运行条件、额度、依赖和失败边界。 这条具体落在「AI 工作流自动化」，不是单独的一条链接，而是放回主题脉络里一起看。</p>
-<p>适合独立开发者、内容创作者与小团队。先做最小验证，再谈规模化；涉及数据、隐私和付费调用时，先算清成本与权限，别让一次演示变成长期账单。</p>
+<p>测 Agent 最麻烦的一点，是它总要调真 API：调 Slack 会发真消息，调 Stripe 会动真账目，调一轮测试下来，账单和副作用都不好收拾。Rystic 在本机仿真这些 API，Agent 调它和调真 API 体验一致，但数据、故障、行情都可以预设和回放，等于给 Agent 测试搭了一个可以反复折腾的沙盒。预设数据、注入故障、回放录好的市场行情，这三个能力对应的是测试里最难覆盖的三种场景：正常流程好测，边界数据、异常分支、历史行情却很难复现。Rystic 让这些场景变得可重复：预设一组边界数据，跑一次就知道 Agent 在边界上会不会出错；注入一个故障，看它会不会正确处理；回放一段行情，验证它在真实波动下的表现。</p>
+<p>适合在开发调用第三方 API 的 Agent 的开发者与团队，尤其是要测异常分支、故障恢复的人。免费档每月 10 小时，够个人先跑通一套测试流程；重度使用再看 Pro 档。仿真器再像真 API，上线前仍建议对关键流程做一次真环境验证：仿真覆盖的是行为，真实环境的配额、限速与偶发错误，还得真跑一次才知道。</p>
 <section class="detail-block detail-steps">
       <h2>怎么用</h2>
-      <ol><li>01 先用最小任务验证输入、输出和失败情况</li><li>02 核对额度、速率限制、数据去向与商用条款</li><li>03 把提示词、模型版本和依赖固定下来再复用</li></ol>
+      <ol><li>注册账号，免费档每月 10 小时</li><li>选要仿真的 API，如 Slack、GitHub、Stripe</li><li>预设数据，需要的话注入故障或回放行情</li><li>让 Agent 调仿真器跑测试，确认行为符合预期</li></ol>
     </section>
-<aside class="detail-callout callout-warn">
-      <small>别忽略这一条</small>
-      <p>原站的额度、截止时间、可用地区或授权条款可能随时变化。收录状态只能代表整理时的判断，正式使用前请再核对一次原始页面。</p>
-    </aside>
-<p>如果这条和你的项目相关，建议先把它放进「AI 实战」的待验证清单：先确认原始入口能打开，再用最小成本试一次。需要继续找同类资源时，从详情页右侧的同主题推荐或分类页继续浏览。</p></div>
+<aside class="detail-callout callout-info">
+      <small>提示</small>
+      <p>Pro 89.99 美元/月；免费档额度与价格以官网为准。仿真器再像真 API，上线前仍建议对关键流程做一次真环境验证。</p>
+    </aside></div>
     <aside class="detail-aside">
       <div class="detail-aside-card">
         <small>收录信息</small>
