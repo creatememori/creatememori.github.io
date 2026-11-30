@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="11 月 24 日微软 CodeAI 与 VS Code 团队发论文：把 Copilot 内联建议背后的补全、近处编辑、远处编辑三个模型合成一个，统一输出带文件行号锚点的 diff 补丁，一…">
+<meta name="description" content="微软把 Copilot 内联建议背后的三个模型合成一个，输出带行号锚点的 diff 补丁；在线实测显示输出 token 降了近六成，但权重与代码未开源。">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="theme-color" content="#0C0B11">
 <link rel="canonical" href="https://creatememori.blog/items/i-1d00zfc.html">
@@ -16,18 +16,17 @@
 <meta property="og:site_name" content="创忆录 MEMORI">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:title" content="微软统一 Copilot 内联模型——补全、近处改、远处改三合一：输出 token 降 58.93%｜前沿追踪 · 创忆录">
-<meta property="og:description" content="11 月 24 日微软 CodeAI 与 VS Code 团队发论文：把 Copilot 内联建议背后的补全、近处编辑、远处编辑三个模型合成一个，统一输出带文件行号锚点的 diff 补丁，一…">
+<meta property="og:description" content="微软把 Copilot 内联建议背后的三个模型合成一个，输出带行号锚点的 diff 补丁；在线实测显示输出 token 降了近六成，但权重与代码未开源。">
 <meta property="og:url" content="https://creatememori.blog/items/i-1d00zfc.html">
-<meta property="og:image" content="https://creatememori.blog/og-cover.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="微软统一 Copilot 内联模型——补全、近处改、远处改三合一：输出 token 降 58.93% 预览图">
+<meta property="og:image" content="https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png">
+
+<meta property="og:image:alt" content="微软统一 Copilot 内联模型——补全、近处改、远处改三合一：输出 token 降 58.93% 的官方预览图">
 <meta property="article:published_time" content="2026-11-30T08:00:00+08:00"><meta property="article:modified_time" content="2026-11-30T08:00:00+08:00">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="微软统一 Copilot 内联模型——补全、近处改、远处改三合一：输出 token 降 58.93%｜前沿追踪 · 创忆录">
-<meta name="twitter:description" content="11 月 24 日微软 CodeAI 与 VS Code 团队发论文：把 Copilot 内联建议背后的补全、近处编辑、远处编辑三个模型合成一个，统一输出带文件行号锚点的 diff 补丁，一…">
-<meta name="twitter:image" content="https://creatememori.blog/og-cover.png">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://creatememori.blog/#organization","name":"创忆录 MEMORI","alternateName":"创忆录","url":"https://creatememori.blog/","logo":{"@type":"ImageObject","url":"https://creatememori.blog/logo.png","width":128,"height":128},"sameAs":["https://github.com/creatememori/creatememori.github.io"]},{"@type":"WebSite","@id":"https://creatememori.blog/#website","url":"https://creatememori.blog/","name":"创忆录 MEMORI","alternateName":"创忆录","inLanguage":"zh-CN","potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://creatememori.blog/library.html?q={search_term_string}"},"query-input":"required name=search_term_string"},"publisher":{"@id":"https://creatememori.blog/#organization"}},{"@type":"Article","@id":"https://creatememori.blog/items/i-1d00zfc.html#article","headline":"微软统一 Copilot 内联模型——补全、近处改、远处改三合一：输出 token 降 58.93%","description":"11 月 24 日微软 CodeAI 与 VS Code 团队发论文：把 Copilot 内联建议背后的补全、近处编辑、远处编辑三个模型合成一个，统一输出带文件行号锚点的 diff 补丁，一…","datePublished":"2026-11-30T08:00:00+08:00","dateModified":"2026-11-30T08:00:00+08:00","author":{"@id":"https://creatememori.blog/#organization"},"publisher":{"@id":"https://creatememori.blog/#organization"},"image":"https://creatememori.blog/og-cover.png","mainEntityOfPage":"https://creatememori.blog/items/i-1d00zfc.html","articleSection":"前沿追踪","keywords":["前沿追踪","Hugging Face 论文速递","高"],"isPartOf":{"@id":"https://creatememori.blog/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://creatememori.blog/"},{"@type":"ListItem","position":2,"name":"资源库","item":"https://creatememori.blog/library.html"},{"@type":"ListItem","position":3,"name":"前沿追踪","item":"https://creatememori.blog/c/frontier.html"},{"@type":"ListItem","position":4,"name":"微软统一 Copilot 内联模型——补全、近处改、远处改三合一：输出 token 降 58.93%","item":"https://creatememori.blog/items/i-1d00zfc.html"}]}]}</script>
+<meta name="twitter:description" content="微软把 Copilot 内联建议背后的三个模型合成一个，输出带行号锚点的 diff 补丁；在线实测显示输出 token 降了近六成，但权重与代码未开源。">
+<meta name="twitter:image" content="https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://creatememori.blog/#organization","name":"创忆录 MEMORI","alternateName":"创忆录","url":"https://creatememori.blog/","logo":{"@type":"ImageObject","url":"https://creatememori.blog/logo.png","width":128,"height":128},"sameAs":["https://github.com/creatememori/creatememori.github.io"]},{"@type":"WebSite","@id":"https://creatememori.blog/#website","url":"https://creatememori.blog/","name":"创忆录 MEMORI","alternateName":"创忆录","inLanguage":"zh-CN","potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://creatememori.blog/library.html?q={search_term_string}"},"query-input":"required name=search_term_string"},"publisher":{"@id":"https://creatememori.blog/#organization"}},{"@type":"Article","@id":"https://creatememori.blog/items/i-1d00zfc.html#article","headline":"微软统一 Copilot 内联模型——补全、近处改、远处改三合一：输出 token 降 58.93%","description":"微软把 Copilot 内联建议背后的三个模型合成一个，输出带行号锚点的 diff 补丁；在线实测显示输出 token 降了近六成，但权重与代码未开源。","datePublished":"2026-11-30T08:00:00+08:00","dateModified":"2026-11-30T08:00:00+08:00","author":{"@id":"https://creatememori.blog/#organization"},"publisher":{"@id":"https://creatememori.blog/#organization"},"image":"https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png","mainEntityOfPage":"https://creatememori.blog/items/i-1d00zfc.html","articleSection":"前沿追踪","keywords":["前沿追踪","Hugging Face 论文速递","高"],"isPartOf":{"@id":"https://creatememori.blog/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://creatememori.blog/"},{"@type":"ListItem","position":2,"name":"资源库","item":"https://creatememori.blog/library.html"},{"@type":"ListItem","position":3,"name":"前沿追踪","item":"https://creatememori.blog/c/frontier.html"},{"@type":"ListItem","position":4,"name":"微软统一 Copilot 内联模型——补全、近处改、远处改三合一：输出 token 降 58.93%","item":"https://creatememori.blog/items/i-1d00zfc.html"}]}]}</script>
 </head>
 <body style="--accent:#4E5D78">
 <a class="skip-link" href="#main">跳到正文</a>
@@ -51,7 +50,7 @@
   <header class="detail-hero">
     <div class="detail-kicker"><a href="/c/frontier.html">前沿追踪</a><span>Hugging Face 论文速递</span><em>MEMORI DETAIL / 002</em></div>
     <h1>微软统一 Copilot 内联模型——补全、近处改、远处改三合一：输出 token 降 58.93%</h1>
-    <p class="detail-summary">11 月 24 日微软 CodeAI 与 VS Code 团队发论文：把 Copilot 内联建议背后的补全、近处编辑、远处编辑三个模型合成一个，统一输出带文件行号锚点的 diff 补丁，一…</p>
+    <p class="detail-summary">微软把 Copilot 内联建议背后的三个模型合成一个，输出带行号锚点的 diff 补丁；在线实测显示输出 token 降了近六成，但权重与代码未开源。</p>
     <div class="detail-meta">
       <span class="status status-ok">有效</span>
       <span>11-30 · 早</span>
@@ -60,24 +59,26 @@
       <a href="https://arxiv.org/abs/2611.33314v1" target="_blank" rel="noopener noreferrer">原始来源 ↗</a>
     </div>
   </header>
-  <div class="detail-art" aria-hidden="true"><span>前沿追踪</span><b>Hugging Face 论文速递</b><small>ARCHIVE / 002</small></div>
+  <figure class="detail-cover">
+  <img src="https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png" alt="微软统一 Copilot 内联模型——补全、近处改、远处改三合一：输出 token 降 58.93% 的官方预览图" loading="eager" fetchpriority="high" decoding="async" referrerpolicy="no-referrer">
+  <figcaption><span>arxiv.org</span></figcaption>
+</figure>
   <div class="detail-columns">
-    <div class="detail-content"><p class="detail-lead">11 月 24 日微软 CodeAI 与 VS Code 团队发论文：把 Copilot 内联建议背后的补全、近处编辑、远处编辑三个模型合成一个，统一输出带文件行号锚点的 diff 补丁，一次回答可含多处修改、后续改动可缓存复用；在线 A/B 显示建议出现快 6.77%、输出 token 降 58.93%。注意：第二阶段拒答下降 10.06% 在多重比较校正后不显著；论文称最终版已部署于 Copilot，权重与代码未开源。</p>
+    <div class="detail-content"><p class="detail-lead">11 月 24 日，微软 CodeAI 与 VS Code 团队发表论文：把 Copilot 内联建议背后的补全、近处编辑、远处编辑三个模型合成一个。统一后的模型直接输出带文件行号锚点的 diff 补丁，一次回答可以包含多处修改，后续改动还能缓存复用。</p>
+<p>对使用者来说，最直观的变化有两点：建议出现得更快，在线 A/B 显示快了 6.77%；输出 token 降了 58.93%，意味着同样的建议消耗更少。论文称最终版本已经部署在 Copilot 里。不过要注意一个细节：第二阶段拒答率下降 10.06% 这个数字，在多重比较校正后并不显著，引用时别把它当作确定的改进。</p>
 <section class="detail-block detail-highlights">
       <h2>先看这几点</h2>
-      <ul><li>在线 A/B 显示建议出现快 6.77%、输出 token 降 58.93%。</li><li>注意：第二阶段拒答下降 10.06% 在多重比较校正后不显著；</li><li>归类在「前沿追踪 / Hugging Face 论文速递」，11-30 早收录。</li><li>原始入口在 arxiv.org，收录时标记为「有效」。</li></ul>
+      <ul><li>三个内联模型合而为一，输出带行号锚点的 diff</li><li>一次回答可含多处修改，后续改动可缓存复用</li><li>在线实测：建议出现快 6.77%，输出 token 降 58.93%</li></ul>
     </section>
-<p>前沿更新最容易被“首发”“最强”“颠覆”带走。这个分类保留发布日期、来源和官方口径，把“已经发生的事实”和“厂商自报的数字”分开写。 这条具体落在「Hugging Face 论文速递」，不是单独的一条链接，而是放回主题脉络里一起看。</p>
-<p>适合开发者、研究者与内容创作者做趋势判断。先看论文、代码和可复现实验，再看二手解读；涉及跑分、价格和可用范围时，回到原始页面核对。</p>
+<p>适合谁？关注 AI 编程助手架构的人、以及在意 Copilot 响应速度与成本的开发者。这篇论文的价值不在某个单点技巧，而在它展示了一种整合思路：把散在各处的内联能力收进同一个模型，用统一的输出格式减少重复计算。读的时候重点看 diff 格式的设计与缓存复用的做法，这两处最可能被其他编程助手借鉴。坑也明显：权重与代码都没有开源，外部只能读论文、无法复现；在线 A/B 的数字来自微软自己的部署环境，换到别的代码库未必复现同样的收益。</p>
 <section class="detail-block detail-steps">
       <h2>怎么用</h2>
-      <ol><li>01 先看原始论文、仓库或官方博客，不看二手摘要</li><li>02 区分厂商自报、第三方复现与社区反馈</li><li>03 记录发布日期与版本，避免旧闻当新闻</li></ol>
+      <ol><li>在 arXiv 上读论文 2611.33314，了解统一输出的 diff 格式</li><li>如果你用 Copilot，留意内联建议是否一次给出多处修改</li><li>关注后续是否有开源或复现，别等权重</li></ol>
     </section>
 <aside class="detail-callout callout-warn">
-      <small>别忽略这一条</small>
-      <p>原站的额度、截止时间、可用地区或授权条款可能随时变化。收录状态只能代表整理时的判断，正式使用前请再核对一次原始页面。</p>
-    </aside>
-<p>如果这条和你的项目相关，建议先把它放进「前沿追踪」的待验证清单：先确认原始入口能打开，再用最小成本试一次。需要继续找同类资源时，从详情页右侧的同主题推荐或分类页继续浏览。</p></div>
+      <small>注意</small>
+      <p>论文称最终版已部署于 Copilot，但权重与代码未开源，外部无法直接复现或验证，数字以论文与在线实测为准。</p>
+    </aside></div>
     <aside class="detail-aside">
       <div class="detail-aside-card">
         <small>收录信息</small>
