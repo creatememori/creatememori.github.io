@@ -5508,5 +5508,190 @@
     "src": "https://veluna-colors.vercel.app/og-image.png",
     "alt": "Veluna Colors——一色生出 Tailwind 11 阶色板：按 Tailwind 手调曲线校准，还能接 MCP 让 AI 直接调色 的官方预览图",
     "credit": "veluna-colors.vercel.app"
+  },
+  "i-123hru3": {
+    "src": "https://cdn.shopify.com/s/files/1/2313/3643/files/img_logo_2x_103a9725-58ac-4a16-97d3-31fb3728146a.png?height=628&pad_color=fff&v=1614712990&width=1200",
+    "alt": "Hamilton Wood Type & Printing Museum——世界最大木活字收藏，150 万件木字 的官方预览图",
+    "credit": "woodtype.org"
+  },
+  "i-yn2wq7": {
+    "src": "https://atypi.org/wp-content/uploads/2026/11/A5A5152-edited-scaled.jpg",
+    "alt": "ATypI——国际字体设计协会，1957 年至今的排版年会 的官方预览图",
+    "credit": "atypi.org"
+  },
+  "i-1wqtsw6": {
+    "src": "https://paper.design/mono/opengraph-image.jpg",
+    "alt": "Paper Mono——Paper 设计工具自用的等宽字体：8 字重、连字与双宽字距都为代码而生 的官方预览图",
+    "credit": "paper.design"
+  },
+  "i-1d00zfc": {
+    "src": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+    "alt": "微软统一 Copilot 内联模型——补全、近处改、远处改三合一：输出 token 降 58.93% 的官方预览图",
+    "credit": "arxiv.org"
+  },
+  "i-gond7r": {
+    "src": "https://www.gstatic.com/images/icons/material/apps/fonts/1x/catalog/v5/opengraph_color.png",
+    "alt": "Valley Sans——姆明原型的暖调无衬线：谷歌字体免费商用可变字体 的官方预览图",
+    "credit": "fonts.google.com"
+  },
+  "i-7njmlw": {
+    "src": "https://katagami.kevinliu.studio/og/home.png",
+    "alt": "Katagami——一个下载拿下五款可变字体：Sans、Round、Text、Serif、Mono 全套 的官方预览图",
+    "credit": "katagami.kevinliu.studio"
+  },
+  "i-k987hd": {
+    "src": "https://verocosmos.com/Atlas%20astrofotogr%C3%A1fico%20interactivo%20en%203D%20y%20gu%C3%ADa%20astron%C3%B3mica%20para%20empezar%20desde%20cero.%20Explora%20nebulosas,%20galaxias,%20c%C3%BAmulos%20y%20el%20Sistema%20Solar.",
+    "alt": "Vero Cosmos——免费 3D 天文摄影图谱：梅西耶与 NGC 星表按真实照片逛 的官方预览图",
+    "credit": "verocosmos.com"
+  },
+  "i-itie0k": {
+    "src": "https://mathua.com/og.png",
+    "alt": "Mathua——开源自适应数学学习平台：3015 个概念从算术练到拓扑，免账号、无付费墙 的官方预览图",
+    "credit": "mathua.com"
+  },
+  "i-77y609": {
+    "src": "https://typographic.systems/og/obel-mono.png",
+    "alt": "Obel Mono——会把屏幕上的 API 密钥打码的等宽字体：直播演示不怕密钥泄露 的官方预览图",
+    "credit": "typographic.systems"
+  },
+  "i-1ytzs1u": {
+    "src": "https://www.mellowcall.com/brand/og-1200x630.png",
+    "alt": "Mellow——跟 AI 朋友打电话练口语：8 种语言，免费档每周 2 次 5 分钟通话 的官方预览图",
+    "credit": "mellowcall.com"
+  },
+  "i-sqsjrq": {
+    "src": "https://opengraph.githubassets.com/9aa748577610e7cbc132d735e2358732e5587c0485de144c9b7cfd7c0faefe17/QwenAudio/Qwen-Audio-Jev",
+    "alt": "Qwen-Audio-Jev——音频决策模型：不生成文本、一次前向直接给概率与评分 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-4ym2h8": {
+    "src": "https://orbitalradar.com/images/og-roman-tracker-1200x630.jpg",
+    "alt": "Roman Space Telescope Tracker——NASA 罗曼望远镜赴 L2 实时追踪：距地球多远、还剩几天一目了然 的官方预览图",
+    "credit": "orbitalradar.com"
+  },
+  "i-44omku": {
+    "src": "https://opengraph.githubassets.com/7cbfcacb84c141413967f88edc8aa9b16eb5bf4f5b0cc725fddf105b077a5356/bojieli/ai-agent-book",
+    "alt": "AI Agents in Depth v3.0——李博杰免费开源教材：11 月 29 日 v3.0 教学修订版，16 语种 PDF/EPUB 随便下 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-65bbj8": {
+    "src": "https://opengraph.githubassets.com/9f09055e9cfcaf04d7d9495c2c95e19eecc125d4b80acd33536c3721cbab6207/mromidev/claude-animated-shorts",
+    "alt": "Claude Animated Shorts 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-1i5b1ca": {
+    "src": "https://vheer.com/images/og_vheer.jpg",
+    "alt": "Vheer 的官方预览图",
+    "credit": "vheer.com"
+  },
+  "i-1jah8hb": {
+    "src": "https://opengraph.githubassets.com/8c6d1f7dd8068bd64a154abdc01a2658982d075dc8f3898ad71699403dd1f92f/WhiteBr1ck/agy-powertools",
+    "alt": "Agy Powertools——Antigravity 2.0 界面增强插件：中文界面+用量看板全免费开源 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-i420u4": {
+    "src": "https://cdn.builder.io/api/v1/image/assets%2F47c5d023e7b3451a86ac03602c65dce8%2F6865deab0dd94dab8070f7a196d7bb3f",
+    "alt": "AIR Vocal Distortion——黑五免费领 $99 人声失真插件：免费到 12 月 6 日，留邮箱收授权 的官方预览图",
+    "credit": "airmusictech.com"
+  },
+  "i-14quouc": {
+    "src": "https://opengraph.githubassets.com/f44c31adbd16659cc3172d0ec6e04675c19095e69e0dcf1a2d6341fa0e8750ea/clipy-recorder/clipy",
+    "alt": "Clipy——AI 原生开源录屏：录屏边说边画，Agent 直接看懂视频与屏幕 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-11oez9e": {
+    "src": "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/lovp_084z4m4xxq8bhas8qt7pkkez42/62da588bf4c273777f8ed34070563d89_1795969961451.png",
+    "alt": "Skywatch Observer——超新星、引力波警报变成今晚观星指南：2D/3D 星空图加回放 的官方预览图",
+    "credit": "skywatch.pro"
+  },
+  "i-ay4uqe": {
+    "src": "https://opengraph.githubassets.com/ce296b7574f11a531ac059085ff250d4f013ac2e04947aa6befd94af553b15cb/mvanhorn/last30days-skill",
+    "alt": "last30days 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-196sshn": {
+    "src": "https://vheer.com/images/og_vheer.jpg",
+    "alt": "Vheer——浏览器免费 AI 图文视频工作室：免注册、无水印，Veo3 Fast、Sora 2 等多模型同站 的官方预览图",
+    "credit": "vheer.com"
+  },
+  "i-61rtul": {
+    "src": "https://work.builditomi.com/_next/static/media/og-work-1200x630.ed2e43ba.png",
+    "alt": "Omi Work——AI 工作空间免费档限时双倍：免绑卡，每周约 92 条消息，今天最后一天注册享 30 天双倍额度 的官方预览图",
+    "credit": "work.builditomi.com"
+  },
+  "i-12ni5v6": {
+    "src": "https://opengraph.githubassets.com/c7b43d5a68b4cf6c9d88009c2ec2e6fe3e8abcdd7bad6e2ff5f2ce03e28a5f2a/jtydhr88/ComfyReel",
+    "alt": "ComfyReel——ComfyUI 里的开源 AI 电影画布：剧本、角色、分镜、配音、3D 导演全在一张画布上 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-gij3ab": {
+    "src": "https://opengraph.githubassets.com/ce296b7574f11a531ac059085ff250d4f013ac2e04947aa6befd94af553b15cb/mvanhorn/last30days-skill",
+    "alt": "last30days——7.7 万星开源技能：让编程助手跨 Reddit、X、YouTube、HN、Polymarket 查最近 30 天的真实口碑 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-5lyo8w": {
+    "src": "https://chatling.ai/assets/og/pricing-ffacf8b95331.png",
+    "alt": "Chatling——免费给网站装 AI 客服：每月 200 积分免绑卡，约 40 次 AI 回复 的官方预览图",
+    "credit": "chatling.ai"
+  },
+  "i-q30ktt": {
+    "src": "https://img.alicdn.com/tfs/TB1xpNqnmslXu8jSZFuXXXg7FXa-1200-630.png_.webp",
+    "alt": "阿里云 Model Studio——新用户免费额度：多模型各约 100 万 tokens，有效期 90 天 的官方预览图",
+    "credit": "alibabacloud.com"
+  },
+  "i-mvxz1g": {
+    "src": "https://opengraph.githubassets.com/9f09055e9cfcaf04d7d9495c2c95e19eecc125d4b80acd33536c3721cbab6207/mromidev/claude-animated-shorts",
+    "alt": "Claude Animated Shorts 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-1b2x9zf": {
+    "src": "https://repository-images.githubusercontent.com/787076358/f9616c09-3701-41ef-b5a6-fdf912ffb15b",
+    "alt": "Firecrawl Local——本机一条命令把网站变 Markdown：单二进制本地抓取 + MCP 接编程助手，云端每月 1000 积分免注册 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-1pow7y5": {
+    "src": "https://thumbnailgpt.com/og/og-image.png",
+    "alt": "ThumbnailGPT 的官方预览图",
+    "credit": "thumbnailgpt.com"
+  },
+  "i-xtibhx": {
+    "src": "https://opengraph.githubassets.com/e143aca969534919023a4940f67b267e0802444e20824a02314a0cfb23cdbcc9/whaleyxbt/claude-motion",
+    "alt": "claude-motion 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-sdwrxg": {
+    "src": "https://nodetool.ai/surface-timeline-poster.webp",
+    "alt": "NodeTool AI 视频编辑器——Agent 写分镜出片再拼成可改时间线：Veo、Kling、Sora 任选，Claude Code 能直接改剪辑 的官方预览图",
+    "credit": "nodetool.ai"
+  },
+  "i-5wgrfo": {
+    "src": "https://media.openclips.ai/site/og/home-a2b2693b.jpg",
+    "alt": "OpenClips——107 个顶级视频/图片模型放进一个创作器：Seedance、Veo、Kling 随便换，注册送 30 额度免绑卡 的官方预览图",
+    "credit": "openclips.ai"
+  },
+  "i-u8mocw": {
+    "src": "https://mofu-dev.com/images/blog/fluid-foundation/thumb.webp",
+    "alt": "Spreading Liquid with three.js 的官方预览图",
+    "credit": "mofu-dev.com"
+  },
+  "i-vcovyb": {
+    "src": "https://thumbnailgpt.com/og/og-image.png",
+    "alt": "ThumbnailGPT——今天 Product Hunt 上线：粘贴脚本就出带你真人脸的 YouTube 封面，标题免费看、只按渲染付费 的官方预览图",
+    "credit": "thumbnailgpt.com"
+  },
+  "i-100xe2s": {
+    "src": "https://opengraph.githubassets.com/cb97d71e8ec3ad0154eb9894c013da5bd3a7ec6b278bc21e180efd2ff2ea6297/earendil-works/pi/pull/12614",
+    "alt": "Pi Agent 接入 Google AI 计划——开源终端 Agent 可用 Ultra 订阅额度跑 Gemini 4，PR 仍在审 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-jq9xzs": {
+    "src": "https://opengraph.githubassets.com/0ba4810e49d655a2d359d554093aa97d9d1bc35e82f68597344db25dc36f5d4d/google-antigravity/antigravity-cli/issues/1890",
+    "alt": "Antigravity CLI 自定义 Agent 额度 4 倍消耗——1.5.17 起自定义 Agent 按更高费率扣周额度，维护者称有意为之 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-13c1bpm": {
+    "src": "http://karanyisounds.com/cdn/shop/files/brigade-ui.png?v=1795692492&width=2048",
+    "alt": "Karanyi Sounds Brigade——一个声音变 24 人合唱团：原价 €49，现在 €0 永久授权 的官方预览图",
+    "credit": "karanyisounds.com"
   }
 }
