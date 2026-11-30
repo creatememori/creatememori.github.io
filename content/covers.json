@@ -5853,5 +5853,195 @@
     "src": "https://kudmitry.com/articles/self-hosted-software-development-factory/cover.png",
     "alt": "自托管软件开发工厂：家里一台小主机，Claude Code 7×24 干活 的官方预览图",
     "credit": "kudmitry.com"
+  },
+  "i-1t07ar7": {
+    "src": "https://geopatternlab.com/og/sandpile.jpg",
+    "alt": "Sandpile Avalanches——倒沙看自组织临界：百万粒沙堆出对称分形 的官方预览图",
+    "credit": "geopatternlab.com"
+  },
+  "i-hfsdkj": {
+    "src": "https://not24get.me/assets/og/library-product.png",
+    "alt": "not24get.me——会\"记住\"的书签管理器：存下的每个页面都留一份快照、每天检查链接是否还活着，原站改了、挂了也能打开当初那份；按意思搜、还能就收藏内容提问并给出处 的官方预览图",
+    "credit": "not24get.me"
+  },
+  "i-grecds": {
+    "src": "https://cdn.owox.com/www/astro-collections-editionpages/self-managed/ogimage/1-170mmf.png/public",
+    "alt": "OWOX BI——数据连接器全免费的开源分析平台：自托管版永久免费，云端首 300 次运行也免费 的官方预览图",
+    "credit": "owox.com"
+  },
+  "i-1pksvjo": {
+    "src": "https://slint.dev/blog/slint-ai-plugin/thumbnail.webp",
+    "alt": "Slint AI Plugin——在 ChatGPT/Claude/Copilot 里直接开发 Slint 界面，改完就是能进 PR 的真代码 的官方预览图",
+    "credit": "slint.dev"
+  },
+  "i-13zx24i": {
+    "src": "https://www.getalphadrama.com/landing/spectacle/keepers/watermarked/pilot-spectacle-waves.webp",
+    "alt": "AlphaDrama——把故事变成竖屏短剧、产品照片变成带货广告的 AI 视频工作室 的官方预览图",
+    "credit": "getalphadrama.com"
+  },
+  "i-gezy0g": {
+    "src": "https://joshuawolk.com/_next/image?url=https%3A%2F%2Fh5wg5tjy3d6s6uco.public.blob.vercel-storage.com%2F00_slideshow_hero-7Y6IbTcG8Tt5Pi38wyjC6UvH8n7TJF.gif&w=1200&q=75",
+    "alt": "Claude 帮业余天文学家发现矮行星候选 的官方预览图",
+    "credit": "joshuawolk.com"
+  },
+  "i-u6kfla": {
+    "src": "https://www.getalphadrama.com/landing/spectacle/keepers/watermarked/pilot-spectacle-waves.webp",
+    "alt": "AlphaDrama——把故事变成竖屏短剧、产品照片变成带货广告的 AI 视频工作室 的官方预览图",
+    "credit": "getalphadrama.com"
+  },
+  "i-dsjhal": {
+    "src": "https://opengraph.githubassets.com/3b621599626f79e6243edf71cc7b2667886149ba6be94a8ced4f802e1f6e56fd/artemnovitckii/claude-animation-skills",
+    "alt": "claude-animation-skills 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-nihm3k": {
+    "src": "https://opengraph.githubassets.com/de1b60f80d9f59d99d90756196a454b7e548be8cf5987a9258aade69e923364a/hieunc229/mailflare",
+    "alt": "Mailflare——自托管的 Google Workspace 平替：自定义域名邮箱、日历、预约、网盘与 AI 助手装进一个 Docker 容器或一键部署到 Cloudflare，数据全在自己手里 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-s3ty00": {
+    "src": "https://www.threebodyorbits.com/images/atlas-og.png?v=20260908b",
+    "alt": "Three Body Orbits——3942 条三体周期轨道的互动图谱 的官方预览图",
+    "credit": "threebodyorbits.com"
+  },
+  "i-1ur54il": {
+    "src": "https://joshuawolk.com/_next/image?url=https%3A%2F%2Fh5wg5tjy3d6s6uco.public.blob.vercel-storage.com%2F00_slideshow_hero-7Y6IbTcG8Tt5Pi38wyjC6UvH8n7TJF.gif&w=1200&q=75",
+    "alt": "Claude 帮业余天文学家发现矮行星候选 的官方预览图",
+    "credit": "joshuawolk.com"
+  },
+  "i-y02axa": {
+    "src": "https://fastn.ai/og.png",
+    "alt": "fastn——让 Agent 帮你的产品接集成：1000+ 应用一次接好，客户自己改 的官方预览图",
+    "credit": "fastn.ai"
+  },
+  "i-1s0ledj": {
+    "src": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+    "alt": "论文：写代码的 Agent 比视频模型更会视觉推理 的官方预览图",
+    "credit": "arxiv.org"
+  },
+  "i-zbiy21": {
+    "src": "https://huggingface.co/datasets/VIDraft/press-assets/resolve/main/press/2026-11-26/navi180/1_laptop.jpg",
+    "alt": "VIDRAFT NaVi 180：一台笔记本跑 180B 模型 的官方预览图",
+    "credit": "vidraft.net"
+  },
+  "i-1qrc1du": {
+    "src": "https://pixelarticons.com/og-default.jpg",
+    "alt": "Pixelarticons——1036 个免费像素风图标：MIT 开源，复古界面与游戏 UI 的好搭档 的官方预览图",
+    "credit": "pixelarticons.com"
+  },
+  "i-1vlies3": {
+    "src": "https://thegatherkit.com/wp-content/uploads/2026/11/og-renderedscience-lab.jpg",
+    "alt": "RenderedScience Lab——12 个免费互动物理与数学实验室，浏览器 60fps 即玩 的官方预览图",
+    "credit": "thegatherkit.com"
+  },
+  "i-p0aezh": {
+    "src": "https://www.rystic.ai/opengraph-image?97fcab376a608b46",
+    "alt": "Rystic——本地跑的 API 仿真器：不用真调 Slack、Stripe 也能测 Agent 的官方预览图",
+    "credit": "rystic.ai"
+  },
+  "i-3xepwu": {
+    "src": "https://opengraph.githubassets.com/5b0227cd27c481fa506dae2af50ff0a248d998e45104f60947c9c7cf6c3a23f2/openai/codex/releases/tag/rust-v0.172.0",
+    "alt": "Codex CLI 0.172.0——MCP 服务懒启动、斜杠命令 Tab 补全，resume 不再丢沙箱权限 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-u2tnxc": {
+    "src": "https://pickfrompic.vercel.app/og-image.png",
+    "alt": "pickfrompic——免费开源取色调色板：图片取色、配色、渐变一次齐，全本地 的官方预览图",
+    "credit": "pickfrompic.vercel.app"
+  },
+  "i-9qdq6r": {
+    "src": "https://picturehearth.com/og-image.png",
+    "alt": "PictureHearth——15 个免费图片工具全在浏览器本地跑：抠图去背景也不上传 的官方预览图",
+    "credit": "picturehearth.com"
+  },
+  "i-11chtd2": {
+    "src": "https://learn.deeplearning.ai/assets/dlai-logo-square.png",
+    "alt": "Agent Harness Engineering——DeepLearning.AI 今日新出的免费短课：用开源 OpenWorker SDK 手搓文件整理 Agent，再加护栏与记忆 的官方预览图",
+    "credit": "learn.deeplearning.ai"
+  },
+  "i-lqjhdh": {
+    "src": "https://softwarepatternslexicon.com/images/social/en/guides/c-sharp.c9ad09e32654bd7b587822b280cd5265f17d6f4bb66ff43fff5f7d7a52cec9e0.png",
+    "alt": "C# Patterns and .NET Architecture——3128 页免费 C# 架构新书：11 月 15 日 1.2.1 版，.NET 10/C# 14，124 个可运行示例 的官方预览图",
+    "credit": "softwarepatternslexicon.com"
+  },
+  "i-ugenp1": {
+    "src": "https://opengraph.githubassets.com/3b621599626f79e6243edf71cc7b2667886149ba6be94a8ced4f802e1f6e56fd/artemnovitckii/claude-animation-skills",
+    "alt": "claude-animation-skills 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-1je392i": {
+    "src": "https://img.huewalls.com/wallpapers/2026-10/898956130750042112/c08429aa3982427faa2d6d87389804ab.webp",
+    "alt": "HueWalls——免费 AI 壁纸随便下，提示词也能抄走自己改 的官方预览图",
+    "credit": "huewalls.com"
+  },
+  "i-ulq8h9": {
+    "src": "https://opengraph.githubassets.com/25afccd110f7fa1718ad52e66c598440ec0b09a22cee8aa9d58ee21043c948b9/XiaoyeCodes/code-animation-prompts",
+    "alt": "code-animation-prompts 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-lawu07": {
+    "src": "https://www.morisawa.co.jp/img/ogimage/common/corporate.png",
+    "alt": "Morisawa（モリサワ）——日本字库巨头 的官方预览图",
+    "credit": "morisawa.co.jp"
+  },
+  "i-jsmdxl": {
+    "src": "https://nekos.best/api/v2/neko/f1fd3f29-4b95-4705-9500-2253d783a5c7.png",
+    "alt": "Stackpulse——GitHub、AWS、Stripe 等 9700 多个服务的状态页集中到一个看板：谁挂了一眼便知，出问题按邮件、Slack、Teams 或 webhook 报警，还能顺手发自己的状态页 的装饰插图",
+    "credit": "装饰插图（nekos.best）"
+  },
+  "i-1rn0hzr": {
+    "src": "https://nekos.best/api/v2/waifu/2fe59106-b90e-43e8-a2ec-1417a246421b.png",
+    "alt": "FPVtopia——免费浏览器 FPV 无人机模拟器：按真实零件飞自己攒的穿越机 的装饰插图",
+    "credit": "装饰插图（nekos.best）"
+  },
+  "i-1g8sh1p": {
+    "src": "https://nekos.best/api/v2/kitsune/4ca49b64-6838-48f5-9e0d-614e5f126b3e.png",
+    "alt": "Elfsight AI Chatbot——免费给网站装 AI 客服：每月 50 条访客消息免绑卡 的装饰插图",
+    "credit": "装饰插图（nekos.best）"
+  },
+  "i-c2ruzs": {
+    "src": "https://nekos.best/api/v2/husbando/3f48d942-a275-408c-9cd6-4cb3069b30c6.png",
+    "alt": "Seobility——黑五限时：SEO 套件 Premium 免费 60 天，12 月 6 日截止报名 的装饰插图",
+    "credit": "装饰插图（nekos.best）"
+  },
+  "i-nypwwm": {
+    "src": "https://nekos.best/api/v2/neko/cd7abb11-28b8-4bdb-a899-4ffc3bf98e83.png",
+    "alt": "Claude Code 2.1.332——MCP 服务器也能提供 Skill，Sonnet 5.5 成 Foundry 默认 的装饰插图",
+    "credit": "装饰插图（nekos.best）"
+  },
+  "i-hmumzu": {
+    "src": "https://nekos.best/api/v2/waifu/07e1b1c4-e877-4866-a5d2-52fb9ba033e3.png",
+    "alt": "FreeClipping——长录音/长视频一键变 3–5 条带字幕竖屏切片，首条免费免注册 的装饰插图",
+    "credit": "装饰插图（nekos.best）"
+  },
+  "i-h9q1ut": {
+    "src": "https://nekos.best/api/v2/kitsune/95695232-27ec-464e-b0ba-4a48542c5da6.png",
+    "alt": "Holo Fish 的装饰插图",
+    "credit": "装饰插图（nekos.best）"
+  },
+  "i-13cz334": {
+    "src": "https://nekos.best/api/v2/husbando/f1e73da0-a7a3-40db-abe1-9deb81ad4249.png",
+    "alt": "CYBERLAB X——浏览器里的免费网络安全学习实验室：7 个模块练密码、加密、钓鱼识别与模拟终端，全程本地运行不联网 的装饰插图",
+    "credit": "装饰插图（nekos.best）"
+  },
+  "i-1470sir": {
+    "src": "https://nekos.best/api/v2/neko/3585f3e7-20e6-4520-8b58-5de4024d00f5.png",
+    "alt": "Dive into Deep Learning 第二版——经典免费教材 11 月 26 日出第二版：3000+ 页、645 个可运行 Notebook，新增 Transformer 与扩散模型 的装饰插图",
+    "credit": "装饰插图（nekos.best）"
+  },
+  "i-15ri6ik": {
+    "src": "https://nekos.best/api/v2/waifu/cd19a19a-27e4-4232-9ad7-ab067c42e6a6.png",
+    "alt": "Fontworks（フォントワークス）——现为 Monotype 日本 的装饰插图",
+    "credit": "装饰插图（nekos.best）"
+  },
+  "i-iw6b1g": {
+    "src": "https://nekos.best/api/v2/kitsune/faf115a0-24d5-4c52-83fe-6e3b8ca8d1ce.png",
+    "alt": "方正字库——中国字库大户 的装饰插图",
+    "credit": "装饰插图（nekos.best）"
+  },
+  "i-1dfhdlt": {
+    "src": "https://nekos.best/api/v2/husbando/1a2484fd-f6ad-40ed-b9c5-842456a992f7.png",
+    "alt": "文鼎（森澤文鼎）——台湾字库 的装饰插图",
+    "credit": "装饰插图（nekos.best）"
   }
 }
