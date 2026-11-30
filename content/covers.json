@@ -5693,5 +5693,165 @@
     "src": "http://karanyisounds.com/cdn/shop/files/brigade-ui.png?v=1795692492&width=2048",
     "alt": "Karanyi Sounds Brigade——一个声音变 24 人合唱团：原价 €49，现在 €0 永久授权 的官方预览图",
     "credit": "karanyisounds.com"
+  },
+  "i-fzwi3i": {
+    "src": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+    "alt": "TrojanMaxxing——Agent 不用训练就能给视觉语言模型植入后门 的官方预览图",
+    "credit": "arxiv.org"
+  },
+  "i-to5kom": {
+    "src": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+    "alt": "Meta 论文：给模型讲清理论比给同等篇幅例题更管用——Qwen3-14B 数学首答正确率 0.37→0.83 的官方预览图",
+    "credit": "arxiv.org"
+  },
+  "i-1gjbttm": {
+    "src": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Ftoolscout-e2i.pages.dev%2Fimg%2Fperplexity-code-audit-teammate-cover.webp",
+    "alt": "Perplexity 代码审计 Teammate——Claude 写的代码由 Agent 来审，CEO 称 Agent 已占其外部 token 量的 70% 的官方预览图",
+    "credit": "dev.to"
+  },
+  "i-2tv3fg": {
+    "src": "http://static1.squarespace.com/static/546c4e6be4b03de55205641b/t/54837a79e4b0195c0da0411f/1417902713677/RED.png?format=1500w",
+    "alt": "Reading Design——设计写作档案馆，读 Morris 与包豪斯的排版原典 的官方预览图",
+    "credit": "readingdesign.org"
+  },
+  "i-dtt9om": {
+    "src": "https://cdn.theneuron.ai/gpt-6-2-astra-solves-historical-mystery.png",
+    "alt": "GPT-6.2 Astra 22 分钟锁定耶鲁 1808 年无名速写本作者 的官方预览图",
+    "credit": "theneuron.ai"
+  },
+  "i-ows1a1": {
+    "src": "https://pixogenix.com/showcase/aperture.webp",
+    "alt": "Pixogenix——免费图库、图标、纹理、3D 素材与视频音频一次齐，浏览器里还能直接改图 的官方预览图",
+    "credit": "pixogenix.com"
+  },
+  "i-6uqfra": {
+    "src": "https://iconbuddy.com/og-image.png",
+    "alt": "IconBuddy——30 万+开源图标一站式搜索，缺的图标还能叫 AI 按风格现做 的官方预览图",
+    "credit": "iconbuddy.com"
+  },
+  "i-17lhub8": {
+    "src": "https://michidk.github.io/paperfold/social-preview.png",
+    "alt": "Paperfold——在共享 3D 城市里折纸飞机 的官方预览图",
+    "credit": "michidk.github.io"
+  },
+  "i-stepo9": {
+    "src": "https://itsrainingsomewhere.com/og.jpg?v=2",
+    "alt": "It's Raining Somewhere——此刻地球上正在下雨的地方，戴上耳机去听 的官方预览图",
+    "credit": "itsrainingsomewhere.com"
+  },
+  "i-1alp5e4": {
+    "src": "https://seedwall.suryansh.work/og/default.png",
+    "alt": "Seedwall——免费开源壁纸生成器：37 种代码画出的壁纸，每天一个新种子 的官方预览图",
+    "credit": "seedwall.suryansh.work"
+  },
+  "i-1u1ylyr": {
+    "src": "https://repository-images.githubusercontent.com/1458199155/1dcadc0d-5ae7-47f7-a24b-c776e06e8777",
+    "alt": "DiyarDesk——免费开源动态桌面壁纸引擎：壁纸会绕着桌面图标实时变化 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-nrcvw8": {
+    "src": "https://opengraph.githubassets.com/2c742d071ca165ceff628318e1d4ec3ec056d7a1fb4cfcd6f9bcc4556b80d52e/Vincentwei1021/mg-styles-15",
+    "alt": "mg-styles-15 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-1gnfph1": {
+    "src": "https://www.threebodyorbits.com/images/atlas-og.png?v=20260908b",
+    "alt": "Three Body Orbits——3942 条三体周期轨道的互动图谱 的官方预览图",
+    "credit": "threebodyorbits.com"
+  },
+  "i-1w6y1vj": {
+    "src": "https://isaacus.com/og/docs/quickstart.png",
+    "alt": "Isaacus——新用户 $100 法律 AI API 额度：绑支付方式领，2 个月内用完 的官方预览图",
+    "credit": "isaacus.com"
+  },
+  "i-1euseqn": {
+    "src": "https://hanzo.ai/og/pricing.png",
+    "alt": "Hanzo AI——$5 试用额度免绑卡：390+ 模型一个账号全调通 的官方预览图",
+    "credit": "hanzo.ai"
+  },
+  "i-12qnhg2": {
+    "src": "https://recap-ux.com/og-image.png",
+    "alt": "Recap——AI 原型专用的开源 Hotjar：一行脚本记点击热图，摘要直接喂编程助手 的官方预览图",
+    "credit": "recap-ux.com"
+  },
+  "i-jtnpyb": {
+    "src": "https://hanzo.ai/og/pricing.png",
+    "alt": "Hanzo AI——$5 试用额度免绑卡：390+ 模型一个账号全调通 的官方预览图",
+    "credit": "hanzo.ai"
+  },
+  "i-1ps80zk": {
+    "src": "https://opengraph.githubassets.com/02011efd80a9cb45a41dcafb2b89a25c808b3896069eb65eb50f76d213c9cf0f/Tejashmakwana/motionmaxxing",
+    "alt": "motionmaxxing 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-1y3c0gk": {
+    "src": "https://www.tawk.to/share-card.png",
+    "alt": "tawk.to AI Assist——免费给网站装 AI 客服：每月 100 积分免绑卡，约 33 次 AI 回复 的官方预览图",
+    "credit": "tawk.to"
+  },
+  "i-74shs4": {
+    "src": "https://opengraph.githubassets.com/624b12cc15e5808ea401f1e8052542bad7a247673c20c40b5b6093b5c2ad2d38/Zen-Labs-Corp/hatamoto",
+    "alt": "Hatamoto——一个 Go 二进制就是完整 CMS：一条命令搭出自己的 Hacker News 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-hj1i87": {
+    "src": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+    "alt": "微软论文：AI 编程 Agent 补丁更大，但多出的多半是测试 的官方预览图",
+    "credit": "arxiv.org"
+  },
+  "i-14hx915": {
+    "src": "https://www.veena.studio/opengraph-image",
+    "alt": "Veena——浏览器里的免费 AI 音乐工作室：整套 DAW $0，导出无水印不限量 的官方预览图",
+    "credit": "veena.studio"
+  },
+  "i-1gitvl9": {
+    "src": "https://v2.video/api/og?path=%2F&k=3",
+    "alt": "v2video——Agent 剪片的版本控制：每次改动都存档、随时回滚，还能并排对比 的官方预览图",
+    "credit": "v2.video"
+  },
+  "i-b8js5g": {
+    "src": "https://repository-images.githubusercontent.com/1126947080/074349e0-1fc4-47ce-a412-9b9eef6a81ab",
+    "alt": "Obsidian Skills——Obsidian 官方技能包：教 AI Agent 正确读写你的知识库，5.5 万星 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-19ag9qx": {
+    "src": "https://masterwang.app/static/_/assets/og/en.jpg?v=17a0f59d1e",
+    "alt": "Master Wang——从零学中文、直奔 HSK 考试：16 节基础课讲清拼音声调与笔画，虎仔教练按考试日期排每日课 的官方预览图",
+    "credit": "masterwang.app"
+  },
+  "i-slnrkg": {
+    "src": "https://opengraph.githubassets.com/02011efd80a9cb45a41dcafb2b89a25c808b3896069eb65eb50f76d213c9cf0f/Tejashmakwana/motionmaxxing",
+    "alt": "motionmaxxing 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-1b4n14i": {
+    "src": "https://opengraph.githubassets.com/69635ff9936462561a8e53bb0dc522316512a6f2c1991f92f1a368a4abff87d3/HarsH-1877/Dev-Mem",
+    "alt": "Dev-Mem——本地优先的编程 Agent 记忆库：决策与踩过的坑存进本机 SQLite，换 Agent 也不丢 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-z900qw": {
+    "src": "https://opengraph.githubassets.com/2c742d071ca165ceff628318e1d4ec3ec056d7a1fb4cfcd6f9bcc4556b80d52e/Vincentwei1021/mg-styles-15",
+    "alt": "mg-styles-15 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-141dtyz": {
+    "src": "https://opengraph.githubassets.com/ad3297a30971e2ec63d3769d69dc6b884d311e770a3b13b315c60d4e918c17ba/AnwarAchilles/orphic",
+    "alt": "Orphic v1.0.0——把视频写成 JSON 的开源创作工作室：浏览器预览、FFmpeg 导出，Claude 经 MCP 直接写片 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-1f9lz8": {
+    "src": "https://bedroomdemo.arnfield.cloud/og.jpg",
+    "alt": "LightMix 的官方预览图",
+    "credit": "bedroomdemo.arnfield.cloud"
+  },
+  "i-u69w1f": {
+    "src": "https://decispher.com/og-image.png",
+    "alt": "Decispher——Show HN 新品：给编程 Agent 装团队记忆，Slack、PR、Jira 里的决策自动变成 Agent 规则 的官方预览图",
+    "credit": "decispher.com"
+  },
+  "i-4ne5yt": {
+    "src": "https://kudmitry.com/articles/self-hosted-software-development-factory/cover.png",
+    "alt": "自托管软件开发工厂：家里一台小主机，Claude Code 7×24 干活 的官方预览图",
+    "credit": "kudmitry.com"
   }
 }
