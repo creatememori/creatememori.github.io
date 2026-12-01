@@ -6328,5 +6328,165 @@
     "src": "https://crlffdigital.com/assets/img/og/qr-250.jpg",
     "alt": "CRLFF QR-250——限时免费领复古数字混响，原价 $99，免费到 2027 年 1 月 15 日 的官方预览图",
     "credit": "crlffdigital.com"
+  },
+  "i-1nmy7ew": {
+    "src": "https://devicedaw.github.io/assets/social-preview.png",
+    "alt": "Device——免费开源音乐工作站，不用订阅，录歌混音全免费 的官方预览图",
+    "credit": "devicedaw.github.io"
+  },
+  "i-1b8cul7": {
+    "src": "https://gibbscope.github.io/logo/og.png",
+    "alt": "GibbScope——浏览器里直接算合金相图：拖滑块改参数，相图不到 1 秒重算 的官方预览图",
+    "credit": "gibbscope.github.io"
+  },
+  "i-6k8ezu": {
+    "src": "https://veenie.space/og/site.jpg",
+    "alt": "Veenie——在金星云层里开气球：物理按 1985 年苏联 VEGA 实测校准到约 2% 的官方预览图",
+    "credit": "veenie.space"
+  },
+  "i-3p7g1j": {
+    "src": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+    "alt": "PocketRL——一张 RTX 5090 就能 RL 训 7B 模型，7.3 小时只花 4.71 美元 的官方预览图",
+    "credit": "arxiv.org"
+  },
+  "i-1uzq1ow": {
+    "src": "https://opengraph.githubassets.com/9392c1b67f1425fc1bc1ce2185149339ed4b59165380e269b84c8eb9d15e4ee5/truedraftcad/truedraft-cad",
+    "alt": "TrueDraft CAD——浏览器里画户型图还带 3D，免费开源 CAD 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-4mf7l7": {
+    "src": "https://opengraph.githubassets.com/6104d6cb258e962d4a783822245be36ebf88a22b14a8ebe236744225e4ba6a50/notinferred/keypaste",
+    "alt": "keypaste——AI 编程助手要用密码？本地密码库先过你这一关 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-1jy491p": {
+    "src": "https://repository-images.githubusercontent.com/1474780916/c7b42f59-be8a-4e28-91cf-ed0232c01db6",
+    "alt": "Riffsheet——让 Claude Code 逐帧拆解爆款短视频的开源 Skill 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-1wfhusb": {
+    "src": "https://repository-images.githubusercontent.com/1460376192/d15fb9a5-ac5e-476d-b7b7-91d9700a13a6",
+    "alt": "OpenDroneLab——给无人机飞控打分的开源仿真实验室：PX4 + ROS 2 + Gazebo 一键跑分 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-14dnwd2": {
+    "src": "https://opengraph.githubassets.com/f92e1409b9a09afa562125c1bb163d6f97123d700e406cf176debefd85ec1d19/AIEraDev/Clypra",
+    "alt": "Clypra——Rust 硬件加速的免费开源桌面剪辑器，永久免费无水印 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-1bbgrfq": {
+    "src": "https://repository-images.githubusercontent.com/1164521143/1d38d60f-ec3b-466f-aedf-84cfb8a5f98b",
+    "alt": "OpenSwarm——多 Agent 编排 + AI 代码评审门，Linear 工单自动变 PR 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-4fgjz0": {
+    "src": "https://repository-images.githubusercontent.com/1474780916/c7b42f59-be8a-4e28-91cf-ed0232c01db6",
+    "alt": "Riffsheet——让 Claude Code 逐帧拆解爆款短视频的开源 Skill：切点、字幕、音量、台词时间全实测，照着抄出自己的版本 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-7o4w5t": {
+    "src": "https://www.techne.fm/og/plugins/techne-reducer?format=capture",
+    "alt": "Techne TECHNE REDUCER——限时免费领 lo-fi 降采样效果器，免费到 2026-12-31 的官方预览图",
+    "credit": "techne.fm"
+  },
+  "i-1061qog": {
+    "src": "https://www.audiofb.com/plugins/allgood/assets/img/scene-fine.jpg",
+    "alt": "AudioFB All Good——限时免费的多效果器，官方称 Free for now、未注明截止日 的官方预览图",
+    "credit": "audiofb.com"
+  },
+  "i-1jcv4dj": {
+    "src": "https://www.aboutamazon.com/news/aws/2026%20AWS%20News%20Briefing:%20Explore%20new%20AI%20innovations%20and%20more",
+    "alt": "AWS re:Invent 2026——新 Amplify 一分钟上线、共享 Kiro Crew 与 Project C2 齐发 的官方预览图",
+    "credit": "aboutamazon.com"
+  },
+  "i-ghg8sf": {
+    "src": "https://assets.claude.com/b949699a9f8d65c228fce157ea6d88a7d954c297.png?rect=6%2C0%2C2388%2C1254&w=2388&h=1254&fit=crop",
+    "alt": "Claude Projects 新版 Beta——一个协调对话拆出并行线程，大活一次交代完 的官方预览图",
+    "credit": "claude.com"
+  },
+  "i-15zbyi2": {
+    "src": "https://symphony.stavros.io/images/home-desktop.png",
+    "alt": "Symphony——把编程 Agent 当工单派：沙盒里跑 OpenCode/pi，手机上回一句继续干 的官方预览图",
+    "credit": "symphony.stavros.io"
+  },
+  "i-74r4gq": {
+    "src": "https://techcrunch.com/wp-content/uploads/2025/09/rocket-new-startup.jpg?resize=1200,800",
+    "alt": "Rocket 12 月 31 日关停——Lovable 竞品停运，用过的人须在年底前导出代码 的官方预览图",
+    "credit": "techcrunch.com"
+  },
+  "i-1y4o4ns": {
+    "src": "https://opengraph.githubassets.com/7855478a53a44f97f0cbde560c9da747e6310b70ce4a21c4b69ac0fbba3911ec/andrewyng/openworker",
+    "alt": "OpenWorker——装在自己电脑上的 AI 协作者：写简报、审代码、排日程都交给它，模型自带、数据不出本机 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-zmhg0a": {
+    "src": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+    "alt": "PocketRL——一张 RTX 5090 就能 RL 训 7B 模型，7.3 小时只花 4.71 美元 的官方预览图",
+    "credit": "arxiv.org"
+  },
+  "i-sbd4mp": {
+    "src": "https://besydr.com/og/home.png",
+    "alt": "Besydr——会自我学习的编程 Agent 监工：你纠正一次，它以后次次照办 的官方预览图",
+    "credit": "besydr.com"
+  },
+  "i-1un6fns": {
+    "src": "https://pluginomat.com/wp-content/uploads/2024/04/Stardrift-Sick-Noise-Halloween-Sale-Free.jpg",
+    "alt": "Sick Noise Instruments STARDRIFT——限时免费领 3.9GB 电影感太空氛围 Kontakt 音色库 的官方预览图",
+    "credit": "pluginomat.com"
+  },
+  "i-39bpob": {
+    "src": "https://aimakevideo.com/og-cover-v2.jpg",
+    "alt": "aiMakeVideo——Kling、Seedance、Veo、MiniMax H3 同站的浏览器 AI 视频工作室：文生/图生视频 + 去水印、超分、口型同步等工具 的官方预览图",
+    "credit": "aimakevideo.com"
+  },
+  "i-l4c99t": {
+    "src": "https://hexby.ai/opengraph-image?73006b2271f3f527",
+    "alt": "Hexby.ai——不用重画 Figma：直接在代码库上可视化改设计，Claude Code 们照着改 的官方预览图",
+    "credit": "hexby.ai"
+  },
+  "i-1n2vjue": {
+    "src": "https://img.itch.zone/aW1nLzMzMDUwNTUzLnBuZw==/original/rHzowa.png",
+    "alt": "Neon Pixel UI & Icons vol.1——48 个霓虹像素图标 + HUD 套件，CC0 随便商用 的官方预览图",
+    "credit": "lazyneonstudio.itch.io"
+  },
+  "i-su1xxz": {
+    "src": "https://highwoodwhisky.com/tasting-room/share.jpg",
+    "alt": "The Tasting Room——深夜威士忌吧开进浏览器：加拿大 Highwood 酒厂的互动 3D 酒吧，5 年、15 年、25 年三款酒能拿起来端详、倒酒，桌面端翻一本 3D 立体酒单，手机端跟着调酒步骤走完三款鸡尾酒 的官方预览图",
+    "credit": "highwoodwhisky.com"
+  },
+  "i-1tgodf6": {
+    "src": "https://iprsoftwaremedia.com/219/files/202612/4675fc555fffcc7bf49f870141a3d4ba/6b0e50c13d6332c539d60ca4_NVIDIA%20Open%20Models%20Advance%20Frontier/NVIDIA%20Open%20Models%20Advance%20Frontier_1dca3b34-ef04-401b-9c1d-1c06b4f4ae50-prv.png?v=1dca3b34-ef04-401b-9c1d-1c06b4f4ae50",
+    "alt": "NVIDIA Nemotron 4——英伟达 GTC 华盛顿发布新一代开源前沿模型家族 的官方预览图",
+    "credit": "nvidianews.nvidia.com"
+  },
+  "i-1gas84i": {
+    "src": "https://tools.ttbacktest.com/og/draw/en/pixel-art-maker.jpg",
+    "alt": "Pixel Art Maker——浏览器里画像素画：8×8 到 256×256，导出透明 PNG 不留水印 的官方预览图",
+    "credit": "tools.ttbacktest.com"
+  },
+  "i-r1ezv4": {
+    "src": "https://res.cloudinary.com/fontlab/image/upload/v1793834299/i/opengraph/fl-opengraph-9.png",
+    "alt": "FontLab（排版工具） 的官方预览图",
+    "credit": "fontlab.com"
+  },
+  "i-qgvvwl": {
+    "src": "https://recursive.design/assets/img/og-img-singleline-3.png",
+    "alt": "Recursive（独立字库） 的官方预览图",
+    "credit": "recursive.design"
+  },
+  "i-cso20s": {
+    "src": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/xiaomi-research/xiaomi-lens-0.png",
+    "alt": "小米 Lens-0——4B 开源视觉模型，指哪描哪、像素级抠图 的官方预览图",
+    "credit": "huggingface.co"
+  },
+  "i-4jlhu": {
+    "src": "https://devops.rajeev.pro/opengraph-image?29523ac135269ca7",
+    "alt": "DevOps Academy——127 节免费 DevOps 实战课：9 门课从 Linux 一路讲到 Kubernetes 与监控，每课都有动手任务与测验 的官方预览图",
+    "credit": "devops.rajeev.pro"
+  },
+  "i-1ep7nom": {
+    "src": "https://damn.academy/og-image.png",
+    "alt": "damn.academy——免费开源的 DevOps 职业课：浏览器里跑真 Linux 与 K8s 模拟器，16 个模块约 110 小时，带分级考试 的官方预览图",
+    "credit": "damn.academy"
   }
 }
