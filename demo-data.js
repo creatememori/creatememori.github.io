@@ -3,7 +3,7 @@ window.MEMORI_DEMO = {
     "sourceUrl": "https://creatememori.blog/library.html",
     "sourceUpdated": "2026-12-01T20:00:00+08:00",
     "total": 1595,
-    "active": 1558,
+    "active": 1557,
     "activePct": 98,
     "subCount": 137,
     "categoryCount": 12,
@@ -184,9 +184,9 @@ window.MEMORI_DEMO = {
       }
     ],
     "statusCounts": {
-      "有效": 1558,
-      "即将过期": 5,
-      "已过期": 22,
+      "有效": 1557,
+      "已过期": 24,
+      "即将过期": 4,
       "未核实": 9,
       "地区限定": 1
     },
@@ -208,7 +208,7 @@ window.MEMORI_DEMO = {
       "desc": "把采样率往下拉、从轻微颗粒感到彻底崩坏都能调，屏幕实时显示 crunch 加了什么、丢了什么；官网留邮箱领下载和授权码，领到永久可用，1 个 key 可装 5 台电脑，AU/VST3/CLAP，Win/Mac（不支持 Pro Tools 的 AAX）。",
       "url": "https://www.techne.fm/plugins/techne-reducer",
       "deadline": "2026-12-31",
-      "deadlineDays": 30,
+      "deadlineDays": 29,
       "detail": "/items/i-7o4w5t.html"
     },
     {
@@ -928,7 +928,7 @@ window.MEMORI_DEMO = {
       "desc": "电影感节奏门限与动态引擎，把静态 Pad、人声、鼓组切成带呼吸感的节奏脉冲，还带立体声宽度与滤波塑形；VST Alarm 免费领到约 12 月 16 日，VST3/AU、Win/Mac（不支持 Pro Tools），注册账号后去官网输序列号激活下载，领到即永久可用。",
       "url": "https://vstalarm.com/product/vanta-rhythmic-gate-processor-by-moonwave-fx-limited-time-free/",
       "deadline": "2026-12-16",
-      "deadlineDays": 15,
+      "deadlineDays": 14,
       "detail": "/items/i-1lx2gcj.html"
     },
     {
@@ -1108,7 +1108,7 @@ window.MEMORI_DEMO = {
       "desc": "44 个手工 808 低音预设的 Kontakt 音色库，几分钟拼出 Hip-Hop/Trap/R&B 的低音线，带混音旋钮可边播边调；VST Alarm 免费领到约 12 月 10 日（原价 $29.95），结账后凭优惠码去 Red Sounds 官网 $0 购入。注意：必须有完整版 Kontakt 5.5.1 或更高，免费的 Kontakt Player 用不了。",
       "url": "https://vstalarm.com/product/this-is-phat-808-engine-for-kontakt-by-red-sounds-limited-time-free/",
       "deadline": "2026-12-10",
-      "deadlineDays": 9,
+      "deadlineDays": 8,
       "detail": "/items/i-1xkfs4b.html"
     },
     {
@@ -1288,7 +1288,7 @@ window.MEMORI_DEMO = {
       "desc": "复刻 1976 与 1983 年首批录音室数字混响的颗粒感混响，250/251 双模型共 12 个程序、56 个预设；官网邮箱注册免费领到 2027 年 1 月 15 日，之后恢复 $99、官方称此后不再免费，注册后永久授权、可装 3 台电脑，VST3/AU/AAX/独立版，Win/Mac/Linux。",
       "url": "https://www.crlffdigital.com/qr-250.html",
       "deadline": "2027-01-15",
-      "deadlineDays": 45,
+      "deadlineDays": 44,
       "detail": "/items/i-18ozvya.html"
     },
     {
