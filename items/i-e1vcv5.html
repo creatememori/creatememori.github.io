@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Richard Feldman 11 月 30 日发布 Roc 首个编号版本：目标构建比 Go 快、运行接近 Rust，Elm 风格友好工具链；">
+<meta name="description" content="打磨八年的函数式语言迎来首个编号版本，目标是比 Go 快、运行接近 Rust，2025 年编译器用 Zig 从头重写，社区实测压缩库只比 C 实现慢 2.6%。">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="theme-color" content="#0C0B11">
 <link rel="canonical" href="https://creatememori.blog/items/i-e1vcv5.html">
@@ -16,18 +16,17 @@
 <meta property="og:site_name" content="创忆录 MEMORI">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:title" content="Roc 0.1.0——打磨八年的函数式语言出首个编号版本｜前沿追踪 · 创忆录">
-<meta property="og:description" content="Richard Feldman 11 月 30 日发布 Roc 首个编号版本：目标构建比 Go 快、运行接近 Rust，Elm 风格友好工具链；">
+<meta property="og:description" content="打磨八年的函数式语言迎来首个编号版本，目标是比 Go 快、运行接近 Rust，2025 年编译器用 Zig 从头重写，社区实测压缩库只比 C 实现慢 2.6%。">
 <meta property="og:url" content="https://creatememori.blog/items/i-e1vcv5.html">
-<meta property="og:image" content="https://creatememori.blog/og-cover.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Roc 0.1.0——打磨八年的函数式语言出首个编号版本 预览图">
+<meta property="og:image" content="https://nekos.best/api/v2/neko/35dc51aa-7225-4790-82a6-8eb6ca04da9e.png">
+
+<meta property="og:image:alt" content="二次元风格装饰插图">
 <meta property="article:published_time" content="2026-12-01T12:00:00+08:00"><meta property="article:modified_time" content="2026-12-01T12:00:00+08:00">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Roc 0.1.0——打磨八年的函数式语言出首个编号版本｜前沿追踪 · 创忆录">
-<meta name="twitter:description" content="Richard Feldman 11 月 30 日发布 Roc 首个编号版本：目标构建比 Go 快、运行接近 Rust，Elm 风格友好工具链；">
-<meta name="twitter:image" content="https://creatememori.blog/og-cover.png">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://creatememori.blog/#organization","name":"创忆录 MEMORI","alternateName":"创忆录","url":"https://creatememori.blog/","logo":{"@type":"ImageObject","url":"https://creatememori.blog/logo.png","width":128,"height":128},"sameAs":["https://github.com/creatememori/creatememori.github.io"]},{"@type":"WebSite","@id":"https://creatememori.blog/#website","url":"https://creatememori.blog/","name":"创忆录 MEMORI","alternateName":"创忆录","inLanguage":"zh-CN","potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://creatememori.blog/library.html?q={search_term_string}"},"query-input":"required name=search_term_string"},"publisher":{"@id":"https://creatememori.blog/#organization"}},{"@type":"Article","@id":"https://creatememori.blog/items/i-e1vcv5.html#article","headline":"Roc 0.1.0——打磨八年的函数式语言出首个编号版本","description":"Richard Feldman 11 月 30 日发布 Roc 首个编号版本：目标构建比 Go 快、运行接近 Rust，Elm 风格友好工具链；","datePublished":"2026-12-01T12:00:00+08:00","dateModified":"2026-12-01T12:00:00+08:00","author":{"@id":"https://creatememori.blog/#organization"},"publisher":{"@id":"https://creatememori.blog/#organization"},"image":"https://creatememori.blog/og-cover.png","mainEntityOfPage":"https://creatememori.blog/items/i-e1vcv5.html","articleSection":"前沿追踪","keywords":["前沿追踪","AI 资讯与技术周刊","高"],"isPartOf":{"@id":"https://creatememori.blog/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://creatememori.blog/"},{"@type":"ListItem","position":2,"name":"资源库","item":"https://creatememori.blog/library.html"},{"@type":"ListItem","position":3,"name":"前沿追踪","item":"https://creatememori.blog/c/frontier.html"},{"@type":"ListItem","position":4,"name":"Roc 0.1.0——打磨八年的函数式语言出首个编号版本","item":"https://creatememori.blog/items/i-e1vcv5.html"}]}]}</script>
+<meta name="twitter:description" content="打磨八年的函数式语言迎来首个编号版本，目标是比 Go 快、运行接近 Rust，2025 年编译器用 Zig 从头重写，社区实测压缩库只比 C 实现慢 2.6%。">
+<meta name="twitter:image" content="https://nekos.best/api/v2/neko/35dc51aa-7225-4790-82a6-8eb6ca04da9e.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://creatememori.blog/#organization","name":"创忆录 MEMORI","alternateName":"创忆录","url":"https://creatememori.blog/","logo":{"@type":"ImageObject","url":"https://creatememori.blog/logo.png","width":128,"height":128},"sameAs":["https://github.com/creatememori/creatememori.github.io"]},{"@type":"WebSite","@id":"https://creatememori.blog/#website","url":"https://creatememori.blog/","name":"创忆录 MEMORI","alternateName":"创忆录","inLanguage":"zh-CN","potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://creatememori.blog/library.html?q={search_term_string}"},"query-input":"required name=search_term_string"},"publisher":{"@id":"https://creatememori.blog/#organization"}},{"@type":"Article","@id":"https://creatememori.blog/items/i-e1vcv5.html#article","headline":"Roc 0.1.0——打磨八年的函数式语言出首个编号版本","description":"打磨八年的函数式语言迎来首个编号版本，目标是比 Go 快、运行接近 Rust，2025 年编译器用 Zig 从头重写，社区实测压缩库只比 C 实现慢 2.6%。","datePublished":"2026-12-01T12:00:00+08:00","dateModified":"2026-12-01T12:00:00+08:00","author":{"@id":"https://creatememori.blog/#organization"},"publisher":{"@id":"https://creatememori.blog/#organization"},"image":"https://nekos.best/api/v2/neko/35dc51aa-7225-4790-82a6-8eb6ca04da9e.png","mainEntityOfPage":"https://creatememori.blog/items/i-e1vcv5.html","articleSection":"前沿追踪","keywords":["前沿追踪","AI 资讯与技术周刊","高"],"isPartOf":{"@id":"https://creatememori.blog/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://creatememori.blog/"},{"@type":"ListItem","position":2,"name":"资源库","item":"https://creatememori.blog/library.html"},{"@type":"ListItem","position":3,"name":"前沿追踪","item":"https://creatememori.blog/c/frontier.html"},{"@type":"ListItem","position":4,"name":"Roc 0.1.0——打磨八年的函数式语言出首个编号版本","item":"https://creatememori.blog/items/i-e1vcv5.html"}]}]}</script>
 </head>
 <body style="--accent:#4E5D78">
 <a class="skip-link" href="#main">跳到正文</a>
@@ -51,7 +50,7 @@
   <header class="detail-hero">
     <div class="detail-kicker"><a href="/c/frontier.html">前沿追踪</a><span>AI 资讯与技术周刊</span><em>MEMORI DETAIL / 006</em></div>
     <h1>Roc 0.1.0——打磨八年的函数式语言出首个编号版本</h1>
-    <p class="detail-summary">Richard Feldman 11 月 30 日发布 Roc 首个编号版本：目标构建比 Go 快、运行接近 Rust，Elm 风格友好工具链；</p>
+    <p class="detail-summary">打磨八年的函数式语言迎来首个编号版本，目标是比 Go 快、运行接近 Rust，2025 年编译器用 Zig 从头重写，社区实测压缩库只比 C 实现慢 2.6%。</p>
     <div class="detail-meta">
       <span class="status status-ok">有效</span>
       <span>12-01 · 中午</span>
@@ -60,24 +59,26 @@
       <a href="https://rtfeldman.com/roc-0.1.0" target="_blank" rel="noopener noreferrer">原始来源 ↗</a>
     </div>
   </header>
-  <div class="detail-art" aria-hidden="true"><span>前沿追踪</span><b>AI 资讯与技术周刊</b><small>ARCHIVE / 006</small></div>
+  <figure class="detail-cover">
+  <img src="https://nekos.best/api/v2/neko/35dc51aa-7225-4790-82a6-8eb6ca04da9e.png" alt="二次元风格装饰插图" loading="eager" fetchpriority="high" decoding="async" referrerpolicy="no-referrer">
+  <figcaption><span>装饰插图（nekos.best）</span></figcaption>
+</figure>
   <div class="detail-columns">
-    <div class="detail-content"><p class="detail-lead">Richard Feldman 11 月 30 日发布 Roc 首个编号版本：目标构建比 Go 快、运行接近 Rust，Elm 风格友好工具链；2025 年编译器用 Zig 从头重写，社区实测纯函数压缩库 roc-deflate 比 C 的 libdeflate 中位仅慢 2.6%。注意：0.1 不是 1.0，作者明确尚未达到全部目标、不建议生产使用。</p>
+    <div class="detail-content"><p class="detail-lead">Roc 是一门打磨了八年的函数式语言，作者 Richard Feldman 在 11 月 30 日发布了它的首个编号版本 0.1.0。目标定得不低：构建体验比 Go 快，运行速度接近 Rust，同时保留 Elm 风格的友好工具链。八年时间里，语言一直在打磨，编号版本的发布意味着它终于有了一个可以公开对照的起点。</p>
+<p>2025 年，编译器用 Zig 从头重写，这是这次发布的重要背景。社区实测也给出了一个具体数字：纯函数写的压缩库 roc-deflate，比 C 的 libdeflate 中位仅慢 2.6%。对一门函数式语言来说，这个成绩说明它的性能路线不是空谈，至少在纯函数计算这个场景里已经接近 C 的水平。Roc 的另一个吸引力在工具链：Elm 风格意味着报错友好、文档清晰，新手上手阻力小。2025 年编译器用 Zig 重写，说明作者愿意为性能推倒重来，而不是在旧实现上打补丁。对语言爱好者来说，现在正是参与的好时候，社区还小，贡献容易被看到。</p>
+<p>适合谁：对函数式语言、编译器实现或语言设计感兴趣的开发者，以及喜欢 Elm 风格、想找一门更快的替代品的人。现在的 Roc 适合拿来学习、写小工具和参与社区，感受它的工具链与语言设计。但 0.1 不是 1.0，作者明确表示尚未达到全部目标，不建议生产使用。想试 Roc 的人，建议从官方示例项目开始，先跑通一次完整构建，再写一个小工具练手。函数式写法与 Elm 风格的工具链需要一点适应时间，但报错友好会帮你少走弯路。社区还小，遇到问题去官方渠道问，回复通常比较及时。</p>
 <section class="detail-block detail-highlights">
       <h2>先看这几点</h2>
-      <ul><li>2025 年编译器用 Zig 从头重写，社区实测纯函数压缩库 roc-deflate 比 C 的 libdeflate 中位仅慢 2.6%。</li><li>注意：0.1 不是 1.0，作者明确尚未达到全部目标、不建议生产使用。</li><li>归类在「前沿追踪 / AI 资讯与技术周刊」，12-01 中午收录。</li><li>原始入口在 rtfeldman.com，收录时标记为「有效」。</li></ul>
+      <ul><li>打磨八年，11 月 30 日发布首个编号版本 0.1.0</li><li>目标：比 Go 快、运行接近 Rust，Elm 风格友好工具链</li><li>2025 年编译器用 Zig 从头重写，roc-deflate 比 libdeflate 中位仅慢 2.6%</li></ul>
     </section>
-<p>前沿更新最容易被“首发”“最强”“颠覆”带走。这个分类保留发布日期、来源和官方口径，把“已经发生的事实”和“厂商自报的数字”分开写。 这条具体落在「AI 资讯与技术周刊」，不是单独的一条链接，而是放回主题脉络里一起看。</p>
-<p>适合开发者、研究者与内容创作者做趋势判断。先看论文、代码和可复现实验，再看二手解读；涉及跑分、价格和可用范围时，回到原始页面核对。</p>
 <section class="detail-block detail-steps">
       <h2>怎么用</h2>
-      <ol><li>01 先看原始论文、仓库或官方博客，不看二手摘要</li><li>02 区分厂商自报、第三方复现与社区反馈</li><li>03 记录发布日期与版本，避免旧闻当新闻</li></ol>
+      <ol><li>打开作者的发布文章，了解 0.1.0 的范围与路线图</li><li>按官方指引装好工具链，跑一遍示例项目</li><li>先写小工具练手，感受纯函数写法与编译速度</li></ol>
     </section>
 <aside class="detail-callout callout-warn">
-      <small>别忽略这一条</small>
-      <p>原站的额度、截止时间、可用地区或授权条款可能随时变化。收录状态只能代表整理时的判断，正式使用前请再核对一次原始页面。</p>
-    </aside>
-<p>如果这条和你的项目相关，建议先把它放进「前沿追踪」的待验证清单：先确认原始入口能打开，再用最小成本试一次。需要继续找同类资源时，从详情页右侧的同主题推荐或分类页继续浏览。</p></div>
+      <small>注意</small>
+      <p>0.1 不是 1.0，作者明确尚未达到全部目标、不建议生产使用。把它当作值得跟踪的语言，而不是马上能扛业务的工具。</p>
+    </aside></div>
     <aside class="detail-aside">
       <div class="detail-aside-card">
         <small>收录信息</small>

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="本地代码评审现在遵循仓库根目录 REVIEW.md 的规则，可按其中规则降级或屏蔽检查项；">
+<meta name="description" content="这次更新让代码评审按仓库自己的规则来，并给长时间运行的助手加了一道刹车，适合已经把 AI 编程助手接进日常开发流程的人先看。">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="theme-color" content="#0C0B11">
 <link rel="canonical" href="https://creatememori.blog/items/i-4y2b55.html">
@@ -16,18 +16,17 @@
 <meta property="og:site_name" content="创忆录 MEMORI">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:title" content="Claude Code 2.1.333——11 月 30 日发布：/code-review 开始读仓库根目录的 REVIEW.md｜前端·AI · 创忆录">
-<meta property="og:description" content="本地代码评审现在遵循仓库根目录 REVIEW.md 的规则，可按其中规则降级或屏蔽检查项；">
+<meta property="og:description" content="这次更新让代码评审按仓库自己的规则来，并给长时间运行的助手加了一道刹车，适合已经把 AI 编程助手接进日常开发流程的人先看。">
 <meta property="og:url" content="https://creatememori.blog/items/i-4y2b55.html">
-<meta property="og:image" content="https://creatememori.blog/og-cover.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Claude Code 2.1.333——11 月 30 日发布：/code-review 开始读仓库根目录的 REVIEW.md 预览图">
+<meta property="og:image" content="https://opengraph.githubassets.com/8774c9f3dfc09aba6055837a61bda2df4254cc54092ca4c4d47b95932c28a27f/anthropics/claude-code/releases/tag/v2.1.333">
+
+<meta property="og:image:alt" content="Claude Code 2.1.333——11 月 30 日发布：/code-review 开始读仓库根目录的 REVIEW.md 的官方预览图">
 <meta property="article:published_time" content="2026-12-01T12:00:00+08:00"><meta property="article:modified_time" content="2026-12-01T12:00:00+08:00">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Claude Code 2.1.333——11 月 30 日发布：/code-review 开始读仓库根目录的 REVIEW.md｜前端·AI · 创忆录">
-<meta name="twitter:description" content="本地代码评审现在遵循仓库根目录 REVIEW.md 的规则，可按其中规则降级或屏蔽检查项；">
-<meta name="twitter:image" content="https://creatememori.blog/og-cover.png">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://creatememori.blog/#organization","name":"创忆录 MEMORI","alternateName":"创忆录","url":"https://creatememori.blog/","logo":{"@type":"ImageObject","url":"https://creatememori.blog/logo.png","width":128,"height":128},"sameAs":["https://github.com/creatememori/creatememori.github.io"]},{"@type":"WebSite","@id":"https://creatememori.blog/#website","url":"https://creatememori.blog/","name":"创忆录 MEMORI","alternateName":"创忆录","inLanguage":"zh-CN","potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://creatememori.blog/library.html?q={search_term_string}"},"query-input":"required name=search_term_string"},"publisher":{"@id":"https://creatememori.blog/#organization"}},{"@type":"Article","@id":"https://creatememori.blog/items/i-4y2b55.html#article","headline":"Claude Code 2.1.333——11 月 30 日发布：/code-review 开始读仓库根目录的 REVIEW.md","description":"本地代码评审现在遵循仓库根目录 REVIEW.md 的规则，可按其中规则降级或屏蔽检查项；","datePublished":"2026-12-01T12:00:00+08:00","dateModified":"2026-12-01T12:00:00+08:00","author":{"@id":"https://creatememori.blog/#organization"},"publisher":{"@id":"https://creatememori.blog/#organization"},"image":"https://creatememori.blog/og-cover.png","mainEntityOfPage":"https://creatememori.blog/items/i-4y2b55.html","articleSection":"前端·AI","keywords":["前端·AI","工具与框架动态","高"],"isPartOf":{"@id":"https://creatememori.blog/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://creatememori.blog/"},{"@type":"ListItem","position":2,"name":"资源库","item":"https://creatememori.blog/library.html"},{"@type":"ListItem","position":3,"name":"前端·AI","item":"https://creatememori.blog/c/frontend-ai.html"},{"@type":"ListItem","position":4,"name":"Claude Code 2.1.333——11 月 30 日发布：/code-review 开始读仓库根目录的 REVIEW.md","item":"https://creatememori.blog/items/i-4y2b55.html"}]}]}</script>
+<meta name="twitter:description" content="这次更新让代码评审按仓库自己的规则来，并给长时间运行的助手加了一道刹车，适合已经把 AI 编程助手接进日常开发流程的人先看。">
+<meta name="twitter:image" content="https://opengraph.githubassets.com/8774c9f3dfc09aba6055837a61bda2df4254cc54092ca4c4d47b95932c28a27f/anthropics/claude-code/releases/tag/v2.1.333">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://creatememori.blog/#organization","name":"创忆录 MEMORI","alternateName":"创忆录","url":"https://creatememori.blog/","logo":{"@type":"ImageObject","url":"https://creatememori.blog/logo.png","width":128,"height":128},"sameAs":["https://github.com/creatememori/creatememori.github.io"]},{"@type":"WebSite","@id":"https://creatememori.blog/#website","url":"https://creatememori.blog/","name":"创忆录 MEMORI","alternateName":"创忆录","inLanguage":"zh-CN","potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://creatememori.blog/library.html?q={search_term_string}"},"query-input":"required name=search_term_string"},"publisher":{"@id":"https://creatememori.blog/#organization"}},{"@type":"Article","@id":"https://creatememori.blog/items/i-4y2b55.html#article","headline":"Claude Code 2.1.333——11 月 30 日发布：/code-review 开始读仓库根目录的 REVIEW.md","description":"这次更新让代码评审按仓库自己的规则来，并给长时间运行的助手加了一道刹车，适合已经把 AI 编程助手接进日常开发流程的人先看。","datePublished":"2026-12-01T12:00:00+08:00","dateModified":"2026-12-01T12:00:00+08:00","author":{"@id":"https://creatememori.blog/#organization"},"publisher":{"@id":"https://creatememori.blog/#organization"},"image":"https://opengraph.githubassets.com/8774c9f3dfc09aba6055837a61bda2df4254cc54092ca4c4d47b95932c28a27f/anthropics/claude-code/releases/tag/v2.1.333","mainEntityOfPage":"https://creatememori.blog/items/i-4y2b55.html","articleSection":"前端·AI","keywords":["前端·AI","工具与框架动态","高"],"isPartOf":{"@id":"https://creatememori.blog/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://creatememori.blog/"},{"@type":"ListItem","position":2,"name":"资源库","item":"https://creatememori.blog/library.html"},{"@type":"ListItem","position":3,"name":"前端·AI","item":"https://creatememori.blog/c/frontend-ai.html"},{"@type":"ListItem","position":4,"name":"Claude Code 2.1.333——11 月 30 日发布：/code-review 开始读仓库根目录的 REVIEW.md","item":"https://creatememori.blog/items/i-4y2b55.html"}]}]}</script>
 </head>
 <body style="--accent:#2F8F83">
 <a class="skip-link" href="#main">跳到正文</a>
@@ -51,7 +50,7 @@
   <header class="detail-hero">
     <div class="detail-kicker"><a href="/c/frontend-ai.html">前端·AI</a><span>工具与框架动态</span><em>MEMORI DETAIL / 028</em></div>
     <h1>Claude Code 2.1.333——11 月 30 日发布：/code-review 开始读仓库根目录的 REVIEW.md</h1>
-    <p class="detail-summary">本地代码评审现在遵循仓库根目录 REVIEW.md 的规则，可按其中规则降级或屏蔽检查项；</p>
+    <p class="detail-summary">这次更新让代码评审按仓库自己的规则来，并给长时间运行的助手加了一道刹车，适合已经把 AI 编程助手接进日常开发流程的人先看。</p>
     <div class="detail-meta">
       <span class="status status-ok">有效</span>
       <span>12-01 · 中午</span>
@@ -60,24 +59,29 @@
       <a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.333" target="_blank" rel="noopener noreferrer">原始来源 ↗</a>
     </div>
   </header>
-  <div class="detail-art" aria-hidden="true"><span>前端·AI</span><b>工具与框架动态</b><small>ARCHIVE / 028</small></div>
+  <figure class="detail-cover">
+  <img src="https://opengraph.githubassets.com/8774c9f3dfc09aba6055837a61bda2df4254cc54092ca4c4d47b95932c28a27f/anthropics/claude-code/releases/tag/v2.1.333" alt="Claude Code 2.1.333——11 月 30 日发布：/code-review 开始读仓库根目录的 REVIEW.md 的官方预览图" loading="eager" fetchpriority="high" decoding="async" referrerpolicy="no-referrer">
+  <figcaption><span>github.com</span></figcaption>
+</figure>
   <div class="detail-columns">
-    <div class="detail-content"><p class="detail-lead">本地代码评审现在遵循仓库根目录 REVIEW.md 的规则，可按其中规则降级或屏蔽检查项；工作流里可单独停掉一个失控 Agent 而不中断其余；另修了一批内存、CPU 占用与卡死问题。</p>
+    <div class="detail-content"><p class="detail-lead">Claude Code 在十一月三十日发布了二点一点三三三版本。这次更新的核心变化是，本地代码评审命令 /code-review 开始读取仓库根目录下的 REVIEW.md 文件，按其中的规则来评审代码。</p>
+<p>有了 REVIEW.md，团队可以把自己的评审标准写进仓库：哪些检查项要严格执行，哪些可以降级，哪些可以直接屏蔽，都由这份文件说了算。评审不再是千篇一律的通用规则，而是跟着每个仓库自己的约定走。对团队来说，REVIEW.md 的意义在于把评审标准变成仓库的一部分：新加入的成员不用靠口口相传就知道这个仓库看重什么，评审的时候也不会因为换了人就换了标准。哪些检查项降级、哪些屏蔽，都写在文件里，改动也有记录可查。工作流里单独停掉一个失控 Agent 的能力也很实用：出了问题的 Agent 停掉就行，其他 Agent 不用跟着停，整个流程不用从头再来。</p>
 <section class="detail-block detail-highlights">
       <h2>先看这几点</h2>
-      <ul><li>工作流里可单独停掉一个失控 Agent 而不中断其余；</li><li>另修了一批内存、CPU 占用与卡死问题。</li><li>归类在「前端·AI / 工具与框架动态」，12-01 中午收录。</li><li>原始入口在 github.com，收录时标记为「有效」。</li></ul>
+      <ul><li>本地代码评审 /code-review 开始读仓库根目录的 REVIEW.md</li><li>可按 REVIEW.md 的规则降级或屏蔽检查项</li><li>工作流里可单独停掉一个失控的 Agent，而不中断其余 Agent</li><li>修了一批内存、CPU 占用与卡死问题</li></ul>
     </section>
-<p>前端和 AI 的交叉已经不只是在编辑器里补全一行代码。这个分类关注 Agent 如何接进构建、测试、预览和部署，也关注框架、运行时与浏览器能力的新变化。 这条具体落在「工具与框架动态」，不是单独的一条链接，而是放回主题脉络里一起看。</p>
-<p>适合前端工程师、独立开发者和技术负责人。先判断它解决的是哪一段流程，再看维护成本、团队迁移代价和失败回滚；演示很顺，不等于生产可用。</p>
 <section class="detail-block detail-steps">
       <h2>怎么用</h2>
-      <ol><li>01 先定位它改变的是开发、构建、测试还是部署</li><li>02 看维护者、Issue 活跃度与最小可复现示例</li><li>03 生产接入前准备回滚、权限与成本边界</li></ol>
+      <ol><li>把 Claude Code 升级到二点一点三三三版本</li><li>在仓库根目录新建或完善 REVIEW.md，写下团队的评审规则</li><li>跑一次 /code-review，看看评审是否按 REVIEW.md 的规则执行</li><li>工作流里如果某个 Agent 失控，单独停掉它，不用中断整个流程</li></ol>
     </section>
-<aside class="detail-callout callout-warn">
-      <small>别忽略这一条</small>
-      <p>原站的额度、截止时间、可用地区或授权条款可能随时变化。收录状态只能代表整理时的判断，正式使用前请再核对一次原始页面。</p>
+<aside class="detail-callout callout-tip">
+      <small>提示</small>
+      <p>先写一份简单的 REVIEW.md 再跑评审：把最在意的几条规则写进去，比让评审按默认规则全量跑一遍更省时间。</p>
     </aside>
-<p>如果这条和你的项目相关，建议先把它放进「前端·AI」的待验证清单：先确认原始入口能打开，再用最小成本试一次。需要继续找同类资源时，从详情页右侧的同主题推荐或分类页继续浏览。</p></div>
+<aside class="detail-callout callout-info">
+      <small>注意</small>
+      <p>这次还修了一批内存、CPU 占用与卡死问题，之前遇到过卡顿的用户升级后可以留意一下表现有没有改善。</p>
+    </aside></div>
     <aside class="detail-aside">
       <div class="detail-aside-card">
         <small>收录信息</small>

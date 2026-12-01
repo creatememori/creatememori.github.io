@@ -1,46 +1,48 @@
 {
-  "summary": "12 月 1 日登 Show HN：多路 Claude Code CLI 并行跑 Linear 工单，Discord/Telegram 远程指挥，任务结果沉淀为仓库记忆；",
+  "summary": "多路 Claude Code CLI 并行跑 Linear 工单，改动先过评审门再发 PR，12 月 1 日登上 Show HN。",
+  "cover": {
+    "src": "https://repository-images.githubusercontent.com/1164521143/1d38d60f-ec3b-466f-aedf-84cfb8a5f98b",
+    "alt": "OpenSwarm——多 Agent 编排 + AI 代码评审门：Linear 工单自动变 PR，合并前先过安检 的官方预览图",
+    "credit": "github.com"
+  },
   "blocks": [
     {
       "type": "lead",
-      "text": "12 月 1 日登 Show HN：多路 Claude Code CLI 并行跑 Linear 工单，Discord/Telegram 远程指挥，任务结果沉淀为仓库记忆；更实用的是 review 门——改动先审，确认的问题在隔离沙箱里修好再复审，确定性检查全过才发 PR。注意：MIT 开源免费，模型费用自理（支持 OpenRouter、ChatGPT 订阅登录或 Ollama/LM Studio 本地模型）；仓库建于 2026 年 2 月，本次是 Show HN 亮相与评审门重构。"
+      "text": "OpenSwarm 是一个多 Agent 编排工具，12 月 1 日登上 Show HN。它让多路 Claude Code CLI 并行跑 Linear 工单，支持 Discord 与 Telegram 远程指挥，任务结果还会沉淀为仓库记忆。对同时推进多个工单的团队来说，它把并行开发的协调成本交给了机器。"
+    },
+    {
+      "type": "paragraph",
+      "text": "更实用的是它的评审门：改动先审，确认的问题在隔离沙箱里修好再复审，确定性检查全部通过才发 PR。这个流程把 AI 生成代码最让人不放心的环节管了起来：不是直接把改动推上去，而是先过审、修好、再审，最后才到人工面前。多 Agent 并行最怕的是互相干扰，OpenSwarm 把任务拆到不同工单、结果沉淀为仓库记忆，就是在管这件事。评审门的流程也值得单独试一遍：故意放一个有问题的改动进去，看它能不能在沙箱里修好、复审通过，再决定要不要把这道门接进自己的发布流程。先在小仓库跑通，再推广到主力项目。评审门通过之后也别直接合，人工再扫一遍关键改动，确认没问题再点合并。"
+    },
+    {
+      "type": "paragraph",
+      "text": "适合谁：用 Linear 管理开发任务的团队、同时跑多个 AI 编码任务的开发者，以及想给 AI 代码加一道质量关的技术负责人。仓库建于 2026 年 2 月，本次是 Show HN 亮相与评审门的重构，适合先在小项目上验证流程。"
     },
     {
       "type": "highlights",
       "title": "先看这几点",
       "items": [
-        "更实用的是 review 门——改动先审，确认的问题在隔离沙箱里修好再复审，确定性检查全过才发 PR。",
-        "注意：MIT 开源免费，模型费用自理（支持 OpenRouter、ChatGPT 订阅登录或 Ollama/LM Studio 本地模型）；",
-        "归类在「AI 实战 / AI 编程助手」，12-01 中午收录。",
-        "原始入口在 github.com，收录时标记为「有效」。"
+        "多路 Claude Code CLI 并行跑 Linear 工单",
+        "Discord 与 Telegram 远程指挥",
+        "评审门：先审、沙箱修复、复审再发 PR",
+        "任务结果沉淀为仓库记忆"
       ]
-    },
-    {
-      "type": "paragraph",
-      "text": "这里收的是能动手的 AI：模型、API、Agent 框架、自动化工作流、提示词方法和本地部署方案。每一条尽量保留运行条件、额度、依赖和失败边界。 这条具体落在「AI 编程助手」，不是单独的一条链接，而是放回主题脉络里一起看。"
-    },
-    {
-      "type": "paragraph",
-      "text": "适合独立开发者、内容创作者与小团队。先做最小验证，再谈规模化；涉及数据、隐私和付费调用时，先算清成本与权限，别让一次演示变成长期账单。"
     },
     {
       "type": "steps",
       "title": "怎么用",
       "items": [
-        "01 先用最小任务验证输入、输出和失败情况",
-        "02 核对额度、速率限制、数据去向与商用条款",
-        "03 把提示词、模型版本和依赖固定下来再复用"
+        "到 GitHub 仓库阅读部署与配置说明",
+        "接入 Linear，把工单交给 OpenSwarm 并行处理",
+        "用 Discord 或 Telegram 远程查看与指挥任务",
+        "等评审门通过后，再人工确认并合并 PR"
       ]
     },
     {
       "type": "callout",
-      "tone": "warn",
-      "title": "别忽略这一条",
-      "text": "原站的额度、截止时间、可用地区或授权条款可能随时变化。收录状态只能代表整理时的判断，正式使用前请再核对一次原始页面。"
-    },
-    {
-      "type": "paragraph",
-      "text": "如果这条和你的项目相关，建议先把它放进「AI 实战」的待验证清单：先确认原始入口能打开，再用最小成本试一次。需要继续找同类资源时，从详情页右侧的同主题推荐或分类页继续浏览。"
+      "tone": "tip",
+      "title": "提示",
+      "text": "MIT 开源免费，模型费用自理，支持 OpenRouter、ChatGPT 订阅登录或 Ollama、LM Studio 本地模型。先算好模型成本，再决定并行路数。"
     }
   ]
 }
