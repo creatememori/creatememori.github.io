@@ -1,0 +1,48 @@
+{
+  "summary": "11 月 27 日建库的 MIT 开源工具：不运行模型就能揪出 GGUF 文件里藏的恶意程序与被改过的聊天模板，还能输出一份权重不变的干净副本。",
+  "cover": {
+    "src": "https://opengraph.githubassets.com/6b3d3d06285b4ad05be3968e7d2a5da364b7f2f2cee5c8712ab7d2dcb2e4a811/Root0ne/gguf-radar",
+    "alt": "GGUF Radar——给本地大模型文件做安检：不运行模型就能查出 GGUF 文件里藏的恶意代码与被投毒的聊天模板，还能生成一份干净副本 的官方预览图",
+    "credit": "github.com"
+  },
+  "blocks": [
+    {
+      "type": "lead",
+      "text": "GGUF Radar 是 11 月 27 日建库的 MIT 开源工具，516 星。pip install gguf-radar 即可用：扫本地 GGUF 文件或 Hugging Face 模型，不运行模型就能揪出藏在权重后的恶意程序与被改过的聊天模板，还能输出一份权重不变的干净副本。"
+    },
+    {
+      "type": "highlights",
+      "title": "先看这几点",
+      "items": [
+        "不运行模型，就能查 GGUF 文件里的恶意代码",
+        "揪出被投毒的聊天模板",
+        "输出一份权重不变的干净副本",
+        "MIT 开源，pip install gguf-radar 即用，516 星"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "本地跑模型的习惯是“下载、加载、就跑”，但 GGUF 文件里除了权重还能藏别的东西：恶意代码、被改过的聊天模板，都可能在加载时被触发。GGUF Radar 的做法是不运行模型、先静态扫描，等于给模型文件做一次入境安检。对经常从公开渠道拉模型的人来说，这是一道成本很低的保险。"
+    },
+    {
+      "type": "paragraph",
+      "text": "适合在本地跑开源模型的用户、搭模型服务的团队，也适合做模型安全研究的开发者。养成习惯：来源不明的 GGUF 文件，先扫一遍再加载。"
+    },
+    {
+      "type": "steps",
+      "title": "怎么用",
+      "items": [
+        "pip install gguf-radar 安装",
+        "对本地 GGUF 文件或 Hugging Face 模型运行扫描",
+        "看报告：恶意程序与被改过的聊天模板会逐项列出",
+        "需要用的，输出一份权重不变的干净副本再加载"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "warn",
+      "title": "注意",
+      "text": "扫描只能发现已知的风险模式，不能保证文件绝对安全。来源可疑的模型，即使扫过也别轻易在联网环境加载。"
+    }
+  ]
+}

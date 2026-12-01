@@ -1,0 +1,48 @@
+{
+  "summary": "AI 写完应用先过安检：一条命令 npx sigship，本地跑 17 项检查，泄露的密钥、未验签的 Stripe 回调、没开行级安全的数据库表都能揪出来。",
+  "cover": {
+    "src": "https://sigship.dev/og/home.png",
+    "alt": "SIGSHIP——AI 写完应用先过安检：一条命令出 GO/NO-GO，17 项本地检查防上线翻车 的官方预览图",
+    "credit": "sigship.dev"
+  },
+  "blocks": [
+    {
+      "type": "lead",
+      "text": "SIGSHIP 是给 AI 写完的应用做上线前安检的工具：一条命令 npx sigship，本地跑 17 项检查，泄露的密钥、未验签的 Stripe 回调、没开行级安全的数据库表都能揪出来，只出 GO 才算做完，还能当 MCP 接进 Claude Code 让 Agent 自己把关。免费开源 MIT，离线运行代码不上传。"
+    },
+    {
+      "type": "highlights",
+      "title": "先看这几点",
+      "items": [
+        "一条命令 npx sigship，本地跑 17 项检查",
+        "揪出泄露密钥、未验签 Stripe 回调、未开行级安全的表",
+        "只出 GO 才算做完；可当 MCP 接进 Claude Code",
+        "免费开源 MIT，离线运行，代码不上传"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "AI 写代码快，但“能跑”和“能上生产”是两回事：密钥不小心写进代码、支付回调没验签、数据库表没开行级安全，这些都是 AI 常犯、人工 review 又容易漏的错。SIGSHIP 把 17 项高频翻车点做成一道本地安检，跑通了出 GO，跑不通就逐项修。对“Vibe Coding 出来就想上线”的人来说，这是一道便宜又必要的关卡。"
+    },
+    {
+      "type": "paragraph",
+      "text": "适合用 AI 写应用、准备上线的独立开发者与小团队，也适合做视频选题的创作者：建议标题「AI 写完代码先过安检！一条命令 17 项检查，密钥泄露当场揪出来」，演示揪出泄露密钥的过程很有冲击力。"
+    },
+    {
+      "type": "steps",
+      "title": "怎么用",
+      "items": [
+        "在项目目录运行 npx sigship",
+        "看 17 项检查结果，逐项修掉标出的问题",
+        "修完重跑，直到出 GO",
+        "想让 Agent 自己把关的，把 SIGSHIP 当 MCP 接进 Claude Code"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "warn",
+      "title": "注意",
+      "text": "GO 只代表这 17 项没发现严重问题，不等于通过安全审计。涉及支付与用户数据的项目，上线前仍建议做完整的安全评估。"
+    }
+  ]
+}

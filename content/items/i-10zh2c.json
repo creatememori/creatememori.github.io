@@ -1,0 +1,48 @@
+{
+  "summary": "11 月 30 日 Typography Gems 新发现的 Python 库：不用安装 FontForge 就能加载、编辑与保存 .sfd 文件，适合字体流水线与批量修复，MIT 开源。",
+  "cover": {
+    "src": "https://nekos.best/api/v2/neko/70d8275e-ebf8-46d8-b76b-0e38609fa351.png",
+    "alt": "装饰插图",
+    "credit": "插画作者：はみこ（nekos.best）"
+  },
+  "blocks": [
+    {
+      "type": "lead",
+      "text": "11 月 30 日 Typography Gems 新发现：sfdfont 0.0.2，一个纯 Python 库，不用安装 FontForge 就能加载、编辑与保存 .sfd 文件。轮廓、字形、字距类、查找表、锚点与 WOFF 元数据都能用脚本批量改，适合做字体流水线或批量修复。MIT 开源，pip install sfdfont 即用。"
+    },
+    {
+      "type": "highlights",
+      "title": "先看这几点",
+      "items": [
+        "纯 Python 读写 .sfd 文件，不用装 FontForge",
+        "轮廓、字形、字距类、查找表、锚点、WOFF 元数据都能批量改",
+        "适合字体流水线与批量修复",
+        "MIT 开源，pip install sfdfont 即用"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "字体工程师的痛点之一就是 FontForge 的安装与脚本环境：想批量改几百个字形，先得把一整套工具链装好。sfdfont 把 .sfd 的读写做成纯 Python 库，意味着批量修复、元数据统一、字距表调整这些活都能写进普通的 Python 脚本，塞进 CI 也行。对维护字库的人来说，这是把字体处理从“手艺活”变成“流水线”的关键一步。"
+    },
+    {
+      "type": "paragraph",
+      "text": "适合字体设计师、字库维护者与需要批量处理字体文件的开发者。刚接触字体文件格式的人也可以拿它当学习工具：读一个 .sfd 文件，看看轮廓与字距表长什么样。"
+    },
+    {
+      "type": "steps",
+      "title": "怎么用",
+      "items": [
+        "pip install sfdfont 安装",
+        "用脚本加载 .sfd 文件，查看轮廓与字距表",
+        "按需批量修改字形、字距类或 WOFF 元数据",
+        "保存回 .sfd，检查修改是否符合预期"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "warn",
+      "title": "注意",
+      "text": "0.0.2 首版，非常年轻。API 与文件兼容性都可能变，重要字体文件操作前先备份。"
+    }
+  ]
+}

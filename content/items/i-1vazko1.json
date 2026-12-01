@@ -1,0 +1,48 @@
+{
+  "summary": "11 月 30 日 Typography Gems 新发现：Vercel Geist 的圆角改作版，保持原有比例与节奏，9 字重可变与静态齐全，SIL OFL 1.1 免费商用。",
+  "cover": {
+    "src": "https://mishanaer.com/ui/geist-rounded/og-poster.jpg",
+    "alt": "Geist Rounded 1.000——Vercel Geist 的圆角版，界面字体的柔和选择 的官方预览图",
+    "credit": "mishanaer.com"
+  },
+  "blocks": [
+    {
+      "type": "lead",
+      "text": "11 月 30 日 Typography Gems 新发现：Geist Rounded 1.000，Vercel Geist 字体家族的圆角版。保持 Geist 的比例与节奏，圆角与笔画末端全部柔化，9 个字重（100–900）可变与静态齐全，TTF 与 WOFF2，拉丁与西里尔文，11 个样式集，附在线试字页。SIL OFL 1.1 免费商用。"
+    },
+    {
+      "type": "highlights",
+      "title": "先看这几点",
+      "items": [
+        "Geist 的比例与节奏，圆角与笔画末端全部柔化",
+        "9 字重（100–900），可变与静态齐全",
+        "TTF 与 WOFF2，拉丁与西里尔文，11 个样式集",
+        "附在线试字页，SIL OFL 1.1 免费商用"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Geist 本身是为界面设计的字体，笔画利落、节奏紧凑；圆角版把它的棱角磨掉，气质立刻柔和下来，适合需要亲和力的产品界面、教育类产品与儿童向内容。9 字重加可变字体，意味着从细到粗都能在同一族里解决，不用再拼别的字体补字重。"
+    },
+    {
+      "type": "paragraph",
+      "text": "适合做 Web 与 App 界面的设计师，尤其是在用 Geist 但觉得它太“硬”的项目里。先在在线试字页里敲几个真实文案看看，比只看字母表靠谱。"
+    },
+    {
+      "type": "steps",
+      "title": "怎么用",
+      "items": [
+        "打开在线试字页，输入真实界面文案试看",
+        "按需下载 TTF 或 WOFF2，可变版或静态版",
+        "在项目里按字重 100–900 搭配使用",
+        "注意拉丁与西里尔文的覆盖范围，中文项目需另配中文字体"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "warn",
+      "title": "注意",
+      "text": "这是非官方改作，仅正体、无斜体。需要斜体的场景要另想办法，商用前再确认一次授权说明。"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "summary": "11 月 30 日 Typography Gems 新发现的代码字体：以 Roboto Mono 为底、按 JetBrains Mono 的风格重塑，每处改动都有文档，SIL OFL 1.1 免费商用。",
+  "cover": {
+    "src": "https://nekos.best/api/v2/neko/3fbd4768-f289-4cab-a0b3-083d5d47561b.png",
+    "alt": "装饰插图",
+    "credit": "插画作者：ツユハ（nekos.best）"
+  },
+  "blocks": [
+    {
+      "type": "lead",
+      "text": "11 月 30 日 Typography Gems 新发现：Automata Mono 1.000，一款把 Roboto Mono 按 JetBrains Mono 风格重塑的代码字体。直脚 a、平板 r、加高 t——每处改动都有文档可查，不是凭感觉改的。5 个字重（Thin 到 Bold）各带斜体，连字走 calt 特性，可以一键关闭；带 hinting 的 TTF，支持 Homebrew 安装。SIL OFL 1.1 免费商用。"
+    },
+    {
+      "type": "highlights",
+      "title": "先看这几点",
+      "items": [
+        "Roboto Mono 为底，JetBrains Mono 风格重塑",
+        "直脚 a、平板 r、加高 t，每处改动都有文档",
+        "5 字重各带斜体，连字走 calt 特性、可一键关闭",
+        "带 hinting 的 TTF，支持 Homebrew 安装",
+        "SIL OFL 1.1 免费商用"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "代码字体的好坏藏在细节里：a 的脚直不直、r 的肩平不平、t 高不高，直接影响长代码的可读性。Automata Mono 的做法是把这些改动逐条写进文档，等于给了用户一张“改了什么、为什么改”的清单，选字体时不用靠玄学。连字用 calt 特性实现并允许一键关闭，也照顾了不喜欢连字的人。"
+    },
+    {
+      "type": "paragraph",
+      "text": "适合每天长时间看代码的开发者，也适合想换一款等宽字体但又舍不得 JetBrains Mono 手感的人。5 字重加斜体基本覆盖编辑器与终端的常用搭配。"
+    },
+    {
+      "type": "steps",
+      "title": "怎么用",
+      "items": [
+        "打开官方页面，按文档核对每处字形改动",
+        "用 Homebrew 安装，或下载带 hinting 的 TTF",
+        "在编辑器里把等宽字体设为 Automata Mono",
+        "不喜欢连字的，在编辑器里关闭 calt 特性"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "warn",
+      "title": "注意",
+      "text": "暂无 GitHub 正式 release。下载前确认来源是官方页面，留意后续版本更新渠道。"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "summary": "免费开源技能：一句 /unslop 让 Claude Code、Codex 先揪出紫渐变、发光卡片、emoji 标签这些典型 AI 味痕迹，再按产品本身定方向逐层改版。",
+  "cover": {
+    "src": "https://opengraph.githubassets.com/234f490fa131adfd6ad3af01a0006c87c1c69e8008ce33d80af9d80a6d672816/heydamir/unslop",
+    "alt": "unslop——专治 AI 味界面：免费开源技能让 Claude Code 把界面改得像人设计的 的官方预览图",
+    "credit": "github.com"
+  },
+  "blocks": [
+    {
+      "type": "lead",
+      "text": "unslop 是一个专治“AI 味界面”的免费开源技能。一句 /unslop，让 Claude Code、Codex 先揪出紫渐变、发光卡片、emoji 标签这些典型痕迹，再按产品本身定设计方向，逐层改间距、配色、文案与排版，改完像人设计的。CC BY 4.0 免费，2.4 万星；连只有链接的线上站也能改。"
+    },
+    {
+      "type": "highlights",
+      "title": "先看这几点",
+      "items": [
+        "一句 /unslop，在 Claude Code、Codex 里即用",
+        "先揪典型痕迹：紫渐变、发光卡片、emoji 标签",
+        "再按产品本身定方向，逐层改间距、配色、文案与排版",
+        "连只有链接的线上站也能改；CC BY 4.0 免费，2.4 万星"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "AI 生成的界面一眼就能认出来，问题往往不在单个元素，而在整套“默认审美”：紫渐变打底、卡片发光、emoji 当标签。unslop 的做法分两步：先系统性地揪出这些痕迹，再按产品本身的定位重新定方向——不是换一套模板，而是让界面长得像“这个产品该有的样子”。对用 AI 搭界面的团队来说，这比手动一条条改高效得多。"
+    },
+    {
+      "type": "paragraph",
+      "text": "适合用 Claude Code、Codex 做界面的开发者与独立开发者，也适合做视频选题的创作者：建议标题「AI 做的界面一眼就看出来？免费开源技能一句话去 AI 味」，演示前后对比效果直观。"
+    },
+    {
+      "type": "steps",
+      "title": "怎么用",
+      "items": [
+        "去 GitHub 克隆仓库，装成 Claude Code / Codex 技能",
+        "在项目里敲 /unslop，让它先列出界面上的 AI 味痕迹",
+        "按产品定位定设计方向，逐层改版",
+        "配图生成走 fal 等平台时按次付费，每次会先征求确认"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "info",
+      "title": "提示",
+      "text": "作者另有付费人工改版服务，技能本身免费。改版效果取决于产品定位是否明确，先想清楚“这个产品该长什么样”再动手。"
+    }
+  ]
+}

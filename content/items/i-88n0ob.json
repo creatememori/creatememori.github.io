@@ -1,0 +1,48 @@
+{
+  "summary": "Mistral 11 月 30 日发布的多模态向量模型：图片、短视频与多语种文本共用一个 1024 维向量空间，Apache 2.0 开源，单张 H100 就能部署。",
+  "cover": {
+    "src": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/mistralai/Mistral-Multimodal-Embed-1B.png",
+    "alt": "Mistral Multimodal Embed（Clipstral）——开源权重多模态向量模型：一句话搜图搜视频 的官方预览图",
+    "credit": "huggingface.co"
+  },
+  "blocks": [
+    {
+      "type": "lead",
+      "text": "Mistral 11 月 30 日发布 Mistral Multimodal Embed（又名 Clipstral），1.24B 参数的多模态向量模型。图片、短视频与多语种文本被放进同一个 1024 维向量空间：一段文字能搜图、一段视频能搜视频，还能直接做零样本分类。Apache 2.0 开源，单张 H100 即可部署。"
+    },
+    {
+      "type": "highlights",
+      "title": "先看这几点",
+      "items": [
+        "图片、短视频、多语种文本共用一个 1024 维向量空间",
+        "文字搜图、视频搜视频、零样本分类都能做",
+        "37 项零样本基准里，4B 以下参数段检索最强",
+        "Apache 2.0 开源，单张 H100 即可部署"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "它的实用价值在于“一个模型管三种模态”。以往做图文检索、视频检索、分类往往要接不同的模型，Clipstral 把它们统一成一套向量：建库时图片、视频、文本都转成向量，查询时按相似度排序。对想给自己的素材库、文档库加语义搜索的团队来说，部署成本明显低了。"
+    },
+    {
+      "type": "paragraph",
+      "text": "适合做检索、推荐、内容审核与素材管理的开发者，也适合想在本地搭一个“以文搜图”工具的个人用户。1.24B 的体量不算大，单卡能跑，就不用为了一个向量模型再搭一套推理集群。"
+    },
+    {
+      "type": "steps",
+      "title": "怎么用",
+      "items": [
+        "去 Hugging Face 模型页查看模型卡与示例代码",
+        "按文档加载模型，把图片、视频、文本转成向量入库",
+        "查询时把问题同样转成向量，按相似度排序返回结果",
+        "部署时留意加载需要 trust_remote_code，按官方说明配置"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "warn",
+      "title": "注意",
+      "text": "加载模型需要 trust_remote_code，意味着会执行模型仓库里的远程代码。只从官方 mistralai 账号拉取，部署前核对仓库地址，不要用不明来源的镜像。"
+    }
+  ]
+}

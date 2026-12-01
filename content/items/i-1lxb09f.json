@@ -1,0 +1,49 @@
+{
+  "summary": "Timson AI Academy 的免费 Python 入门课：零基础直奔 AI 应用，6 模块约 5.5 小时，每段代码都是浏览器里可运行可改的 live cell，结课有测验与证书。",
+  "cover": {
+    "src": "https://timsonaiacademy.com/assets/img/og-image.png",
+    "alt": "Python for AI——Timson AI Academy 免费 Python 入门课：6 模块约 5.5 小时，浏览器里直接跑代码，讲 pandas 与安全调用 AI 模型 API 的官方预览图",
+    "credit": "timsonaiacademy.com"
+  },
+  "blocks": [
+    {
+      "type": "lead",
+      "text": "Python for AI 是 Timson AI Academy 的免费 Python 入门课，11 月 30 日更新。零基础学 Python、直奔 AI 应用：6 个模块约 5.5 小时，讲变量、字典、pandas、文件与 JSON、安全调用 AI 模型 API（密钥放 secrets、不写进代码）、结构化输出与 MCP；结课用 AI 给客户评论分类、做周报项目。每段代码都是浏览器里可运行可改的 live cell，不用装环境；结课有测验与证书。"
+    },
+    {
+      "type": "highlights",
+      "title": "先看这几点",
+      "items": [
+        "零基础直奔 AI 应用，6 模块约 5.5 小时",
+        "变量、字典、pandas、文件与 JSON、安全调用 AI 模型 API",
+        "密钥放 secrets、不写进代码；结构化输出与 MCP",
+        "每段代码都是浏览器 live cell，不用装环境",
+        "结课有测验与证书"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "这门课的定位很清晰：不教“Python 语言大全”，只教“够用、能接 AI”的部分。把密钥放 secrets 而不是写进代码、结构化输出、MCP 这些内容放在入门课里，说明它瞄准的是“学完就能动手做 AI 小应用”的人，而不是“先学半年语法再说”的人。浏览器 live cell 则去掉了装环境这道最劝退的坎。"
+    },
+    {
+      "type": "paragraph",
+      "text": "适合零基础但想快速上手 AI 应用的学习者，也适合想补一块“Python 接 AI”短板的职场人。每天抽半小时，一周左右能走完 6 个模块。"
+    },
+    {
+      "type": "steps",
+      "title": "怎么学",
+      "items": [
+        "打开课程页，按 6 个模块顺序学习",
+        "每段代码直接在浏览器 live cell 里运行、改着玩",
+        "学到 API 调用时，按课程要求把密钥放 secrets",
+        "结课完成评论分类与周报项目，参加测验拿证书"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "tip",
+      "title": "提示",
+      "text": "密钥管理是这门课反复强调的习惯：任何时候都不要把 API 密钥写进代码或公开仓库。养成这个习惯比多学一个库更重要。"
+    }
+  ]
+}

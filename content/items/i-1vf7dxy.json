@@ -1,0 +1,48 @@
+{
+  "summary": "11 月 22 日 Product Hunt 上线的免费安卓学编程 App：Python、Java、C++、Kotlin、JavaScript 五门语言共 75 节短课，内置编辑器点运行即看结果。",
+  "cover": {
+    "src": "https://play-lh.googleusercontent.com/8KadMV4kfcJZF9k73gEEDgyeAeTxaismf1M52fwaajxS_CxvdSw2G-w6NH96pyQPgPJ7CG-SI1Z0gm1gJ4at=s0-br30",
+    "alt": "CodeLearn Pro——免费安卓学编程 App：五门语言 75 节短课，每课只讲一个概念，内置编辑器点运行即看结果 的官方预览图",
+    "credit": "play.google.com"
+  },
+  "blocks": [
+    {
+      "type": "lead",
+      "text": "CodeLearn Pro 是 11 月 22 日在 Product Hunt 上线的免费安卓学编程 App。Python、Java、C++、Kotlin、JavaScript 五门语言共 75 节短课，每课只讲一个概念：短讲解加可运行示例加内置编辑器，点 Run Code 秒看输出；练完有题、能收藏、能搜。完全免费。"
+    },
+    {
+      "type": "highlights",
+      "title": "先看这几点",
+      "items": [
+        "五门语言：Python、Java、C++、Kotlin、JavaScript",
+        "75 节短课，每课只讲一个概念",
+        "内置编辑器，点 Run Code 秒看输出",
+        "练完有题、能收藏、能搜；完全免费"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "“每课只讲一个概念”是这款 App 最关键的设计：学编程最怕一节课塞十个概念，学完哪个都没记住。短课加即时运行的组合，适合碎片时间——通勤路上学一个概念、随手跑两行代码，比攒着周末啃大部头更容易坚持。五门语言共用一套学习节奏，换语言也不用重新适应。"
+    },
+    {
+      "type": "paragraph",
+      "text": "适合想利用碎片时间学编程的新手，也适合想快速过一遍第二语言语法的开发者。安卓用户直接装，iOS 用户先确认上架情况。"
+    },
+    {
+      "type": "steps",
+      "title": "怎么用",
+      "items": [
+        "在 Google Play 免费下载安装",
+        "选一门语言，从短课顺序开始",
+        "每课看完讲解，在内置编辑器里点 Run Code 跑示例",
+        "练完做题，收藏重点，方便回头复习"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "info",
+      "title": "提示",
+      "text": "文件操作、面向对象、API 与完整项目教程标注为即将推出。当前版本更适合入门与语法阶段，进阶内容可以等后续更新。"
+    }
+  ]
+}

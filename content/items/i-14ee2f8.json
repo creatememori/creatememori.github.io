@@ -1,0 +1,48 @@
+{
+  "summary": "开源的中文 Web 字体方案：收录 80 款免费商用中文字族，cn-font-split 切分片、cn-font-replacer 几行代码换全站中文字体。",
+  "cover": {
+    "src": "https://nekos.best/api/v2/neko/c4d72832-f6a3-4184-9693-3c12f449de1a.png",
+    "alt": "装饰插图",
+    "credit": "插画作者：Yukizawa雪泽（nekos.best）"
+  },
+  "blocks": [
+    {
+      "type": "lead",
+      "text": "中文网字计划是一个开源的中文 Web 字体方案，收录 80 款免费商用中文字族。核心是两件工具：cn-font-split 把单字重切成 unicode-range 分片，cn-font-replacer 几行代码换全站中文字体；另有字图 CDN 与 npm 包。"
+    },
+    {
+      "type": "highlights",
+      "title": "先看这几点",
+      "items": [
+        "收录 80 款免费商用中文字族",
+        "cn-font-split：按 unicode-range 切分片，按需加载",
+        "cn-font-replacer：几行代码换全站中文字体",
+        "另有字图 CDN 与 npm 包，开源免费"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "中文 Web 字体的老大难是体积：一套中文字体动辄几 MB，全量加载页面就卡。中文网字计划的解法是分片：cn-font-split 把字体按 unicode-range 切成小块，页面用到哪个字才加载哪块；cn-font-replacer 则把“换全站字体”压缩到几行代码。对中文网站来说，这套组合拳直接解决了“想用好看的中文字体，又怕拖慢页面”的矛盾。"
+    },
+    {
+      "type": "paragraph",
+      "text": "适合做中文网站排版、想摆脱系统默认字体的前端与设计师。80 款免费商用字族基本覆盖常见风格，先挑一款顺眼的，再按文档接分片。"
+    },
+    {
+      "type": "steps",
+      "title": "怎么用",
+      "items": [
+        "打开中文网字计划站面，从 80 款字族里挑一款",
+        "用 cn-font-split 把字体切成 unicode-range 分片",
+        "用 cn-font-replacer 几行代码接入全站",
+        "需要字图或 npm 包的，按文档选用"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "tip",
+      "title": "提示",
+      "text": "分片加载的前提是字体文件本身支持切分。接入后用真实页面测一下首屏加载，确认分片生效再上线。"
+    }
+  ]
+}

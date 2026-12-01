@@ -1,0 +1,48 @@
+{
+  "summary": "免费开源的互动 SQL 教材：180 课、6 条线从关系代数讲到 B+Tree、MVCC 与列式 OLAP，配 18 个从零实现数据库引擎的实验，浏览器里直接跑。",
+  "cover": {
+    "src": "https://sql-in-depth.vedgupta.in/assets/og/home.png",
+    "alt": "SQL in Depth——免费开源的互动 SQL 教材：180 课、18 个从零实现数据库引擎实验，浏览器里直接跑 SQLite 与 PostgreSQL 的官方预览图",
+    "credit": "sql-in-depth.vedgupta.in"
+  },
+  "blocks": [
+    {
+      "type": "lead",
+      "text": "SQL in Depth 是一本免费开源的互动 SQL 教材，与 11 月 24–25 日已分享的《DSA in Depth》《System Design in Depth》同一作者的三部曲之三。180 课、6 条线，从关系代数、窗口函数讲到 B+Tree、MVCC 与列式 OLAP，配 18 个从零实现数据库引擎的实验，浏览器里直接跑 SQLite 3 与 PostgreSQL 18。零账号、零付费墙；MIT 与 CC BY 4.0 开源。"
+    },
+    {
+      "type": "highlights",
+      "title": "先看这几点",
+      "items": [
+        "180 课、6 条线：关系代数到 B+Tree、MVCC、列式 OLAP",
+        "18 个从零实现数据库引擎的实验",
+        "浏览器里直接跑 SQLite 3 与 PostgreSQL 18",
+        "零账号、零付费墙；MIT 与 CC BY 4.0 开源"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "多数 SQL 教材停在“会写查询”就收尾，这本教材的野心在后半程：窗口函数之后讲 B+Tree、MVCC、列式 OLAP，等于把“SQL 怎么用”与“数据库为什么这么设计”连起来了。18 个从零实现数据库引擎的实验更是少见——自己写一遍存储与查询，索引为什么快、事务为什么需要锁，就不再是背下来的结论。"
+    },
+    {
+      "type": "paragraph",
+      "text": "适合想把 SQL 从“会用”学到“懂原理”的开发者，也适合备战面试、补数据库内功的学生。按 6 条线顺序走，比零散刷题系统得多。"
+    },
+    {
+      "type": "steps",
+      "title": "怎么学",
+      "items": [
+        "打开教材，按 6 条线从关系代数开始",
+        "每课在浏览器里直接跑 SQLite 与 PostgreSQL 示例",
+        "做到实验部分，跟着从零实现数据库引擎的部件",
+        "需要离线或二次开发的，按 MIT 与 CC BY 4.0 协议使用"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "info",
+      "title": "提示",
+      "text": "同一作者的前两部《DSA in Depth》《System Design in Depth》已收录在本库，三部曲对照着学，数据结构、系统设计与数据库能连成一条线。"
+    }
+  ]
+}

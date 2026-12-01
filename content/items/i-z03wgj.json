@@ -1,0 +1,52 @@
+{
+  "summary": "30 多张图讲透 Pi、OpenCode、Hermes、OpenClaw 四大开源 Agent 骨架的异同，从 600 行教学版 TinyAgent 一路讲到生产级实现，选型前必读。",
+  "cover": {
+    "src": "https://substackcdn.com/image/fetch/$s_!O6ao!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa4ed0d90-d517-4254-9ca3-56c1434d6cd7_2048x1512.png",
+    "alt": "Agent Harness 可视化指南——30 多张图讲透 Pi、OpenCode、Hermes、OpenClaw 四大开源 Agent 骨架 的官方预览图",
+    "credit": "newsletter.maartengrootendorst.com"
+  },
+  "blocks": [
+    {
+      "type": "lead",
+      "text": "Agent Harness 可视化指南用 30 多张图讲透 Pi、OpenCode、Hermes、OpenClaw 四大开源 Agent 骨架的异同，从 600 行教学版 TinyAgent 一路讲到生产级实现，选型前必读。"
+    },
+    {
+      "type": "highlights",
+      "title": "先看这几点",
+      "items": [
+        "30 多张图讲透四大开源 Agent 骨架",
+        "Pi、OpenCode、Hermes、OpenClaw 的异同",
+        "从 600 行教学版 TinyAgent 讲到生产级实现",
+        "选型前必读"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Agent 骨架选型最怕“只看名字”：四个项目都能跑 Agent，但循环方式、工具调用、状态管理各不相同。用 30 多张图把异同画出来，比读四份文档更快建立直觉；从 600 行教学版 TinyAgent 起步，再一路讲到生产级实现，等于同时给了“最小可理解版本”与“真实世界版本”两条学习路径。"
+    },
+    {
+      "type": "paragraph",
+      "text": "适合正在选 Agent 骨架的开发者、想理解 Agent 内部结构的工程师，也适合做技术选型的团队负责人。读之前先想清楚自己的场景：要的是简单可控，还是功能全面。"
+    },
+    {
+      "type": "steps",
+      "title": "怎么读",
+      "items": [
+        "打开指南，先看四大骨架的对比总图",
+        "从 600 行 TinyAgent 入手，理解最小循环",
+        "对照生产级实现，看各骨架在真实场景的取舍",
+        "结合自己的场景做选型"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "看这类可视化指南，重点不在记住每张图，而在建立“骨架之间差在哪”的直觉：循环方式、工具调用、状态管理，各骨架的取舍不同。从 600 行教学版 TinyAgent 入手，先理解最小循环，再对照生产级实现看真实场景的取舍，最后结合自己的场景做选型，顺序别反。"
+    },
+    {
+      "type": "callout",
+      "tone": "info",
+      "title": "提示",
+      "text": "指南讲的是“骨架”层面的异同，不是完整评测。选型前最好再跑一次最小 demo，验证与自己的工具链是否合拍。"
+    }
+  ]
+}
