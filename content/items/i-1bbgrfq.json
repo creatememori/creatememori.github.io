@@ -1,46 +1,48 @@
 {
-  "summary": "建议标题「Linear 工单自动变 PR！",
   "blocks": [
     {
-      "type": "lead",
-      "text": "建议标题「Linear 工单自动变 PR！多路 AI 并行干活，合并前先过安检」。源场：AI 实战 12-01 中午场。领取/验证步骤：GitHub 仓库 MIT 开源免费；多路 Claude Code CLI 并行跑 Linear 工单，Discord/Telegram 远程指挥，任务结果沉淀为仓库记忆；review 门先审、沙箱里修好再复审，确定性检查全过才发 PR。注意：模型费用自理（OpenRouter、ChatGPT 订阅登录或 Ollama/LM Studio 本地模型）。"
+      "text": "建议标题「Linear 工单自动变 PR！多路 AI 并行干活，合并前先过安检」。源场：AI 实战 12-01 中午场。OpenSwarm 是 GitHub 上 MIT 开源的免费工具，让多路 Claude Code CLI 并行跑 Linear 工单，支持 Discord 与 Telegram 远程指挥，任务结果沉淀为仓库记忆；提交前先过一道 review 门，在沙箱里修好再复审，确定性检查全过才发 PR。",
+      "type": "lead"
     },
     {
-      "type": "highlights",
+      "items": [
+        "多路 Claude Code CLI 并行处理 Linear 工单",
+        "Discord 与 Telegram 远程指挥，任务结果沉淀为仓库记忆",
+        "review 门先审，沙箱里修好再复审，检查全过才发 PR",
+        "MIT 开源免费；模型费用自理，支持 OpenRouter、ChatGPT 订阅登录或本地模型"
+      ],
       "title": "先看这几点",
+      "type": "highlights"
+    },
+    {
+      "text": "AI 编程工具多，但把工单、并行执行、评审与记忆串成一条完整流水线的并不多。OpenSwarm 的看点在两处：一是多路并行加远程指挥，适合需要同时推进多个任务的团队；二是 review 门与沙箱复审的设计，先审后合，降低了自动提交代码的风险。对做 AI 编程实战类内容的创作者来说，演示效果直观，流程也容易讲清楚。",
+      "type": "paragraph"
+    },
+    {
       "items": [
-        "多路 AI 并行干活，合并前先过安检」。",
-        "源场：AI 实战 12-01 中午场。",
-        "归类在「YouTube 选题 / AI 编程助手」，12-01 晚收录。",
-        "原始入口在 github.com，收录时标记为「有效」。"
-      ]
-    },
-    {
-      "type": "paragraph",
-      "text": "这个分类不整理“新闻摘要”，而是把一条资源翻译成内容：观众为什么会点开、开头怎么证明、过程中要展示什么、哪里最容易翻车。每条都尽量附一个可用的标题方向。 这条具体落在「AI 编程助手」，不是单独的一条链接，而是放回主题脉络里一起看。"
-    },
-    {
-      "type": "paragraph",
-      "text": "适合做工具测评、AI 教程、设计拆解与科技解释类内容的人。先验证再拍，别把厂商口径直接念成结论；涉及价格、额度和截止日时，拍前再核对一次。"
-    },
-    {
-      "type": "steps",
+        "打开 GitHub 仓库，确认 MIT 开源协议与部署说明",
+        "接入 Linear，把工单分给多路 Claude Code CLI 并行处理",
+        "用 Discord 或 Telegram 远程查看进度、指挥任务",
+        "等 review 门与确定性检查全部通过，再确认 PR 发出"
+      ],
       "title": "怎么用",
-      "items": [
-        "01 先亲手跑通，再决定是测评、教程还是观点",
-        "02 开头给结果或冲突，中段展示过程与限制",
-        "03 价格、额度、截止日拍前复核，注明官方口径"
-      ]
+      "type": "steps"
     },
     {
-      "type": "callout",
-      "tone": "warn",
+      "text": "工具本身免费，但模型费用自理：可以用 OpenRouter、ChatGPT 订阅登录，也可以用 Ollama 或 LM Studio 接本地模型。正式用之前先算好模型开销，别只看工具免费就上手。",
       "title": "别忽略这一条",
-      "text": "原站的额度、截止时间、可用地区或授权条款可能随时变化。收录状态只能代表整理时的判断，正式使用前请再核对一次原始页面。"
+      "tone": "warn",
+      "type": "callout"
     },
     {
-      "type": "paragraph",
-      "text": "如果这条和你的项目相关，建议先把它放进「YouTube 选题」的待验证清单：先确认原始入口能打开，再用最小成本试一次。需要继续找同类资源时，从详情页右侧的同主题推荐或分类页继续浏览。"
+      "text": "如果你关注 AI 编程提效，这个项目值得放进选题清单。先在小仓库里跑通一次完整流程，确认评审门与并行调度的实际表现，再决定要不要做成一期实战视频。对小团队来说，这套流程的意义在于把 AI 从单点助手变成了可编排的流水线：工单进来、并行执行、评审把关、结果沉淀，每一步都有据可查。等流程跑顺了，再考虑扩大规模，比一上来就全量接入稳妥得多。",
+      "type": "paragraph"
     }
-  ]
+  ],
+  "cover": {
+    "alt": "OpenSwarm——多 Agent 编排 + AI 代码评审门，Linear 工单自动变 PR 的官方预览图",
+    "credit": "github.com",
+    "src": "https://repository-images.githubusercontent.com/1164521143/1d38d60f-ec3b-466f-aedf-84cfb8a5f98b"
+  },
+  "summary": "一个开源多 Agent 编排工具：多路 Claude Code 并行处理 Linear 工单，评审通过后才自动发 PR。适合关注 AI 编程工作流的创作者。"
 }
