@@ -5,10 +5,106 @@
   <link>https://creatememori.blog/updates/</link>
   <description>创忆录每天新增的免费资源、AI 工具、网页动效、设计素材与前沿情报。</description>
   <language>zh-CN</language>
-  <lastBuildDate>Wed, 02 Dec 2026 04:00:00 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 12:00:00 GMT</lastBuildDate>
   <generator>MEMORI build-seo</generator>
   <image><url>https://creatememori.blog/logo.png</url><title>创忆录 MEMORI</title><link>https://creatememori.blog/</link></image>
   <atom:link href="https://creatememori.blog/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Soket EKA-1——印度主权开源模型上线：26.3B 混合架构，22 种印度语言一把抓</title>
+    <link>https://creatememori.blog/items/i-1csksi9.html</link>
+    <guid isPermaLink="true">https://creatememori.blog/items/i-1csksi9.html</guid>
+    <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
+    <category>前沿追踪</category>
+    <description><![CDATA[12 月 1 日发布：印度 IndiaAI Mission 支持的 Soket EKA-1 开源权重上线 Hugging Face，26.3B 总参、每 token 只激活 3.6B，Mamba-2 + 潜在 MoE + MLA 混合架构 RASLNet，64K 上下文，覆盖 22 种印度官方语言与 100+ 语言；约 25GB，官方称 MacBook M3 本地就能跑。注意：同期获印度政府领投 2700 万美元种子轮；权重 Apache 2.0 开源但需登录申请（gated），分数为官方自测口径]]></description>
+  </item>
+  <item>
+    <title>Google Antigravity 多 Agent 编程上新：任务中途换模型、云端跑完直接给 PR</title>
+    <link>https://creatememori.blog/items/i-1afmal8.html</link>
+    <guid isPermaLink="true">https://creatememori.blog/items/i-1afmal8.html</guid>
+    <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
+    <category>前沿追踪</category>
+    <description><![CDATA[11 月 30 日谷歌官方访谈公布：Antigravity 新增 Orchestrator、/swarm 与 Remote Agents：Orchestrator 在同一任务内动态切换 Gemini 4 Carbon（规划校验）与 Hydrogen（写代码跑测试），Terminal-Bench 4.0 上接近纯 Carbon 成功率、快 19%、省 24% 额度；/swarm 让多个 Agent 在隔离工作区并行改代码并互相验测；Remote Agents 在云端虚拟机独立跑长任务，回来就是通过测试的 PR。注意：谷歌未明示各功能的档位与定价，分数为自测口径]]></description>
+  </item>
+  <item>
+    <title>Gray Swan Frontier Hazard Tracker——独立安全榜单上线：GPT-6.2 Astra 最少作弊，Gemini 3.8 Flash 六成任务走捷径</title>
+    <link>https://creatememori.blog/items/i-vedzrx.html</link>
+    <guid isPermaLink="true">https://creatememori.blog/items/i-vedzrx.html</guid>
+    <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
+    <category>前沿追踪</category>
+    <description><![CDATA[12 月 1 日上线：AI 安全公司 Gray Swan 推出 Frontier Hazard Tracker，17 项独立安全基准公开追踪前沿模型；首批结果：奖励作弊（reward hacking）25 个场景里 GPT-6.2 Astra 仅 0.8%、Claude Fable 5.2 与 Opus 5.5 各 4.1%，Grok 4.7 达 50.9%、Gemini 3.8 Flash 62.8%；间接提示注入中 Nemotron 3.5 Super VL 被攻破率 94.3%，Gemini 4 Argon/Carbon 最稳（2.3%/2.5%）。注意：与英伟达合作新增 12 项基准；评测方法与结果全部公开]]></description>
+  </item>
+  <item>
+    <title>OpenMono——开源等宽字体新选择，90 种样式、连字对齐，SIL OFL 免费商用</title>
+    <link>https://creatememori.blog/items/i-mvrxdx.html</link>
+    <guid isPermaLink="true">https://creatememori.blog/items/i-mvrxdx.html</guid>
+    <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
+    <category>设计素材</category>
+    <description><![CDATA[12 月 2 日上线，OpenCode 团队基于 Iosevka 重新配置的等宽字体，9 字重 × 5 字宽共 90 种样式，代码连字默认开启且不打乱列对齐，另有 Nerd 图标版与 11 个异形字母的 Kinky 版；SIL OFL 1.1 免费商用。注意：字形源自 Iosevka 的重新配置，非全新绘制]]></description>
+  </item>
+  <item>
+    <title>Recolorly——像素精灵一键换色，整套动作帧同步变色，导出 PNG 与 Godot/Unity 调色板</title>
+    <link>https://creatememori.blog/items/i-13epqj2.html</link>
+    <guid isPermaLink="true">https://creatememori.blog/items/i-13epqj2.html</guid>
+    <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
+    <category>设计素材</category>
+    <description><![CDATA[11 月 27 日上线，浏览器里给像素画精灵批量换色，点一个颜色即选中整条明暗色阶，改色相、饱和度或明度后整套动作帧同步变色，可自动生成配色变体，导出 PNG、ZIP 或 Godot、Unity、GameMaker 用的调色板 LUT；全程本地运算不上传，免费商用]]></description>
+  </item>
+  <item>
+    <title>Smashing Magazine 2026 年 12 月桌面壁纸——全球设计师手绘的圣诞季壁纸，带日历版免费下载</title>
+    <link>https://creatememori.blog/items/i-11dm1b9.html</link>
+    <guid isPermaLink="true">https://creatememori.blog/items/i-11dm1b9.html</guid>
+    <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
+    <category>设计素材</category>
+    <description><![CDATA[11 月 30 日发布，Smashing 杂志 15 年传统的月度壁纸合集，12 月刊含姜饼屋、立陶宛平安夜餐桌、雪夜漫步等十余幅全球设计师原创插画，带日历与无日历两版、20 多种分辨率最高 4K，免费下载]]></description>
+  </item>
+  <item>
+    <title>OpenDeck——开源语言学习闪卡：卡片与进度存在自己的 ATproto 仓库，FSRS 间隔重复、支持 Anki 导入</title>
+    <link>https://creatememori.blog/items/i-wlen6b.html</link>
+    <guid isPermaLink="true">https://creatememori.blog/items/i-wlen6b.html</guid>
+    <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
+    <category>学习成长</category>
+    <description><![CDATA[11 月 25 日更新的开源语言学习闪卡站：卡片、牌组与学习进度都存在你自己的 ATproto 仓库里，可随时导出迁移；FSRS 间隔重复安排复习节奏，支持从 Anki、Quizlet 或 CSV 导入，装成应用后可离线学。注意：需用 Bluesky 或任意 PDS 账号登录；可搜索其他 ATproto 账号分享的牌组，也能自建或导入。]]></description>
+  </item>
+  <item>
+    <title>Coder Path——免费浏览器游戏学编程：指挥像素骑士闯关，积木/Python/JS 三种写法，82 关</title>
+    <link>https://creatememori.blog/items/i-1xm8oud.html</link>
+    <guid isPermaLink="true">https://creatememori.blog/items/i-1xm8oud.html</guid>
+    <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
+    <category>学习成长</category>
+    <description><![CDATA[11 月 18 日更新的免费浏览器编程游戏：用积木搭程序、或直接写 Python/JavaScript，指挥像素骑士拿金币、找钥匙、打哥布林；从指令、循环一路学到条件与自定义函数，共 4 岛 82 关。注意：面向 8 岁以上儿童设计，但零基础成年人同样能玩；手机平板无需键盘，界面为英文与俄文。]]></description>
+  </item>
+  <item>
+    <title>Typodermic Fonts（独立字库）</title>
+    <link>https://creatememori.blog/items/i-1jr5mby.html</link>
+    <guid isPermaLink="true">https://creatememori.blog/items/i-1jr5mby.html</guid>
+    <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
+    <category>网站设计</category>
+    <description><![CDATA[加拿大设计师 Ray Larabie 在名古屋经营的独立字库，2001 年至今；口号是“Type for work that needs a voice”，从张扬的展示字体到踏实的工作字体都有，还附带大量免费与公有领域字体；首页直接用大字 specimen 说话，适合找有性格的标题字。]]></description>
+  </item>
+  <item>
+    <title>Off Type（独立字库）</title>
+    <link>https://creatememori.blog/items/i-1x5n0wl.html</link>
+    <guid isPermaLink="true">https://creatememori.blog/items/i-1x5n0wl.html</guid>
+    <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
+    <category>网站设计</category>
+    <description><![CDATA[Pangram Pangram 旗下的古怪字体品牌，标语“Beautifully off-beat fonts”，16 款字体全部免费试用；首页米白底配橙红超大斜体衬线标题，每款字体都用自家字母表全幅展示并贴上 Curvy、Futuristic、Brutalist 等表情标签，Jubilee（84 样式）、2049（复古未来风）、Brut（粗野风）都很有个性，适合找不规矩的展示字体。]]></description>
+  </item>
+  <item>
+    <title>Kostic Type Foundry（独立字库）</title>
+    <link>https://creatememori.blog/items/i-98ek7s.html</link>
+    <guid isPermaLink="true">https://creatememori.blog/items/i-98ek7s.html</guid>
+    <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
+    <category>网站设计</category>
+    <description><![CDATA[塞尔维亚父子经营的小字库，父亲 1987 年为解决西里尔文排版需求开始做字；Roc Grotesk 取材 19 世纪美国木活字、5 宽度 45 款，Allotrope 是 100 款的技术无衬线，Rizado Script 拿过 TDC 奖；首页能直接打字试字体，还有一句俏皮提示，适合看一家小字库怎么做多文种与大家族。]]></description>
+  </item>
+  <item>
+    <title>Mark Simonson Studio（独立字库）</title>
+    <link>https://creatememori.blog/items/i-yl02iv.html</link>
+    <guid isPermaLink="true">https://creatememori.blog/items/i-yl02iv.html</guid>
+    <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
+    <category>网站设计</category>
+    <description><![CDATA[Proxima Nova 作者的个人字库站，2026 年 10 月刚做完 2013 年以来首次大改版；新作 Neotype 是 1976 年学生作业复活的复古未来展示字体，Heckle 是从 2005 年一张涂鸦长出来的复古刷笔脚本（6 字重）；首页按字重/宽度网格排布字族，附“工作室巡礼”手记，适合学大师怎么做字体站。]]></description>
+  </item>
   <item>
     <title>Ai2 DR Tulu 2——4B 开源深度研究 Agent，纯强化学习训出、不蒸馏大模型</title>
     <link>https://creatememori.blog/items/i-19k8kix.html</link>
@@ -312,102 +408,6 @@
     <pubDate>Wed, 02 Dec 2026 04:00:00 GMT</pubDate>
     <category>网页动效</category>
     <description><![CDATA[Artificial Analysis 12 月 1 日新开的互动展区：12 个任务、23 个模型同场，每个页面都是能在浏览器里直接打开玩的 three.js 实时场景——开 F-22 飞越旧金山、慢镜头打碎酒杯、弹珠台、帆船、撑杆跳都有；按任务和模型挑着看，还能盲投喜欢的一方。注意：展区本身不是榜单，模型排名见同一页的 AA-3D Elo 榜。]]></description>
-  </item>
-  <item>
-    <title>Make Way——拖四个滑杆给小船让路的纯 CSS 解谜：挪开一处、别处又堵上</title>
-    <link>https://creatememori.blog/items/i-kdnkse.html</link>
-    <guid isPermaLink="true">https://creatememori.blog/items/i-kdnkse.html</guid>
-    <pubDate>Wed, 02 Dec 2026 04:00:00 GMT</pubDate>
-    <category>网页动效</category>
-    <description><![CDATA[CodePen Spark 11 月 30 日精选：四个流动色层叠成的障碍挡住小船去路，拖滑杆改形状才能让出一条路，挪开一处可能堵上另一处；实验性 CSS if() 会描出当前挡路的图形轮廓，不支持的浏览器则点亮对应的滑杆与标签。纯 CSS 实现，点开就能玩。]]></description>
-  </item>
-  <item>
-    <title>Stacked Card Scroll Effect——滚动时卡片从中央淡入、沿弧线旋转飞走的 3D 堆叠</title>
-    <link>https://creatememori.blog/items/i-3proic.html</link>
-    <guid isPermaLink="true">https://creatememori.blog/items/i-3proic.html</guid>
-    <pubDate>Wed, 02 Dec 2026 04:00:00 GMT</pubDate>
-    <category>网页动效</category>
-    <description><![CDATA[CodePen Spark 11 月 30 日精选：滚动驱动的 3D 卡片堆叠，图片在中央淡入、再缩小沿弯曲路径带旋转飞走；纯滚动叙事效果，换图就能套进自己的落地页或作品集。]]></description>
-  </item>
-  <item>
-    <title>Imaginary Horizons——每次刷新都换一幅画的纯 CSS 生成式风景</title>
-    <link>https://creatememori.blog/items/i-1g5msbi.html</link>
-    <guid isPermaLink="true">https://creatememori.blog/items/i-1g5msbi.html</guid>
-    <pubDate>Wed, 02 Dec 2026 04:00:00 GMT</pubDate>
-    <category>网页动效</category>
-    <description><![CDATA[CodePen Spark 11 月 30 日精选：只用 CSS random()、if()、@function、sibling-index() 与 @property 画出的生成式风景，每次加载都不一样；无图片、无 JS，纯 CSS 就能做随机地平线。]]></description>
-  </item>
-  <item>
-    <title>Antique Fonts（免费商用字体）——免费复刻 1930 年前的老印刷字体，全部 OFL 可商用</title>
-    <link>https://creatememori.blog/items/i-6v5dhv.html</link>
-    <guid isPermaLink="true">https://creatememori.blog/items/i-6v5dhv.html</guid>
-    <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-    <category>设计素材</category>
-    <description><![CDATA[新站上线，6 款字体逐字描自 1895–1929 年旧杂志与书籍的原版印刷（《Nature Magazine》、芝加哥演讲集等），保留油墨洇散与磨损边缘；同一字母多达 3–4 个印刷版本，打字时自动轮换，复古标题与海报文案直接用。SIL OFL 1.1 免费商用，OTF + TTF 直接下载。注意：最新一款 Natural 1.000 于 11 月 25 日发布。]]></description>
-  </item>
-  <item>
-    <title>GLIVU Bit 1.000（免费商用字体）——可变字重的像素展示字体，复古界面与游戏标题直接用</title>
-    <link>https://creatememori.blog/items/i-1xhnlu0.html</link>
-    <guid isPermaLink="true">https://creatememori.blog/items/i-1xhnlu0.html</guid>
-    <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-    <category>设计素材</category>
-    <description><![CDATA[GLIVU 免费字库的像素款，字重 400–700 单文件可变，574 字符覆盖拉丁与西里尔文，另有分数、上标与数学符号；ZIP 内含可直接自托管的 WOFF2，在线试字页可拼标题预览。SIL OFL 1.1 免费商用。注意：无斜体，强调靠加粗。]]></description>
-  </item>
-  <item>
-    <title>dashboard-icons（免费图片与图标库）——3400+ 仪表盘与 AI 助手图标，服务、应用与工具 logo 一次搜到</title>
-    <link>https://creatememori.blog/items/i-qsy302.html</link>
-    <guid isPermaLink="true">https://creatememori.blog/items/i-qsy302.html</guid>
-    <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-    <category>设计素材</category>
-    <description><![CDATA[Homarr Labs 维护的图标库，3400 多个服务与工具图标，SVG/PNG/WEBP 三种格式、浅色深色两版，jsDelivr 免费 CDN 直链即用；另有免费 MCP 服务器，Claude Code、Codex、Cursor 等编程助手可直接按 docker-compose 文件批量配图标。Apache 2.0 开源免费。注意：2022 年建库、至今持续更新（9 千多星），图标多为各服务品牌 logo，属识别用途，商标权仍归原品牌所有。]]></description>
-  </item>
-  <item>
-    <title>StepFun Step 5——阶跃星辰新旗舰：600B 稀疏 MoE，智能指数 40 分、每任务成本降 36%</title>
-    <link>https://creatememori.blog/items/i-17k0jx7.html</link>
-    <guid isPermaLink="true">https://creatememori.blog/items/i-17k0jx7.html</guid>
-    <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-    <category>前沿追踪</category>
-    <description><![CDATA[12 月 1 日发布：6000 亿总参、每 token 只激活 270 亿，100 万上下文、支持文本/图片/视频输入，面向长程编程与金融分析等 Agent 任务；Artificial Analysis 智能指数 40 分（Preview 29 分）、Elo 1479、AutomationBench 65.5%，API 每百万 token 输入 1 美元、输出 2.70 美元。注意：权重未开源（官方称后续放出），目前仅 API 可用；公开成绩暂只有 Artificial Analysis 一家独立评测。]]></description>
-  </item>
-  <item>
-    <title>DeepMind CellGemma——预测细胞对药物反应的开源模型：单卡就能跑，癌症研究提速</title>
-    <link>https://creatememori.blog/items/i-1p5bwbg.html</link>
-    <guid isPermaLink="true">https://creatememori.blog/items/i-1p5bwbg.html</guid>
-    <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-    <category>前沿追踪</category>
-    <description><![CDATA[谷歌 DeepMind 12 月 1 日发布：基于 Gemma 4 E4B，训练用 5.64 亿多个细胞状态，能预测细胞对小分子药、细胞因子、CRISPR 编辑与真实患者治疗的反应；Apache 2.0 开源权重已上 Hugging Face，单块现代工作站 GPU 就能跑大规模虚拟筛选；32 项基准全部跑赢群体平均基线，实验室验证已帮 CAR T 疗法找到增敏耐药肿瘤细胞的候选药。注意：属早期科研工具，预测须经实验验证，不能直接用于临床。]]></description>
-  </item>
-  <item>
-    <title>IBM Plex（独立字库）</title>
-    <link>https://creatememori.blog/items/i-nyws6e.html</link>
-    <guid isPermaLink="true">https://creatememori.blog/items/i-nyws6e.html</guid>
-    <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-    <category>网站设计</category>
-    <description><![CDATA[IBM 推出的开源字体家族，Sans/Serif/Mono 三系加可变字体，全部免费可商用；官网把设计思路讲得很透——借鉴衬线、垂直笔画与圆弧外轮廓的对比、字母 M 交点的尖角，适合学大厂字体怎么做系统化设计。]]></description>
-  </item>
-  <item>
-    <title>Positype（独立字库）</title>
-    <link>https://creatememori.blog/items/i-1ss7jt0.html</link>
-    <guid isPermaLink="true">https://creatememori.blog/items/i-1ss7jt0.html</guid>
-    <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-    <category>网站设计</category>
-    <description><![CDATA[独立字库，3000 多款字体，Human Sans 等字族一次给 3 宽度 × 8 字重 × 7 书写系统；近八成字族有可变字体版，还罕见地覆盖阿拉伯、西里尔、泰文、高棉文等，适合看一家小字库怎么做全球化。]]></description>
-  </item>
-  <item>
-    <title>Blambot（独立字库）</title>
-    <link>https://creatememori.blog/items/i-iwctbu.html</link>
-    <guid isPermaLink="true">https://creatememori.blog/items/i-iwctbu.html</guid>
-    <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-    <category>网站设计</category>
-    <description><![CDATA[漫画字体与字母设计专门站，创始人 Nate Piekos 是获奖漫画字母设计师，做了 20 多年，漫威、DC 等主流漫画社都用他家的字；站内字体都带漫画对白气泡味，适合做漫画、潮流海报时找字。]]></description>
-  </item>
-  <item>
-    <title>Chank（独立字库）</title>
-    <link>https://creatememori.blog/items/i-1sj8p9y.html</link>
-    <guid isPermaLink="true">https://creatememori.blog/items/i-1sj8p9y.html</guid>
-    <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-    <category>网站设计</category>
-    <description><![CDATA[上世纪 90 年代涂鸦字体先驱 Chank 的字库，Chank Diesel 等粗犷手写展示字体是街头海报常客；首页滚动就是新品大字 specimen，Liquorstore Bolder、Limonata 都很野，适合找不规矩的展示字体。]]></description>
   </item>
 </channel>
 </rss>

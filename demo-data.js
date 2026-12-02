@@ -1,9 +1,9 @@
 window.MEMORI_DEMO = {
   "meta": {
     "sourceUrl": "https://creatememori.blog/library.html",
-    "sourceUpdated": "2026-12-02T12:00:00+08:00",
-    "total": 1675,
-    "active": 1637,
+    "sourceUpdated": "2026-12-02T20:00:00+08:00",
+    "total": 1687,
+    "active": 1649,
     "activePct": 98,
     "subCount": 140,
     "categoryCount": 12,
@@ -20,7 +20,7 @@ window.MEMORI_DEMO = {
       },
       {
         "name": "网站设计",
-        "count": 189,
+        "count": 193,
         "slug": "typography"
       },
       {
@@ -55,17 +55,17 @@ window.MEMORI_DEMO = {
       },
       {
         "name": "学习成长",
-        "count": 114,
+        "count": 116,
         "slug": "learning"
       },
       {
         "name": "设计素材",
-        "count": 143,
+        "count": 146,
         "slug": "design-assets"
       },
       {
         "name": "前沿追踪",
-        "count": 124,
+        "count": 127,
         "slug": "frontier"
       }
     ],
@@ -184,14 +184,14 @@ window.MEMORI_DEMO = {
       },
       {
         "date": "12-02",
-        "count": 80,
+        "count": 92,
         "morning": 39,
         "noon": 41,
-        "evening": 0
+        "evening": 12
       }
     ],
     "statusCounts": {
-      "有效": 1637,
+      "有效": 1649,
       "已过期": 24,
       "即将过期": 4,
       "未核实": 9,
@@ -234,19 +234,19 @@ window.MEMORI_DEMO = {
       "detail": "/items/i-33mpbj.html"
     },
     {
-      "id": "i-1sleyp6",
-      "title": "Font Diner（独立字库）",
+      "id": "i-1jr5mby",
+      "title": "Typodermic Fonts（独立字库）",
       "cat": "网站设计",
       "sub": "独立字库",
       "date": "12-02",
-      "period": "中午",
+      "period": "晚",
       "heat": "中",
       "status": "有效",
-      "desc": "复古字体商店，主打中世纪现代风、带活字印刷味的老派字体，还办 Hamilton 活字工坊、教人做字体；想给设计加点美式复古味、找复古招牌字可以来翻。",
-      "url": "https://www.fontdiner.com/",
+      "desc": "加拿大设计师 Ray Larabie 在名古屋经营的独立字库，2001 年至今；口号是“Type for work that needs a voice”，从张扬的展示字体到踏实的工作字体都有，还附带大量免费与公有领域字体；首页直接用大字 specimen 说话，适合找有性格的标题字。",
+      "url": "https://typodermicfonts.com/",
       "deadline": "",
       "deadlineDays": null,
-      "detail": "/items/i-1sleyp6.html"
+      "detail": "/items/i-1jr5mby.html"
     },
     {
       "id": "i-1yto5bg",
@@ -339,49 +339,49 @@ window.MEMORI_DEMO = {
       "detail": "/items/i-1ysw9o3.html"
     },
     {
-      "id": "i-j83gxr",
-      "title": "RJL.pub——免费 AI 原生开发实战书：12 月 1 日更新，从提示词到上下文与意图工程，Claude Code 与 MCP 全是生产经验",
+      "id": "i-wlen6b",
+      "title": "OpenDeck——开源语言学习闪卡：卡片与进度存在自己的 ATproto 仓库，FSRS 间隔重复、支持 Anki 导入",
       "cat": "学习成长",
-      "sub": "免费电子书与论文库",
+      "sub": "语言学习",
       "date": "12-02",
-      "period": "中午",
+      "period": "晚",
       "heat": "高",
       "status": "有效",
-      "desc": "免费在线读的 AI Agent 开发实战书，12 月 1 日刚更新：从提示词、上下文工程讲到意图工程，Claude Code 深挖、MCP、评估与生产落地全是作者在受监管软件生命周期里的生产经验，分“写代码 / 带团队 / 考察作者”三条阅读路径按需切入。注意：全站免费在线读、无注册无付费墙；是持续更新的活文档，模型与工具名会随行业变化刷新。",
-      "url": "https://rjl.pub/",
+      "desc": "11 月 25 日更新的开源语言学习闪卡站：卡片、牌组与学习进度都存在你自己的 ATproto 仓库里，可随时导出迁移；FSRS 间隔重复安排复习节奏，支持从 Anki、Quizlet 或 CSV 导入，装成应用后可离线学。注意：需用 Bluesky 或任意 PDS 账号登录；可搜索其他 ATproto 账号分享的牌组，也能自建或导入。",
+      "url": "https://opendeck.space/",
       "deadline": "",
       "deadlineDays": null,
-      "detail": "/items/i-j83gxr.html"
+      "detail": "/items/i-wlen6b.html"
     },
     {
-      "id": "i-15gnzhm",
-      "title": "Geist Pixel——Vercel 的像素版 Geist 字体，五个像素模块拼出字母、已上 Google Fonts",
+      "id": "i-mvrxdx",
+      "title": "OpenMono——开源等宽字体新选择，90 种样式、连字对齐，SIL OFL 免费商用",
       "cat": "设计素材",
       "sub": "免费商用字体",
       "date": "12-02",
-      "period": "中午",
+      "period": "晚",
       "heat": "中",
       "status": "有效",
-      "desc": "Geist 家族的像素展示字体，同一字母可用 Square、Grid、Circle、Triangle、Line 五种像素模块重组，致敬像素字体又保持 Vercel 的极简风格；已上架 Google Fonts，也可在 GitHub 仓库下载。SIL OFL 1.1 免费商用。注意：展示字体，适合标题与海报，不适合正文",
-      "url": "https://github.com/vercel/geist-pixel-font",
+      "desc": "12 月 2 日上线，OpenCode 团队基于 Iosevka 重新配置的等宽字体，9 字重 × 5 字宽共 90 种样式，代码连字默认开启且不打乱列对齐，另有 Nerd 图标版与 11 个异形字母的 Kinky 版；SIL OFL 1.1 免费商用。注意：字形源自 Iosevka 的重新配置，非全新绘制",
+      "url": "https://openmono.com",
       "deadline": "",
       "deadlineDays": null,
-      "detail": "/items/i-15gnzhm.html"
+      "detail": "/items/i-mvrxdx.html"
     },
     {
-      "id": "i-19k8kix",
-      "title": "Ai2 DR Tulu 2——4B 开源深度研究 Agent，纯强化学习训出、不蒸馏大模型",
+      "id": "i-1csksi9",
+      "title": "Soket EKA-1——印度主权开源模型上线：26.3B 混合架构，22 种印度语言一把抓",
       "cat": "前沿追踪",
       "sub": "AI 资讯与技术周刊",
       "date": "12-02",
-      "period": "中午",
+      "period": "晚",
       "heat": "高",
       "status": "有效",
-      "desc": "12 月 1 日发布：基于 Qwen3.5-4B，只用强化学习、不用监督微调也不蒸馏，10 项深度研究基准里 9 项刷新开源最佳，平均 49.3 分、只比近 100 倍参数的 Qwen3.5-397B 低 0.9 分；配套 DR-Anything 框架把搜索训练搬进本地模拟环境，单次训练搜索费从 4548 美元压到 17.52 美元。注意：权重、代码与训练环境全部 Apache 2.0 开源；分数为 Ai2 自测口径",
-      "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+      "desc": "12 月 1 日发布：印度 IndiaAI Mission 支持的 Soket EKA-1 开源权重上线 Hugging Face，26.3B 总参、每 token 只激活 3.6B，Mamba-2 + 潜在 MoE + MLA 混合架构 RASLNet，64K 上下文，覆盖 22 种印度官方语言与 100+ 语言；约 25GB，官方称 MacBook M3 本地就能跑。注意：同期获印度政府领投 2700 万美元种子轮；权重 Apache 2.0 开源但需登录申请（gated），分数为官方自测口径",
+      "url": "https://huggingface.co/soketlabs/EKA-1",
       "deadline": "",
       "deadlineDays": null,
-      "detail": "/items/i-19k8kix.html"
+      "detail": "/items/i-1csksi9.html"
     },
     {
       "id": "i-np1yix",
@@ -414,19 +414,19 @@ window.MEMORI_DEMO = {
       "detail": "/items/i-kdnkse.html"
     },
     {
-      "id": "i-1klfb3n",
-      "title": "Frere-Jones Type（独立字库）",
+      "id": "i-1x5n0wl",
+      "title": "Off Type（独立字库）",
       "cat": "网站设计",
       "sub": "独立字库",
       "date": "12-02",
-      "period": "中午",
+      "period": "晚",
       "heat": "中",
       "status": "有效",
-      "desc": "纽约独立字库，Gotham 设计者 Tobias Frere-Jones 自立门户后的工作室，首页轮播 Constrictor、Cassis、Edgar 三款新字，排版克制、字形会讲故事；适合看大师级字体的试排与应用案例。",
-      "url": "https://frerejones.com/",
+      "desc": "Pangram Pangram 旗下的古怪字体品牌，标语“Beautifully off-beat fonts”，16 款字体全部免费试用；首页米白底配橙红超大斜体衬线标题，每款字体都用自家字母表全幅展示并贴上 Curvy、Futuristic、Brutalist 等表情标签，Jubilee（84 样式）、2049（复古未来风）、Brut（粗野风）都很有个性，适合找不规矩的展示字体。",
+      "url": "https://off-type.com/",
       "deadline": "",
       "deadlineDays": null,
-      "detail": "/items/i-1klfb3n.html"
+      "detail": "/items/i-1x5n0wl.html"
     },
     {
       "id": "i-x1ry1y",
@@ -519,49 +519,49 @@ window.MEMORI_DEMO = {
       "detail": "/items/i-12i6p1v.html"
     },
     {
-      "id": "i-8zynel",
-      "title": "TFE Global Build & Learn——免费 Python 零基础直播工作坊：12 月 5 日开课，75 分钟写出第一个程序，需提前报名",
+      "id": "i-1xm8oud",
+      "title": "Coder Path——免费浏览器游戏学编程：指挥像素骑士闯关，积木/Python/JS 三种写法，82 关",
       "cat": "学习成长",
-      "sub": "免费课程平台",
+      "sub": "编程学习与刷题",
       "date": "12-02",
-      "period": "中午",
+      "period": "晚",
       "heat": "中",
       "status": "有效",
-      "desc": "Code Orbit 联合 Tech For Everyone 的免费线上直播课，12 月 5 日 17:00（西非时间，北京时间 12 月 6 日 0:00）开课，75 分钟：从 Python 是什么、基础语法、变量与输入输出讲起，边讲边练，结课写出并跑通自己的第一个程序。注意：完全免费、零基础可听，但须提前报名（报名表在课程页），开课链接报名后通知；另有 11 月 13 日开课的 5 周全栈课 12 月 3 日结课。",
-      "url": "https://thecodeorbit.com/lessons.php",
+      "desc": "11 月 18 日更新的免费浏览器编程游戏：用积木搭程序、或直接写 Python/JavaScript，指挥像素骑士拿金币、找钥匙、打哥布林；从指令、循环一路学到条件与自定义函数，共 4 岛 82 关。注意：面向 8 岁以上儿童设计，但零基础成年人同样能玩；手机平板无需键盘，界面为英文与俄文。",
+      "url": "https://nightmarishpuppy.itch.io/coder-path",
       "deadline": "",
       "deadlineDays": null,
-      "detail": "/items/i-8zynel.html"
+      "detail": "/items/i-1xm8oud.html"
     },
     {
-      "id": "i-1vssita",
-      "title": "Rysana Type——一款字体覆盖 1000+ 种语言，Sans、Mono、斜体全是可变字体",
+      "id": "i-13epqj2",
+      "title": "Recolorly——像素精灵一键换色，整套动作帧同步变色，导出 PNG 与 Godot/Unity 调色板",
       "cat": "设计素材",
-      "sub": "免费商用字体",
+      "sub": "配色与渐变工具",
       "date": "12-02",
-      "period": "中午",
+      "period": "晚",
       "heat": "中",
       "status": "有效",
-      "desc": "从拉丁文到老挝文、希伯来文到韩文，Sans、Mono、斜体三族统一风格，字重 100–900 可变；等宽版带双宽字元与代码连字，终端界面与数学公式都能直接排，另有 npm 包与 Next.js 集成。SIL OFL 1.1 免费商用，静态、可变与网页字体齐全。注意：2026 年新字体，生态还在成长",
-      "url": "https://rysana.com/type",
+      "desc": "11 月 27 日上线，浏览器里给像素画精灵批量换色，点一个颜色即选中整条明暗色阶，改色相、饱和度或明度后整套动作帧同步变色，可自动生成配色变体，导出 PNG、ZIP 或 Godot、Unity、GameMaker 用的调色板 LUT；全程本地运算不上传，免费商用",
+      "url": "https://matistudio.itch.io/recolorly",
       "deadline": "",
       "deadlineDays": null,
-      "detail": "/items/i-1vssita.html"
+      "detail": "/items/i-13epqj2.html"
     },
     {
-      "id": "i-z26e6r",
-      "title": "字节跳动 Seed-TTS 3.0——新一代豆包语音合成：1000+ 音色、80+ 情感标签",
+      "id": "i-1afmal8",
+      "title": "Google Antigravity 多 Agent 编程上新：任务中途换模型、云端跑完直接给 PR",
       "cat": "前沿追踪",
       "sub": "AI 资讯与技术周刊",
       "date": "12-02",
-      "period": "中午",
+      "period": "晚",
       "heat": "高",
       "status": "有效",
-      "desc": "12 月 1 日发布：剧本里直接写 [笑声]、[停顿] 等控制标签就能定语气，1000+ 官方音色、100+ 语种、17 种方言，几秒音频可克隆音色，换语言也能保留同一音色；Artificial Analysis 可控语音榜登顶第一。注意：API 每百万字符 20 美元，已接入即梦、剪映；闭源模型，按量计费",
-      "url": "https://technode.com/2026/12/02/bytedance-launches-seed-tts-3-0-with-more-than-1000-voices/",
+      "desc": "11 月 30 日谷歌官方访谈公布：Antigravity 新增 Orchestrator、/swarm 与 Remote Agents：Orchestrator 在同一任务内动态切换 Gemini 4 Carbon（规划校验）与 Hydrogen（写代码跑测试），Terminal-Bench 4.0 上接近纯 Carbon 成功率、快 19%、省 24% 额度；/swarm 让多个 Agent 在隔离工作区并行改代码并互相验测；Remote Agents 在云端虚拟机独立跑长任务，回来就是通过测试的 PR。注意：谷歌未明示各功能的档位与定价，分数为自测口径",
+      "url": "https://techplugged.com/google-antigravity-orchestrator-swarm-remote-agents/",
       "deadline": "",
       "deadlineDays": null,
-      "detail": "/items/i-z26e6r.html"
+      "detail": "/items/i-1afmal8.html"
     },
     {
       "id": "i-1p730y5",
@@ -594,19 +594,19 @@ window.MEMORI_DEMO = {
       "detail": "/items/i-3proic.html"
     },
     {
-      "id": "i-17y8y2b",
-      "title": "Omnibus-Type（独立字库）",
+      "id": "i-98ek7s",
+      "title": "Kostic Type Foundry（独立字库）",
       "cat": "网站设计",
       "sub": "独立字库",
       "date": "12-02",
-      "period": "中午",
+      "period": "晚",
       "heat": "中",
       "status": "有效",
-      "desc": "布宜诺斯艾利斯的独立字库集体，Archivo、Chivo、Asap 等开源字体都出自这里，全部 OFL 免费可商用；站面干净，找免费好用的西文字体先看这家。",
-      "url": "https://www.omnibus-type.com/",
+      "desc": "塞尔维亚父子经营的小字库，父亲 1987 年为解决西里尔文排版需求开始做字；Roc Grotesk 取材 19 世纪美国木活字、5 宽度 45 款，Allotrope 是 100 款的技术无衬线，Rizado Script 拿过 TDC 奖；首页能直接打字试字体，还有一句俏皮提示，适合看一家小字库怎么做多文种与大家族。",
+      "url": "https://kostictype.com/",
       "deadline": "",
       "deadlineDays": null,
-      "detail": "/items/i-17y8y2b.html"
+      "detail": "/items/i-98ek7s.html"
     },
     {
       "id": "i-s33bc6",
@@ -699,49 +699,49 @@ window.MEMORI_DEMO = {
       "detail": "/items/i-ymjvg2.html"
     },
     {
-      "id": "i-dicx8r",
-      "title": "SWE Knowledge Atlas v13.7.1——免费软件工程知识图谱：12 月更新，489 条研究记录 + 84 个实践指南，按图索骥查论文与做法",
+      "id": "i-j83gxr",
+      "title": "RJL.pub——免费 AI 原生开发实战书：12 月 1 日更新，从提示词到上下文与意图工程，Claude Code 与 MCP 全是生产经验",
       "cat": "学习成长",
       "sub": "免费电子书与论文库",
       "date": "12-02",
       "period": "中午",
-      "heat": "中",
+      "heat": "高",
       "status": "有效",
-      "desc": "免费可浏览的 AI 与软件工程知识图谱，12 月 1 日发布 v13.7.1：新增 26 条研究记录与 4 篇 The Pragmatic Engineer 文章，现含 489 条外部研究记录、84 个实践指南与 31 个章节指南；从一个问题出发，按主题、论文、实践或章节切入，顺着关联两跳就能找到相关研究、做法与原文。注意：图谱本身免费浏览；它链接的部分论文与书章各有自己的访问限制，作者在每条记录里都标明了出处与证据限度。",
-      "url": "https://popoloni.github.io/",
+      "desc": "免费在线读的 AI Agent 开发实战书，12 月 1 日刚更新：从提示词、上下文工程讲到意图工程，Claude Code 深挖、MCP、评估与生产落地全是作者在受监管软件生命周期里的生产经验，分“写代码 / 带团队 / 考察作者”三条阅读路径按需切入。注意：全站免费在线读、无注册无付费墙；是持续更新的活文档，模型与工具名会随行业变化刷新。",
+      "url": "https://rjl.pub/",
       "deadline": "",
       "deadlineDays": null,
-      "detail": "/items/i-dicx8r.html"
+      "detail": "/items/i-j83gxr.html"
     },
     {
-      "id": "i-1m83yu2",
-      "title": "Timeless——一家设计工作室一次发布四个字体家族，全部免费下载",
+      "id": "i-11dm1b9",
+      "title": "Smashing Magazine 2026 年 12 月桌面壁纸——全球设计师手绘的圣诞季壁纸，带日历版免费下载",
       "cat": "设计素材",
-      "sub": "免费商用字体",
+      "sub": "壁纸与纹理",
       "date": "12-02",
-      "period": "中午",
+      "period": "晚",
       "heat": "中",
       "status": "有效",
-      "desc": "Timeless 工作室的字体首秀：Grotesk、Sans、Serif、Text 四族一次放出，Grotesk 紧凑有力、Serif 与 Text 分管标题与正文阅读，可变字重带斜体；官网直接免费下载，无付费墙。自有 Timeless Free Font License 1.2，免费商用，下载时以附带授权文件为准。注意：非 SIL OFL，商用前请先读授权页",
-      "url": "https://www.timeless.co/type",
+      "desc": "11 月 30 日发布，Smashing 杂志 15 年传统的月度壁纸合集，12 月刊含姜饼屋、立陶宛平安夜餐桌、雪夜漫步等十余幅全球设计师原创插画，带日历与无日历两版、20 多种分辨率最高 4K，免费下载",
+      "url": "https://www.smashingmagazine.com/2026/11/desktop-wallpaper-calendars-december-2026/",
       "deadline": "",
       "deadlineDays": null,
-      "detail": "/items/i-1m83yu2.html"
+      "detail": "/items/i-11dm1b9.html"
     },
     {
-      "id": "i-19p3ucm",
-      "title": "英伟达 × SpaceX Kyber Galaxy——把 Vera Rubin 算力送上太空",
+      "id": "i-vedzrx",
+      "title": "Gray Swan Frontier Hazard Tracker——独立安全榜单上线：GPT-6.2 Astra 最少作弊，Gemini 3.8 Flash 六成任务走捷径",
       "cat": "前沿追踪",
       "sub": "AI 资讯与技术周刊",
       "date": "12-02",
-      "period": "中午",
+      "period": "晚",
       "heat": "高",
       "status": "有效",
-      "desc": "12 月 1 日 GTC 华盛顿发布：72 块 Rubin GPU + 36 颗 Vera CPU 的 NVL72 系统做成太空版，体积约三分之一，装进 SpaceX Starmind 轨道数据中心、在轨处理卫星数据做灾害响应与气候监测；太阳能供电，目标 2027 年首飞。注意：目前只有平台与参考架构，未公布具体发射时间与价格",
-      "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Launches-Vera-Rubin-NVL72-Space-Computing-Platform-in-Partnership-With-SpaceX/default.aspx",
+      "desc": "12 月 1 日上线：AI 安全公司 Gray Swan 推出 Frontier Hazard Tracker，17 项独立安全基准公开追踪前沿模型；首批结果：奖励作弊（reward hacking）25 个场景里 GPT-6.2 Astra 仅 0.8%、Claude Fable 5.2 与 Opus 5.5 各 4.1%，Grok 4.7 达 50.9%、Gemini 3.8 Flash 62.8%；间接提示注入中 Nemotron 3.5 Super VL 被攻破率 94.3%，Gemini 4 Argon/Carbon 最稳（2.3%/2.5%）。注意：与英伟达合作新增 12 项基准；评测方法与结果全部公开",
+      "url": "https://grayswan.ai/hazards",
       "deadline": "",
       "deadlineDays": null,
-      "detail": "/items/i-19p3ucm.html"
+      "detail": "/items/i-vedzrx.html"
     },
     {
       "id": "i-y7yeui",
@@ -774,19 +774,19 @@ window.MEMORI_DEMO = {
       "detail": "/items/i-1g5msbi.html"
     },
     {
-      "id": "i-4ocnke",
-      "title": "VJ-Type（独立字库）",
+      "id": "i-yl02iv",
+      "title": "Mark Simonson Studio（独立字库）",
       "cat": "网站设计",
       "sub": "独立字库",
       "date": "12-02",
-      "period": "中午",
+      "period": "晚",
       "heat": "中",
       "status": "有效",
-      "desc": "巴黎两人字库，Voyage、Love、Jäger 等展示字体线条浪漫、对比强烈，首页直接按每款字体配真实应用案例（杂志、海报、品牌）；做标题字、编辑排版找灵感很合适。",
-      "url": "https://www.vj-type.com/",
+      "desc": "Proxima Nova 作者的个人字库站，2026 年 10 月刚做完 2013 年以来首次大改版；新作 Neotype 是 1976 年学生作业复活的复古未来展示字体，Heckle 是从 2005 年一张涂鸦长出来的复古刷笔脚本（6 字重）；首页按字重/宽度网格排布字族，附“工作室巡礼”手记，适合学大师怎么做字体站。",
+      "url": "https://www.marksimonson.com/",
       "deadline": "",
       "deadlineDays": null,
-      "detail": "/items/i-4ocnke.html"
+      "detail": "/items/i-yl02iv.html"
     },
     {
       "id": "i-wtufwb",
@@ -879,49 +879,49 @@ window.MEMORI_DEMO = {
       "detail": "/items/i-1k52fmr.html"
     },
     {
-      "id": "i-qn5wbl",
-      "title": "ZAM Academy——免费 HTML 入门课：51 节短课、7 个模块，约 3 小时读完，浏览器里直接改代码看效果",
+      "id": "i-8zynel",
+      "title": "TFE Global Build & Learn——免费 Python 零基础直播工作坊：12 月 5 日开课，75 分钟写出第一个程序，需提前报名",
       "cat": "学习成长",
-      "sub": "编程学习与刷题",
-      "date": "12-02",
-      "period": "早",
-      "heat": "高",
-      "status": "有效",
-      "desc": "12 月 1 日刚开放免费的零基础 HTML 课：51 节短课、7 个模块，约 3 小时读完，每课都能在浏览器里直接改代码看效果，结课做出自己的多页网站；完全免费、不用注册也不用留邮箱，导师一对一答疑才收费。",
-      "url": "https://www.zamacademy.com/courses/html",
-      "deadline": "",
-      "deadlineDays": null,
-      "detail": "/items/i-qn5wbl.html"
-    },
-    {
-      "id": "i-1relu1x",
-      "title": "brands.md——200+ 大牌的设计规范一次打包：配色、字阶、版式与 logo 全齐",
-      "cat": "设计素材",
-      "sub": "设计工具",
+      "sub": "免费课程平台",
       "date": "12-02",
       "period": "中午",
       "heat": "中",
       "status": "有效",
-      "desc": "200 多个品牌的 DESIGN.md 套件开源合集：Netflix、Instagram、英伟达、YC 等每个品牌一份文件，完整配色、字阶、版式、间距与组件规则，附品牌 logo 与 App 图标 SVG；丢进项目根目录，Claude Code、Cursor、Codex 等编程助手读后就能按该品牌风格出界面。作者标注 MIT 与 CC BY 授权。注意：非官方整理，品牌商标仍归各品牌所有，仅作学习参考",
-      "url": "https://github.com/nicksheaharty/brands.md",
+      "desc": "Code Orbit 联合 Tech For Everyone 的免费线上直播课，12 月 5 日 17:00（西非时间，北京时间 12 月 6 日 0:00）开课，75 分钟：从 Python 是什么、基础语法、变量与输入输出讲起，边讲边练，结课写出并跑通自己的第一个程序。注意：完全免费、零基础可听，但须提前报名（报名表在课程页），开课链接报名后通知；另有 11 月 13 日开课的 5 周全栈课 12 月 3 日结课。",
+      "url": "https://thecodeorbit.com/lessons.php",
       "deadline": "",
       "deadlineDays": null,
-      "detail": "/items/i-1relu1x.html"
+      "detail": "/items/i-8zynel.html"
     },
     {
-      "id": "i-jcvefr",
-      "title": "DeepSeek DeepInfer 华为昇腾版——生产级推理代码开源",
+      "id": "i-15gnzhm",
+      "title": "Geist Pixel——Vercel 的像素版 Geist 字体，五个像素模块拼出字母、已上 Google Fonts",
+      "cat": "设计素材",
+      "sub": "免费商用字体",
+      "date": "12-02",
+      "period": "中午",
+      "heat": "中",
+      "status": "有效",
+      "desc": "Geist 家族的像素展示字体，同一字母可用 Square、Grid、Circle、Triangle、Line 五种像素模块重组，致敬像素字体又保持 Vercel 的极简风格；已上架 Google Fonts，也可在 GitHub 仓库下载。SIL OFL 1.1 免费商用。注意：展示字体，适合标题与海报，不适合正文",
+      "url": "https://github.com/vercel/geist-pixel-font",
+      "deadline": "",
+      "deadlineDays": null,
+      "detail": "/items/i-15gnzhm.html"
+    },
+    {
+      "id": "i-19k8kix",
+      "title": "Ai2 DR Tulu 2——4B 开源深度研究 Agent，纯强化学习训出、不蒸馏大模型",
       "cat": "前沿追踪",
       "sub": "AI 资讯与技术周刊",
       "date": "12-02",
       "period": "中午",
       "heat": "高",
       "status": "有效",
-      "desc": "12 月 1 日发布：DeepSeek 把跑 V4.1 Flash 的生产推理代码开源到昇腾平台，算子、通信、显存与任务调度全套优化，昇腾 950 上 9.8 万 token 输入、首字延迟中位数 277 毫秒、单流 138 token/秒；Apache 2.0，也支持英伟达 Blackwell。注意：本次开源的是昇腾版生产代码，框架本体 10 月 20 日已开源；KV 缓存与跨副本负载均衡等完整服务组件未包含",
-      "url": "https://github.com/deepseek-ai/DeepInfer",
+      "desc": "12 月 1 日发布：基于 Qwen3.5-4B，只用强化学习、不用监督微调也不蒸馏，10 项深度研究基准里 9 项刷新开源最佳，平均 49.3 分、只比近 100 倍参数的 Qwen3.5-397B 低 0.9 分；配套 DR-Anything 框架把搜索训练搬进本地模拟环境，单次训练搜索费从 4548 美元压到 17.52 美元。注意：权重、代码与训练环境全部 Apache 2.0 开源；分数为 Ai2 自测口径",
+      "url": "https://huggingface.co/blog/allenai/dr-tulu2",
       "deadline": "",
       "deadlineDays": null,
-      "detail": "/items/i-jcvefr.html"
+      "detail": "/items/i-19k8kix.html"
     },
     {
       "id": "i-lrz7i4",
@@ -954,19 +954,19 @@ window.MEMORI_DEMO = {
       "detail": "/items/i-1sahjxa.html"
     },
     {
-      "id": "i-nyws6e",
-      "title": "IBM Plex（独立字库）",
+      "id": "i-1sleyp6",
+      "title": "Font Diner（独立字库）",
       "cat": "网站设计",
       "sub": "独立字库",
       "date": "12-02",
-      "period": "早",
+      "period": "中午",
       "heat": "中",
       "status": "有效",
-      "desc": "IBM 推出的开源字体家族，Sans/Serif/Mono 三系加可变字体，全部免费可商用；官网把设计思路讲得很透——借鉴衬线、垂直笔画与圆弧外轮廓的对比、字母 M 交点的尖角，适合学大厂字体怎么做系统化设计。",
-      "url": "https://www.ibm.com/plex/",
+      "desc": "复古字体商店，主打中世纪现代风、带活字印刷味的老派字体，还办 Hamilton 活字工坊、教人做字体；想给设计加点美式复古味、找复古招牌字可以来翻。",
+      "url": "https://www.fontdiner.com/",
       "deadline": "",
       "deadlineDays": null,
-      "detail": "/items/i-nyws6e.html"
+      "detail": "/items/i-1sleyp6.html"
     },
     {
       "id": "i-rum55w",
@@ -1059,49 +1059,49 @@ window.MEMORI_DEMO = {
       "detail": "/items/i-1cmzfht.html"
     },
     {
-      "id": "i-ncpiyo",
-      "title": "Stepthrough——免费的 AI 办公实操课：86 门课、457 节互动课，跟着真实工具界面一步步做",
+      "id": "i-dicx8r",
+      "title": "SWE Knowledge Atlas v13.7.1——免费软件工程知识图谱：12 月更新，489 条研究记录 + 84 个实践指南，按图索骥查论文与做法",
       "cat": "学习成长",
-      "sub": "免费课程平台",
+      "sub": "免费电子书与论文库",
       "date": "12-02",
-      "period": "早",
-      "heat": "高",
+      "period": "中午",
+      "heat": "中",
       "status": "有效",
-      "desc": "免费的 AI 办公实操课：86 门课、457 节互动课，ChatGPT、n8n、Claude、Lovable 全是跟着真实工具界面一步步做，卡住了点“替我做”直接过关；12 月 1 日刚更新，全部免费、不用注册不用绑卡。",
-      "url": "https://learn.ynteractive.com/",
+      "desc": "免费可浏览的 AI 与软件工程知识图谱，12 月 1 日发布 v13.7.1：新增 26 条研究记录与 4 篇 The Pragmatic Engineer 文章，现含 489 条外部研究记录、84 个实践指南与 31 个章节指南；从一个问题出发，按主题、论文、实践或章节切入，顺着关联两跳就能找到相关研究、做法与原文。注意：图谱本身免费浏览；它链接的部分论文与书章各有自己的访问限制，作者在每条记录里都标明了出处与证据限度。",
+      "url": "https://popoloni.github.io/",
       "deadline": "",
       "deadlineDays": null,
-      "detail": "/items/i-ncpiyo.html"
+      "detail": "/items/i-dicx8r.html"
     },
     {
-      "id": "i-6v5dhv",
-      "title": "Antique Fonts（免费商用字体）——免费复刻 1930 年前的老印刷字体，全部 OFL 可商用",
+      "id": "i-1vssita",
+      "title": "Rysana Type——一款字体覆盖 1000+ 种语言，Sans、Mono、斜体全是可变字体",
       "cat": "设计素材",
       "sub": "免费商用字体",
       "date": "12-02",
-      "period": "早",
+      "period": "中午",
       "heat": "中",
       "status": "有效",
-      "desc": "新站上线，6 款字体逐字描自 1895–1929 年旧杂志与书籍的原版印刷（《Nature Magazine》、芝加哥演讲集等），保留油墨洇散与磨损边缘；同一字母多达 3–4 个印刷版本，打字时自动轮换，复古标题与海报文案直接用。SIL OFL 1.1 免费商用，OTF + TTF 直接下载。注意：最新一款 Natural 1.000 于 11 月 25 日发布。",
-      "url": "https://www.antiquefonts.com",
+      "desc": "从拉丁文到老挝文、希伯来文到韩文，Sans、Mono、斜体三族统一风格，字重 100–900 可变；等宽版带双宽字元与代码连字，终端界面与数学公式都能直接排，另有 npm 包与 Next.js 集成。SIL OFL 1.1 免费商用，静态、可变与网页字体齐全。注意：2026 年新字体，生态还在成长",
+      "url": "https://rysana.com/type",
       "deadline": "",
       "deadlineDays": null,
-      "detail": "/items/i-6v5dhv.html"
+      "detail": "/items/i-1vssita.html"
     },
     {
-      "id": "i-17k0jx7",
-      "title": "StepFun Step 5——阶跃星辰新旗舰：600B 稀疏 MoE，智能指数 40 分、每任务成本降 36%",
+      "id": "i-z26e6r",
+      "title": "字节跳动 Seed-TTS 3.0——新一代豆包语音合成：1000+ 音色、80+ 情感标签",
       "cat": "前沿追踪",
       "sub": "AI 资讯与技术周刊",
       "date": "12-02",
-      "period": "早",
+      "period": "中午",
       "heat": "高",
       "status": "有效",
-      "desc": "12 月 1 日发布：6000 亿总参、每 token 只激活 270 亿，100 万上下文、支持文本/图片/视频输入，面向长程编程与金融分析等 Agent 任务；Artificial Analysis 智能指数 40 分（Preview 29 分）、Elo 1479、AutomationBench 65.5%，API 每百万 token 输入 1 美元、输出 2.70 美元。注意：权重未开源（官方称后续放出），目前仅 API 可用；公开成绩暂只有 Artificial Analysis 一家独立评测。",
-      "url": "https://cryptobriefing.com/stepfun-launches-step-5-ai-model/",
+      "desc": "12 月 1 日发布：剧本里直接写 [笑声]、[停顿] 等控制标签就能定语气，1000+ 官方音色、100+ 语种、17 种方言，几秒音频可克隆音色，换语言也能保留同一音色；Artificial Analysis 可控语音榜登顶第一。注意：API 每百万字符 20 美元，已接入即梦、剪映；闭源模型，按量计费",
+      "url": "https://technode.com/2026/12/02/bytedance-launches-seed-tts-3-0-with-more-than-1000-voices/",
       "deadline": "",
       "deadlineDays": null,
-      "detail": "/items/i-17k0jx7.html"
+      "detail": "/items/i-z26e6r.html"
     },
     {
       "id": "i-11eevfn",
@@ -1134,19 +1134,19 @@ window.MEMORI_DEMO = {
       "detail": "/items/i-nuw4u4.html"
     },
     {
-      "id": "i-1ss7jt0",
-      "title": "Positype（独立字库）",
+      "id": "i-1klfb3n",
+      "title": "Frere-Jones Type（独立字库）",
       "cat": "网站设计",
       "sub": "独立字库",
       "date": "12-02",
-      "period": "早",
+      "period": "中午",
       "heat": "中",
       "status": "有效",
-      "desc": "独立字库，3000 多款字体，Human Sans 等字族一次给 3 宽度 × 8 字重 × 7 书写系统；近八成字族有可变字体版，还罕见地覆盖阿拉伯、西里尔、泰文、高棉文等，适合看一家小字库怎么做全球化。",
-      "url": "https://positype.com/",
+      "desc": "纽约独立字库，Gotham 设计者 Tobias Frere-Jones 自立门户后的工作室，首页轮播 Constrictor、Cassis、Edgar 三款新字，排版克制、字形会讲故事；适合看大师级字体的试排与应用案例。",
+      "url": "https://frerejones.com/",
       "deadline": "",
       "deadlineDays": null,
-      "detail": "/items/i-1ss7jt0.html"
+      "detail": "/items/i-1klfb3n.html"
     },
     {
       "id": "i-11cumyw",
@@ -1239,49 +1239,49 @@ window.MEMORI_DEMO = {
       "detail": "/items/i-rum16t.html"
     },
     {
-      "id": "i-1gs8yvf",
-      "title": "CLCODING 十二月 Python 训练营——20 天 YouTube 直播，Python 基础、面向对象与数据结构算法一路讲完",
+      "id": "i-qn5wbl",
+      "title": "ZAM Academy——免费 HTML 入门课：51 节短课、7 个模块，约 3 小时读完，浏览器里直接改代码看效果",
       "cat": "学习成长",
       "sub": "编程学习与刷题",
       "date": "12-02",
       "period": "早",
-      "heat": "中",
+      "heat": "高",
       "status": "有效",
-      "desc": "12 月 1 日开营的免费直播训练营：20 天、YouTube 直播，Python 基础、面向对象与数据结构算法一路讲完，边讲边练；免费参加，适合想在 2027 年前打牢 Python 基础的人。",
-      "url": "https://pythonclcoding.medium.com/december-2026-python-bootcamp-is-live-347f7ded36b4",
+      "desc": "12 月 1 日刚开放免费的零基础 HTML 课：51 节短课、7 个模块，约 3 小时读完，每课都能在浏览器里直接改代码看效果，结课做出自己的多页网站；完全免费、不用注册也不用留邮箱，导师一对一答疑才收费。",
+      "url": "https://www.zamacademy.com/courses/html",
       "deadline": "",
       "deadlineDays": null,
-      "detail": "/items/i-1gs8yvf.html"
+      "detail": "/items/i-qn5wbl.html"
     },
     {
-      "id": "i-1xhnlu0",
-      "title": "GLIVU Bit 1.000（免费商用字体）——可变字重的像素展示字体，复古界面与游戏标题直接用",
+      "id": "i-1m83yu2",
+      "title": "Timeless——一家设计工作室一次发布四个字体家族，全部免费下载",
       "cat": "设计素材",
       "sub": "免费商用字体",
       "date": "12-02",
-      "period": "早",
+      "period": "中午",
       "heat": "中",
       "status": "有效",
-      "desc": "GLIVU 免费字库的像素款，字重 400–700 单文件可变，574 字符覆盖拉丁与西里尔文，另有分数、上标与数学符号；ZIP 内含可直接自托管的 WOFF2，在线试字页可拼标题预览。SIL OFL 1.1 免费商用。注意：无斜体，强调靠加粗。",
-      "url": "https://www.glivu.com/fonts/en/bit/",
+      "desc": "Timeless 工作室的字体首秀：Grotesk、Sans、Serif、Text 四族一次放出，Grotesk 紧凑有力、Serif 与 Text 分管标题与正文阅读，可变字重带斜体；官网直接免费下载，无付费墙。自有 Timeless Free Font License 1.2，免费商用，下载时以附带授权文件为准。注意：非 SIL OFL，商用前请先读授权页",
+      "url": "https://www.timeless.co/type",
       "deadline": "",
       "deadlineDays": null,
-      "detail": "/items/i-1xhnlu0.html"
+      "detail": "/items/i-1m83yu2.html"
     },
     {
-      "id": "i-1p5bwbg",
-      "title": "DeepMind CellGemma——预测细胞对药物反应的开源模型：单卡就能跑，癌症研究提速",
+      "id": "i-19p3ucm",
+      "title": "英伟达 × SpaceX Kyber Galaxy——把 Vera Rubin 算力送上太空",
       "cat": "前沿追踪",
       "sub": "AI 资讯与技术周刊",
       "date": "12-02",
-      "period": "早",
+      "period": "中午",
       "heat": "高",
       "status": "有效",
-      "desc": "谷歌 DeepMind 12 月 1 日发布：基于 Gemma 4 E4B，训练用 5.64 亿多个细胞状态，能预测细胞对小分子药、细胞因子、CRISPR 编辑与真实患者治疗的反应；Apache 2.0 开源权重已上 Hugging Face，单块现代工作站 GPU 就能跑大规模虚拟筛选；32 项基准全部跑赢群体平均基线，实验室验证已帮 CAR T 疗法找到增敏耐药肿瘤细胞的候选药。注意：属早期科研工具，预测须经实验验证，不能直接用于临床。",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+      "desc": "12 月 1 日 GTC 华盛顿发布：72 块 Rubin GPU + 36 颗 Vera CPU 的 NVL72 系统做成太空版，体积约三分之一，装进 SpaceX Starmind 轨道数据中心、在轨处理卫星数据做灾害响应与气候监测；太阳能供电，目标 2027 年首飞。注意：目前只有平台与参考架构，未公布具体发射时间与价格",
+      "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Launches-Vera-Rubin-NVL72-Space-Computing-Platform-in-Partnership-With-SpaceX/default.aspx",
       "deadline": "",
       "deadlineDays": null,
-      "detail": "/items/i-1p5bwbg.html"
+      "detail": "/items/i-19p3ucm.html"
     },
     {
       "id": "i-iq5m2s",
@@ -1314,19 +1314,19 @@ window.MEMORI_DEMO = {
       "detail": "/items/i-tqroi1.html"
     },
     {
-      "id": "i-iwctbu",
-      "title": "Blambot（独立字库）",
+      "id": "i-17y8y2b",
+      "title": "Omnibus-Type（独立字库）",
       "cat": "网站设计",
       "sub": "独立字库",
       "date": "12-02",
-      "period": "早",
+      "period": "中午",
       "heat": "中",
       "status": "有效",
-      "desc": "漫画字体与字母设计专门站，创始人 Nate Piekos 是获奖漫画字母设计师，做了 20 多年，漫威、DC 等主流漫画社都用他家的字；站内字体都带漫画对白气泡味，适合做漫画、潮流海报时找字。",
-      "url": "https://blambot.com/",
+      "desc": "布宜诺斯艾利斯的独立字库集体，Archivo、Chivo、Asap 等开源字体都出自这里，全部 OFL 免费可商用；站面干净，找免费好用的西文字体先看这家。",
+      "url": "https://www.omnibus-type.com/",
       "deadline": "",
       "deadlineDays": null,
-      "detail": "/items/i-iwctbu.html"
+      "detail": "/items/i-17y8y2b.html"
     },
     {
       "id": "i-3p7g1j",
@@ -1419,49 +1419,49 @@ window.MEMORI_DEMO = {
       "detail": "/items/i-1b8cul7.html"
     },
     {
-      "id": "i-1ep7nom",
-      "title": "damn.academy——免费开源的 DevOps 职业课：浏览器里跑真 Linux 与 K8s 模拟器，16 个模块约 110 小时，带分级考试",
+      "id": "i-ncpiyo",
+      "title": "Stepthrough——免费的 AI 办公实操课：86 门课、457 节互动课，跟着真实工具界面一步步做",
       "cat": "学习成长",
       "sub": "免费课程平台",
-      "date": "12-01",
-      "period": "晚",
-      "heat": "高",
-      "status": "有效",
-      "desc": "11 月 28 日登 Hacker News：从第一条终端命令讲到云上 Kubernetes，理论、真机实操、分级检查与考试全套；Linux 与 K8s 模拟器直接在浏览器里跑，也能装到本地；开放治理，代码在 GitHub 上，作者还帮你把经验做成新课。注意：完全免费、不用注册，进度存浏览器本地；站内另有营销、产品、AI 内容生产等短课。",
-      "url": "https://damn.academy",
-      "deadline": "",
-      "deadlineDays": null,
-      "detail": "/items/i-1ep7nom.html"
-    },
-    {
-      "id": "i-qsy302",
-      "title": "dashboard-icons（免费图片与图标库）——3400+ 仪表盘与 AI 助手图标，服务、应用与工具 logo 一次搜到",
-      "cat": "设计素材",
-      "sub": "免费图片与图标库",
       "date": "12-02",
       "period": "早",
-      "heat": "中",
-      "status": "有效",
-      "desc": "Homarr Labs 维护的图标库，3400 多个服务与工具图标，SVG/PNG/WEBP 三种格式、浅色深色两版，jsDelivr 免费 CDN 直链即用；另有免费 MCP 服务器，Claude Code、Codex、Cursor 等编程助手可直接按 docker-compose 文件批量配图标。Apache 2.0 开源免费。注意：2022 年建库、至今持续更新（9 千多星），图标多为各服务品牌 logo，属识别用途，商标权仍归原品牌所有。",
-      "url": "https://github.com/homarr-labs/dashboard-icons",
-      "deadline": "",
-      "deadlineDays": null,
-      "detail": "/items/i-qsy302.html"
-    },
-    {
-      "id": "i-1tgodf6",
-      "title": "NVIDIA Nemotron 4——英伟达 GTC 华盛顿发布新一代开源前沿模型家族",
-      "cat": "前沿追踪",
-      "sub": "AI 资讯与技术周刊",
-      "date": "12-01",
-      "period": "晚",
       "heat": "高",
       "status": "有效",
-      "desc": "12 月 1 日发布：Nemotron 4 Super 2027 年初首发，面向长程编程与企业知识 Agent，官方称编码、数学与多语基准上吞吐最高 5 倍；同批还有 8B 决策小模型 Nemotron 3.5 Decision（12 月中）、机器人世界动作模型 GR00T 2、工业自动驾驶 Alpamayo 2 Edge、生物 CodonFM 5B 与金融 Kumo。注意：Nemotron 4 Super 尚未可下载，2027 年初才上线。",
-      "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
+      "desc": "免费的 AI 办公实操课：86 门课、457 节互动课，ChatGPT、n8n、Claude、Lovable 全是跟着真实工具界面一步步做，卡住了点“替我做”直接过关；12 月 1 日刚更新，全部免费、不用注册不用绑卡。",
+      "url": "https://learn.ynteractive.com/",
       "deadline": "",
       "deadlineDays": null,
-      "detail": "/items/i-1tgodf6.html"
+      "detail": "/items/i-ncpiyo.html"
+    },
+    {
+      "id": "i-1relu1x",
+      "title": "brands.md——200+ 大牌的设计规范一次打包：配色、字阶、版式与 logo 全齐",
+      "cat": "设计素材",
+      "sub": "设计工具",
+      "date": "12-02",
+      "period": "中午",
+      "heat": "中",
+      "status": "有效",
+      "desc": "200 多个品牌的 DESIGN.md 套件开源合集：Netflix、Instagram、英伟达、YC 等每个品牌一份文件，完整配色、字阶、版式、间距与组件规则，附品牌 logo 与 App 图标 SVG；丢进项目根目录，Claude Code、Cursor、Codex 等编程助手读后就能按该品牌风格出界面。作者标注 MIT 与 CC BY 授权。注意：非官方整理，品牌商标仍归各品牌所有，仅作学习参考",
+      "url": "https://github.com/nicksheaharty/brands.md",
+      "deadline": "",
+      "deadlineDays": null,
+      "detail": "/items/i-1relu1x.html"
+    },
+    {
+      "id": "i-jcvefr",
+      "title": "DeepSeek DeepInfer 华为昇腾版——生产级推理代码开源",
+      "cat": "前沿追踪",
+      "sub": "AI 资讯与技术周刊",
+      "date": "12-02",
+      "period": "中午",
+      "heat": "高",
+      "status": "有效",
+      "desc": "12 月 1 日发布：DeepSeek 把跑 V4.1 Flash 的生产推理代码开源到昇腾平台，算子、通信、显存与任务调度全套优化，昇腾 950 上 9.8 万 token 输入、首字延迟中位数 277 毫秒、单流 138 token/秒；Apache 2.0，也支持英伟达 Blackwell。注意：本次开源的是昇腾版生产代码，框架本体 10 月 20 日已开源；KV 缓存与跨副本负载均衡等完整服务组件未包含",
+      "url": "https://github.com/deepseek-ai/DeepInfer",
+      "deadline": "",
+      "deadlineDays": null,
+      "detail": "/items/i-jcvefr.html"
     },
     {
       "id": "i-7o4w5t",
@@ -1494,19 +1494,19 @@ window.MEMORI_DEMO = {
       "detail": "/items/i-1eh6fd0.html"
     },
     {
-      "id": "i-1sj8p9y",
-      "title": "Chank（独立字库）",
+      "id": "i-4ocnke",
+      "title": "VJ-Type（独立字库）",
       "cat": "网站设计",
       "sub": "独立字库",
       "date": "12-02",
-      "period": "早",
+      "period": "中午",
       "heat": "中",
       "status": "有效",
-      "desc": "上世纪 90 年代涂鸦字体先驱 Chank 的字库，Chank Diesel 等粗犷手写展示字体是街头海报常客；首页滚动就是新品大字 specimen，Liquorstore Bolder、Limonata 都很野，适合找不规矩的展示字体。",
-      "url": "https://chank.com/",
+      "desc": "巴黎两人字库，Voyage、Love、Jäger 等展示字体线条浪漫、对比强烈，首页直接按每款字体配真实应用案例（杂志、海报、品牌）；做标题字、编辑排版找灵感很合适。",
+      "url": "https://www.vj-type.com/",
       "deadline": "",
       "deadlineDays": null,
-      "detail": "/items/i-1sj8p9y.html"
+      "detail": "/items/i-4ocnke.html"
     },
     {
       "id": "i-1jy491p",
@@ -1599,49 +1599,49 @@ window.MEMORI_DEMO = {
       "detail": "/items/i-6k8ezu.html"
     },
     {
-      "id": "i-4jlhu",
-      "title": "DevOps Academy——127 节免费 DevOps 实战课：9 门课从 Linux 一路讲到 Kubernetes 与监控，每课都有动手任务与测验",
+      "id": "i-1gs8yvf",
+      "title": "CLCODING 十二月 Python 训练营——20 天 YouTube 直播，Python 基础、面向对象与数据结构算法一路讲完",
       "cat": "学习成长",
-      "sub": "免费课程平台",
-      "date": "12-01",
-      "period": "晚",
-      "heat": "高",
-      "status": "有效",
-      "desc": "11 月 29 日作者发文宣布写完：9 门课、127 节、179 个精选视频、1200+ 测验题，12 周计划、每周 3–5 小时，每课结尾都有亲手跑的任务；作者是印度在职 DevOps 工程师，每条命令都实测过、贴出真实输出。注意：全部课程、测验与证书现阶段免费、免注册；AWS 实操多在免费套餐内、课里带清理步骤，结课大作业标注即将推出。",
-      "url": "https://devops.rajeev.pro/",
-      "deadline": "",
-      "deadlineDays": null,
-      "detail": "/items/i-4jlhu.html"
-    },
-    {
-      "id": "i-1n2vjue",
-      "title": "Neon Pixel UI & Icons vol.1——48 个霓虹像素图标 + HUD 套件，CC0 随便商用",
-      "cat": "设计素材",
-      "sub": "免费图片与图标库",
-      "date": "12-01",
-      "period": "晚",
+      "sub": "编程学习与刷题",
+      "date": "12-02",
+      "period": "早",
       "heat": "中",
       "status": "有效",
-      "desc": "11 月 30 日上架 itch.io：48 个 32×32 霓虹像素图标，分 8 套配色（混合、银、粉、青、蓝、紫、黄、绿），分普通与发光两版，另有金币旋转、爱心跳动等 4 个动画图标；HUD 套件含 6 色九宫格窗口、血条、分段条、四态按钮、物品栏与 4 款光标，还附一款 5×7 像素字体。全部 CC0、按需付费下载，可商用无需署名。注意：面向游戏菜单与 game jam UI，图标仅像素风。",
-      "url": "https://lazyneonstudio.itch.io/neon-pixel-ui-icons-vol1",
+      "desc": "12 月 1 日开营的免费直播训练营：20 天、YouTube 直播，Python 基础、面向对象与数据结构算法一路讲完，边讲边练；免费参加，适合想在 2027 年前打牢 Python 基础的人。",
+      "url": "https://pythonclcoding.medium.com/december-2026-python-bootcamp-is-live-347f7ded36b4",
       "deadline": "",
       "deadlineDays": null,
-      "detail": "/items/i-1n2vjue.html"
+      "detail": "/items/i-1gs8yvf.html"
     },
     {
-      "id": "i-cso20s",
-      "title": "小米 Lens-0——4B 开源视觉模型，指哪描哪、像素级抠图",
-      "cat": "前沿追踪",
-      "sub": "AI 资讯与技术周刊",
-      "date": "12-01",
-      "period": "晚",
-      "heat": "高",
+      "id": "i-6v5dhv",
+      "title": "Antique Fonts（免费商用字体）——免费复刻 1930 年前的老印刷字体，全部 OFL 可商用",
+      "cat": "设计素材",
+      "sub": "免费商用字体",
+      "date": "12-02",
+      "period": "早",
+      "heat": "中",
       "status": "有效",
-      "desc": "小米 SeerRay Lab 11 月 30 日发布：基于 Qwen3.5-4B，加一个轻量 mask 解码器（新增参数不到 2%），同一模型既能答题又能输出像素级掩码，覆盖指代表达理解/分割、多实例定位、推理分割等六类任务；权重、推理与训练代码、LensBench 基准全部公开，Apache 2.0。注意：隐式指令场景精度明显下滑（cIoU 71.4→54.7）。",
-      "url": "https://huggingface.co/SeerRay-Lab/Xiaomi-Lens-0",
+      "desc": "新站上线，6 款字体逐字描自 1895–1929 年旧杂志与书籍的原版印刷（《Nature Magazine》、芝加哥演讲集等），保留油墨洇散与磨损边缘；同一字母多达 3–4 个印刷版本，打字时自动轮换，复古标题与海报文案直接用。SIL OFL 1.1 免费商用，OTF + TTF 直接下载。注意：最新一款 Natural 1.000 于 11 月 25 日发布。",
+      "url": "https://www.antiquefonts.com",
       "deadline": "",
       "deadlineDays": null,
-      "detail": "/items/i-cso20s.html"
+      "detail": "/items/i-6v5dhv.html"
+    },
+    {
+      "id": "i-17k0jx7",
+      "title": "StepFun Step 5——阶跃星辰新旗舰：600B 稀疏 MoE，智能指数 40 分、每任务成本降 36%",
+      "cat": "前沿追踪",
+      "sub": "AI 资讯与技术周刊",
+      "date": "12-02",
+      "period": "早",
+      "heat": "高",
+      "status": "有效",
+      "desc": "12 月 1 日发布：6000 亿总参、每 token 只激活 270 亿，100 万上下文、支持文本/图片/视频输入，面向长程编程与金融分析等 Agent 任务；Artificial Analysis 智能指数 40 分（Preview 29 分）、Elo 1479、AutomationBench 65.5%，API 每百万 token 输入 1 美元、输出 2.70 美元。注意：权重未开源（官方称后续放出），目前仅 API 可用；公开成绩暂只有 Artificial Analysis 一家独立评测。",
+      "url": "https://cryptobriefing.com/stepfun-launches-step-5-ai-model/",
+      "deadline": "",
+      "deadlineDays": null,
+      "detail": "/items/i-17k0jx7.html"
     }
   ]
 };
