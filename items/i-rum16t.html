@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="11 月 27 日发布新版的开源无人机群自主飞控栈：PX4、ArduPilot、Betaflight 三种飞控 + ROS 2 + YOLO 视觉与激光雷达感知，一次拉起多架无人机编队仿真，…">
+<meta name="description" content="11 月 27 日发布新版的开源无人机群自主飞控栈：PX4、ArduPilot、Betaflight 三种飞控加 ROS 2 与 YOLO 视觉、激光雷达感知，一次拉起多架无人机编队仿真，还能直接部署到 NVIDIA Jetson 真机。">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="theme-color" content="#0C0B11">
 <link rel="canonical" href="https://creatememori.blog/items/i-rum16t.html">
@@ -16,18 +16,17 @@
 <meta property="og:site_name" content="创忆录 MEMORI">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:title" content="aerial-autonomy-stack——开源无人机群自主飞控栈：三飞控 + YOLO 感知编队仿真，直通 Jetson 真机｜科学可视化 · 创忆录">
-<meta property="og:description" content="11 月 27 日发布新版的开源无人机群自主飞控栈：PX4、ArduPilot、Betaflight 三种飞控 + ROS 2 + YOLO 视觉与激光雷达感知，一次拉起多架无人机编队仿真，…">
+<meta property="og:description" content="11 月 27 日发布新版的开源无人机群自主飞控栈：PX4、ArduPilot、Betaflight 三种飞控加 ROS 2 与 YOLO 视觉、激光雷达感知，一次拉起多架无人机编队仿真，还能直接部署到 NVIDIA Jetson 真机。">
 <meta property="og:url" content="https://creatememori.blog/items/i-rum16t.html">
-<meta property="og:image" content="https://creatememori.blog/og-cover.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="aerial-autonomy-stack——开源无人机群自主飞控栈：三飞控 + YOLO 感知编队仿真，直通 Jetson 真机 预览图">
+<meta property="og:image" content="https://repository-images.githubusercontent.com/1005678829/0fcb6f81-34b3-4e05-9acc-abbb61fb6418">
+
+<meta property="og:image:alt" content="aerial-autonomy-stack——开源无人机群自主飞控栈：三飞控 + YOLO 感知编队仿真，直通 Jetson 真机 的官方预览图">
 <meta property="article:published_time" content="2026-12-02T08:00:00+08:00"><meta property="article:modified_time" content="2026-12-02T08:00:00+08:00">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="aerial-autonomy-stack——开源无人机群自主飞控栈：三飞控 + YOLO 感知编队仿真，直通 Jetson 真机｜科学可视化 · 创忆录">
-<meta name="twitter:description" content="11 月 27 日发布新版的开源无人机群自主飞控栈：PX4、ArduPilot、Betaflight 三种飞控 + ROS 2 + YOLO 视觉与激光雷达感知，一次拉起多架无人机编队仿真，…">
-<meta name="twitter:image" content="https://creatememori.blog/og-cover.png">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://creatememori.blog/#organization","name":"创忆录 MEMORI","alternateName":"创忆录","url":"https://creatememori.blog/","logo":{"@type":"ImageObject","url":"https://creatememori.blog/logo.png","width":128,"height":128},"sameAs":["https://github.com/creatememori/creatememori.github.io"]},{"@type":"WebSite","@id":"https://creatememori.blog/#website","url":"https://creatememori.blog/","name":"创忆录 MEMORI","alternateName":"创忆录","inLanguage":"zh-CN","potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://creatememori.blog/library.html?q={search_term_string}"},"query-input":"required name=search_term_string"},"publisher":{"@id":"https://creatememori.blog/#organization"}},{"@type":"Article","@id":"https://creatememori.blog/items/i-rum16t.html#article","headline":"aerial-autonomy-stack——开源无人机群自主飞控栈：三飞控 + YOLO 感知编队仿真，直通 Jetson 真机","description":"11 月 27 日发布新版的开源无人机群自主飞控栈：PX4、ArduPilot、Betaflight 三种飞控 + ROS 2 + YOLO 视觉与激光雷达感知，一次拉起多架无人机编队仿真，…","datePublished":"2026-12-02T08:00:00+08:00","dateModified":"2026-12-02T08:00:00+08:00","author":{"@id":"https://creatememori.blog/#organization"},"publisher":{"@id":"https://creatememori.blog/#organization"},"image":"https://creatememori.blog/og-cover.png","mainEntityOfPage":"https://creatememori.blog/items/i-rum16t.html","articleSection":"科学可视化","keywords":["科学可视化","机器人与无人机资源","中"],"isPartOf":{"@id":"https://creatememori.blog/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://creatememori.blog/"},{"@type":"ListItem","position":2,"name":"资源库","item":"https://creatememori.blog/library.html"},{"@type":"ListItem","position":3,"name":"科学可视化","item":"https://creatememori.blog/c/sci-vis.html"},{"@type":"ListItem","position":4,"name":"aerial-autonomy-stack——开源无人机群自主飞控栈：三飞控 + YOLO 感知编队仿真，直通 Jetson 真机","item":"https://creatememori.blog/items/i-rum16t.html"}]}]}</script>
+<meta name="twitter:description" content="11 月 27 日发布新版的开源无人机群自主飞控栈：PX4、ArduPilot、Betaflight 三种飞控加 ROS 2 与 YOLO 视觉、激光雷达感知，一次拉起多架无人机编队仿真，还能直接部署到 NVIDIA Jetson 真机。">
+<meta name="twitter:image" content="https://repository-images.githubusercontent.com/1005678829/0fcb6f81-34b3-4e05-9acc-abbb61fb6418">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://creatememori.blog/#organization","name":"创忆录 MEMORI","alternateName":"创忆录","url":"https://creatememori.blog/","logo":{"@type":"ImageObject","url":"https://creatememori.blog/logo.png","width":128,"height":128},"sameAs":["https://github.com/creatememori/creatememori.github.io"]},{"@type":"WebSite","@id":"https://creatememori.blog/#website","url":"https://creatememori.blog/","name":"创忆录 MEMORI","alternateName":"创忆录","inLanguage":"zh-CN","potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://creatememori.blog/library.html?q={search_term_string}"},"query-input":"required name=search_term_string"},"publisher":{"@id":"https://creatememori.blog/#organization"}},{"@type":"Article","@id":"https://creatememori.blog/items/i-rum16t.html#article","headline":"aerial-autonomy-stack——开源无人机群自主飞控栈：三飞控 + YOLO 感知编队仿真，直通 Jetson 真机","description":"11 月 27 日发布新版的开源无人机群自主飞控栈：PX4、ArduPilot、Betaflight 三种飞控加 ROS 2 与 YOLO 视觉、激光雷达感知，一次拉起多架无人机编队仿真，还能直接部署到 NVIDIA Jetson 真机。","datePublished":"2026-12-02T08:00:00+08:00","dateModified":"2026-12-02T08:00:00+08:00","author":{"@id":"https://creatememori.blog/#organization"},"publisher":{"@id":"https://creatememori.blog/#organization"},"image":"https://repository-images.githubusercontent.com/1005678829/0fcb6f81-34b3-4e05-9acc-abbb61fb6418","mainEntityOfPage":"https://creatememori.blog/items/i-rum16t.html","articleSection":"科学可视化","keywords":["科学可视化","机器人与无人机资源","中"],"isPartOf":{"@id":"https://creatememori.blog/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://creatememori.blog/"},{"@type":"ListItem","position":2,"name":"资源库","item":"https://creatememori.blog/library.html"},{"@type":"ListItem","position":3,"name":"科学可视化","item":"https://creatememori.blog/c/sci-vis.html"},{"@type":"ListItem","position":4,"name":"aerial-autonomy-stack——开源无人机群自主飞控栈：三飞控 + YOLO 感知编队仿真，直通 Jetson 真机","item":"https://creatememori.blog/items/i-rum16t.html"}]}]}</script>
 </head>
 <body style="--accent:#2D7FA6">
 <a class="skip-link" href="#main">跳到正文</a>
@@ -51,7 +50,7 @@
   <header class="detail-hero">
     <div class="detail-kicker"><a href="/c/sci-vis.html">科学可视化</a><span>机器人与无人机资源</span><em>MEMORI DETAIL / 012</em></div>
     <h1>aerial-autonomy-stack——开源无人机群自主飞控栈：三飞控 + YOLO 感知编队仿真，直通 Jetson 真机</h1>
-    <p class="detail-summary">11 月 27 日发布新版的开源无人机群自主飞控栈：PX4、ArduPilot、Betaflight 三种飞控 + ROS 2 + YOLO 视觉与激光雷达感知，一次拉起多架无人机编队仿真，…</p>
+    <p class="detail-summary">11 月 27 日发布新版的开源无人机群自主飞控栈：PX4、ArduPilot、Betaflight 三种飞控加 ROS 2 与 YOLO 视觉、激光雷达感知，一次拉起多架无人机编队仿真，还能直接部署到 NVIDIA Jetson 真机。</p>
     <div class="detail-meta">
       <span class="status status-ok">有效</span>
       <span>12-02 · 早</span>
@@ -60,24 +59,26 @@
       <a href="https://github.com/JacopoPan/aerial-autonomy-stack" target="_blank" rel="noopener noreferrer">原始来源 ↗</a>
     </div>
   </header>
-  <div class="detail-art" aria-hidden="true"><span>科学可视化</span><b>机器人与无人机资源</b><small>ARCHIVE / 012</small></div>
+  <figure class="detail-cover">
+  <img src="https://repository-images.githubusercontent.com/1005678829/0fcb6f81-34b3-4e05-9acc-abbb61fb6418" alt="aerial-autonomy-stack——开源无人机群自主飞控栈：三飞控 + YOLO 感知编队仿真，直通 Jetson 真机 的官方预览图" loading="eager" fetchpriority="high" decoding="async" referrerpolicy="no-referrer">
+  <figcaption><span>github.com</span></figcaption>
+</figure>
   <div class="detail-columns">
-    <div class="detail-content"><p class="detail-lead">11 月 27 日发布新版的开源无人机群自主飞控栈：PX4、ArduPilot、Betaflight 三种飞控 + ROS 2 + YOLO 视觉与激光雷达感知，一次拉起多架无人机编队仿真，超实时跑、还能直接部署到 NVIDIA Jetson 真机；附 Gymnasium 强化学习环境与 7 个 3D 仿真世界。注意：需 Linux + Docker + NVIDIA GPU，首次构建约 45 分钟。</p>
+    <div class="detail-content"><p class="detail-lead">aerial-autonomy-stack 是 11 月 27 日发布新版的开源无人机群自主飞控栈。它把 PX4、ArduPilot、Betaflight 三种飞控与 ROS 2 拼在一起，加上 YOLO 视觉与激光雷达感知，一次能拉起多架无人机做编队仿真，超实时运行，还能直接部署到 NVIDIA Jetson 真机。附带的 Gymnasium 强化学习环境与 7 个 3D 仿真世界，让算法验证也有地方跑。多机编队是无人机群的难点：每架飞机的飞控、感知与通信要同时在线，这个项目把整条链路收进一个栈里，省掉了自己拼装的麻烦。</p>
 <section class="detail-block detail-highlights">
       <h2>先看这几点</h2>
-      <ul><li>附 Gymnasium 强化学习环境与 7 个 3D 仿真世界。</li><li>注意：需 Linux + Docker + NVIDIA GPU，首次构建约 45 分钟。</li><li>归类在「科学可视化 / 机器人与无人机资源」，12-02 早收录。</li><li>原始入口在 github.com，收录时标记为「有效」。</li></ul>
+      <ul><li>PX4、ArduPilot、Betaflight 三种飞控 + ROS 2</li><li>YOLO 视觉与激光雷达感知</li><li>多架无人机编队仿真，超实时运行</li><li>可直接部署到 NVIDIA Jetson 真机</li><li>附 Gymnasium 强化学习环境与 7 个 3D 仿真世界</li></ul>
     </section>
-<p>这里收的是能直接打开、拖拽、观察的模拟：行星轨道、N-body、电磁场、波动、分形、数学曲面与数据可视化。它们首先是好玩的，其次才是可拆解的实现参考。 这条具体落在「机器人与无人机资源」，不是单独的一条链接，而是放回主题脉络里一起看。</p>
-<p>适合科普作者、教师、学生与创意开发。先看模型假设和精度，再决定能不能用于教学；别把简化模拟当成专业仿真，涉及结论时回到原始论文或教材。</p>
+<p>它适合做无人机群、自主飞控与强化学习研究的人。单架无人机仿真不难，难的是多机协同：飞控、感知、通信、编队逻辑要同时在线。这个项目把整条链路收进一个栈里，从仿真到真机用同一套东西，算法在仿真世界里验证完，部署到 Jetson 上就能接着飞。对强化学习研究者来说，附带的 Gymnasium 环境同样重要：算法可以在 7 个 3D 仿真世界里反复验证，不用每次都等真机起飞。</p>
 <section class="detail-block detail-steps">
       <h2>怎么用</h2>
-      <ol><li>01 先看模型假设、精度与适用边界</li><li>02 检查是否开源、能否导出数据或复用实现</li><li>03 教学使用前用已知案例做一次对照</li></ol>
+      <ol><li>先确认环境：Linux + Docker + NVIDIA GPU</li><li>按文档构建，首次构建约 45 分钟，预留好时间</li><li>先跑单机仿真，确认飞控与感知链路正常</li><li>再拉起多机编队仿真，试不同的 3D 世界</li><li>算法验证可用 Gymnasium 环境，需要时部署到 Jetson 真机</li></ol>
     </section>
 <aside class="detail-callout callout-warn">
       <small>别忽略这一条</small>
-      <p>原站的额度、截止时间、可用地区或授权条款可能随时变化。收录状态只能代表整理时的判断，正式使用前请再核对一次原始页面。</p>
+      <p>环境要求明确：需要 Linux、Docker 与 NVIDIA GPU，首次构建约 45 分钟，动手前先把环境与时间留足，别在不支持的机器上硬装。</p>
     </aside>
-<p>如果这条和你的项目相关，建议先把它放进「科学可视化」的待验证清单：先确认原始入口能打开，再用最小成本试一次。需要继续找同类资源时，从详情页右侧的同主题推荐或分类页继续浏览。</p></div>
+<p>开源飞控栈的价值在于完整度。先按文档把仿真跑起来，确认编队与感知都正常，再考虑真机部署。如果团队刚接触无人机群，先从单机仿真与 Gymnasium 环境入手，把链路跑通再拉起编队。</p></div>
     <aside class="detail-aside">
       <div class="detail-aside-card">
         <small>收录信息</small>

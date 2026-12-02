@@ -1,46 +1,49 @@
 {
-  "summary": "12 月 1 日 Show HN，196 分：从 Claude Code 或 pi 会话里一句话交办（/draftmux PR description），分叉出的会话先写初稿，你在编辑器里边…",
+  "summary": "12 月 1 日登上 Show HN、拿 196 分的 Draftmux：编程助手写好的 PR 描述、Issue、Slack 消息，先分叉一个会话写初稿，你在编辑器里对照实时预览改好再发。",
+  "cover": {
+    "src": "https://opengraph.githubassets.com/feb6d305cf942f590bc0d0f7f9d8915311998d639e6a87d48a477d19427faeff/raine/draftmux",
+    "alt": "Draftmux——把编程助手写的 PR 描述、Issue、Slack 消息先过一遍编辑器再发出：实时预览在 GitHub/Slack 里长什么样，选中一段就能改写、缩短或收紧 的官方预览图",
+    "credit": "github.com"
+  },
   "blocks": [
     {
       "type": "lead",
-      "text": "12 月 1 日 Show HN，196 分：从 Claude Code 或 pi 会话里一句话交办（/draftmux PR description），分叉出的会话先写初稿，你在编辑器里边看 GitHub/Slack 实时预览边改，改完一句话交回原会话去发 PR 或建 Issue；也能直接打开 README.md 当草稿打磨。注意：免费开源 MIT，Mac/Linux/Windows 都有；写稿要接你自己的 pi 或 Claude Code 2.1.293+，模型费用自理。"
+      "text": "编程助手写的 PR 描述、Issue、Slack 消息，经常是能看但不想直接发。12 月 1 日登上 Show HN、拿到 196 分的 Draftmux 换了个做法：从 Claude Code 或 pi 会话里一句话交办，分叉出的会话先写初稿，你在编辑器里边看 GitHub 或 Slack 实时预览边改，改完一句话交回原会话去发。"
     },
     {
       "type": "highlights",
       "title": "先看这几点",
       "items": [
-        "也能直接打开 README.md 当草稿打磨。",
-        "注意：免费开源 MIT，Mac/Linux/Windows 都有；",
-        "归类在「AI 实战 / AI 编程助手」，12-02 早收录。",
-        "原始入口在 github.com，收录时标记为「有效」。"
+        "一句话交办：/draftmux PR description",
+        "编辑器里看 GitHub、Slack 实时预览，选中一段就能改写、缩短或收紧",
+        "改完交回原会话去发 PR 或建 Issue",
+        "也能直接打开 README.md 当草稿打磨",
+        "免费开源 MIT，Mac、Linux、Windows 都有"
       ]
     },
     {
       "type": "paragraph",
-      "text": "这里收的是能动手的 AI：模型、API、Agent 框架、自动化工作流、提示词方法和本地部署方案。每一条尽量保留运行条件、额度、依赖和失败边界。 这条具体落在「AI 编程助手」，不是单独的一条链接，而是放回主题脉络里一起看。"
-    },
-    {
-      "type": "paragraph",
-      "text": "适合独立开发者、内容创作者与小团队。先做最小验证，再谈规模化；涉及数据、隐私和付费调用时，先算清成本与权限，别让一次演示变成长期账单。"
+      "text": "它的价值在于把写和发分开。助手负责起草，你负责把关：预览里看到的就是发出去的样子，措辞不对就地改，不用在聊天记录里来回复制。README 也能直接打开当草稿打磨，对经常要写对外文档的人来说，这个入口很实用。"
     },
     {
       "type": "steps",
       "title": "怎么用",
       "items": [
-        "01 先用最小任务验证输入、输出和失败情况",
-        "02 核对额度、速率限制、数据去向与商用条款",
-        "03 把提示词、模型版本和依赖固定下来再复用"
+        "确认本地有 pi 或 Claude Code 2.1.293 以上版本",
+        "在会话里用 /draftmux 交办一篇 PR 描述",
+        "在编辑器里对照实时预览改写，收紧措辞",
+        "满意后再交回原会话发出"
       ]
     },
     {
       "type": "callout",
       "tone": "warn",
       "title": "别忽略这一条",
-      "text": "原站的额度、截止时间、可用地区或授权条款可能随时变化。收录状态只能代表整理时的判断，正式使用前请再核对一次原始页面。"
+      "text": "写稿要接你自己的 pi 或 Claude Code 2.1.293 以上版本，模型费用自理。免费的是工具本体，不是模型调用，用之前先确认版本符合要求。"
     },
     {
       "type": "paragraph",
-      "text": "如果这条和你的项目相关，建议先把它放进「AI 实战」的待验证清单：先确认原始入口能打开，再用最小成本试一次。需要继续找同类资源时，从详情页右侧的同主题推荐或分类页继续浏览。"
+      "text": "适合经常要发 PR、写 Issue、对外同步进度的开发者，也适合对助手文案不放心、想先过一遍再发的人。先拿一篇真实的 PR 描述试一轮，看看预览与改写是否顺手。它的使用门槛主要在接入：写稿要接自己的 pi 或 Claude Code 2.1.293+，模型费用自理；好处是全程在编辑器里完成，改完一句话交回原会话就能发，适合把 PR 描述、Issue 文案当成固定流程的团队；Mac、Linux、Windows 都有客户端，先确认自己的系统与客户端版本在支持范围。免费开源 MIT，写稿要接自己的模型，费用自理；先确认客户端版本在支持范围。"
     }
   ]
 }

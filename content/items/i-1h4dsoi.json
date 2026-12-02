@@ -1,46 +1,49 @@
 {
-  "summary": "11 月 30 日 v0.4.1：一个约 15MB 的 Rust 单文件、零运行时依赖，装完就是 Claude Code 同款终端助手，读 AGENTS.md、支持 skills、子代理与 …",
+  "summary": "11 月 30 日发布的 Ante v0.4.1：一个约 15MB 的 Rust 单文件、零运行时依赖，装完就是 Claude Code 同款终端助手，还能指一个本地 GGUF 模型全程离线跑。",
+  "cover": {
+    "src": "https://repository-images.githubusercontent.com/1121999804/56127d92-1e78-4b28-bd01-5841f4ecf9c7",
+    "alt": "Ante——15MB 单文件 Rust 编程助手，断网也能跑本地模型干活 的官方预览图",
+    "credit": "github.com"
+  },
   "blocks": [
     {
       "type": "lead",
-      "text": "11 月 30 日 v0.4.1：一个约 15MB 的 Rust 单文件、零运行时依赖，装完就是 Claude Code 同款终端助手，读 AGENTS.md、支持 skills、子代理与 MCP，接 12+ 厂商模型；自带 llama.cpp 推理引擎，指一个本地 GGUF 模型就能全程离线跑；Terminal-Bench 4.1 用 Gemini 4 Neon 拿 65.6%，同模型跑赢谷歌自家 Antigravity CLI。注意：Apache-2.0 开源但核心 harness 在 alpha 期暂不公开，预编译二进制另走 Binary Preview Terms；Mac/Linux 原生，Windows 需 WSL；模型费用自理。"
+      "text": "一个约 15MB 的 Rust 单文件、零运行时依赖，装完就是 Claude Code 同款终端助手。11 月 30 日发布的 v0.4.1 名叫 Ante：读 AGENTS.md、支持 skills、子代理与 MCP，接 12 家以上厂商的模型；自带 llama.cpp 推理引擎，指一个本地 GGUF 模型就能全程离线跑。"
     },
     {
       "type": "highlights",
       "title": "先看这几点",
       "items": [
-        "自带 llama.cpp 推理引擎，指一个本地 GGUF 模型就能全程离线跑；",
-        "Terminal-Bench 4.1 用 Gemini 4 Neon 拿 65.6%，同模型跑赢谷歌自家 Antigravity CLI。",
-        "归类在「AI 实战 / AI 编程助手」，12-02 早收录。",
-        "原始入口在 github.com，收录时标记为「有效」。"
+        "约 15MB 单文件，零运行时依赖",
+        "读 AGENTS.md，支持 skills、子代理与 MCP",
+        "接 12 家以上厂商模型，自带 llama.cpp 推理引擎",
+        "指一个本地 GGUF 模型就能全程离线跑",
+        "Terminal-Bench 4.1 用 Gemini 4 Neon 拿 65.6%，同模型跑赢谷歌自家 Antigravity CLI"
       ]
     },
     {
       "type": "paragraph",
-      "text": "这里收的是能动手的 AI：模型、API、Agent 框架、自动化工作流、提示词方法和本地部署方案。每一条尽量保留运行条件、额度、依赖和失败边界。 这条具体落在「AI 编程助手」，不是单独的一条链接，而是放回主题脉络里一起看。"
-    },
-    {
-      "type": "paragraph",
-      "text": "适合独立开发者、内容创作者与小团队。先做最小验证，再谈规模化；涉及数据、隐私和付费调用时，先算清成本与权限，别让一次演示变成长期账单。"
+      "text": "它值得看的点是轻量加离线。不用装一整套运行时，一个文件就能跑；断网也能干活，对网络受限或注重本地运行的场景很友好。Terminal-Bench 4.1 上用 Gemini 4 Neon 拿了 65.6%，同模型跑赢谷歌自家的 Antigravity CLI，说明这个轻量外壳没有拖后腿。"
     },
     {
       "type": "steps",
       "title": "怎么用",
       "items": [
-        "01 先用最小任务验证输入、输出和失败情况",
-        "02 核对额度、速率限制、数据去向与商用条款",
-        "03 把提示词、模型版本和依赖固定下来再复用"
+        "按系统选版本：Mac 与 Linux 原生，Windows 需 WSL",
+        "先接一个云端模型跑通基本流程",
+        "再指一个本地 GGUF 模型试全程离线",
+        "拿一个真实小任务验收，再决定是否长期用"
       ]
     },
     {
       "type": "callout",
       "tone": "warn",
       "title": "别忽略这一条",
-      "text": "原站的额度、截止时间、可用地区或授权条款可能随时变化。收录状态只能代表整理时的判断，正式使用前请再核对一次原始页面。"
+      "text": "Apache-2.0 开源，但核心 harness 在 alpha 期暂不公开；预编译二进制另走 Binary Preview Terms。用之前先读清许可条款，别只看开源两个字。"
     },
     {
       "type": "paragraph",
-      "text": "如果这条和你的项目相关，建议先把它放进「AI 实战」的待验证清单：先确认原始入口能打开，再用最小成本试一次。需要继续找同类资源时，从详情页右侧的同主题推荐或分类页继续浏览。"
+      "text": "适合断网环境、注重本地运行或想摆脱重型安装的开发者，也适合想在自己机器上跑终端助手、不想被云端绑住的人。先小范围试用，确认离线流程跑得通再深入。离线是它最大的卖点也是最大的前提：自带 llama.cpp 推理引擎，指一个本地 GGUF 模型就能全程离线跑，但模型文件要自己准备，效果取决于本地模型本身；Mac、Linux 原生可用，Windows 要走 WSL，装之前先确认自己的系统在支持范围，核心 harness 在 alpha 期暂不公开也是要知道的限制。单文件、零运行时依赖，装完即用；先确认自己的系统与本地模型在支持范围。离线可用是关键。"
     }
   ]
 }

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Requesty 30 天 API 计费流量实测（10 月 24 日–11 月 22 日）：Claude 账单 23.1% 花在 5 分钟以上停顿后重建缓存，GPT（30 分钟缓存）仅 9.…">
+<meta name="description" content="Requesty 用 30 天真实 API 计费流量实测发现：Claude 账单里 23.1% 花在 5 分钟以上停顿后重建缓存上，GPT 只有 9.3%，差距来自缓存窗口不同。">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="theme-color" content="#0C0B11">
 <link rel="canonical" href="https://creatememori.blog/items/i-ccf0ch.html">
@@ -16,18 +16,17 @@
 <meta property="og:site_name" content="创忆录 MEMORI">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:title" content="Requesty 实测：Claude 5 分钟缓存让 23.1% 编程账单白烧｜前端·AI · 创忆录">
-<meta property="og:description" content="Requesty 30 天 API 计费流量实测（10 月 24 日–11 月 22 日）：Claude 账单 23.1% 花在 5 分钟以上停顿后重建缓存，GPT（30 分钟缓存）仅 9.…">
+<meta property="og:description" content="Requesty 用 30 天真实 API 计费流量实测发现：Claude 账单里 23.1% 花在 5 分钟以上停顿后重建缓存上，GPT 只有 9.3%，差距来自缓存窗口不同。">
 <meta property="og:url" content="https://creatememori.blog/items/i-ccf0ch.html">
-<meta property="og:image" content="https://creatememori.blog/og-cover.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Requesty 实测：Claude 5 分钟缓存让 23.1% 编程账单白烧 预览图">
+<meta property="og:image" content="https://www.requesty.ai/blog/claude-5-minute-prompt-cache/og.png">
+
+<meta property="og:image:alt" content="Requesty 实测：Claude 5 分钟缓存让 23.1% 编程账单白烧 的官方预览图">
 <meta property="article:published_time" content="2026-12-02T08:00:00+08:00"><meta property="article:modified_time" content="2026-12-02T08:00:00+08:00">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Requesty 实测：Claude 5 分钟缓存让 23.1% 编程账单白烧｜前端·AI · 创忆录">
-<meta name="twitter:description" content="Requesty 30 天 API 计费流量实测（10 月 24 日–11 月 22 日）：Claude 账单 23.1% 花在 5 分钟以上停顿后重建缓存，GPT（30 分钟缓存）仅 9.…">
-<meta name="twitter:image" content="https://creatememori.blog/og-cover.png">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://creatememori.blog/#organization","name":"创忆录 MEMORI","alternateName":"创忆录","url":"https://creatememori.blog/","logo":{"@type":"ImageObject","url":"https://creatememori.blog/logo.png","width":128,"height":128},"sameAs":["https://github.com/creatememori/creatememori.github.io"]},{"@type":"WebSite","@id":"https://creatememori.blog/#website","url":"https://creatememori.blog/","name":"创忆录 MEMORI","alternateName":"创忆录","inLanguage":"zh-CN","potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://creatememori.blog/library.html?q={search_term_string}"},"query-input":"required name=search_term_string"},"publisher":{"@id":"https://creatememori.blog/#organization"}},{"@type":"Article","@id":"https://creatememori.blog/items/i-ccf0ch.html#article","headline":"Requesty 实测：Claude 5 分钟缓存让 23.1% 编程账单白烧","description":"Requesty 30 天 API 计费流量实测（10 月 24 日–11 月 22 日）：Claude 账单 23.1% 花在 5 分钟以上停顿后重建缓存，GPT（30 分钟缓存）仅 9.…","datePublished":"2026-12-02T08:00:00+08:00","dateModified":"2026-12-02T08:00:00+08:00","author":{"@id":"https://creatememori.blog/#organization"},"publisher":{"@id":"https://creatememori.blog/#organization"},"image":"https://creatememori.blog/og-cover.png","mainEntityOfPage":"https://creatememori.blog/items/i-ccf0ch.html","articleSection":"前端·AI","keywords":["前端·AI","工具与框架动态","高"],"isPartOf":{"@id":"https://creatememori.blog/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://creatememori.blog/"},{"@type":"ListItem","position":2,"name":"资源库","item":"https://creatememori.blog/library.html"},{"@type":"ListItem","position":3,"name":"前端·AI","item":"https://creatememori.blog/c/frontend-ai.html"},{"@type":"ListItem","position":4,"name":"Requesty 实测：Claude 5 分钟缓存让 23.1% 编程账单白烧","item":"https://creatememori.blog/items/i-ccf0ch.html"}]}]}</script>
+<meta name="twitter:description" content="Requesty 用 30 天真实 API 计费流量实测发现：Claude 账单里 23.1% 花在 5 分钟以上停顿后重建缓存上，GPT 只有 9.3%，差距来自缓存窗口不同。">
+<meta name="twitter:image" content="https://www.requesty.ai/blog/claude-5-minute-prompt-cache/og.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://creatememori.blog/#organization","name":"创忆录 MEMORI","alternateName":"创忆录","url":"https://creatememori.blog/","logo":{"@type":"ImageObject","url":"https://creatememori.blog/logo.png","width":128,"height":128},"sameAs":["https://github.com/creatememori/creatememori.github.io"]},{"@type":"WebSite","@id":"https://creatememori.blog/#website","url":"https://creatememori.blog/","name":"创忆录 MEMORI","alternateName":"创忆录","inLanguage":"zh-CN","potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://creatememori.blog/library.html?q={search_term_string}"},"query-input":"required name=search_term_string"},"publisher":{"@id":"https://creatememori.blog/#organization"}},{"@type":"Article","@id":"https://creatememori.blog/items/i-ccf0ch.html#article","headline":"Requesty 实测：Claude 5 分钟缓存让 23.1% 编程账单白烧","description":"Requesty 用 30 天真实 API 计费流量实测发现：Claude 账单里 23.1% 花在 5 分钟以上停顿后重建缓存上，GPT 只有 9.3%，差距来自缓存窗口不同。","datePublished":"2026-12-02T08:00:00+08:00","dateModified":"2026-12-02T08:00:00+08:00","author":{"@id":"https://creatememori.blog/#organization"},"publisher":{"@id":"https://creatememori.blog/#organization"},"image":"https://www.requesty.ai/blog/claude-5-minute-prompt-cache/og.png","mainEntityOfPage":"https://creatememori.blog/items/i-ccf0ch.html","articleSection":"前端·AI","keywords":["前端·AI","工具与框架动态","高"],"isPartOf":{"@id":"https://creatememori.blog/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://creatememori.blog/"},{"@type":"ListItem","position":2,"name":"资源库","item":"https://creatememori.blog/library.html"},{"@type":"ListItem","position":3,"name":"前端·AI","item":"https://creatememori.blog/c/frontend-ai.html"},{"@type":"ListItem","position":4,"name":"Requesty 实测：Claude 5 分钟缓存让 23.1% 编程账单白烧","item":"https://creatememori.blog/items/i-ccf0ch.html"}]}]}</script>
 </head>
 <body style="--accent:#2F8F83">
 <a class="skip-link" href="#main">跳到正文</a>
@@ -51,7 +50,7 @@
   <header class="detail-hero">
     <div class="detail-kicker"><a href="/c/frontend-ai.html">前端·AI</a><span>工具与框架动态</span><em>MEMORI DETAIL / 031</em></div>
     <h1>Requesty 实测：Claude 5 分钟缓存让 23.1% 编程账单白烧</h1>
-    <p class="detail-summary">Requesty 30 天 API 计费流量实测（10 月 24 日–11 月 22 日）：Claude 账单 23.1% 花在 5 分钟以上停顿后重建缓存，GPT（30 分钟缓存）仅 9.…</p>
+    <p class="detail-summary">Requesty 用 30 天真实 API 计费流量实测发现：Claude 账单里 23.1% 花在 5 分钟以上停顿后重建缓存上，GPT 只有 9.3%，差距来自缓存窗口不同。</p>
     <div class="detail-meta">
       <span class="status status-ok">有效</span>
       <span>12-02 · 早</span>
@@ -60,24 +59,26 @@
       <a href="https://www.requesty.ai/blog/claude-5-minute-prompt-cache" target="_blank" rel="noopener noreferrer">原始来源 ↗</a>
     </div>
   </header>
-  <div class="detail-art" aria-hidden="true"><span>前端·AI</span><b>工具与框架动态</b><small>ARCHIVE / 031</small></div>
+  <figure class="detail-cover">
+  <img src="https://www.requesty.ai/blog/claude-5-minute-prompt-cache/og.png" alt="Requesty 实测：Claude 5 分钟缓存让 23.1% 编程账单白烧 的官方预览图" loading="eager" fetchpriority="high" decoding="async" referrerpolicy="no-referrer">
+  <figcaption><span>requesty.ai</span></figcaption>
+</figure>
   <div class="detail-columns">
-    <div class="detail-content"><p class="detail-lead">Requesty 30 天 API 计费流量实测（10 月 24 日–11 月 22 日）：Claude 账单 23.1% 花在 5 分钟以上停顿后重建缓存，GPT（30 分钟缓存）仅 9.3%；5–30 分钟停顿占 Claude 账单 15.2%、GPT 仅 0.8%。注意：此为 Requesty API 计费流量口径；Claude Code 订阅默认 1 小时缓存，不适用该数字；自适应保活 ping 可省约 8%–9%。</p>
+    <div class="detail-content"><p class="detail-lead">同样是调模型，为什么 Claude 的账单总比 GPT 贵一块？Requesty 用 30 天真实 API 计费流量做了实测，时间是 10 月 24 日到 11 月 22 日：Claude 账单里 23.1% 花在 5 分钟以上停顿后重建缓存上，GPT 只有 9.3%。差距的根子在缓存窗口：Claude 是 5 分钟，GPT 是 30 分钟。</p>
 <section class="detail-block detail-highlights">
       <h2>先看这几点</h2>
-      <ul><li>5–30 分钟停顿占 Claude 账单 15.2%、GPT 仅 0.8%。</li><li>注意：此为 Requesty API 计费流量口径；</li><li>归类在「前端·AI / 工具与框架动态」，12-02 早收录。</li><li>原始入口在 requesty.ai，收录时标记为「有效」。</li></ul>
+      <ul><li>Claude 账单 23.1% 花在 5 分钟以上停顿后重建缓存</li><li>GPT（30 分钟缓存）仅 9.3%</li><li>5 到 30 分钟停顿占 Claude 账单 15.2%，GPT 仅 0.8%</li><li>自适应保活 ping 可省约 8% 到 9%</li></ul>
     </section>
-<p>前端和 AI 的交叉已经不只是在编辑器里补全一行代码。这个分类关注 Agent 如何接进构建、测试、预览和部署，也关注框架、运行时与浏览器能力的新变化。 这条具体落在「工具与框架动态」，不是单独的一条链接，而是放回主题脉络里一起看。</p>
-<p>适合前端工程师、独立开发者和技术负责人。先判断它解决的是哪一段流程，再看维护成本、团队迁移代价和失败回滚；演示很顺，不等于生产可用。</p>
+<p>机制很好理解：缓存窗口一过，之前攒下的上下文就要重建，这部分要重新计费。写代码时人总要停下来想一想、看一看，5 到 30 分钟的停顿最常见，也正好卡在 Claude 缓存失效的区间里，所以这段停顿占了 Claude 账单的 15.2%，GPT 却只有 0.8%。</p>
 <section class="detail-block detail-steps">
       <h2>怎么用</h2>
-      <ol><li>01 先定位它改变的是开发、构建、测试还是部署</li><li>02 看维护者、Issue 活跃度与最小可复现示例</li><li>03 生产接入前准备回滚、权限与成本边界</li></ol>
+      <ol><li>读原文，了解实测的流量口径与时间范围</li><li>对照自己的调用习惯：5 到 30 分钟的停顿多不多</li><li>如果是 API 计费，评估自适应保活 ping 是否划算</li><li>订阅用户先确认自己的缓存规则，再对号入座</li></ol>
     </section>
 <aside class="detail-callout callout-warn">
       <small>别忽略这一条</small>
-      <p>原站的额度、截止时间、可用地区或授权条款可能随时变化。收录状态只能代表整理时的判断，正式使用前请再核对一次原始页面。</p>
+      <p>这是 Requesty API 计费流量的口径；Claude Code 订阅默认 1 小时缓存，不适用这组数字。别把 API 账单的结论直接套到订阅账单上。</p>
     </aside>
-<p>如果这条和你的项目相关，建议先把它放进「前端·AI」的待验证清单：先确认原始入口能打开，再用最小成本试一次。需要继续找同类资源时，从详情页右侧的同主题推荐或分类页继续浏览。</p></div>
+<p>适合按量付费调 Claude API 的开发者，尤其适合长时间开着 Agent、中间频繁停顿改需求的人。先看清自己的调用节奏，再决定要不要上保活。理解这个数字要看口径：这是 Requesty API 计费流量的实测，Claude Code 订阅默认 1 小时缓存，并不适用；GPT 的 30 分钟缓存让同类损耗只有 9.3%，差距主要来自缓存窗口长短。日常用 API 的话，先统计自己 5–30 分钟停顿的占比，再算保活 ping 省下的约 8%–9% 值不值得做。按量付费的账单最怕看不见的损耗，先统计自己的停顿分布，再决定保活值不值得开；订阅用户不受这组数字影响，不用跟着焦虑。</p></div>
     <aside class="detail-aside">
       <div class="detail-aside-card">
         <small>收录信息</small>
