@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="12 月 1 日登 Product Hunt：Agent 有了自己的邮箱地址（可托管或自有域名），发信与回信走同一 API/CLI 或 MCP（mcp.samva.dev，接 Claude …">
+<meta name="description" content="给 AI Agent 一个自己的邮箱：能收能回，该人工批的先拦下；发信与回信走同一 API、CLI 或 MCP，回信按线程以签名 webhook 返回。">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="theme-color" content="#0C0B11">
 <link rel="canonical" href="https://creatememori.blog/items/i-14imf6g.html">
@@ -16,7 +16,7 @@
 <meta property="og:site_name" content="创忆录 MEMORI">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:title" content="Samva——给 AI Agent 一个自己的邮箱：能收能回、该人工批的先拦下，WhatsApp 号码也在付费档｜AI 实战 · 创忆录">
-<meta property="og:description" content="12 月 1 日登 Product Hunt：Agent 有了自己的邮箱地址（可托管或自有域名），发信与回信走同一 API/CLI 或 MCP（mcp.samva.dev，接 Claude …">
+<meta property="og:description" content="给 AI Agent 一个自己的邮箱：能收能回，该人工批的先拦下；发信与回信走同一 API、CLI 或 MCP，回信按线程以签名 webhook 返回。">
 <meta property="og:url" content="https://creatememori.blog/items/i-14imf6g.html">
 <meta property="og:image" content="https://creatememori.blog/og-cover.png">
 <meta property="og:image:width" content="1200">
@@ -25,9 +25,9 @@
 <meta property="article:published_time" content="2026-12-02T12:00:00+08:00"><meta property="article:modified_time" content="2026-12-02T12:00:00+08:00">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Samva——给 AI Agent 一个自己的邮箱：能收能回、该人工批的先拦下，WhatsApp 号码也在付费档｜AI 实战 · 创忆录">
-<meta name="twitter:description" content="12 月 1 日登 Product Hunt：Agent 有了自己的邮箱地址（可托管或自有域名），发信与回信走同一 API/CLI 或 MCP（mcp.samva.dev，接 Claude …">
+<meta name="twitter:description" content="给 AI Agent 一个自己的邮箱：能收能回，该人工批的先拦下；发信与回信走同一 API、CLI 或 MCP，回信按线程以签名 webhook 返回。">
 <meta name="twitter:image" content="https://creatememori.blog/og-cover.png">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://creatememori.blog/#organization","name":"创忆录 MEMORI","alternateName":"创忆录","url":"https://creatememori.blog/","logo":{"@type":"ImageObject","url":"https://creatememori.blog/logo.png","width":128,"height":128},"sameAs":["https://github.com/creatememori/creatememori.github.io"]},{"@type":"WebSite","@id":"https://creatememori.blog/#website","url":"https://creatememori.blog/","name":"创忆录 MEMORI","alternateName":"创忆录","inLanguage":"zh-CN","potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://creatememori.blog/library.html?q={search_term_string}"},"query-input":"required name=search_term_string"},"publisher":{"@id":"https://creatememori.blog/#organization"}},{"@type":"Article","@id":"https://creatememori.blog/items/i-14imf6g.html#article","headline":"Samva——给 AI Agent 一个自己的邮箱：能收能回、该人工批的先拦下，WhatsApp 号码也在付费档","description":"12 月 1 日登 Product Hunt：Agent 有了自己的邮箱地址（可托管或自有域名），发信与回信走同一 API/CLI 或 MCP（mcp.samva.dev，接 Claude …","datePublished":"2026-12-02T12:00:00+08:00","dateModified":"2026-12-02T12:00:00+08:00","author":{"@id":"https://creatememori.blog/#organization"},"publisher":{"@id":"https://creatememori.blog/#organization"},"image":"https://creatememori.blog/og-cover.png","mainEntityOfPage":"https://creatememori.blog/items/i-14imf6g.html","articleSection":"AI 实战","keywords":["AI 实战","AI 工作流自动化","高"],"isPartOf":{"@id":"https://creatememori.blog/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://creatememori.blog/"},{"@type":"ListItem","position":2,"name":"资源库","item":"https://creatememori.blog/library.html"},{"@type":"ListItem","position":3,"name":"AI 实战","item":"https://creatememori.blog/c/ai-workflows.html"},{"@type":"ListItem","position":4,"name":"Samva——给 AI Agent 一个自己的邮箱：能收能回、该人工批的先拦下，WhatsApp 号码也在付费档","item":"https://creatememori.blog/items/i-14imf6g.html"}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://creatememori.blog/#organization","name":"创忆录 MEMORI","alternateName":"创忆录","url":"https://creatememori.blog/","logo":{"@type":"ImageObject","url":"https://creatememori.blog/logo.png","width":128,"height":128},"sameAs":["https://github.com/creatememori/creatememori.github.io"]},{"@type":"WebSite","@id":"https://creatememori.blog/#website","url":"https://creatememori.blog/","name":"创忆录 MEMORI","alternateName":"创忆录","inLanguage":"zh-CN","potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://creatememori.blog/library.html?q={search_term_string}"},"query-input":"required name=search_term_string"},"publisher":{"@id":"https://creatememori.blog/#organization"}},{"@type":"Article","@id":"https://creatememori.blog/items/i-14imf6g.html#article","headline":"Samva——给 AI Agent 一个自己的邮箱：能收能回、该人工批的先拦下，WhatsApp 号码也在付费档","description":"给 AI Agent 一个自己的邮箱：能收能回，该人工批的先拦下；发信与回信走同一 API、CLI 或 MCP，回信按线程以签名 webhook 返回。","datePublished":"2026-12-02T12:00:00+08:00","dateModified":"2026-12-02T12:00:00+08:00","author":{"@id":"https://creatememori.blog/#organization"},"publisher":{"@id":"https://creatememori.blog/#organization"},"image":"https://creatememori.blog/og-cover.png","mainEntityOfPage":"https://creatememori.blog/items/i-14imf6g.html","articleSection":"AI 实战","keywords":["AI 实战","AI 工作流自动化","高"],"isPartOf":{"@id":"https://creatememori.blog/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://creatememori.blog/"},{"@type":"ListItem","position":2,"name":"资源库","item":"https://creatememori.blog/library.html"},{"@type":"ListItem","position":3,"name":"AI 实战","item":"https://creatememori.blog/c/ai-workflows.html"},{"@type":"ListItem","position":4,"name":"Samva——给 AI Agent 一个自己的邮箱：能收能回、该人工批的先拦下，WhatsApp 号码也在付费档","item":"https://creatememori.blog/items/i-14imf6g.html"}]}]}</script>
 </head>
 <body style="--accent:#6B5BD6">
 <a class="skip-link" href="#main">跳到正文</a>
@@ -51,7 +51,7 @@
   <header class="detail-hero">
     <div class="detail-kicker"><a href="/c/ai-workflows.html">AI 实战</a><span>AI 工作流自动化</span><em>MEMORI DETAIL / 049</em></div>
     <h1>Samva——给 AI Agent 一个自己的邮箱：能收能回、该人工批的先拦下，WhatsApp 号码也在付费档</h1>
-    <p class="detail-summary">12 月 1 日登 Product Hunt：Agent 有了自己的邮箱地址（可托管或自有域名），发信与回信走同一 API/CLI 或 MCP（mcp.samva.dev，接 Claude …</p>
+    <p class="detail-summary">给 AI Agent 一个自己的邮箱：能收能回，该人工批的先拦下；发信与回信走同一 API、CLI 或 MCP，回信按线程以签名 webhook 返回。</p>
     <div class="detail-meta">
       <span class="status status-ok">有效</span>
       <span>12-02 · 中午</span>
@@ -62,22 +62,21 @@
   </header>
   <div class="detail-art" aria-hidden="true"><span>AI 实战</span><b>AI 工作流自动化</b><small>ARCHIVE / 049</small></div>
   <div class="detail-columns">
-    <div class="detail-content"><p class="detail-lead">12 月 1 日登 Product Hunt：Agent 有了自己的邮箱地址（可托管或自有域名），发信与回信走同一 API/CLI 或 MCP（mcp.samva.dev，接 Claude Code、Codex、Cursor），回信按线程以签名 webhook 返回；邮箱规则决定哪些事（如退款）先等人工批准再发。注意：免费档免绑卡、含一个邮箱；WhatsApp 号码在付费档。</p>
+    <div class="detail-content"><p class="detail-lead">Agent 接了真实客户，最先撞上的往往是三个问题：它没有自己的地址、回信走另一套系统、没人拦得住它乱发东西。Samva 近期登上 Product Hunt，给 Agent 一个自己的邮箱：能收能回，该人工批的先拦下；发信与回信走同一 API、CLI 或 MCP（mcp.samva.dev，接 Claude Code、Codex、Cursor），回信按线程以签名 webhook 返回。</p>
 <section class="detail-block detail-highlights">
       <h2>先看这几点</h2>
-      <ul><li>邮箱规则决定哪些事（如退款）先等人工批准再发。</li><li>注意：免费档免绑卡、含一个邮箱；</li><li>归类在「AI 实战 / AI 工作流自动化」，12-02 中午收录。</li><li>原始入口在 producthunt.com，收录时标记为「有效」。</li></ul>
+      <ul><li>Agent 有了自己的邮箱地址，可托管或用自有域名</li><li>发信与回信走同一 API、CLI 或 MCP，回信按线程以签名 webhook 返回</li><li>邮箱规则决定哪些事（如退款）先等人工批准再发</li><li>免费档免绑卡，含一个邮箱</li></ul>
     </section>
-<p>这里收的是能动手的 AI：模型、API、Agent 框架、自动化工作流、提示词方法和本地部署方案。每一条尽量保留运行条件、额度、依赖和失败边界。 这条具体落在「AI 工作流自动化」，不是单独的一条链接，而是放回主题脉络里一起看。</p>
-<p>适合独立开发者、内容创作者与小团队。先做最小验证，再谈规模化；涉及数据、隐私和付费调用时，先算清成本与权限，别让一次演示变成长期账单。</p>
+<p>适合把 Agent 接到客服、订单、售后流程里的团队：退款、承诺、道歉这类高风险回复先拦下来等人批，普通咨询放行自动回，等于给 Agent 的发件箱装了个审批闸。同一 API 覆盖发信与回信，线程化 webhook 也让“谁回了哪封”有据可查，不用再靠人工对账。</p>
+<p>邮箱规则这个设计值得单独说一句：它把审批从提示词里抽出来，变成邮箱自身的属性。提示词可能被绕过、被遗忘，邮箱规则不会——退款先等人批就是一条硬规则。对客服、售后这类“发错一封就可能赔钱”的场景，硬规则比“请模型注意”可靠得多。</p>
 <section class="detail-block detail-steps">
       <h2>怎么用</h2>
-      <ol><li>01 先用最小任务验证输入、输出和失败情况</li><li>02 核对额度、速率限制、数据去向与商用条款</li><li>03 把提示词、模型版本和依赖固定下来再复用</li></ol>
+      <ol><li>注册免费档，领一个邮箱（可托管或绑自有域名）</li><li>按文档接 API、CLI 或 MCP（mcp.samva.dev）</li><li>在邮箱规则里写清哪些事必须先等人工批准</li><li>先小流量试跑，确认审批拦截与回信线程都正常再放量</li></ol>
     </section>
 <aside class="detail-callout callout-warn">
-      <small>别忽略这一条</small>
-      <p>原站的额度、截止时间、可用地区或授权条款可能随时变化。收录状态只能代表整理时的判断，正式使用前请再核对一次原始页面。</p>
-    </aside>
-<p>如果这条和你的项目相关，建议先把它放进「AI 实战」的待验证清单：先确认原始入口能打开，再用最小成本试一次。需要继续找同类资源时，从详情页右侧的同主题推荐或分类页继续浏览。</p></div>
+      <small>先看清档位</small>
+      <p>免费档只含一个邮箱，WhatsApp 号码在付费档；把 Agent 接到真实客户之前，先确认审批规则覆盖了所有高风险场景。</p>
+    </aside></div>
     <aside class="detail-aside">
       <div class="detail-aside-card">
         <small>收录信息</small>
