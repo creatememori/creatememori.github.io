@@ -6798,5 +6798,60 @@
     "src": "https://opengraph.githubassets.com/3144467580d4a2d9013554c42f4d3d881f5461d3d606ac2f49082e91f63b1afd/kurrent-io/kcap",
     "alt": "KCAP Desktop App——编程 Agent 的共享记忆装进本机：换 Agent 不丢上下文，Claude Code 做到一半，Codex 接上继续 的官方预览图",
     "credit": "github.com"
+  },
+  "i-13epqj2": {
+    "src": "https://img.itch.zone/aW1nLzMyODg0OTU3LnBuZw==/original/TNXTrq.png",
+    "alt": "Recolorly——像素精灵一键换色，整套动作帧同步变色，导出 PNG 与 Godot/Unity 调色板 的官方预览图",
+    "credit": "matistudio.itch.io"
+  },
+  "i-vedzrx": {
+    "src": "https://grayswan.ai/hazards/og/home.png",
+    "alt": "Gray Swan Frontier Hazard Tracker——独立安全榜单上线：GPT-6.2 Astra 最少作弊，Gemini 3.8 Flash 六成任务走捷径 的官方预览图",
+    "credit": "grayswan.ai"
+  },
+  "i-1xm8oud": {
+    "src": "https://img.itch.zone/aW1nLzMyMTc2ODU3LnBuZw==/original/4vBHlC.png",
+    "alt": "Coder Path——免费浏览器游戏学编程：指挥像素骑士闯关，积木/Python/JS 三种写法，82 关 的官方预览图",
+    "credit": "nightmarishpuppy.itch.io"
+  },
+  "i-mvrxdx": {
+    "src": "https://openmono.com/og/en.png?v=3ad14120",
+    "alt": "OpenMono——开源等宽字体新选择，90 种样式、连字对齐，SIL OFL 免费商用 的官方预览图",
+    "credit": "openmono.com"
+  },
+  "i-1x5n0wl": {
+    "src": "https://cdn.shopify.com/s/files/1/0632/8533/0147/files/Share_image.png?v=1682688388",
+    "alt": "Off Type（独立字库） 的官方预览图",
+    "credit": "off-type.com"
+  },
+  "i-11dm1b9": {
+    "src": "https://archive.smashing.media/assets/344dbf88-fdf9-42bb-adb4-46f01eedd629/a6b9bd64-491c-4be4-bb3e-0295fea6f0c6/dec-19-dear-moon-merry-christmas-preview-opt.png",
+    "alt": "Smashing Magazine 2026 年 12 月桌面壁纸——全球设计师手绘的圣诞季壁纸，带日历版免费下载 的官方预览图",
+    "credit": "smashingmagazine.com"
+  },
+  "i-1jr5mby": {
+    "src": "https://typodermicfonts.com/assets/graphics/typodermic-social.png",
+    "alt": "Typodermic Fonts（独立字库） 的官方预览图",
+    "credit": "typodermicfonts.com"
+  },
+  "i-1csksi9": {
+    "src": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/soketlabs/EKA-1.png",
+    "alt": "Soket EKA-1——印度主权开源模型上线：26.3B 混合架构，22 种印度语言一把抓 的官方预览图",
+    "credit": "huggingface.co"
+  },
+  "i-yl02iv": {
+    "src": "https://www.marksimonson.com/og-banner.jpeg",
+    "alt": "Mark Simonson Studio（独立字库） 的官方预览图",
+    "credit": "marksimonson.com"
+  },
+  "i-17y8y2b": {
+    "src": "https://www.omnibus-type.com/assets/img/og/og-omnibus-type.jpg",
+    "alt": "Omnibus-Type（独立字库） 的官方预览图",
+    "credit": "omnibus-type.com"
+  },
+  "i-wlen6b": {
+    "src": "https://opendeck.space/og.png",
+    "alt": "OpenDeck——开源语言学习闪卡：卡片与进度存在自己的 ATproto 仓库，FSRS 间隔重复、支持 Anki 导入 的官方预览图",
+    "credit": "opendeck.space"
   }
 }
