@@ -6853,5 +6853,95 @@
     "src": "https://opendeck.space/og.png",
     "alt": "OpenDeck——开源语言学习闪卡：卡片与进度存在自己的 ATproto 仓库，FSRS 间隔重复、支持 Anki 导入 的官方预览图",
     "credit": "opendeck.space"
+  },
+  "i-1ii6oh": {
+    "src": "https://huggingface.co/datasets/codepawl/open-robots-glb/resolve/main/assets/banner.jpg",
+    "alt": "CodePawl Open Robots GLB Viewer——30 台开源机器人一次看完：拖关节滑块直接掰人形机器人 的官方预览图",
+    "credit": "huggingface.co"
+  },
+  "i-1mk5eul": {
+    "src": "https://runable.com/og/pricing.png",
+    "alt": "Runable——每天白拿 1500 额度！AI Agent 免费做网站、PPT 和视频 的官方预览图",
+    "credit": "runable.com"
+  },
+  "i-ge7p6j": {
+    "src": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/soketlabs/EKA-1.png",
+    "alt": "Soket EKA-1——印度主权开源模型上线！26B 参数，22 种印度语言一把抓 的官方预览图",
+    "credit": "huggingface.co"
+  },
+  "i-1abntip": {
+    "src": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/07/93/a6/0793a6db-374f-cd2e-27e6-63a29de0366c/Placeholder.mill/1200x630wa.jpg",
+    "alt": "Twinpane——iPhone/iPad 直接控 Mac：走系统自带屏幕共享，Mac 端什么都不用装 的官方预览图",
+    "credit": "apps.apple.com"
+  },
+  "i-1dmh66y": {
+    "src": "https://runable.com/og/pricing.png",
+    "alt": "Runable——AI Agent 免费档：每天 1,500 credits，做网站/PPT/视频直接交办 的官方预览图",
+    "credit": "runable.com"
+  },
+  "i-fujzbf": {
+    "src": "https://lovable.dev/opengraph-image-p98pqg.png",
+    "alt": "Solar Panel Shade Simulator——点一点电池片，看遮挡怎样拖垮整串光伏输出 的官方预览图",
+    "credit": "solar-shade-simulator.lovable.app"
+  },
+  "i-11a99mx": {
+    "src": "https://opengraph.githubassets.com/db8ffe44029de678c0078bd15a97dc5d9779e7c5e6d3a5290940de3e70a3773d/staryone/motlab",
+    "alt": "motlab——一个函数就能出视频！开源视频引擎，浏览器里直出 MP4 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-190irek": {
+    "src": "https://cdn.ul.run/i/801cc0f1bdd1ab056c9e651833a548c6.webp",
+    "alt": "Ultralytics——YOLO 官方云平台免费档：注册送 $5 训练额度，工作邮箱验证拿 $25 的官方预览图",
+    "credit": "ultralytics.com"
+  },
+  "i-1kcv5mu": {
+    "src": "https://rekkerd.org/wp-content/uploads/2026/12/Parish-audio-GE10.jpg",
+    "alt": "Parish Audio GE10——新出免费十段图示均衡器：零延迟、18 个预设，限时领 的官方预览图",
+    "credit": "rekkerd.org"
+  },
+  "i-l5cvzl": {
+    "src": "https://steel.dev/pricing/opengraph-image?d6d17468b92bf29b",
+    "alt": "Steel——给 AI Agent 跑浏览器的云端 infra：免费档一次性 $30 额度 的官方预览图",
+    "credit": "steel.dev"
+  },
+  "i-x5kqap": {
+    "src": "https://opengraph.githubassets.com/c201418f52b92a9c805ff6a1a705c97c8a0a0c5a5922e3a36e2301329fc49b01/brmmm3/zar-rs",
+    "alt": "ZAR——免费开源压缩神器！525MB 源码 1 秒打包，7z 要 27 秒 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-6j5m22": {
+    "src": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Frescuemysites.com%2Fblog-cards%2Frescuemysites%2Fnextjs-security-release-15-december-2026-linkedin.png",
+    "alt": "Next.js 12 月 15 日安全发布：10 个漏洞只修 16.5.x，16.4 及以下先升小版本 的官方预览图",
+    "credit": "dev.to"
+  },
+  "i-1v7xiah": {
+    "src": "https://opengraph.githubassets.com/c201418f52b92a9c805ff6a1a705c97c8a0a0c5a5922e3a36e2301329fc49b01/brmmm3/zar-rs",
+    "alt": "ZAR——免费开源的 tar/zip/7z 新一代替代：并行压缩 + 提交式历史，一个包里留着旧版本 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-12rpi8g": {
+    "src": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ffuoktsjiefexsatxv1il.png",
+    "alt": "AnalogJS 3.0——Angular 元框架大版本：SSR 可跑进自己的 Node 服务器 的官方预览图",
+    "credit": "dev.to"
+  },
+  "i-1izirer": {
+    "src": "https://images.ctfassets.net/yze1aysi0225/1Pn0orFuPGpHBoOotXoJSD/379b051edad7809a8385daa8bc0d9f4d/SM-Social_sharing_01.png",
+    "alt": "Speechmatics——TTS 前 100 万字符免费：约 20 小时语音，转写有免费档 的官方预览图",
+    "credit": "speechmatics.com"
+  },
+  "i-14mdt0z": {
+    "src": "https://images.ctfassets.net/lzny33ho1g45/7jOZUVYcjbk96sL2w9kAc2/a4bbdf2ab8baaca244bfce5513e97d16/next-gen-zaps-open-beta-hero.png",
+    "alt": "Zapier 新一代 Zaps 公测：跟 AI 聊聊天，自动化流程自己搭好自己跑 的官方预览图",
+    "credit": "zapier.com"
+  },
+  "i-t0hcq6": {
+    "src": "https://opengraph.githubassets.com/a9f1b27cc85f37de5b0071c0e9f6120f9a450e30c0798729cf6f11cbc2c2e4f1/gemron/Termexo-Fleet",
+    "alt": "Termexo Fleet：多台电脑上的编程 Agent 统一指挥，按难度分流 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-dmrtg8": {
+    "src": "https://opengraph.githubassets.com/db8ffe44029de678c0078bd15a97dc5d9779e7c5e6d3a5290940de3e70a3773d/staryone/motlab",
+    "alt": "motlab——开源视频即代码引擎：场景全是 Canvas 代码，Agent 照着参考写片，浏览器里直接渲染出 MP4 的官方预览图",
+    "credit": "github.com"
   }
 }
