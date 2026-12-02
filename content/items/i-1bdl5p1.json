@@ -1,46 +1,48 @@
 {
-  "summary": "12 月 1 日 Show HN：免费开源 MIT，像 tmux 但天生懂 Agent——Claude Code、Codex、Pi、OpenCode 等各占一格，状态分“干活中/等你/已完成…",
+  "summary": "像 tmux 但天生懂 Agent 的终端复用器：多个编程 Agent 各占一格，状态一目了然，后台持续运行、断线重连也不丢进度。",
+  "cover": {
+    "src": "https://opengraph.githubassets.com/4d324c1a499ebd53446c3048096524e0903cd8115e78a3bc7037457985d9faf4/tals/corgi",
+    "alt": "Corgi——会看 Agent 脸色的终端复用器：多个编程 Agent 并排跑，谁卡住了、谁在等你一眼看清 的官方预览图",
+    "credit": "github.com"
+  },
   "blocks": [
     {
       "type": "lead",
-      "text": "12 月 1 日 Show HN：免费开源 MIT，像 tmux 但天生懂 Agent——Claude Code、Codex、Pi、OpenCode 等各占一格，状态分“干活中/等你/已完成”，后台持续跑、断开重连也不丢；还能用命令把一个 Agent 的输出喂给另一个。注意：仅 macOS（Apple Silicon）与 Linux，安装为 curl 脚本，贴图经 SSH 须 Ghostty Nightly。"
+      "text": "同时跑两三个编程 Agent，最烦的不是等，而是不知道谁在等你。Corgi 是 12 月 1 日登上 Show HN 的开源终端复用器，免费、MIT 协议：它像 tmux 一样把终端切成格子，但每一格都懂 Agent——Claude Code、Codex、Pi、OpenCode 各占一格，状态直接标成“干活中”“等你”“已完成”，一眼就知道该先看谁。"
     },
     {
       "type": "highlights",
       "title": "先看这几点",
       "items": [
-        "还能用命令把一个 Agent 的输出喂给另一个。",
-        "注意：仅 macOS（Apple Silicon）与 Linux，安装为 curl 脚本，贴图经 SSH 须 Ghostty Nightly。",
-        "归类在「黑科技工具 / 效率神器」，12-02 中午收录。",
-        "原始入口在 github.com，收录时标记为「有效」。"
+        "多 Agent 并排跑，各占一格，状态分干活中、等你、已完成",
+        "后台持续运行，断开重连也不丢进度",
+        "能用命令把一个 Agent 的输出喂给另一个，做成接力",
+        "免费开源，MIT 协议"
       ]
     },
     {
       "type": "paragraph",
-      "text": "“黑科技”不等于来路不明。这个分类收的是能解决具体小问题的工具：截图、搜索、窗口管理、文件处理、浏览器增强、快捷操作与自动化。 这条具体落在「效率神器」，不是单独的一条链接，而是放回主题脉络里一起看。"
+      "text": "适合同时开多个 Agent 干活的人：比如一个 Agent 改后端、一个写测试、一个查文档，窗口切来切去很容易漏掉“等你确认”的那一个。Corgi 把等待状态摆在明面上，相当于给并行工作加了个仪表盘。一个人维护多个小项目、或者用 Agent 做批量重构时尤其顺手；只用单个 Agent、或者习惯 IDE 内置终端的人，未必需要多这一层。"
     },
     {
       "type": "paragraph",
-      "text": "适合愿意折腾但不想踩坑的人。安装前看平台、权限、更新频率与开源情况；涉及账号、剪贴板和本地文件时，先确认数据去哪，再决定要不要长期用。"
+      "text": "和 tmux 最大的区别不在分屏，而在状态语义。tmux 只知道某个窗格有没有输出，Corgi 知道 Agent 是在干活、等你拍板还是已经做完——这层语义来自它对 Agent 行为的理解，而不是简单的进程状态。对习惯同时推进多件事的人来说，省掉的不是窗口切换，而是反复确认“它到底需不需要我”的注意力税。"
     },
     {
       "type": "steps",
       "title": "怎么用",
       "items": [
-        "01 先确认系统、浏览器与权限要求",
-        "02 看更新频率、开源情况和数据是否出本机",
-        "03 免费版够用再考虑买断，别先绑定长期订阅"
+        "确认系统是 macOS（Apple Silicon）或 Linux，再按仓库说明安装",
+        "给每个任务开一格，分别启动 Claude Code、Codex 等 Agent",
+        "看格子状态决定先处理谁：先回“等你”的，再放任“干活中”的",
+        "需要接力时，用命令把上一个 Agent 的输出传给下一个"
       ]
     },
     {
       "type": "callout",
       "tone": "warn",
-      "title": "别忽略这一条",
-      "text": "原站的额度、截止时间、可用地区或授权条款可能随时变化。收录状态只能代表整理时的判断，正式使用前请再核对一次原始页面。"
-    },
-    {
-      "type": "paragraph",
-      "text": "如果这条和你的项目相关，建议先把它放进「黑科技工具」的待验证清单：先确认原始入口能打开，再用最小成本试一次。需要继续找同类资源时，从详情页右侧的同主题推荐或分类页继续浏览。"
+      "title": "平台限制",
+      "text": "只支持 macOS（Apple Silicon）与 Linux，Windows 暂无官方支持；安装方式是 curl 脚本，执行前先看清脚本内容。通过 SSH 使用时，图片显示需要 Ghostty Nightly。"
     }
   ]
 }

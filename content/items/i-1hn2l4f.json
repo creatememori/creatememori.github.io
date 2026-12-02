@@ -1,46 +1,48 @@
 {
-  "summary": "12 月 1 日登 Product Hunt 的本地版（beta）：Kurrent 的 kcap（原名 Capacitor，6 月首发）把会话、计划与已排除的方案完整存下来，12 种 Age…",
+  "summary": "编程 Agent 的共享记忆装进本机：会话、计划与已排除方案完整保存，换 Agent 不丢上下文，Claude Code 做到一半，Codex 接上继续。",
+  "cover": {
+    "src": "https://opengraph.githubassets.com/3144467580d4a2d9013554c42f4d3d881f5461d3d606ac2f49082e91f63b1afd/kurrent-io/kcap",
+    "alt": "KCAP Desktop App——编程 Agent 的共享记忆装进本机：换 Agent 不丢上下文，Claude Code 做到一半，Codex 接上继续 的官方预览图",
+    "credit": "github.com"
+  },
   "blocks": [
     {
       "type": "lead",
-      "text": "12 月 1 日登 Product Hunt 的本地版（beta）：Kurrent 的 kcap（原名 Capacitor，6 月首发）把会话、计划与已排除的方案完整存下来，12 种 Agent 之间可互相接力、互审对方的完整对话记录，压缩丢掉的早期轮次也能找回。注意：本地版免费、无账号、只监听 localhost，Mac/Windows 可用，Linux 需自行编译；团队云端版另计。"
+      "text": "换一个 Agent 就要从头讲一遍上下文，是多 Agent 协作里最磨人的损耗。Kurrent 的 kcap（原名 Capacitor，6 月首发）在 12 月 1 日登上 Product Hunt 的本地版：它把会话、计划与已排除的方案完整存下来，12 种 Agent 之间可以互相接力、互审对方的完整对话记录，连压缩时丢掉的早期轮次也能找回。"
     },
     {
       "type": "highlights",
       "title": "先看这几点",
       "items": [
-        "注意：本地版免费、无账号、只监听 localhost，Mac/Windows 可用，Linux 需自行编译；",
-        "团队云端版另计。",
-        "归类在「AI 实战 / AI 编程助手」，12-02 中午收录。",
-        "原始入口在 github.com，收录时标记为「有效」。"
+        "会话、计划与已排除方案完整保存，换 Agent 不丢上下文",
+        "12 种 Agent 可互相接力，Claude Code 做到一半，Codex 接上继续",
+        "可互审对方的完整对话记录，压缩丢掉的早期轮次也能找回",
+        "本地版免费、无账号，只监听 localhost"
       ]
     },
     {
       "type": "paragraph",
-      "text": "这里收的是能动手的 AI：模型、API、Agent 框架、自动化工作流、提示词方法和本地部署方案。每一条尽量保留运行条件、额度、依赖和失败边界。 这条具体落在「AI 编程助手」，不是单独的一条链接，而是放回主题脉络里一起看。"
+      "text": "适合在多个 Agent 之间来回切换的人：比如用 Claude Code 写核心逻辑、换 Codex 做审查、再换别的 Agent 修细节，上下文不断就省掉了大量重复解释。对长周期项目也友好——计划与“试过但排除了的方案”都留着，几个月后回来还能接着干，不会重蹈覆辙。"
     },
     {
       "type": "paragraph",
-      "text": "适合独立开发者、内容创作者与小团队。先做最小验证，再谈规模化；涉及数据、隐私和付费调用时，先算清成本与权限，别让一次演示变成长期账单。"
+      "text": "共享记忆的价值在“排除的方案”上体现得最明显：人换 Agent 时最容易丢的不是做了什么，而是“试过什么、不行、为什么不行”。没有这份记录，新 Agent 很容易把旧坑再踩一遍。KCAP 把这些一并存下来，等于给多 Agent 协作配了一份共同记忆，交接成本直接降下来。"
     },
     {
       "type": "steps",
       "title": "怎么用",
       "items": [
-        "01 先用最小任务验证输入、输出和失败情况",
-        "02 核对额度、速率限制、数据去向与商用条款",
-        "03 把提示词、模型版本和依赖固定下来再复用"
+        "确认系统：Mac 或 Windows 可直接用，Linux 需自行编译",
+        "安装本地版并启动，它只监听 localhost",
+        "在正在用的 Agent 里接上 kcap，开始记录会话与计划",
+        "换 Agent 时让新 Agent 先读已有记录，再接着干"
       ]
     },
     {
       "type": "callout",
       "tone": "warn",
-      "title": "别忽略这一条",
-      "text": "原站的额度、截止时间、可用地区或授权条款可能随时变化。收录状态只能代表整理时的判断，正式使用前请再核对一次原始页面。"
-    },
-    {
-      "type": "paragraph",
-      "text": "如果这条和你的项目相关，建议先把它放进「AI 实战」的待验证清单：先确认原始入口能打开，再用最小成本试一次。需要继续找同类资源时，从详情页右侧的同主题推荐或分类页继续浏览。"
+      "title": "本地版是 beta",
+      "text": "本地版是 beta，团队云端版另计；本地版只监听 localhost，数据不出本机是优点，但多设备同步要另外想办法。"
     }
   ]
 }
