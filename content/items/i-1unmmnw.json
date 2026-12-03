@@ -1,46 +1,47 @@
 {
-  "summary": "12 月 3 日发布：新增 claude mcp add --web，终端里直接把远程 MCP 服务器加为 claude.ai 连接器（付费计划）；",
+  "summary": "新增 claude mcp add --web，终端一句话把远程 MCP 接进 claude.ai；还多了 /access、/desktop 与 harness-audit。",
+  "cover": {
+    "src": "https://opengraph.githubassets.com/fa4e0d67fda24d45819616170b6d0b95e26fd73c18220c93383074407332cbae/anthropics/claude-code/releases/tag/v2.1.335",
+    "alt": "Claude Code 2.1.335——终端一句话把远程 MCP 接进 claude.ai，还多了 /access 查验证资格 的官方预览图",
+    "credit": "github.com"
+  },
   "blocks": [
     {
       "type": "lead",
-      "text": "12 月 3 日发布：新增 claude mcp add --web，终端里直接把远程 MCP 服务器加为 claude.ai 连接器（付费计划）；新增 /access 查看账号所在的验证计划、/desktop 登陆 Linux 桌面版、/claude-api harness-audit 可扫描旧版 Agent 脚手架代码并提修复建议。注意：本次为功能更新，非纯补丁。"
+      "text": "Claude Code 2.1.335 在 12 月 3 日发布，这是一次功能更新，不是纯补丁。最值得看的是新增的 claude mcp add --web：在终端里一句话，就能把远程 MCP 服务器加为 claude.ai 的连接器。远程 MCP 接进网页版，意味着在终端里配好的工具，不用再为网页版重复配置一次，两边终于能共用同一套连接。"
+    },
+    {
+      "type": "paragraph",
+      "text": "同版还新增了 /access，可以查看账号所在的验证计划；/desktop 用于登陆 Linux 桌面版；/claude-api harness-audit 能扫描旧版 Agent 脚手架代码并给出修复建议。几项加在一起，方向很清楚：让命令行与网页版的连接更顺手。harness-audit 的出现也值得注意：Agent 脚手架写久了总会积攒旧写法，能自动扫描并给出修复建议，比人工逐条检查省事得多。/access 与 /desktop 则是把账号状态与桌面版入口收进了命令行，日常操作少切一次界面。三项功能各有指向，但都围绕同一个目标：减少在工具之间来回折腾的时间。"
     },
     {
       "type": "highlights",
       "title": "先看这几点",
       "items": [
-        "新增 /access 查看账号所在的验证计划、/desktop 登陆 Linux 桌面版、/claude-api harness-audit 可扫描旧版 Agent 脚手架代码并提修复建议。",
-        "注意：本次为功能更新，非纯补丁。",
-        "归类在「前端·AI / 工具与框架动态」，12-03 中午收录。",
-        "原始入口在 github.com，收录时标记为「有效」。"
+        "claude mcp add --web：终端一句话接远程 MCP",
+        "/access 查账号验证计划",
+        "/desktop 登陆 Linux 桌面版",
+        "/claude-api harness-audit 扫描旧版脚手架并提修复建议"
       ]
     },
     {
       "type": "paragraph",
-      "text": "前端和 AI 的交叉已经不只是在编辑器里补全一行代码。这个分类关注 Agent 如何接进构建、测试、预览和部署，也关注框架、运行时与浏览器能力的新变化。 这条具体落在「工具与框架动态」，不是单独的一条链接，而是放回主题脉络里一起看。"
-    },
-    {
-      "type": "paragraph",
-      "text": "适合前端工程师、独立开发者和技术负责人。先判断它解决的是哪一段流程，再看维护成本、团队迁移代价和失败回滚；演示很顺，不等于生产可用。"
+      "text": "适合已经在用 Claude Code、又想把远程 MCP 接进网页版的人，也适合维护旧版 Agent 脚手架的开发者。只用网页版、不碰终端的人，这次更新感知不大。对经常在终端与网页版之间切换的人，这次更新的收益最直接：连接器一次配置、两处可用，脚手架的旧账也有工具帮忙清理。"
     },
     {
       "type": "steps",
       "title": "怎么用",
       "items": [
-        "01 先定位它改变的是开发、构建、测试还是部署",
-        "02 看维护者、Issue 活跃度与最小可复现示例",
-        "03 生产接入前准备回滚、权限与成本边界"
+        "升级到 2.1.335",
+        "在终端运行 claude mcp add --web 接入远程 MCP 服务器",
+        "用 /access 确认账号的验证计划，再按需试 /desktop 与 harness-audit"
       ]
     },
     {
       "type": "callout",
-      "tone": "warn",
-      "title": "别忽略这一条",
-      "text": "原站的额度、截止时间、可用地区或授权条款可能随时变化。收录状态只能代表整理时的判断，正式使用前请再核对一次原始页面。"
-    },
-    {
-      "type": "paragraph",
-      "text": "如果这条和你的项目相关，建议先把它放进「前端·AI」的待验证清单：先确认原始入口能打开，再用最小成本试一次。需要继续找同类资源时，从详情页右侧的同主题推荐或分类页继续浏览。"
+      "tone": "info",
+      "title": "注意",
+      "text": "claude mcp add --web 需要付费计划；免费用户接不上是预期行为，不是故障。升级前先看发布说明，确认命令参数没有后续调整。升级后先跑一次常用命令确认没有行为变化，再把新命令写进自己的工作流。"
     }
   ]
 }

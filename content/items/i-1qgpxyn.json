@@ -1,46 +1,47 @@
 {
-  "summary": "12 月 1 日 Margelo（Callstack）发布：开源新框架，React 与 TypeScript 直接跑在 UI 线程上，同步渲染真正的 UIKit/Android 原生视图，不…",
+  "summary": "Margelo（Callstack）发布的新开源框架：React 与 TypeScript 直接跑在 UI 线程上，同步渲染真正的原生视图，不再经 React Native 异步桥。",
+  "cover": {
+    "src": "https://www.callstack.com/assets/graphic-blog-372-og-c4a4e7cec6b2-1733e8da-og-1200w.jpg",
+    "alt": "NitroUI——React 跑上 UI 线程的新原生框架：不用 React Native 也能写原生 App 的官方预览图",
+    "credit": "callstack.com"
+  },
   "blocks": [
     {
       "type": "lead",
-      "text": "12 月 1 日 Margelo（Callstack）发布：开源新框架，React 与 TypeScript 直接跑在 UI 线程上，同步渲染真正的 UIKit/Android 原生视图，不再经 React Native 异步桥；底层用 Nitro Modules 生成 Swift/Kotlin 类型安全绑定，列表滚动无空白行、受控输入框实时同步。注意：全新框架，组件库仍在补齐，Web 支持尚无时间表。"
+      "text": "NitroUI 是 12 月 1 日由 Margelo（Callstack）发布的开源新框架。它的核心想法是让 React 与 TypeScript 直接跑在 UI 线程上，同步渲染真正的 UIKit 与 Android 原生视图，不再经过 React Native 的异步桥。React Native 的异步桥一直是性能抱怨的源头：JS 线程与原生 UI 线程来回通信，列表滚动与输入响应最容易先出问题。"
+    },
+    {
+      "type": "paragraph",
+      "text": "底层用 Nitro Modules 生成 Swift 与 Kotlin 的类型安全绑定，换来的直接好处是列表滚动不再出现空白行，受控输入框也能实时同步。对 React Native 开发者来说，这等于把最常见的卡顿来源之一从架构上拿掉了。NitroUI 的做法是把 React 直接搬到 UI 线程上，渲染与交互不再跨线程排队。列表滚动无空白行、受控输入实时同步，都是这个架构变化的直接结果，而不是某个组件的优化。"
     },
     {
       "type": "highlights",
       "title": "先看这几点",
       "items": [
-        "底层用 Nitro Modules 生成 Swift/Kotlin 类型安全绑定，列表滚动无空白行、受控输入框实时同步。",
-        "注意：全新框架，组件库仍在补齐，Web 支持尚无时间表。",
-        "归类在「前端·AI / 工具与框架动态」，12-03 中午收录。",
-        "原始入口在 callstack.com，收录时标记为「有效」。"
+        "React 与 TypeScript 直接跑在 UI 线程上",
+        "同步渲染真正的原生视图，不走异步桥",
+        "Nitro Modules 生成 Swift/Kotlin 类型安全绑定",
+        "列表滚动无空白行、受控输入实时同步"
       ]
     },
     {
       "type": "paragraph",
-      "text": "前端和 AI 的交叉已经不只是在编辑器里补全一行代码。这个分类关注 Agent 如何接进构建、测试、预览和部署，也关注框架、运行时与浏览器能力的新变化。 这条具体落在「工具与框架动态」，不是单独的一条链接，而是放回主题脉络里一起看。"
-    },
-    {
-      "type": "paragraph",
-      "text": "适合前端工程师、独立开发者和技术负责人。先判断它解决的是哪一段流程，再看维护成本、团队迁移代价和失败回滚；演示很顺，不等于生产可用。"
+      "text": "适合在做 React Native 应用、又被列表滚动与输入延迟困扰的团队。想尝鲜的人可以先看官方博客与示例；正在赶工期的项目不建议立刻迁移，等组件库补齐再评估。对已经有 React Native 产品的团队，NitroUI 更像一个值得跟踪的方向，而不是立刻要迁移的目标；新项目选型时可以把它放进候选名单，和现有方案一起评估。"
     },
     {
       "type": "steps",
       "title": "怎么用",
       "items": [
-        "01 先定位它改变的是开发、构建、测试还是部署",
-        "02 看维护者、Issue 活跃度与最小可复现示例",
-        "03 生产接入前准备回滚、权限与成本边界"
+        "先读 Callstack 官方博客了解架构",
+        "按仓库说明跑起示例，看滚动与输入表现",
+        "对照自己项目的组件清单，确认缺口再决定是否引入"
       ]
     },
     {
       "type": "callout",
       "tone": "warn",
       "title": "别忽略这一条",
-      "text": "原站的额度、截止时间、可用地区或授权条款可能随时变化。收录状态只能代表整理时的判断，正式使用前请再核对一次原始页面。"
-    },
-    {
-      "type": "paragraph",
-      "text": "如果这条和你的项目相关，建议先把它放进「前端·AI」的待验证清单：先确认原始入口能打开，再用最小成本试一次。需要继续找同类资源时，从详情页右侧的同主题推荐或分类页继续浏览。"
+      "text": "这是全新框架，组件库仍在补齐，Web 支持尚无时间表；现在上手要做好自己补组件、跟进上游更新的准备，别直接用到生产主线。新框架的生态成熟度需要时间验证，引入前先确认团队能承担跟进上游更新的成本。"
     }
   ]
 }
