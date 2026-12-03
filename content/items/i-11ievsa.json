@@ -1,51 +1,50 @@
 {
-  "summary": "本周 GitHub 趋势第 1：本地浏览器评审层，计划、文档、HTML 和代码 diff 都能直接批注，意见一键发回给 Agent 继续改；",
-  "cover": {
-    "src": "https://opengraph.githubassets.com/b1fd7503ed5838527872ec0d6811cbe84e0b6e0f3ae30ee94651c1846212b83f/backnotprop/plannotator",
-    "alt": "Plannotator——Agent 干完活，先过你这一关再算数：本地浏览器评审层，计划、文档、HTML 和代码 diff 都能直接批注 的官方预览图",
-    "credit": "github.com"
-  },
   "blocks": [
     {
-      "type": "lead",
-      "text": "本周 GitHub 趋势第 1：本地浏览器评审层，计划、文档、HTML 和代码 diff 都能直接批注，意见一键发回给 Agent 继续改；新推的 Inbox 把多 Agent 的提问和交付收在一个窗口里。注意：免费开源 Apache-2.0。"
+      "text": "Plannotator 本周登上 GitHub 趋势第 1，是一个本地浏览器评审层：Agent 干完活，先过你这一关再算数。计划、文档、HTML 和代码 diff 都能直接批注，意见一键发回给 Agent 继续改。新推的 Inbox 把多 Agent 的提问和交付收在一个窗口里。",
+      "type": "lead"
     },
     {
-      "type": "highlights",
+      "items": [
+        "本地浏览器评审层，评审在浏览器里做，不用多装服务",
+        "计划、文档、HTML 和代码 diff 都能直接批注",
+        "意见一键发回给 Agent 继续改，改完再审",
+        "新推的 Inbox 把多 Agent 的提问和交付收在一个窗口里",
+        "免费开源 Apache-2.0"
+      ],
       "title": "先看这几点",
+      "type": "highlights"
+    },
+    {
+      "type": "paragraph",
+      "text": "Agent 干完活，评审往往要切好几个工具：看文档去一个地方，看页面去一个地方，看代码 diff 又去一个地方，意见还得复制粘贴发回去。Plannotator 把评审收进浏览器：不管 Agent 交的是计划、文档、页面还是代码，都在同一个地方看、同一个地方批注，意见一键发回 Agent 继续改。多 Agent 一起干活的时候，Inbox 再把各家的提问和交付收进一个窗口，不用逐个去追。适合经常让 Agent 写代码、写文档的人，也适合同时盯多个 Agent 的开发者。Agent 交活越频繁，这种“先评审再算数”的关口越有价值。"
+    },
+    {
       "items": [
-        "新推的 Inbox 把多 Agent 的提问和交付收在一个窗口里。",
-        "注意：免费开源 Apache-2.0。",
-        "归类在「AI 实战 / AI 编程助手」，12-03 晚收录。",
-        "原始入口在 github.com，收录时标记为「有效」。"
-      ]
-    },
-    {
-      "type": "paragraph",
-      "text": "这里收的是能动手的 AI：模型、API、Agent 框架、自动化工作流、提示词方法和本地部署方案。每一条尽量保留运行条件、额度、依赖和失败边界。 这条具体落在「AI 编程助手」，不是单独的一条链接，而是放回主题脉络里一起看。"
-    },
-    {
-      "type": "paragraph",
-      "text": "适合独立开发者、内容创作者与小团队。先做最小验证，再谈规模化；涉及数据、隐私和付费调用时，先算清成本与权限，别让一次演示变成长期账单。"
-    },
-    {
-      "type": "steps",
+        "打开本地浏览器评审层",
+        "看 Agent 交的计划、文档、HTML 与代码 diff",
+        "在有问题的地方直接批注，写清要改什么",
+        "意见一键发回给 Agent 继续改，改完回来再审",
+        "多 Agent 的提问和交付，在 Inbox 里统一处理"
+      ],
       "title": "怎么用",
-      "items": [
-        "01 先用最小任务验证输入、输出和失败情况",
-        "02 核对额度、速率限制、数据去向与商用条款",
-        "03 把提示词、模型版本和依赖固定下来再复用"
-      ]
+      "type": "steps"
     },
     {
-      "type": "callout",
-      "tone": "warn",
-      "title": "别忽略这一条",
-      "text": "原站的额度、截止时间、可用地区或授权条款可能随时变化。收录状态只能代表整理时的判断，正式使用前请再核对一次原始页面。"
+      "text": "评审在本地浏览器做，适合不想多装服务的场景。先拿一个小任务完整走一遍“评审—发回—再审”的循环，顺手了再用到正式项目上。",
+      "title": "提示",
+      "tone": "tip",
+      "type": "callout"
     },
     {
-      "type": "paragraph",
-      "text": "如果这条和你的项目相关，建议先把它放进「AI 实战」的待验证清单：先确认原始入口能打开，再用最小成本试一次。需要继续找同类资源时，从详情页右侧的同主题推荐或分类页继续浏览。"
+      "text": "要注意两点：一是免费开源 Apache-2.0，遇到问题先看仓库的 Issue 与说明；二是新工具的功能还在演进，Inbox 这类新推的能力先在小范围试，确认符合自己的评审习惯再全面用。",
+      "type": "paragraph"
     }
-  ]
+  ],
+  "cover": {
+    "alt": "Plannotator——Agent 干完活，先过你这一关再算数：本地浏览器评审层，计划、文档、HTML 和代码 diff 都能直接批注 的官方预览图",
+    "credit": "github.com",
+    "src": "https://opengraph.githubassets.com/b1fd7503ed5838527872ec0d6811cbe84e0b6e0f3ae30ee94651c1846212b83f/backnotprop/plannotator"
+  },
+  "summary": "本周 GitHub 趋势第 1：本地浏览器评审层，计划、文档、HTML 和代码 diff 都能直接批注，意见一键发回给 Agent 继续改。"
 }

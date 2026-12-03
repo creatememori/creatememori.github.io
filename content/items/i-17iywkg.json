@@ -1,50 +1,48 @@
 {
-  "summary": "保留 TOO MUCH、TOO MOST 两种算法，新增 6 种失真、5 种噪声算法、可调共鸣混响和调制，适合给声音加脏劲和颗粒感。",
-  "cover": {
-    "src": "https://rekkerd.org/wp-content/uploads/2026/11/Newfangled-Audio-Obliterate-2.jpg",
-    "alt": "Newfangled Audio Obliterate 2——免费 OTT 失真效果器：从一个 Bug 长出来的招牌失真 的官方预览图",
-    "credit": "rekkerd.org"
-  },
   "blocks": [
     {
-      "type": "lead",
-      "text": "保留 TOO MUCH、TOO MOST 两种算法，新增 6 种失真、5 种噪声算法、可调共鸣混响和调制，适合给声音加脏劲和颗粒感。注意：永久免费，Win/Mac，VST/VST3/AU/AAX。"
+      "text": "Obliterate 2 是 Newfangled Audio 的免费 OTT 失真效果器，来历有点意思：它是从一个 Bug 长出来的招牌失真。第二代保留了 TOO MUCH、TOO MOST 两种算法，新增 6 种失真、5 种噪声算法，还有可调共鸣混响和调制，适合给声音加脏劲和颗粒感。",
+      "type": "lead"
     },
     {
-      "type": "highlights",
+      "items": [
+        "保留 TOO MUCH、TOO MOST 两种算法，老用户上手不用重新学",
+        "新增 6 种失真、5 种噪声算法，可调共鸣混响和调制，玩法比一代多得多",
+        "适合给声音加脏劲和颗粒感，电子、贝斯类音色尤其对路",
+        "永久免费，Win/Mac，VST/VST3/AU/AAX"
+      ],
       "title": "先看这几点",
+      "type": "highlights"
+    },
+    {
+      "type": "paragraph",
+      "text": "OTT 失真在电子音乐里很常见：把声音压扁、推过载，让贝斯和合成器听起来更脏、更贴脸。Obliterate 的特别之处在于它的失真味不是凭空设计的，而是源自一次意外发现的 Bug，之后被做成了正式产品。喜欢这种声音的人，认的就是这股不那么“干净正确”的劲。适合做电子、贝斯音乐和声音设计的人，也适合想给干净音色加一点颗粒感的制作人。不用先懂失真理论，从 TOO MUCH 和 TOO MOST 两个算法开始试，耳朵会比说明书更快告诉你合不合适。"
+    },
+    {
       "items": [
-        "注意：永久免费，Win/Mac，VST/VST3/AU/AAX。",
-        "归类在「免费资源 / AI 绘画/视频/音乐生成」，12-03 晚收录。",
-        "原始入口在 rekkerd.org，收录时标记为「有效」。"
-      ]
-    },
-    {
-      "type": "paragraph",
-      "text": "这里收的是“现在打开还能用”的免费资源：模型额度、API 试用、开源软件、限时课程、设计工具与学生包。不是把“免费”当标题，而是把额度、期限、绑卡要求和失效状态一起写清楚。 这条具体落在「AI 绘画/视频/音乐生成」，不是单独的一条链接，而是放回主题脉络里一起看。"
-    },
-    {
-      "type": "paragraph",
-      "text": "适合想低成本试新工具、做副业验证或给学生项目找资源的人。看到“限时”先看截止日；看到“免费额度”先看用量上限；重要资料先导出，别把免费当永久。"
-    },
-    {
-      "type": "steps",
+        "去官网下载，Win 或 Mac，按 VST、VST3、AU 或 AAX 装进你的 DAW",
+        "把插件挂在需要加脏劲的轨道上，先试 TOO MUCH 和 TOO MOST 两种算法",
+        "再叠加新增的 6 种失真与 5 种噪声算法，找到想要的颗粒程度",
+        "最后用可调共鸣混响和调制收尾，把失真感和空间感调平衡"
+      ],
       "title": "怎么用",
-      "items": [
-        "01 先看截止日、是否自动续费、是否需要绑卡",
-        "02 核对免费额度、速率限制、商用条款与地区限制",
-        "03 优先选有官方定价页或文档可查的项目"
-      ]
+      "type": "steps"
     },
     {
-      "type": "callout",
-      "tone": "warn",
+      "text": "失真很容易过头：推一点是质感，推过头就是糊。先小量试听，觉得不够再一点点加，别一上来就拉满。",
       "title": "别忽略这一条",
-      "text": "原站的额度、截止时间、可用地区或授权条款可能随时变化。收录状态只能代表整理时的判断，正式使用前请再核对一次原始页面。"
+      "tone": "warn",
+      "type": "callout"
     },
     {
-      "type": "paragraph",
-      "text": "如果这条和你的项目相关，建议先把它放进「免费资源」的待验证清单：先确认原始入口能打开，再用最小成本试一次。需要继续找同类资源时，从详情页右侧的同主题推荐或分类页继续浏览。"
+      "text": "要注意两点：一是格式支持 VST、VST3、AU、AAX，装之前确认你的宿主支持哪种，别装完发现挂不上；二是免费插件的售后主要靠官方页面，遇到问题先去原站看说明和更新，再决定要不要换方案。",
+      "type": "paragraph"
     }
-  ]
+  ],
+  "cover": {
+    "alt": "Newfangled Audio Obliterate 2——免费 OTT 失真效果器：从一个 Bug 长出来的招牌失真 的官方预览图",
+    "credit": "rekkerd.org",
+    "src": "https://rekkerd.org/wp-content/uploads/2026/11/Newfangled-Audio-Obliterate-2.jpg"
+  },
+  "summary": "免费 OTT 失真效果器，从一个 Bug 长出来的招牌失真，保留 TOO MUCH 与 TOO MOST 两种算法，新增 6 种失真、5 种噪声算法。"
 }

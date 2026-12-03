@@ -1,51 +1,47 @@
 {
-  "summary": "12 月 2 日上线 GitHub 即冲上趋势榜：像 WSL 之于 Linux 一样，后台虚拟化一个 macOS 运行时，把 Safari、Mac App Store 等 Mac 应用以独立…",
-  "cover": {
-    "src": "https://opengraph.githubassets.com/47b3c2486f2ba1fe70a33c31e25e4bae2aeb9768476e8cacfb1b79351e85c981/mxhm11cr/WSM",
-    "alt": "WSM——在 Windows 桌面上直接跑 Mac 应用：Safari、Mac App Store 各占一个窗口 的官方预览图",
-    "credit": "github.com"
-  },
   "blocks": [
     {
-      "type": "lead",
-      "text": "12 月 2 日上线 GitHub 即冲上趋势榜：像 WSL 之于 Linux 一样，后台虚拟化一个 macOS 运行时，把 Safari、Mac App Store 等 Mac 应用以独立窗口嵌进 Windows 桌面，任务栏、剪贴板、Windows 磁盘全打通，还有 GPU 加速。免费开源。注意：需 Windows 10 21H2+/11 x64、6GB 内存、支持 Vulkan 的显卡与 SSD，安装时从苹果官方下载 macOS（约 18.7GB），部分应用兼容性待完善；在非苹果硬件上虚拟化 macOS 与苹果许可条款有冲突，自行评估。"
+      "text": "WSM 让 Windows 桌面上能直接跑 Mac 应用。做法像 WSL 之于 Linux：后台虚拟化一个 macOS 运行时，把 Safari、Mac App Store 等 Mac 应用以独立窗口嵌进 Windows 桌面，任务栏、剪贴板、Windows 磁盘全打通，还有 GPU 加速。12 月 2 日上线 GitHub 即冲上趋势榜，免费开源。",
+      "type": "lead"
     },
     {
-      "type": "highlights",
+      "items": [
+        "Mac 应用以独立窗口嵌进 Windows 桌面",
+        "任务栏、剪贴板、Windows 磁盘全打通",
+        "带 GPU 加速",
+        "12 月 2 日上线即冲上 GitHub 趋势榜"
+      ],
       "title": "先看这几点",
+      "type": "highlights"
+    },
+    {
+      "type": "paragraph",
+      "text": "它解决的是一个具体的不方便：只有 Windows 电脑，却偶尔需要用到 Mac 应用。以前的办法是整个虚拟机窗口里再开一个系统，WSM 把 Mac 应用拆成一个个窗口，直接放在 Windows 桌面上，用起来更像原生应用。需要 Safari 调试网页、想逛 Mac App Store 的人，先有了一个不用换电脑的办法。适合只有 Windows 设备又想试 Mac 应用的人，也适合对虚拟化感兴趣、愿意折腾的玩家。装之前先确认配置：Windows 10 21H2 以上或 Windows 11 x64、6GB 内存、支持 Vulkan 的显卡与 SSD。"
+    },
+    {
       "items": [
-        "免费开源。",
-        "注意：需 Windows 10 21H2+/11 x64、6GB 内存、支持 Vulkan 的显卡与 SSD，安装时从苹果官方下载 macOS（约 18.7GB），部分应用兼容性待完善；",
-        "归类在「黑科技工具 / GitHub 热门开源工具」，12-03 晚收录。",
-        "原始入口在 github.com，收录时标记为「有效」。"
-      ]
-    },
-    {
-      "type": "paragraph",
-      "text": "“黑科技”不等于来路不明。这个分类收的是能解决具体小问题的工具：截图、搜索、窗口管理、文件处理、浏览器增强、快捷操作与自动化。 这条具体落在「GitHub 热门开源工具」，不是单独的一条链接，而是放回主题脉络里一起看。"
-    },
-    {
-      "type": "paragraph",
-      "text": "适合愿意折腾但不想踩坑的人。安装前看平台、权限、更新频率与开源情况；涉及账号、剪贴板和本地文件时，先确认数据去哪，再决定要不要长期用。"
-    },
-    {
-      "type": "steps",
+        "确认系统版本、内存、显卡与磁盘空间符合要求",
+        "按项目说明安装，安装时从苹果官方下载 macOS，约 18.7GB",
+        "先从 Safari 这类基础应用试起，再试 Mac App Store"
+      ],
       "title": "怎么用",
-      "items": [
-        "01 先确认系统、浏览器与权限要求",
-        "02 看更新频率、开源情况和数据是否出本机",
-        "03 免费版够用再考虑买断，别先绑定长期订阅"
-      ]
+      "type": "steps"
     },
     {
-      "type": "callout",
+      "text": "在非苹果硬件上虚拟化 macOS 与苹果许可条款有冲突，动手前自行评估；macOS 镜像约 18.7GB，提前留好磁盘空间。",
+      "title": "先看许可条款",
       "tone": "warn",
-      "title": "别忽略这一条",
-      "text": "原站的额度、截止时间、可用地区或授权条款可能随时变化。收录状态只能代表整理时的判断，正式使用前请再核对一次原始页面。"
+      "type": "callout"
     },
     {
-      "type": "paragraph",
-      "text": "如果这条和你的项目相关，建议先把它放进「黑科技工具」的待验证清单：先确认原始入口能打开，再用最小成本试一次。需要继续找同类资源时，从详情页右侧的同主题推荐或分类页继续浏览。"
+      "text": "坑有两处。一是兼容性：部分应用兼容性待完善，不是每个 Mac 应用都能跑，关键应用先小范围验证，别直接当主力。二是它很新，12 月 2 日才上线，文档与问题反馈都在快速变化，遇到问题先看仓库的最新说明。",
+      "type": "paragraph"
     }
-  ]
+  ],
+  "cover": {
+    "alt": "WSM——在 Windows 桌面上直接跑 Mac 应用：Safari、Mac App Store 各占一个窗口 的官方预览图",
+    "credit": "github.com",
+    "src": "https://opengraph.githubassets.com/47b3c2486f2ba1fe70a33c31e25e4bae2aeb9768476e8cacfb1b79351e85c981/mxhm11cr/WSM"
+  },
+  "summary": "在 Windows 桌面上直接跑 Mac 应用：后台虚拟化一个 macOS 运行时，Safari、Mac App Store 各占一个窗口，免费开源。"
 }

@@ -1,50 +1,48 @@
 {
-  "summary": "Groq、OpenRouter 免费模型、Google AI Studio、Cloudflare Workers AI、OVHcloud、Z.AI、SambaNova、Cohere、NVID…",
-  "cover": {
-    "src": "https://llms.free/og/home.png",
-    "alt": "LLMs.free——每天自动核验的免费大模型 API 目录：10 个免绑卡免费档一次查清 的官方预览图",
-    "credit": "llms.free"
-  },
   "blocks": [
     {
-      "type": "lead",
-      "text": "Groq、OpenRouter 免费模型、Google AI Studio、Cloudflare Workers AI、OVHcloud、Z.AI、SambaNova、Cohere、NVIDIA NIM、LLM7.io 全部实测在位，还标出已停免费的 7 家（如 GitHub Models 已下线），附各家限额和 OpenAI SDK 接入代码。注意：目录每天自动复核官方文档，额度以各家页面为准。"
+      "text": "LLMs.free 是一个每天自动核验的免费大模型 API 目录，专门解决一个老问题：网上流传的免费额度清单大多过时，点进去才发现早就停了。它把 10 个免绑卡的免费档一次列清，还标出已停免费的 7 家，附各家限额和 OpenAI SDK 接入代码。",
+      "type": "lead"
     },
     {
-      "type": "highlights",
+      "items": [
+        "在位免费档 10 家：Groq、OpenRouter 免费模型、Google AI Studio、Cloudflare Workers AI、OVHcloud、Z.AI、SambaNova、Cohere、NVIDIA NIM、LLM7.io",
+        "已停免费 7 家也列出来，如 GitHub Models 已下线，免得白跑一趟",
+        "附各家限额和 OpenAI SDK 接入代码，照着改就能接进自己的项目",
+        "目录每天自动复核官方文档，额度以各家页面为准"
+      ],
       "title": "先看这几点",
+      "type": "highlights"
+    },
+    {
+      "type": "paragraph",
+      "text": "找免费模型额度最怕的不是没有，而是信息过期：某家去年还免费，今年悄悄收了费，文章却还在传。LLMs.free 的价值不在收得多，而在每天自动复核官方文档，并且把“在位”和“已停”分开列。看到 GitHub Models 明确标着已下线，就不用再去翻它的定价页确认一遍。适合想用免费 API 做小项目、练手或跑脚本的开发者和学生，也适合要给多个模型做横向对比的人：先在这里筛一圈免费档，再挑两三家去实测，比逐家翻文档快得多。"
+    },
+    {
       "items": [
-        "注意：目录每天自动复核官方文档，额度以各家页面为准。",
-        "归类在「免费资源 / 大模型额度选题」，12-03 晚收录。",
-        "原始入口在 llms.free，收录时标记为「有效」。"
-      ]
-    },
-    {
-      "type": "paragraph",
-      "text": "这里收的是“现在打开还能用”的免费资源：模型额度、API 试用、开源软件、限时课程、设计工具与学生包。不是把“免费”当标题，而是把额度、期限、绑卡要求和失效状态一起写清楚。 这条具体落在「大模型额度选题」，不是单独的一条链接，而是放回主题脉络里一起看。"
-    },
-    {
-      "type": "paragraph",
-      "text": "适合想低成本试新工具、做副业验证或给学生项目找资源的人。看到“限时”先看截止日；看到“免费额度”先看用量上限；重要资料先导出，别把免费当永久。"
-    },
-    {
-      "type": "steps",
+        "打开目录，按模型能力或额度先筛出符合需求的免费档",
+        "点进候选的几家，核对当天的限额、速率限制与使用条款",
+        "照着站内给的 OpenAI SDK 接入代码，换上自己的 key 先跑一次小请求",
+        "正式用之前再去各家官方页面确认一次额度，以官方页面为准"
+      ],
       "title": "怎么用",
-      "items": [
-        "01 先看截止日、是否自动续费、是否需要绑卡",
-        "02 核对免费额度、速率限制、商用条款与地区限制",
-        "03 优先选有官方定价页或文档可查的项目"
-      ]
+      "type": "steps"
     },
     {
-      "type": "callout",
-      "tone": "warn",
+      "text": "免费档的额度和规则随时可能调整，目录每天复核也只能代表核验当时的状态。正式接入前，务必再核对一次各家官方页面。",
       "title": "别忽略这一条",
-      "text": "原站的额度、截止时间、可用地区或授权条款可能随时变化。收录状态只能代表整理时的判断，正式使用前请再核对一次原始页面。"
+      "tone": "warn",
+      "type": "callout"
     },
     {
-      "type": "paragraph",
-      "text": "如果这条和你的项目相关，建议先把它放进「免费资源」的待验证清单：先确认原始入口能打开，再用最小成本试一次。需要继续找同类资源时，从详情页右侧的同主题推荐或分类页继续浏览。"
+      "text": "要注意两点：一是免费档通常有速率限制和用量上限，不适合直接上生产环境，先拿来练手和验证思路；二是不同家的免费模型清单经常变，收藏目录比收藏某一家更稳妥，隔段时间回来复查一次。",
+      "type": "paragraph"
     }
-  ]
+  ],
+  "cover": {
+    "alt": "LLMs.free——每天自动核验的免费大模型 API 目录：10 个免绑卡免费档一次查清 的官方预览图",
+    "credit": "llms.free",
+    "src": "https://llms.free/og/home.png"
+  },
+  "summary": "每天自动核验的免费大模型 API 目录，10 家免绑卡免费档一次查清，还标出已停免费的 7 家，附各家限额与 OpenAI SDK 接入代码。"
 }

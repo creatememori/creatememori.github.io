@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="12 月 2 日发布：阿里开源终端编程助手（31.1k 星，Apache-2.0）新增完整阿拉伯语支持，CLI 与 Web Shell 均含 RTL 布局；">
+<meta name="description" content="阿里开源终端编程助手 12 月 2 日发布 0.29.2：完整阿拉伯语支持含 RTL 布局，Web Shell 可按模型设默认值，钩子并发后官方测试中位耗时降 79.7%。">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="theme-color" content="#0C0B11">
 <link rel="canonical" href="https://creatememori.blog/items/i-1gt2bve.html">
@@ -16,7 +16,7 @@
 <meta property="og:site_name" content="创忆录 MEMORI">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:title" content="Qwen Code 0.29.2：完整阿拉伯语支持，钩子并发跑快近八成｜前端·AI · 创忆录">
-<meta property="og:description" content="12 月 2 日发布：阿里开源终端编程助手（31.1k 星，Apache-2.0）新增完整阿拉伯语支持，CLI 与 Web Shell 均含 RTL 布局；">
+<meta property="og:description" content="阿里开源终端编程助手 12 月 2 日发布 0.29.2：完整阿拉伯语支持含 RTL 布局，Web Shell 可按模型设默认值，钩子并发后官方测试中位耗时降 79.7%。">
 <meta property="og:url" content="https://creatememori.blog/items/i-1gt2bve.html">
 <meta property="og:image" content="https://opengraph.githubassets.com/dacad95c34d22b60ff810d22083acdf695fc25a3fe73ad8e691765d0d2e4e09b/QwenLM/qwen-code">
 
@@ -24,9 +24,9 @@
 <meta property="article:published_time" content="2026-12-03T20:00:00+08:00"><meta property="article:modified_time" content="2026-12-03T20:00:00+08:00">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Qwen Code 0.29.2：完整阿拉伯语支持，钩子并发跑快近八成｜前端·AI · 创忆录">
-<meta name="twitter:description" content="12 月 2 日发布：阿里开源终端编程助手（31.1k 星，Apache-2.0）新增完整阿拉伯语支持，CLI 与 Web Shell 均含 RTL 布局；">
+<meta name="twitter:description" content="阿里开源终端编程助手 12 月 2 日发布 0.29.2：完整阿拉伯语支持含 RTL 布局，Web Shell 可按模型设默认值，钩子并发后官方测试中位耗时降 79.7%。">
 <meta name="twitter:image" content="https://opengraph.githubassets.com/dacad95c34d22b60ff810d22083acdf695fc25a3fe73ad8e691765d0d2e4e09b/QwenLM/qwen-code">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://creatememori.blog/#organization","name":"创忆录 MEMORI","alternateName":"创忆录","url":"https://creatememori.blog/","logo":{"@type":"ImageObject","url":"https://creatememori.blog/logo.png","width":128,"height":128},"sameAs":["https://github.com/creatememori/creatememori.github.io"]},{"@type":"WebSite","@id":"https://creatememori.blog/#website","url":"https://creatememori.blog/","name":"创忆录 MEMORI","alternateName":"创忆录","inLanguage":"zh-CN","potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://creatememori.blog/library.html?q={search_term_string}"},"query-input":"required name=search_term_string"},"publisher":{"@id":"https://creatememori.blog/#organization"}},{"@type":"Article","@id":"https://creatememori.blog/items/i-1gt2bve.html#article","headline":"Qwen Code 0.29.2：完整阿拉伯语支持，钩子并发跑快近八成","description":"12 月 2 日发布：阿里开源终端编程助手（31.1k 星，Apache-2.0）新增完整阿拉伯语支持，CLI 与 Web Shell 均含 RTL 布局；","datePublished":"2026-12-03T20:00:00+08:00","dateModified":"2026-12-03T20:00:00+08:00","author":{"@id":"https://creatememori.blog/#organization"},"publisher":{"@id":"https://creatememori.blog/#organization"},"image":"https://opengraph.githubassets.com/dacad95c34d22b60ff810d22083acdf695fc25a3fe73ad8e691765d0d2e4e09b/QwenLM/qwen-code","mainEntityOfPage":"https://creatememori.blog/items/i-1gt2bve.html","articleSection":"前端·AI","keywords":["前端·AI","AI 编程助手","高"],"isPartOf":{"@id":"https://creatememori.blog/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://creatememori.blog/"},{"@type":"ListItem","position":2,"name":"资源库","item":"https://creatememori.blog/library.html"},{"@type":"ListItem","position":3,"name":"前端·AI","item":"https://creatememori.blog/c/frontend-ai.html"},{"@type":"ListItem","position":4,"name":"Qwen Code 0.29.2：完整阿拉伯语支持，钩子并发跑快近八成","item":"https://creatememori.blog/items/i-1gt2bve.html"}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://creatememori.blog/#organization","name":"创忆录 MEMORI","alternateName":"创忆录","url":"https://creatememori.blog/","logo":{"@type":"ImageObject","url":"https://creatememori.blog/logo.png","width":128,"height":128},"sameAs":["https://github.com/creatememori/creatememori.github.io"]},{"@type":"WebSite","@id":"https://creatememori.blog/#website","url":"https://creatememori.blog/","name":"创忆录 MEMORI","alternateName":"创忆录","inLanguage":"zh-CN","potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://creatememori.blog/library.html?q={search_term_string}"},"query-input":"required name=search_term_string"},"publisher":{"@id":"https://creatememori.blog/#organization"}},{"@type":"Article","@id":"https://creatememori.blog/items/i-1gt2bve.html#article","headline":"Qwen Code 0.29.2：完整阿拉伯语支持，钩子并发跑快近八成","description":"阿里开源终端编程助手 12 月 2 日发布 0.29.2：完整阿拉伯语支持含 RTL 布局，Web Shell 可按模型设默认值，钩子并发后官方测试中位耗时降 79.7%。","datePublished":"2026-12-03T20:00:00+08:00","dateModified":"2026-12-03T20:00:00+08:00","author":{"@id":"https://creatememori.blog/#organization"},"publisher":{"@id":"https://creatememori.blog/#organization"},"image":"https://opengraph.githubassets.com/dacad95c34d22b60ff810d22083acdf695fc25a3fe73ad8e691765d0d2e4e09b/QwenLM/qwen-code","mainEntityOfPage":"https://creatememori.blog/items/i-1gt2bve.html","articleSection":"前端·AI","keywords":["前端·AI","AI 编程助手","高"],"isPartOf":{"@id":"https://creatememori.blog/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://creatememori.blog/"},{"@type":"ListItem","position":2,"name":"资源库","item":"https://creatememori.blog/library.html"},{"@type":"ListItem","position":3,"name":"前端·AI","item":"https://creatememori.blog/c/frontend-ai.html"},{"@type":"ListItem","position":4,"name":"Qwen Code 0.29.2：完整阿拉伯语支持，钩子并发跑快近八成","item":"https://creatememori.blog/items/i-1gt2bve.html"}]}]}</script>
 </head>
 <body style="--accent:#2F8F83">
 <a class="skip-link" href="#main">跳到正文</a>
@@ -50,7 +50,7 @@
   <header class="detail-hero">
     <div class="detail-kicker"><a href="/c/frontend-ai.html">前端·AI</a><span>AI 编程助手</span><em>MEMORI DETAIL / 016</em></div>
     <h1>Qwen Code 0.29.2：完整阿拉伯语支持，钩子并发跑快近八成</h1>
-    <p class="detail-summary">12 月 2 日发布：阿里开源终端编程助手（31.1k 星，Apache-2.0）新增完整阿拉伯语支持，CLI 与 Web Shell 均含 RTL 布局；</p>
+    <p class="detail-summary">阿里开源终端编程助手 12 月 2 日发布 0.29.2：完整阿拉伯语支持含 RTL 布局，Web Shell 可按模型设默认值，钩子并发后官方测试中位耗时降 79.7%。</p>
     <div class="detail-meta">
       <span class="status status-ok">有效</span>
       <span>12-03 · 晚</span>
@@ -64,22 +64,21 @@
   <figcaption><span>github.com</span></figcaption>
 </figure>
   <div class="detail-columns">
-    <div class="detail-content"><p class="detail-lead">12 月 2 日发布：阿里开源终端编程助手（31.1k 星，Apache-2.0）新增完整阿拉伯语支持，CLI 与 Web Shell 均含 RTL 布局；Web Shell 可按模型设 thinking、effort 与上下文窗口默认值；独立工具调用的 PreToolUse 钩子改为并发执行，官方测试中位耗时降 79.7%。注意：免费 OAuth 档 2026 年 4 月已停，需 Qwen 订阅或自带 API key。</p>
+    <div class="detail-content"><p class="detail-lead">Qwen Code 0.29.2 在 12 月 2 日发布，这是阿里开源的终端编程助手，在 GitHub 上有 31.1k 星，采用 Apache-2.0 协议。这一版的重点有三件：完整阿拉伯语支持，Web Shell 能按模型设默认值，以及 PreToolUse 钩子改成并发执行，官方测试里中位耗时降了 79.7%。</p>
 <section class="detail-block detail-highlights">
       <h2>先看这几点</h2>
-      <ul><li>Web Shell 可按模型设 thinking、effort 与上下文窗口默认值；</li><li>独立工具调用的 PreToolUse 钩子改为并发执行，官方测试中位耗时降 79.7%。</li><li>归类在「前端·AI / AI 编程助手」，12-03 晚收录。</li><li>原始入口在 github.com，收录时标记为「有效」。</li></ul>
+      <ul><li>完整阿拉伯语支持，CLI 与 Web Shell 均含 RTL 布局，界面从右向左排</li><li>Web Shell 可按模型设 thinking、effort 与上下文窗口默认值，不用每次现调</li><li>独立工具调用的 PreToolUse 钩子改为并发执行，官方测试中位耗时降 79.7%</li><li>31.1k 星，Apache-2.0 开源协议</li></ul>
     </section>
-<p>前端和 AI 的交叉已经不只是在编辑器里补全一行代码。这个分类关注 Agent 如何接进构建、测试、预览和部署，也关注框架、运行时与浏览器能力的新变化。 这条具体落在「AI 编程助手」，不是单独的一条链接，而是放回主题脉络里一起看。</p>
-<p>适合前端工程师、独立开发者和技术负责人。先判断它解决的是哪一段流程，再看维护成本、团队迁移代价和失败回滚；演示很顺，不等于生产可用。</p>
+<p>阿拉伯语支持不只是多一种语言：阿拉伯语从右向左书写，界面布局、光标方向、文本对齐都要跟着翻过来，CLI 和 Web Shell 都含 RTL 布局，说明这是一次完整的适配，不是简单加个翻译。钩子并发则是另一类改进：钩子用得多的用户，每次工具调用都要等钩子跑完，改成并发后，这部分等待时间直接砍掉近八成。适合已经在用终端编程助手的开发者，尤其适合做阿拉伯语界面、或面向中东用户的团队。钩子用得重的人升级后感知会更明显：钩子越多，并发省下的时间越多。</p>
 <section class="detail-block detail-steps">
       <h2>怎么用</h2>
-      <ol><li>01 先定位它改变的是开发、构建、测试还是部署</li><li>02 看维护者、Issue 活跃度与最小可复现示例</li><li>03 生产接入前准备回滚、权限与成本边界</li></ol>
+      <ol><li>到 GitHub 仓库看 0.29.2 的发布说明，确认改动范围</li><li>更新到新版本</li><li>在 Web Shell 里按模型设好 thinking、effort 与上下文窗口的默认值</li><li>检查自己的 PreToolUse 钩子配置，确认并发执行后行为符合预期</li></ol>
     </section>
 <aside class="detail-callout callout-warn">
       <small>别忽略这一条</small>
-      <p>原站的额度、截止时间、可用地区或授权条款可能随时变化。收录状态只能代表整理时的判断，正式使用前请再核对一次原始页面。</p>
+      <p>免费 OAuth 档在 2026 年 4 月已停，现在用 Qwen Code 需要 Qwen 订阅或自带 API key。升级前先确认自己的订阅或 key 可用，别升级完才发现登不进去。</p>
     </aside>
-<p>如果这条和你的项目相关，建议先把它放进「前端·AI」的待验证清单：先确认原始入口能打开，再用最小成本试一次。需要继续找同类资源时，从详情页右侧的同主题推荐或分类页继续浏览。</p></div>
+<p>要注意两点：一是 79.7% 是官方测试口径，实际收益取决于你挂了多少钩子，钩子少的话提速不明显；二是按模型设默认值是个新能力，第一次用先拿一个模型试，确认默认值生效后再推广到其他模型。</p></div>
     <aside class="detail-aside">
       <div class="detail-aside-card">
         <small>收录信息</small>
