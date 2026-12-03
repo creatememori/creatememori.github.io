@@ -1,0 +1,48 @@
+{
+  "summary": "12 月 2 日登上 Product Hunt 的 Ritemark，是免费开源的 Markdown 写作应用：ChatGPT 或 Claude 在侧栏直接读写你文件夹里的文档，文件全在本地。",
+  "cover": {
+    "src": "https://ritemark.app/images/og/ritemark-share-en.jpg",
+    "alt": "Ritemark——免费开源的 Markdown 写作应用：ChatGPT、Claude 在侧栏直接改你文件夹里的文档 的官方预览图",
+    "credit": "ritemark.app"
+  },
+  "blocks": [
+    {
+      "type": "lead",
+      "text": "12 月 2 日，Ritemark 登上 Product Hunt。这是一款免费开源（MIT）的 Mac 与 Windows 写作应用，核心用法是让 ChatGPT 或 Claude 在侧栏直接读写你文件夹里的 .md 文档：批注改段落、用任务板派长活、把会议录音转成文字再出纪要。文件全在本地，没有账号也没有云端。对写作者来说，它解决的是一个具体痛点：AI 帮你改稿时，改的是你文件夹里真正的那份文档，而不是复制粘贴的另一份。"
+    },
+    {
+      "type": "highlights",
+      "title": "先看这几点",
+      "items": [
+        "免费开源，MIT 协议，支持 Mac 与 Windows",
+        "AI 在侧栏读写本地 .md 文档",
+        "批注改段落、任务板派长活、会议录音转纪要",
+        "文件全在本地，无账号无云端"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "它的定位是本地文档加 AI 侧栏：不像在线文档工具那样把文件存在云端，你的 Markdown 就在自己文件夹里，AI 只是侧栏里的帮手。对已经用 Markdown 管理笔记、文档的人来说，这种组合改动成本很小，写作、整理、开会纪要都能在同一个应用里完成。任务板的设计也值得一提：长活可以拆成步骤交给 AI 去跑，你在旁边审阅结果，而不是盯着它一行行写完，适合整理资料、写长文档这类耗时的工作。"
+    },
+    {
+      "type": "paragraph",
+      "text": "适合用 Markdown 写东西、又想让 AI 直接改本地文档的人。费用要算清楚：应用本身免费，但 AI 走你自己的 ChatGPT 账号（免费档也行）或付费 Claude 计划、API key，模型费用自理；同步与发布功能还要另外收费。只想免费写文档没问题，想全套流程就得看价格。会议录音转纪要的功能对开会多的人很实用，但自动生成的纪要仍需人工核对，关键数字与结论不要直接照抄。"
+    },
+    {
+      "type": "steps",
+      "title": "怎么用",
+      "items": [
+        "下载安装，打开存放 .md 文档的文件夹",
+        "在侧栏接上自己的 ChatGPT 账号或 Claude 计划、API key",
+        "选中段落让 AI 批注修改，或用任务板派一个长活",
+        "会议录音转文字后，让 AI 生成纪要再人工核对"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "tip",
+      "title": "提示",
+      "text": "文件全在本地是优点也是责任，重要文档先做好自己的备份，再交给 AI 批量修改。"
+    }
+  ]
+}

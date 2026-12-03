@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="12 月 2 日发布的 Codex CLI 0.173.0，把钩子检查做成了真正的刹车：检查失败可以直接拦停工具调用，MCP 连接也默认共享了。">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#0C0B11">
+<link rel="canonical" href="https://creatememori.blog/items/i-15lxz8.html">
+<link rel="icon" href="/logo.png">
+<link rel="apple-touch-icon" href="/logo.png">
+<link rel="alternate" type="application/rss+xml" title="创忆录更新日志" href="https://creatememori.blog/feed.xml">
+<link rel="stylesheet" href="/seo.css">
+<title>Codex CLI 0.173.0——钩子检查失败可直接拦停工具调用，MCP 连接默认共享｜前端·AI · 创忆录</title>
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="创忆录 MEMORI">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:title" content="Codex CLI 0.173.0——钩子检查失败可直接拦停工具调用，MCP 连接默认共享｜前端·AI · 创忆录">
+<meta property="og:description" content="12 月 2 日发布的 Codex CLI 0.173.0，把钩子检查做成了真正的刹车：检查失败可以直接拦停工具调用，MCP 连接也默认共享了。">
+<meta property="og:url" content="https://creatememori.blog/items/i-15lxz8.html">
+<meta property="og:image" content="https://opengraph.githubassets.com/7c5017bbeccd16962d74fb50fe471e59c5574f35f3381ec1f1f78f5b113498b4/openai/codex/releases/tag/rust-v0.173.0">
+
+<meta property="og:image:alt" content="Codex CLI 0.173.0——钩子检查失败可直接拦停工具调用，MCP 连接默认共享 的官方预览图">
+<meta property="article:published_time" content="2026-12-03T08:00:00+08:00"><meta property="article:modified_time" content="2026-12-03T08:00:00+08:00">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Codex CLI 0.173.0——钩子检查失败可直接拦停工具调用，MCP 连接默认共享｜前端·AI · 创忆录">
+<meta name="twitter:description" content="12 月 2 日发布的 Codex CLI 0.173.0，把钩子检查做成了真正的刹车：检查失败可以直接拦停工具调用，MCP 连接也默认共享了。">
+<meta name="twitter:image" content="https://opengraph.githubassets.com/7c5017bbeccd16962d74fb50fe471e59c5574f35f3381ec1f1f78f5b113498b4/openai/codex/releases/tag/rust-v0.173.0">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://creatememori.blog/#organization","name":"创忆录 MEMORI","alternateName":"创忆录","url":"https://creatememori.blog/","logo":{"@type":"ImageObject","url":"https://creatememori.blog/logo.png","width":128,"height":128},"sameAs":["https://github.com/creatememori/creatememori.github.io"]},{"@type":"WebSite","@id":"https://creatememori.blog/#website","url":"https://creatememori.blog/","name":"创忆录 MEMORI","alternateName":"创忆录","inLanguage":"zh-CN","potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://creatememori.blog/library.html?q={search_term_string}"},"query-input":"required name=search_term_string"},"publisher":{"@id":"https://creatememori.blog/#organization"}},{"@type":"Article","@id":"https://creatememori.blog/items/i-15lxz8.html#article","headline":"Codex CLI 0.173.0——钩子检查失败可直接拦停工具调用，MCP 连接默认共享","description":"12 月 2 日发布的 Codex CLI 0.173.0，把钩子检查做成了真正的刹车：检查失败可以直接拦停工具调用，MCP 连接也默认共享了。","datePublished":"2026-12-03T08:00:00+08:00","dateModified":"2026-12-03T08:00:00+08:00","author":{"@id":"https://creatememori.blog/#organization"},"publisher":{"@id":"https://creatememori.blog/#organization"},"image":"https://opengraph.githubassets.com/7c5017bbeccd16962d74fb50fe471e59c5574f35f3381ec1f1f78f5b113498b4/openai/codex/releases/tag/rust-v0.173.0","mainEntityOfPage":"https://creatememori.blog/items/i-15lxz8.html","articleSection":"前端·AI","keywords":["前端·AI","工具与框架动态","高"],"isPartOf":{"@id":"https://creatememori.blog/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://creatememori.blog/"},{"@type":"ListItem","position":2,"name":"资源库","item":"https://creatememori.blog/library.html"},{"@type":"ListItem","position":3,"name":"前端·AI","item":"https://creatememori.blog/c/frontend-ai.html"},{"@type":"ListItem","position":4,"name":"Codex CLI 0.173.0——钩子检查失败可直接拦停工具调用，MCP 连接默认共享","item":"https://creatememori.blog/items/i-15lxz8.html"}]}]}</script>
+</head>
+<body style="--accent:#2F8F83">
+<a class="skip-link" href="#main">跳到正文</a>
+<header class="site-head">
+  <div class="shell head-in">
+    <a class="brand" href="/" aria-label="创忆录首页">
+      <img src="/logo.png" alt="创忆录标志" width="30" height="30">
+      <span><strong>创忆录</strong><small>MEMORI ARCHIVE</small></span>
+    </a>
+    <nav class="site-nav" aria-label="页面导航">
+      <a href="/library.html">资源库</a>
+      <a href="/c/">分类</a>
+      <a href="/updates/">更新日志</a>
+    </nav>
+    <a class="head-cta" href="/library.html">进入资源库 <span aria-hidden="true">↗</span></a>
+  </div>
+</header>
+<main id="main"><div class="shell detail-shell">
+<nav class="breadcrumbs" aria-label="面包屑"><a href="/">首页</a><span aria-hidden="true">/</span><a href="/library.html">资源库</a><span aria-hidden="true">/</span><a href="/c/frontend-ai.html">前端·AI</a><span aria-hidden="true">/</span><a href="/items/i-15lxz8.html">Codex CLI 0.173.0——钩子检查失败可直接拦停工具调用，MCP 连接默认共享</a></nav>
+<article class="detail-wrap">
+  <header class="detail-hero">
+    <div class="detail-kicker"><a href="/c/frontend-ai.html">前端·AI</a><span>工具与框架动态</span><em>MEMORI DETAIL / 033</em></div>
+    <h1>Codex CLI 0.173.0——钩子检查失败可直接拦停工具调用，MCP 连接默认共享</h1>
+    <p class="detail-summary">12 月 2 日发布的 Codex CLI 0.173.0，把钩子检查做成了真正的刹车：检查失败可以直接拦停工具调用，MCP 连接也默认共享了。</p>
+    <div class="detail-meta">
+      <span class="status status-ok">有效</span>
+      <span>12-03 · 早</span>
+      <span>高热度</span>
+      
+      <a href="https://github.com/openai/codex/releases/tag/rust-v0.173.0" target="_blank" rel="noopener noreferrer">原始来源 ↗</a>
+    </div>
+  </header>
+  <figure class="detail-cover">
+  <img src="https://opengraph.githubassets.com/7c5017bbeccd16962d74fb50fe471e59c5574f35f3381ec1f1f78f5b113498b4/openai/codex/releases/tag/rust-v0.173.0" alt="Codex CLI 0.173.0——钩子检查失败可直接拦停工具调用，MCP 连接默认共享 的官方预览图" loading="eager" fetchpriority="high" decoding="async" referrerpolicy="no-referrer">
+  <figcaption><span>github.com</span></figcaption>
+</figure>
+  <div class="detail-columns">
+    <div class="detail-content"><p class="detail-lead">12 月 2 日，Codex CLI 0.173.0 发布。这次更新的核心是一道刹车：同步命令与 MCP 工具钩子可以把 onFailure 设为 block，PreToolUse 检查失败时直接拦停工具调用，而不是只记一条日志。上一版 0.172.0 在 11 月 30 日分享过，这次是常规迭代。对把 Codex 当作日常工具的人来说，这是一次偏工程治理的更新，改动不大，但每一项都落在实际使用场景上。</p>
+<section class="detail-block detail-highlights">
+      <h2>先看这几点</h2>
+      <ul><li>钩子 onFailure 设为 block，检查失败直接拦停工具调用</li><li>MCP 连接默认共享</li><li>自定义状态行可左中右对齐</li><li>管理员可用 features.daemon_updates = false 关闭守护进程更新</li></ul>
+    </section>
+<p>对把 Codex 接进自动化流程的人来说，block 模式的意义在于检查真正有了约束力：以前钩子只能提醒，现在可以在危险操作发生前把它停下来。MCP 连接默认共享则减少了重复连接的开销，多个会话共用同一份连接，配置也更简单。这对无人值守的自动化任务尤其重要：以前检查失败只是多一行日志，危险操作照样执行；现在可以在出问题之前就把它停下来，相当于给 Agent 加了一道人工复核之外的防线。</p>
+<p>适合已经在用钩子做安全检查、或多会话共用 MCP 服务的团队。要注意 block 是一把双刃剑：规则写得太严会频繁打断正常操作，写得太松又等于没设。建议先在非关键流程上试跑，确认拦截规则没有误伤，再推广到生产流程。状态行对齐与守护进程更新开关属于细节优化，前者让终端信息更易读，后者方便管理员统一管控更新节奏。</p>
+<section class="detail-block detail-steps">
+      <h2>怎么用</h2>
+      <ol><li>升级到 0.173.0，确认现有钩子配置仍能正常工作</li><li>挑一个高风险操作，把对应钩子的 onFailure 设为 block</li><li>触发一次检查失败，确认工具调用确实被拦停</li><li>按需调整状态行对齐与守护进程更新设置</li></ol>
+    </section>
+<aside class="detail-callout callout-warn">
+      <small>注意</small>
+      <p>拦停规则一旦设错可能打断正在跑的任务，先在测试环境验证拦截行为，再应用到正式流程。</p>
+    </aside></div>
+    <aside class="detail-aside">
+      <div class="detail-aside-card">
+        <small>收录信息</small>
+        <strong>前端·AI · 工具与框架动态</strong>
+        <p>12-03 早批次收录。详情页由结构化内容生成，原始入口和最新限制以来源页为准。</p>
+        <a href="https://github.com/openai/codex/releases/tag/rust-v0.173.0" target="_blank" rel="noopener noreferrer">打开原始来源 ↗</a>
+      </div>
+      <div class="detail-aside-card">
+        <small>同主题继续看</small>
+        <div class="detail-related"><a class="detail-related-card" href="/items/i-13hlot7.html">
+    <small>前端·AI · 工具与框架动态</small>
+    <strong>Next.js 16.5.0——Turbopack 冷编译快 4.2 倍，还能用 Go 写路由</strong>
+    <span>12-03 · 高热度</span>
+  </a><a class="detail-related-card" href="/items/i-1957gb6.html">
+    <small>前端·AI · 工具与框架动态</small>
+    <strong>Storybook 11——正式版来了：给编程助手配官方技能，照着你的组件搭 UI</strong>
+    <span>12-03 · 高热度</span>
+  </a><a class="detail-related-card" href="/items/i-6j5m22.html">
+    <small>前端·AI · 工具与框架动态</small>
+    <strong>Next.js 12 月 15 日安全发布：10 个漏洞只修 16.5.x，16.4 及以下先升小版本</strong>
+    <span>12-02 · 高热度</span>
+  </a><a class="detail-related-card" href="/items/i-12rpi8g.html">
+    <small>前端·AI · 工具与框架动态</small>
+    <strong>AnalogJS 3.0——Angular 元框架大版本：SSR 可跑进自己的 Node 服务器</strong>
+    <span>12-02 · 高热度</span>
+  </a></div>
+        <a class="all-link" href="/c/frontend-ai.html">回到「前端·AI」分类 <span aria-hidden="true">→</span></a>
+      </div>
+    </aside>
+  </div>
+  <nav class="detail-bottom" aria-label="详情页导航">
+    <a href="/library.html">← 返回资源库</a>
+    <a href="/c/frontend-ai.html">继续看 前端·AI →</a>
+  </nav>
+</article>
+</div></main>
+<footer class="site-foot">
+  <div class="shell">
+    <div class="foot-main">
+      <div>
+        <div class="foot-brand">
+          <img src="/logo-light.png" alt="创忆录标志" width="46" height="46">
+          <div><strong>创忆录</strong><small>MEMORI ARCHIVE</small></div>
+        </div>
+        <p>把今天的好资源，存成明天还能用的记忆。免费额度、AI 工具、网页动效、排版、设计、视频与前沿情报，按主题持续归档。</p>
+      </div>
+      <div class="foot-links">
+        <div><strong>站内</strong><a href="/">介绍页</a><a href="/library.html">资源库</a><a href="/c/">分类索引</a><a href="/updates/">更新日志</a><a href="https://creatememori.blog/feed.xml">RSS 订阅</a></div>
+        <div><strong>热门分类</strong><a href="/c/web-motion.html">网页动效</a><a href="/c/ai-workflows.html">AI 实战</a><a href="/c/design-assets.html">设计素材</a><a href="/c/free-resources.html">免费资源</a><a href="/c/frontier.html">前沿追踪</a><a href="/c/video-creation.html">视频创作</a></div>
+        <div><strong>关于</strong><a href="https://github.com/creatememori/creatememori.github.io" target="_blank" rel="noopener noreferrer">GitHub 仓库</a><a href="/library.html#aboutHeading">关于资源库</a><a href="/library.html#allHead">全部条目</a></div>
+      </div>
+    </div>
+    <div class="foot-cats" aria-label="全部分类"><a href="/c/free-resources.html">免费资源</a><a href="/c/web-motion.html">网页动效</a><a href="/c/typography.html">网站设计</a><a href="/c/youtube-topics.html">YouTube 选题</a><a href="/c/frontend-ai.html">前端·AI</a><a href="/c/ai-workflows.html">AI 实战</a><a href="/c/tools.html">黑科技工具</a><a href="/c/video-creation.html">视频创作</a><a href="/c/sci-vis.html">科学可视化</a><a href="/c/learning.html">学习成长</a><a href="/c/design-assets.html">设计素材</a><a href="/c/frontier.html">前沿追踪</a></div>
+    <div class="foot-base"><span>© 2026 创忆录 · MEMORI ARCHIVE</span><span>数据来自资源库 · 分类页与更新日志由构建脚本生成</span></div>
+  </div>
+</footer>
+</body>
+</html>

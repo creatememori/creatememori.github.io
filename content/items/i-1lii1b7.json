@@ -1,0 +1,49 @@
+{
+  "blocks": [
+    {
+      "text": "Flint 1.1 是同底座的重新后训练版本，12 月 2 日发布。39.8B 总参数的 MoE 架构，每 token 只激活 2.5B，Terminal-Bench 2.1 从上版的 54.9% 涨到 64.5%，SWE-bench Verified 76.6%，SWE-bench Pro v2 91.5%。同底座重新后训练，等于在同一个底子上把短板补了一遍，而不是换一个新模型从头来。",
+      "type": "lead"
+    },
+    {
+      "items": [
+        "Terminal-Bench 2.1 达 64.5%，比上版涨近 10 分",
+        "工具调用错误率低于 0.4%",
+        "4-bit 量化几乎不掉分",
+        "约 80GB，单卡 B300 或 H200 可跑",
+        "Apache 2.0 开源"
+      ],
+      "title": "先看这几点",
+      "type": "highlights"
+    },
+    {
+      "text": "对编程 Agent 来说，工具调用错误率比基准分更关键：一次调错工具，整条任务链就可能跑偏。Flint 1.1 把这个数字压到 0.4% 以下，同时 4-bit 量化几乎不掉分，意味着它在有限显存下也能保持水准。Terminal-Bench 近 10 分的涨幅说明再训练确实补上了短板，而不是换个评测集刷分。39.8B 总参、每 token 只激活 2.5B 的 MoE 设计，让它在推理成本上比同等体量的稠密模型更省，跑起来更便宜。",
+      "type": "paragraph"
+    },
+    {
+      "text": "适合想在本地或自有算力上跑编程 Agent 的团队与个人开发者，约 80GB 的体量单卡就能跑，门槛不算高。注意：分数是官方自测口径；这是 1.1 新版，1.0 底座 10 月 21 日已发布，之前只在免费模型池条目里提过一次，别把两个版本混在一起。SWE-bench Pro v2 91.5% 的成绩说明它在更难的真实仓库任务上也有竞争力，不只是在标准评测里好看。选型时可以把它和同档开源编程模型放在同一批任务上对比，分数之外还要看工具调用的稳定性。跑之前先确认显存与量化版本，80GB 的权重文件下载也要留足时间。",
+      "type": "paragraph"
+    },
+    {
+      "items": [
+        "确认手头有 B300 或 H200 级别的单卡",
+        "按官方说明拉取权重与量化版本",
+        "先在 Terminal-Bench 类任务上跑几组验证",
+        "再接入自己的 Agent 框架做真实任务"
+      ],
+      "title": "怎么用",
+      "type": "steps"
+    },
+    {
+      "text": "先跑 4-bit 量化版验证效果，显存压力小很多，分数几乎不受影响。量化版先验证，效果稳了再上全量。",
+      "title": "提示",
+      "tone": "tip",
+      "type": "callout"
+    }
+  ],
+  "cover": {
+    "alt": "Recursive Flint 1.1——开源编程 Agent 模型再训练版：Terminal-Bench 涨近 10 分 的官方预览图",
+    "credit": "huggingface.co",
+    "src": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/RecursiveSI/flint-v1.1.png"
+  },
+  "summary": "Recursive 发布的开源编程 Agent 模型再训练版：Terminal-Bench 涨到 64.5%，工具调用错误率压到 0.4% 以下，Apache 2.0 开源。"
+}
