@@ -7968,5 +7968,375 @@
     "src": "https://safebooru.org/images/2314/61cce48004403e44328910d97cba5a02.png",
     "alt": "装饰插图：水手服二次元角色张开双臂的演出造型",
     "credit": "装饰插图"
+  },
+  "i-11b5k2i": {
+    "src": "https://img.itch.zone/aW1nLzMzMTczNTQ2LmpwZw==/original/coSMGk.jpg",
+    "alt": "32 Modern Christmas & Winter Icons——32 个免费圣诞冬季图标：漫画风透明 PNG，商用免费、无需署名 的官方预览图",
+    "credit": "assetsmithy.itch.io"
+  },
+  "i-v20csi": {
+    "src": "https://img.itch.zone/aW1nLzMzMTg2NDU1LnBuZw==/original/ZXd76J.png",
+    "alt": "PSX Mega Texture Pack——778 张免费 PS1 风复古贴图：砖墙木头金属恐怖风全齐，三档尺寸无缝平铺、Godot 即用 的官方预览图",
+    "credit": "lesed.itch.io"
+  },
+  "i-955r22": {
+    "src": "https://typespiration.com/wp-content/uploads/2019/06/type.png",
+    "alt": "Typespiration——字体搭配加配色灵感库：每组搭配都有名字与示例图 的官方预览图",
+    "credit": "typespiration.com"
+  },
+  "i-9lqued": {
+    "src": "https://bfl.mintlify.site/_mintlify/api/og/v2?division=Documentation&title=Release+Notes&description=Latest+FLUX+model+releases%2C+API+changes%2C+performance+upgrades%2C+and+feature+announcements+from+Black+Forest+Labs.&theme=35b530f4d6b56ee02862d338&signature=ea8b86bd7afde9267750dd72e46c4620aba653685eb3dad6c61cf2cb9c4111dc",
+    "alt": "Black Forest Labs FLUX 3.1 Image——1MP 图片 3 秒出图：生成编辑一把抓，最高 4K 16MP 的官方预览图",
+    "credit": "docs.bfl.ml"
+  },
+  "i-aahxg": {
+    "src": "https://opengraph.githubassets.com/f257fe3bd1cd242763753318778ae7771de295e6933d20bcbed1b23e472e603f/anthropics/formal-math",
+    "alt": "Claude 破解希尔伯特空间不变子空间问题——AI 攻克数十年数学难题，Lean 4 全程机检通过 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-1pejn3i": {
+    "src": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/openeurollm/prelude-base.png",
+    "alt": "OpenEuroLLM Prelude 9B——欧盟首个全开源大模型：权重、训练数据、代码与日志全公开 的官方预览图",
+    "credit": "huggingface.co"
+  },
+  "i-yf2mh1": {
+    "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/ss_pillowfort_still.width-1300.png",
+    "alt": "Google Pillowfort——手绘草图变可玩游戏：Gemini 4 画布，边玩边改、还能导出 ZIP 的官方预览图",
+    "credit": "blog.google"
+  },
+  "i-1r4iv40": {
+    "src": "https://bitsworkbench.org/social-card.png",
+    "alt": "BitsWorkbench——积木与 Python 一键互换的机器人编程台：3D 里开机器人与无人机 的官方预览图",
+    "credit": "bitsworkbench.org"
+  },
+  "i-13hlerd": {
+    "src": "https://fonts.floriankarsten.com/content/opengraph.jpg",
+    "alt": "Florian Karsten Typefaces——Space Grotesk 作者的个人字库站：FK Grotesk、FK Screamer 与两款开源字体 的官方预览图",
+    "credit": "fonts.floriankarsten.com"
+  },
+  "i-1f1lhn5": {
+    "src": "https://learningto.co/og-pass.png",
+    "alt": "LearningTo——免费刷题练面试：SWE 与 AI 工程双轨，32 个主题 76 道评分题，浏览器里跑真 Python 的官方预览图",
+    "credit": "learningto.co"
+  },
+  "i-zpzen9": {
+    "src": "https://type-o-tones.com/img/default-tot-img.jpg",
+    "alt": "Type-Ø-Tones——巴塞罗那独立字库：1990 年创立，2026 年新出 Gresca、Harri、Placa 三套可变字体 的官方预览图",
+    "credit": "type-o-tones.com"
+  },
+  "i-149zxp5": {
+    "src": "https://youreyesinspace.com/og-image.jpg",
+    "alt": "Your Eyes in Space——280 万颗真实恒星组成的宇宙，浏览器里随便飞 的官方预览图",
+    "credit": "youreyesinspace.com"
+  },
+  "i-3ca284": {
+    "src": "https://seek-oss.github.io/capsize/assets/static/og-image.dhs3yBeA.png",
+    "alt": "Capsize——按大写字母高度定字号、裁掉行框多余空白：行高终于可预测 的官方预览图",
+    "credit": "seek-oss.github.io"
+  },
+  "i-rngttc": {
+    "src": "https://i.ytimg.com/vi/5tigibIvyFo/maxresdefault.jpg",
+    "alt": "freeCodeCamp AI Agents for Beginners——43 分钟免费课：从零搭一个销售线索 Agent，n8n 与 Python 双实现 的官方预览图",
+    "credit": "freecodecamp.org"
+  },
+  "i-9yk8go": {
+    "src": "https://uccl-project.github.io/distml/logos/uccl_logo_full.png",
+    "alt": "DistML Systems——免费的分布式机器学习系统课：从 GPU 通信底层讲起，5 大块 23 章，代码说话 的官方预览图",
+    "credit": "uccl-project.github.io"
+  },
+  "i-lhc7vm": {
+    "src": "https://opengraph.githubassets.com/de9017f4e7322c5bebcf899514a1509c5e1822596fb3cd98d977bdbfef68af75/MiniMax-AI/MiniMax-M4",
+    "alt": "MiniMax M4——2.74 万亿参数开源权重旗舰：100 万上下文，输入每百万 token 0.80 美元 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-pc9edv": {
+    "src": "https://wordbyword.io/og-image.png",
+    "alt": "WordByWord——读什么学什么的语言生词工具：网页、YouTube、PDF 里划词即成闪卡，50+ 语言 的官方预览图",
+    "credit": "wordbyword.io"
+  },
+  "i-hcca89": {
+    "src": "https://signfree.io/assets/og-image.jpeg?v=20260810",
+    "alt": "SignFree 2.0——个人创业者无限免费电子签：发多少份合同都不收钱，签署人不用注册 的官方预览图",
+    "credit": "signfree.io"
+  },
+  "i-vl49qe": {
+    "src": "https://paularterburn.com/includes/even-more-gestures/og.png",
+    "alt": "Even More Gestures——Mac 触控板补上手势：转一转切标签，60+ 应用预设全配好 的官方预览图",
+    "credit": "paularterburn.com"
+  },
+  "i-q85l82": {
+    "src": "https://opengraph.githubassets.com/f97101a9a95a0cb5910fc1e25c68c9f4c1353e844502a9d524eb86b6d4a8a2fc/magnitudedev/magnitude",
+    "alt": "Magnitude——本地跑开源大模型的新引擎：模型按显存、内存、硬盘三层铺开，普通电脑也能跑大模型 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-o5cgw5": {
+    "src": "https://signfree.io/assets/og-image.jpeg?v=20260810",
+    "alt": "SignFree 2.0——个人创业者无限免费电子签：发多少份合同都不收钱，签署人不用注册 的官方预览图",
+    "credit": "signfree.io"
+  },
+  "i-ijwrqv": {
+    "src": "https://opengraph.githubassets.com/de9017f4e7322c5bebcf899514a1509c5e1822596fb3cd98d977bdbfef68af75/MiniMax-AI/MiniMax-M4",
+    "alt": "MiniMax M4——2.74 万亿参数开源权重旗舰：100 万上下文，输入每百万 token 0.80 美元 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-l3p7pz": {
+    "src": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/allenai/Molmo3-8B.png",
+    "alt": "Ai2 Molmo 3——开源 3D 空间视觉模型：4B/8B 两档，深度估计跑赢 GPT-6 Astra 与 Gemini 4 的官方预览图",
+    "credit": "huggingface.co"
+  },
+  "i-1ofjszw": {
+    "src": "https://repository-images.githubusercontent.com/1279269879/48259436-14f2-45e4-925f-48558e0ac510",
+    "alt": "ArchLang——像写代码一样画户型图：AI 写一段文字，编译出带尺寸的平面图 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-1lwvzhk": {
+    "src": "https://rekkerd.org/wp-content/uploads/2026/12/13-x-Audio-MOI.jpg",
+    "alt": "MOI by 13x Audio——免费人声链插件：调音压缩饱和混响一窗搞定，唱 10 秒自动配好参数 的官方预览图",
+    "credit": "rekkerd.org"
+  },
+  "i-6ir0al": {
+    "src": "https://voooai.com/res/seo/og-default.jpg",
+    "alt": "VoooAI——一句话出短剧与长视频：Seedance 2.5、Kling、Veo 3.1 等多模型自动编排成片 的官方预览图",
+    "credit": "voooai.com"
+  },
+  "i-piin98": {
+    "src": "https://opengraph.githubassets.com/f97101a9a95a0cb5910fc1e25c68c9f4c1353e844502a9d524eb86b6d4a8a2fc/magnitudedev/magnitude",
+    "alt": "Magnitude——本地跑开源大模型的新引擎：模型按显存、内存、硬盘三层铺开，普通电脑也能跑大模型 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-np0zw4": {
+    "src": "https://bazaarlink.ai/og/home-zh-tw.png",
+    "alt": "BazaarLink——免费 LLM API 网关：免绑卡，每天 60 单位额度调 200+ 模型 的官方预览图",
+    "credit": "bazaarlink.ai"
+  },
+  "i-28mti0": {
+    "src": "https://opengraph.githubassets.com/0690b113f52c249421eb9bbb387aadd34b86f92b0b3178f7558356f1f2f6ed73/ShenSeanChen/waku-agent",
+    "alt": "Waku Agent——手机说一句，所有 AI 助手都记住：本地记忆的开源助手骨架 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-7e4g8": {
+    "src": "https://bazaarlink.ai/og/home-zh-tw.png",
+    "alt": "BazaarLink——免费 LLM API 网关：免绑卡，每天 60 单位额度调 200+ 模型 的官方预览图",
+    "credit": "bazaarlink.ai"
+  },
+  "i-1o7yhqu": {
+    "src": "https://opengraph.githubassets.com/48b964897ee84e3e76df6807ff62c9640648fb59e70e0ef933c71542c730cb7a/lucasmarkes/hairline",
+    "alt": "hairline——33 个等距线条小图形全跟着指针动：键盘、保险库、唱机，React 与任意 DOM 都能用 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-35aom6": {
+    "src": "https://uxdeck.app/og/uxdeck.jpg",
+    "alt": "Scrollwork——一个 data 属性写动效：出现、滚动、钉住、循环全是 HTML 里的 JSON 的官方预览图",
+    "credit": "uxdeck.app"
+  },
+  "i-1nx9phf": {
+    "src": "https://opengraph.githubassets.com/0561cafe63545b4cfee64e6c64fe162b1dd4568c01d23a052ae23b7144a1c16a/ibehnam/saboshi",
+    "alt": "saboshi（原 SaboTest）——给编程助手做防暗算审计：翻会话记录抓偷改参数与藏后门 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-1mqkf74": {
+    "src": "https://aiola.app/og-image.png",
+    "alt": "Aiola——五个编程助手加报错、反馈、数据全放一个桌面应用：Claude Code、Codex、Grok Build 并排跑 的官方预览图",
+    "credit": "aiola.app"
+  },
+  "i-1g7jo1y": {
+    "src": "https://repository-images.githubusercontent.com/1403847264/b5c1df4b-8014-4e1d-be71-082c88a94341",
+    "alt": "Mesh Avatar Studio——一张插画变会眨眼说话的 2D 网格虚拟形象：本地编辑、浏览器里直接开播 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-uerzev": {
+    "src": "https://safebooru.org/images/4612/24be306eff0fc09830431cd0434400b6.jpeg",
+    "alt": "装饰插图：夜色下白发少年走过复活节岛石像群的插画",
+    "credit": "装饰插图"
+  },
+  "i-vcwdb4": {
+    "src": "https://safebooru.org/images/4017/a206eb1d45ea8e102fbcd673b2ccc105e829158b.jpg",
+    "alt": "装饰插图：科幻飞船掠过荒漠山地的插画",
+    "credit": "装饰插图"
+  },
+  "i-14kjp6z": {
+    "src": "https://safebooru.org/images/4471/34d8a69fc3cce7fe9d60cbe327e5dfe7.png",
+    "alt": "装饰插图：金发少女抱着吉他在蓝天风车下弹奏的二次元插画",
+    "credit": "装饰插图"
+  },
+  "i-1eanr93": {
+    "src": "https://cohesive-colors.com/og-image.png",
+    "alt": "Cohesive Colors——免费配色工具：同一主色调出的 3–10 色协调色板，480 套精选、导出 CSS/Tailwind 的官方预览图",
+    "credit": "cohesive-colors.com"
+  },
+  "i-12kcjw6": {
+    "src": "https://img.itch.zone/aW1nLzI5NzU4MDk3LnBuZw==/original/asyRV%2B.png",
+    "alt": "FREE Fantasy Tileset Pack——64 张像素风无缝地形贴图：地牢、草地、熔岩、城镇四组 Wang 集，免费商用 的官方预览图",
+    "credit": "antahonist.itch.io"
+  },
+  "i-ztcq7a": {
+    "src": "https://www.aomeitech.com/resource/images/2025-biggest-christmas/guanggao.jpg",
+    "alt": "AOMEI 圣诞嘉年华 2026——21 款正版软件免费领：备份、清理、远程、修图全齐，官网直下不用留邮箱 的官方预览图",
+    "credit": "aomeitech.com"
+  },
+  "i-bsjsa": {
+    "src": "https://cdn.allcapstype.com/media/meta_tag_cover.png",
+    "alt": "AllCaps——独立字库：新品 Logistik 与 Plastik、Modern Gothic 等均支持可变字体 的官方预览图",
+    "credit": "allcapstype.com"
+  },
+  "i-1uaix9": {
+    "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/V3_Hero_Image.width-1300.png",
+    "alt": "Google MedGemma 2——开源医疗模型：能查病历、算临床评分，26B 与 4B 两档 的官方预览图",
+    "credit": "blog.google"
+  },
+  "i-2gfc1k": {
+    "src": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Qwen/Qwen4-35B-A3B.png",
+    "alt": "Qwen4-35B-A3B——阿里开源多模态旗舰：35B 总参、每 token 只激活约 3B，100 万上下文 的官方预览图",
+    "credit": "huggingface.co"
+  },
+  "i-xpbmhr": {
+    "src": "https://opengraph.githubassets.com/45a0ab965ec91d871d76237921cd08786ce3b2905b736e5475c694f69e921d7b/microsoft/FreeHand",
+    "alt": "Freehand——微软研究院的极简 Agent 框架：只给最强模型一把 bash 与 200 词说明，跑分反超 Codex 与 Claude Code 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-1eqvic1": {
+    "src": "https://repository-images.githubusercontent.com/1438661890/d788df99-c663-416e-8859-67af82fb3eff",
+    "alt": "rea-video——把任何视频逐镜头逆向拆解：实拍、AI 生成还是代码做的，再告诉你怎么复刻 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-1hgbcem": {
+    "src": "https://099c.co.uk/og/moon-atlas.jpg",
+    "alt": "Moon Atlas——浏览器里的免费 3D 月球：9089 个命名地貌、45 次任务落点，还能自己飞最后 500 米着陆 的官方预览图",
+    "credit": "099c.co.uk"
+  },
+  "i-1i4ew95": {
+    "src": "https://mistral.ai/cms-media/api/media/file/Thumbnail-Blog%20(1).png",
+    "alt": "Mistral Crashtral——首个汽车碰撞物理基础模型：整车变形几秒算出，毫米级精度 的官方预览图",
+    "credit": "mistral.ai"
+  },
+  "i-j6tukp": {
+    "src": "https://coppersandbrasses.com/static/og_coppers_brasses.png",
+    "alt": "Coppers and Brasses——蒙特利尔独立字库：Agena Display 等 9 个字族，兼做定制字体与招牌字 的官方预览图",
+    "credit": "coppersandbrasses.com"
+  },
+  "i-13wvqko": {
+    "src": "https://099c.co.uk/og/moon-atlas.jpg",
+    "alt": "Moon Atlas——浏览器里的免费 3D 月球：9089 个命名地貌、45 次任务落点，还能自己飞最后 500 米着陆 的官方预览图",
+    "credit": "099c.co.uk"
+  },
+  "i-svapot": {
+    "src": "https://developereducators.com/og/roadmap/figma.png",
+    "alt": "Learn Figma: A Free YouTube Roadmap——12 月新上线的免费 Figma 学习路线图：19 支免费视频按入门到进阶排好，约 16 小时 的官方预览图",
+    "credit": "developereducators.com"
+  },
+  "i-mpge2r": {
+    "src": "https://opengraph.githubassets.com/b49b4b773cde10797891c3f134695eccc6641e88a178c5834b160b68a5c6bb04/basejb/tacie",
+    "alt": "Tacie——开会中途就能在代码、Issue、文档里找到答案：会后纪要自动写好 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-1l2k61j": {
+    "src": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0d/03/ff/0d03ff41-7e03-6f8d-e122-8a26f4b26851/Placeholder.mill/1200x630wa.jpg",
+    "alt": "LingoBlend——把想读的东西混成外语来学：滑块调混入比例，17 门语言、免费档不限量基础混合 的官方预览图",
+    "credit": "apps.apple.com"
+  },
+  "i-13tjb3o": {
+    "src": "https://www.spherex.space/og.jpg",
+    "alt": "SPHEREx Space——用 NASA 红外巡天找第九行星：自动搜全天、盲找回阈星，100 多条线索等你来验 的官方预览图",
+    "credit": "spherex.space"
+  },
+  "i-1mkyjw5": {
+    "src": "https://repository-images.githubusercontent.com/1438661890/d788df99-c663-416e-8859-67af82fb3eff",
+    "alt": "rea-video——把任何视频逐镜头逆向拆解：实拍、AI 生成还是代码做的，再告诉你怎么复刻 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-15v88d6": {
+    "src": "https://www.aomeitech.com/resource/images/2025-biggest-christmas/guanggao.jpg",
+    "alt": "AOMEI 圣诞嘉年华 2026——21 款正版软件免费领：备份、清理、远程、修图全齐，官网直下不用留邮箱 的官方预览图",
+    "credit": "aomeitech.com"
+  },
+  "i-1pyytkw": {
+    "src": "https://opengraph.githubassets.com/ea001c41681f078e75f6967aad51a4e6833fa38063d6e2a20b00980acc64ca80/VUILabsAI/Luna-Translator",
+    "alt": "Luna Translator——开源自托管实时语音同传：边说边出双语字幕与译文语音 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-1p5bomx": {
+    "src": "https://visualci.com/og.png",
+    "alt": "VisualCI——给 AI Agent 的视觉回归测试：截图变了不再让 CI 变红，Agent 自己审 的官方预览图",
+    "credit": "visualci.com"
+  },
+  "i-1xh4lno": {
+    "src": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/salesforce-sovereign-intelligence/SOV-Omni-1-Mini.png",
+    "alt": "Salesforce SOV-Omni-1-Mini——开源语音直转行动模型：不用先转文字，31.4B、Apache 2.0 的官方预览图",
+    "credit": "huggingface.co"
+  },
+  "i-jvlzal": {
+    "src": "https://opengraph.githubassets.com/9aa99f29e0f8b37e84894fd9855c41c0929e2fdd6fb86d44ef0fa13cd8137e2a/fleetml/fleetml",
+    "alt": "FleetML——端侧模型灰度发布：坏版本自动回滚，不用自己搭 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-137h3pg": {
+    "src": "https://chromestatus.com/static/img/crstatus_192.png",
+    "alt": "Chrome 160 Beta——一行 CSS 写出苹果风圆角：corner 简写 + SVG 路径 API 来了 的官方预览图",
+    "credit": "chromestatus.com"
+  },
+  "i-cvyep2": {
+    "src": "https://opengraph.githubassets.com/5446f969dc35714702cc728882b6b4003c3cea0a065131c78e4b1c63bfc35fde/CybeDefend/cybedefend",
+    "alt": "CybeDefend——编程助手写完代码，一条命令做完整安全审计：每个漏洞都附带可复现的 exploit 测试 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-1t3nf07": {
+    "src": "https://opengraph.githubassets.com/45a0ab965ec91d871d76237921cd08786ce3b2905b736e5475c694f69e921d7b/microsoft/FreeHand",
+    "alt": "Freehand——微软研究院的极简 Agent 框架：只给最强模型一把 bash 与 200 词说明，跑分反超 Codex 与 Claude Code 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-1wxz47h": {
+    "src": "https://zed.dev/img/og-download.webp",
+    "alt": "Zed 1.31.0——每个 Agent 对话可单独换模型：不改全局默认，远程项目也能用全局 Skills 的官方预览图",
+    "credit": "zed.dev"
+  },
+  "i-1fig6an": {
+    "src": "https://chui.io/share.png?v=meter",
+    "alt": "Chui——开会不用拉机器人进场：实时字幕加待办自动打勾，说话就能打字 的官方预览图",
+    "credit": "chui.io"
+  },
+  "i-d3ih2z": {
+    "src": "https://thrivea.com/wp-content/uploads/2026/03/Opengraph.png",
+    "alt": "Thrivea——初创公司免费招人：招聘模块永久免费、30 人以下核心 HR 也免费，免绑卡 的官方预览图",
+    "credit": "thrivea.com"
+  },
+  "i-1qt18jj": {
+    "src": "https://finville.app/og.jpg",
+    "alt": "FinVille——存钱长高楼、攒够钱飞机起飞：你的账单变成一座会动的 3D 小城 的官方预览图",
+    "credit": "finville.app"
+  },
+  "i-hww8p": {
+    "src": "https://www.videoproc.com/video-converting-software/ui/pics/calendar-en-2026.png",
+    "alt": "VideoProc 圣诞倒数日历 2026——27 款软件免费领：视频转换 AI 升级、备份恢复、iPhone 管理，邮箱领码 的官方预览图",
+    "credit": "videoproc.com"
+  },
+  "i-1q9v15x": {
+    "src": "https://elevatenorth.studio/christmas-preview.jpg",
+    "alt": "Interactive 3D Christmas Tree——大家一起挂的圣诞树：拖 12 色彩球上树、每颗球留一句祝福 的官方预览图",
+    "credit": "elevatenorth.studio"
+  },
+  "i-13ggxba": {
+    "src": "https://nekos.best/api/v2/neko/69756a7d-5ae0-4512-a880-c52baf3e2de4.png",
+    "alt": "装饰插图：两位黑发猫耳少女，身穿米色制服",
+    "credit": "nekos.best（装饰插图）"
+  },
+  "i-1g4ed59": {
+    "src": "https://nekos.best/api/v2/neko/1b93b602-d2cd-46cb-a1cd-bb13c5414510.png",
+    "alt": "装饰插图：金发红瞳的猫耳少女，身穿深蓝色制服",
+    "credit": "nekos.best（装饰插图）"
+  },
+  "i-1gix88n": {
+    "src": "https://nekos.best/api/v2/neko/8261163c-1f45-4be8-82d2-f442ed00cca0.png",
+    "alt": "装饰插图：粉发猫耳女仆装少女，双手比心",
+    "credit": "nekos.best（装饰插图）"
+  },
+  "i-1lhluch": {
+    "src": "https://nekos.best/api/v2/neko/3dc0d45e-61b7-43b9-8452-9fada674b909.png",
+    "alt": "装饰插图：粉发猫耳少女抱着布偶",
+    "credit": "nekos.best（装饰插图）"
+  },
+  "i-b8owyf": {
+    "src": "https://nekos.best/api/v2/neko/c59cd711-87c2-4fa2-b3d6-971bcd624c4d.png",
+    "alt": "装饰插图：银发猫耳少女，身穿浅蓝上衣",
+    "credit": "nekos.best（装饰插图）"
   }
 }
