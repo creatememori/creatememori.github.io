@@ -8338,5 +8338,190 @@
     "src": "https://nekos.best/api/v2/neko/c59cd711-87c2-4fa2-b3d6-971bcd624c4d.png",
     "alt": "装饰插图：银发猫耳少女，身穿浅蓝上衣",
     "credit": "nekos.best（装饰插图）"
+  },
+  "i-zx3l3v": {
+    "src": "https://media.esa.int/global/public/common/image/2026/11/402784/image-thumb__402784__social_share/gaia-dr4-rgb-cartesian-2000x1000.5eca8c7c.jpg",
+    "alt": "Gaia DR4——ESA 刚发布的 20 亿颗恒星银河系地图：400TB 开放数据免费查，23 颗新休眠黑洞与数千颗可能系外行星都在里面 的官方预览图",
+    "credit": "esa.int"
+  },
+  "i-i8sr4z": {
+    "src": "https://media.esa.int/global/public/common/image/2026/11/402784/image-thumb__402784__social_share/gaia-dr4-rgb-cartesian-2000x1000.5eca8c7c.jpg",
+    "alt": "Gaia DR4——ESA 刚发布的 20 亿颗恒星银河系地图：400TB 开放数据免费查，23 颗新休眠黑洞与数千颗可能系外行星都在里面 的官方预览图",
+    "credit": "esa.int"
+  },
+  "i-66qias": {
+    "src": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Qwen/Qwen4-35B-A3B.png",
+    "alt": "Qwen4-35B-A3B——阿里开源多模态旗舰：35B 总参、每 token 只激活约 3B，100 万上下文 的官方预览图",
+    "credit": "huggingface.co"
+  },
+  "i-ofavb3": {
+    "src": "https://repository-images.githubusercontent.com/1471131844/7b263ad0-7df3-4388-81fc-19bbc58b72dd",
+    "alt": "Chrupio——开会不用拉机器人进会：免费开源，本地转写、Claude Code 写纪要 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-1uz8x8i": {
+    "src": "https://limestonegames.com/assets/og/solar-system.jpg",
+    "alt": "Solar System Simulator——免费引力沙盒：自己造行星、把太阳改成黑洞，阿波罗登月全程按真实记录重飞 的官方预览图",
+    "credit": "limestonegames.com"
+  },
+  "i-1ot2of0": {
+    "src": "https://limestonegames.com/assets/og/solar-system.jpg",
+    "alt": "Solar System Simulator——免费引力沙盒：自己造行星、把太阳改成黑洞，阿波罗登月全程按真实记录重飞 的官方预览图",
+    "credit": "limestonegames.com"
+  },
+  "i-10xptz6": {
+    "src": "https://repository-images.githubusercontent.com/1464418676/b4379316-9f0b-4ab0-85dd-3a1af3a5352a",
+    "alt": "Arrumo——免费开源 AI 视频编辑器：Agent 按六步写脚本、做动画、配音剪片，每步都要你点头才继续 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-1uimgv8": {
+    "src": "https://daymoon.ch/opengraph-image?9afa53e3e03b2e0c",
+    "alt": "Daymoon——免费测你的文档 AI 读不读得懂：粘贴文档链接，看 ChatGPT、Claude、Cursor 哪些内容读不到、优先修什么 的官方预览图",
+    "credit": "daymoon.ch"
+  },
+  "i-1la2dme": {
+    "src": "https://ripplynotes.com/assets/og.png",
+    "alt": "Ripply Notes——免费给 AI 对话、文章和 PDF 划线贴便利贴：Chrome 扩展，高亮笔记不限量、不用注册 的官方预览图",
+    "credit": "ripplynotes.com"
+  },
+  "i-dwxyv7": {
+    "src": "https://opengraph.githubassets.com/01cc73a31f348198c22025cd03c0dcecb1bb3fcacbd30febd5f223090afe2e3d/jordond/dfdu",
+    "alt": "dfdu——磁盘满了先看它：免费开源，终端+桌面双形态的并行磁盘清理器 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-1rkhzxz": {
+    "src": "https://goatedit.com/GoatEdit%20-%20AI%20Editor%20for%20Premiere%20Pro",
+    "alt": "GoatEdit——浏览器里的 AI 剪辑室：一句话让 Agent 在真时间线上剪片，剪完每帧都能手改 的官方预览图",
+    "credit": "goatedit.com"
+  },
+  "i-6xetpq": {
+    "src": "https://repository-images.githubusercontent.com/1464418676/b4379316-9f0b-4ab0-85dd-3a1af3a5352a",
+    "alt": "Arrumo——免费开源 AI 视频编辑器：Agent 按六步写脚本、做动画、配音剪片，每步都要你点头才继续 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-13z97yv": {
+    "src": "https://pageree.com/images/og/pageree-loop.png",
+    "alt": "Pageree——让 ChatGPT、Claude 帮你发落地页：带可用表单，还会读访客数据提修改建议 的官方预览图",
+    "credit": "pageree.com"
+  },
+  "i-108uiu1": {
+    "src": "https://www.scribora.ai/opengraph-image",
+    "alt": "Scribora——笔记、录音、链接一键变成电子书：免费出大纲和 2 章样章，不用绑卡 的官方预览图",
+    "credit": "scribora.ai"
+  },
+  "i-1kivay5": {
+    "src": "https://meloletter.com/brand/meloletter-logo-mark-selected-music.png",
+    "alt": "MeloLetter——把生日故事变成一首定制歌：歌词、旋律、礼物页一次给齐 的官方预览图",
+    "credit": "meloletter.com"
+  },
+  "i-xbyes7": {
+    "src": "https://opengraph.githubassets.com/c400c723dd6956c600e4ed29c6e0054763082d4daa4ed7a552267f6f7a903dbb/QwenLM/qwen-code/releases/tag/v0.29.4",
+    "alt": "Qwen Code 0.29.4——钩子失败也能拦停工具调用：策略检查没给结论就先别动手 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-6p5xpv": {
+    "src": "https://opengraph.githubassets.com/0a9b5721666cf34ae864a78095834ef0b229bdd97c5258885a437cccc52c4697/openai/codex/releases/tag/rust-v0.174.0",
+    "alt": "Codex CLI 0.174.0——终端里直接开云端对话：codex --cloud 接通云端任务，Agent Command Center 本地云端一起看 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-tdtf35": {
+    "src": "https://microsoft.ai/wp-content/uploads/2026/12/Transcribe_2.5_Header_2.jpg",
+    "alt": "Microsoft MAI Transcribe 2.5——1 小时音频 6 秒转完：65 种语言、FLEURS 榜首，1 小时只要 0.1 美元 的官方预览图",
+    "credit": "microsoft.ai"
+  },
+  "i-851xo2": {
+    "src": "https://opengraph.githubassets.com/3b75070abf7de205b37bf45953a96a20f4a9e09028ffa1e38f9e8a3a4f54a0d0/dmtrKovalenko/fframes",
+    "alt": "fframes——用 Rust 代码写视频：GPU 渲染出 MP4，号称比 Remotion 快 30 倍 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-engyal": {
+    "src": "https://i0.wp.com/technode.com/wp-content/uploads/2021/08/technode-news-feed-1-1.png?fit=540%2C540&ssl=1",
+    "alt": "DeepSeek 系统性风险管理政策——顶级模型可能不再开源：三档红线，够到前沿就得先证明安全边际 的官方预览图",
+    "credit": "technode.com"
+  },
+  "i-6ww2i7": {
+    "src": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+    "alt": "八大科技巨头联署后量子加密声明——NSA 警告后，亚马逊、苹果、谷歌等齐声催迁移 的官方预览图",
+    "credit": "anthropic.com"
+  },
+  "i-c5kxqv": {
+    "src": "https://i.ytimg.com/vi/aFfeYlz90vw/maxresdefault.jpg",
+    "alt": "Learn Cybersecurity for Back End Developers——freeCodeCamp 5 小时免费课：用 Node.js 从攻击者视角学后端安全 的官方预览图",
+    "credit": "freecodecamp.org"
+  },
+  "i-jeumw7": {
+    "src": "https://www.havoptic.com/og-image.jpg",
+    "alt": "Antigravity CLI 1.5.24——Ask 规则终于拦得住非严格模式：.env 与 .git 不再被绕过 的官方预览图",
+    "credit": "havoptic.com"
+  },
+  "i-15afik6": {
+    "src": "https://repository-images.githubusercontent.com/1431990546/204790ad-979b-41fc-8302-95c4f2cbd6b0",
+    "alt": "Nini Sans 1.101——与开源图标同一支笔画出的新无衬线，文字图标成套用 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-1hjb4mv": {
+    "src": "https://opengraph.githubassets.com/6f670b07da61424a05d069952c18f53f90a43606b52098a5289168f07c42f29c/dastyar-io/dastkhat-font",
+    "alt": "Dastkhat 1.220——波斯文+拉丁文界面字体，9 字重可变、五种圆点风格、另有等宽与阿拉伯版 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-rpd8c8": {
+    "src": "https://academy.claude.com/og/site.png",
+    "alt": "Claude Academy：AI Fluency——Anthropic 官方免费课：14 课讲透与 AI 协作的 4D 框架 的官方预览图",
+    "credit": "academy.claude.com"
+  },
+  "i-1drobsm": {
+    "src": "https://opengraph.githubassets.com/75fbf91fc426ed08c795cae3bd822035ca671a113c76e51517666c656d575db7/llinok111/fontgate",
+    "alt": "fontgate 1.0.0——字体子集化后还能不能渲染？七项二进制检查 + CI 退出码验收 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-n3gnzj": {
+    "src": "https://www.getvoxily.com/og-image.png",
+    "alt": "Voxily——按你的文风写社交回复：X、LinkedIn、Threads、Reddit、Facebook 都能用 的官方预览图",
+    "credit": "getvoxily.com"
+  },
+  "i-1u6cx53": {
+    "src": "https://dsa.handbook.academy/static/og/site.png",
+    "alt": "The DSA Handbook——120 章开源算法手册：四种语言解法 + 37 条“何时用它”决策页 的官方预览图",
+    "credit": "dsa.handbook.academy"
+  },
+  "i-1p5vwan": {
+    "src": "https://opengraph.githubassets.com/14a1517189267aa82fe965cae58e507a8fe74a7e21f88044d86700600ebfb466/sunshine-syz/comic-caret",
+    "alt": "Comic Caret 2.8——Comic Sans 味的代码等宽字体：手绘感但严格对齐，连字不打乱光标 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-u0rggn": {
+    "src": "https://www.alfatypefonts.com/img/alfatype_fb_share.png",
+    "alt": "AlfaType——都灵一人字库：Beaux、Passata 等全大写展示字体，试用字体免费全功能提供 的官方预览图",
+    "credit": "alfatypefonts.com"
+  },
+  "i-1l75v3j": {
+    "src": "https://nekos.best/api/v2/neko/13a97cca-b46f-455f-9611-91fe7d0d2389.png",
+    "alt": "sploithound——跑 GitHub 仓库前先验毒：免费免注册，粘贴仓库链接就查假 exploit 与暗藏木马 的装饰插图",
+    "credit": "nekos.best（装饰插图）"
+  },
+  "i-b12whd": {
+    "src": "https://nekos.best/api/v2/kitsune/3384f7df-24d4-47f9-9e4a-5e5b5935adb0.png",
+    "alt": "Elemental Sandbox——开源 Three.js 特效游乐场：10 种法术技能随便调，浏览器里实时看效果 的装饰插图",
+    "credit": "nekos.best（装饰插图）"
+  },
+  "i-vobodd": {
+    "src": "https://nekos.best/api/v2/waifu/4c851b5d-6d99-4588-837c-74d64b8c067f.png",
+    "alt": "The Other Side——线上艺术展变镜面空间：白房间里走一走，作品随视角变样 的装饰插图",
+    "credit": "nekos.best（装饰插图）"
+  },
+  "i-o3ttle": {
+    "src": "https://nekos.best/api/v2/neko/38e56f72-11d5-4e8b-86aa-2399c4aeed49.png",
+    "alt": "Boulevard LAB——Beta 字体先行试用：Office Times、Oatmeal Pro 等多款可免费下载试用 的装饰插图",
+    "credit": "nekos.best（装饰插图）"
+  },
+  "i-vw1cj7": {
+    "src": "https://nekos.best/api/v2/kitsune/870c6687-e398-4f6b-807a-d380ec7d7fa4.png",
+    "alt": "Camelot Typefaces——莱比锡独立字库集体：Gräbenbach、Lelo 等全部提供试用字体 的装饰插图",
+    "credit": "nekos.best（装饰插图）"
+  },
+  "i-18bf53c": {
+    "src": "https://nekos.best/api/v2/waifu/8399bb8b-641f-45a5-a46e-cd6f9e728d46.png",
+    "alt": "Dunwich Type Founders——一人字库：Becker Gothics 复刻 1854 年装饰字母手册，9 张字体海报排版 的装饰插图",
+    "credit": "nekos.best（装饰插图）"
   }
 }
