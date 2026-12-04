@@ -769,7 +769,7 @@ window.MEMORI_DEMO = {
       "desc": "12 月 1 日上线：AOMEI 联合厂商的圣诞嘉年华，21 款 Windows/Mac 正版软件全场 $0，总价 $1,212.98，含分区助手 Pro、备份、远程控制 AnyViewer、修图 UltraPic 等；官网点 Get it Now 下 ZIP 包，授权码在包里，不用留邮箱。注意：多为 1 年个人授权、不可续期，活动到 2027 年 1 月 8 日（据活动报道），随时可能提前结束。",
       "url": "https://www.aomeitech.com/partners/biggest-christmas-carnival-giveaway.html",
       "deadline": "2027-01-08",
-      "deadlineDays": 35,
+      "deadlineDays": 34,
       "detail": "/items/i-15v88d6.html"
     },
     {
@@ -949,7 +949,7 @@ window.MEMORI_DEMO = {
       "desc": "12 月 1 日上线：Digiarty 圣诞倒数日历，VideoProc Converter AI（本地 AI 视频转码/放大/补帧）加 26 款伙伴软件共 27 份免费领，含备份、数据恢复、iPhone 管理、Mac 读写 NTFS 等；每款点 Get It Now 填邮箱，授权码发到邮箱。注意：赠送版锁定旧版本、无免费升级与最新 AI 模型；AskSia、PopPop、TTSFree、Donemax 限量 200–1,500 份先到先得，活动约 12 月 27 日结束。",
       "url": "https://www.videoproc.com/campaign/adventscalender.htm",
       "deadline": "2026-12-27",
-      "deadlineDays": 23,
+      "deadlineDays": 22,
       "detail": "/items/i-hww8p.html"
     },
     {
