@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="12 月 3 日正式发布：欧盟 20 家机构联合打造的 9B 基础模型，Qwen3 架构的稠密模型，约 10 万亿 token 训练（35 种语言），在 CINECA Leonardo 超算…">
+<meta name="description" content="欧盟 20 家机构联合打造的 9B 基础模型，12 月 3 日发布，权重、训练数据、配置代码与训练日志全部公开，Apache 2.0 开源。">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="theme-color" content="#0C0B11">
 <link rel="canonical" href="https://creatememori.blog/items/i-1pejn3i.html">
@@ -16,18 +16,17 @@
 <meta property="og:site_name" content="创忆录 MEMORI">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:title" content="OpenEuroLLM Prelude 9B——欧盟首个全开源大模型：权重、训练数据、代码与日志全公开｜前沿追踪 · 创忆录">
-<meta property="og:description" content="12 月 3 日正式发布：欧盟 20 家机构联合打造的 9B 基础模型，Qwen3 架构的稠密模型，约 10 万亿 token 训练（35 种语言），在 CINECA Leonardo 超算…">
+<meta property="og:description" content="欧盟 20 家机构联合打造的 9B 基础模型，12 月 3 日发布，权重、训练数据、配置代码与训练日志全部公开，Apache 2.0 开源。">
 <meta property="og:url" content="https://creatememori.blog/items/i-1pejn3i.html">
-<meta property="og:image" content="https://creatememori.blog/og-cover.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="OpenEuroLLM Prelude 9B——欧盟首个全开源大模型：权重、训练数据、代码与日志全公开 预览图">
+<meta property="og:image" content="https://cdn-thumbnails.huggingface.co/social-thumbnails/models/openeurollm/prelude-base.png">
+
+<meta property="og:image:alt" content="OpenEuroLLM Prelude 9B——欧盟首个全开源大模型：权重、训练数据、代码与日志全公开 的官方预览图">
 <meta property="article:published_time" content="2026-12-04T08:00:00+08:00"><meta property="article:modified_time" content="2026-12-04T08:00:00+08:00">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="OpenEuroLLM Prelude 9B——欧盟首个全开源大模型：权重、训练数据、代码与日志全公开｜前沿追踪 · 创忆录">
-<meta name="twitter:description" content="12 月 3 日正式发布：欧盟 20 家机构联合打造的 9B 基础模型，Qwen3 架构的稠密模型，约 10 万亿 token 训练（35 种语言），在 CINECA Leonardo 超算…">
-<meta name="twitter:image" content="https://creatememori.blog/og-cover.png">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://creatememori.blog/#organization","name":"创忆录 MEMORI","alternateName":"创忆录","url":"https://creatememori.blog/","logo":{"@type":"ImageObject","url":"https://creatememori.blog/logo.png","width":128,"height":128},"sameAs":["https://github.com/creatememori/creatememori.github.io"]},{"@type":"WebSite","@id":"https://creatememori.blog/#website","url":"https://creatememori.blog/","name":"创忆录 MEMORI","alternateName":"创忆录","inLanguage":"zh-CN","potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://creatememori.blog/library.html?q={search_term_string}"},"query-input":"required name=search_term_string"},"publisher":{"@id":"https://creatememori.blog/#organization"}},{"@type":"Article","@id":"https://creatememori.blog/items/i-1pejn3i.html#article","headline":"OpenEuroLLM Prelude 9B——欧盟首个全开源大模型：权重、训练数据、代码与日志全公开","description":"12 月 3 日正式发布：欧盟 20 家机构联合打造的 9B 基础模型，Qwen3 架构的稠密模型，约 10 万亿 token 训练（35 种语言），在 CINECA Leonardo 超算…","datePublished":"2026-12-04T08:00:00+08:00","dateModified":"2026-12-04T08:00:00+08:00","author":{"@id":"https://creatememori.blog/#organization"},"publisher":{"@id":"https://creatememori.blog/#organization"},"image":"https://creatememori.blog/og-cover.png","mainEntityOfPage":"https://creatememori.blog/items/i-1pejn3i.html","articleSection":"前沿追踪","keywords":["前沿追踪","AI 资讯与技术周刊","高"],"isPartOf":{"@id":"https://creatememori.blog/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://creatememori.blog/"},{"@type":"ListItem","position":2,"name":"资源库","item":"https://creatememori.blog/library.html"},{"@type":"ListItem","position":3,"name":"前沿追踪","item":"https://creatememori.blog/c/frontier.html"},{"@type":"ListItem","position":4,"name":"OpenEuroLLM Prelude 9B——欧盟首个全开源大模型：权重、训练数据、代码与日志全公开","item":"https://creatememori.blog/items/i-1pejn3i.html"}]}]}</script>
+<meta name="twitter:description" content="欧盟 20 家机构联合打造的 9B 基础模型，12 月 3 日发布，权重、训练数据、配置代码与训练日志全部公开，Apache 2.0 开源。">
+<meta name="twitter:image" content="https://cdn-thumbnails.huggingface.co/social-thumbnails/models/openeurollm/prelude-base.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://creatememori.blog/#organization","name":"创忆录 MEMORI","alternateName":"创忆录","url":"https://creatememori.blog/","logo":{"@type":"ImageObject","url":"https://creatememori.blog/logo.png","width":128,"height":128},"sameAs":["https://github.com/creatememori/creatememori.github.io"]},{"@type":"WebSite","@id":"https://creatememori.blog/#website","url":"https://creatememori.blog/","name":"创忆录 MEMORI","alternateName":"创忆录","inLanguage":"zh-CN","potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://creatememori.blog/library.html?q={search_term_string}"},"query-input":"required name=search_term_string"},"publisher":{"@id":"https://creatememori.blog/#organization"}},{"@type":"Article","@id":"https://creatememori.blog/items/i-1pejn3i.html#article","headline":"OpenEuroLLM Prelude 9B——欧盟首个全开源大模型：权重、训练数据、代码与日志全公开","description":"欧盟 20 家机构联合打造的 9B 基础模型，12 月 3 日发布，权重、训练数据、配置代码与训练日志全部公开，Apache 2.0 开源。","datePublished":"2026-12-04T08:00:00+08:00","dateModified":"2026-12-04T08:00:00+08:00","author":{"@id":"https://creatememori.blog/#organization"},"publisher":{"@id":"https://creatememori.blog/#organization"},"image":"https://cdn-thumbnails.huggingface.co/social-thumbnails/models/openeurollm/prelude-base.png","mainEntityOfPage":"https://creatememori.blog/items/i-1pejn3i.html","articleSection":"前沿追踪","keywords":["前沿追踪","AI 资讯与技术周刊","高"],"isPartOf":{"@id":"https://creatememori.blog/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://creatememori.blog/"},{"@type":"ListItem","position":2,"name":"资源库","item":"https://creatememori.blog/library.html"},{"@type":"ListItem","position":3,"name":"前沿追踪","item":"https://creatememori.blog/c/frontier.html"},{"@type":"ListItem","position":4,"name":"OpenEuroLLM Prelude 9B——欧盟首个全开源大模型：权重、训练数据、代码与日志全公开","item":"https://creatememori.blog/items/i-1pejn3i.html"}]}]}</script>
 </head>
 <body style="--accent:#4E5D78">
 <a class="skip-link" href="#main">跳到正文</a>
@@ -51,7 +50,7 @@
   <header class="detail-hero">
     <div class="detail-kicker"><a href="/c/frontier.html">前沿追踪</a><span>AI 资讯与技术周刊</span><em>MEMORI DETAIL / 037</em></div>
     <h1>OpenEuroLLM Prelude 9B——欧盟首个全开源大模型：权重、训练数据、代码与日志全公开</h1>
-    <p class="detail-summary">12 月 3 日正式发布：欧盟 20 家机构联合打造的 9B 基础模型，Qwen3 架构的稠密模型，约 10 万亿 token 训练（35 种语言），在 CINECA Leonardo 超算…</p>
+    <p class="detail-summary">欧盟 20 家机构联合打造的 9B 基础模型，12 月 3 日发布，权重、训练数据、配置代码与训练日志全部公开，Apache 2.0 开源。</p>
     <div class="detail-meta">
       <span class="status status-ok">有效</span>
       <span>12-04 · 早</span>
@@ -60,24 +59,25 @@
       <a href="https://huggingface.co/openeurollm/prelude-base" target="_blank" rel="noopener noreferrer">原始来源 ↗</a>
     </div>
   </header>
-  <div class="detail-art" aria-hidden="true"><span>前沿追踪</span><b>AI 资讯与技术周刊</b><small>ARCHIVE / 037</small></div>
+  <figure class="detail-cover">
+  <img src="https://cdn-thumbnails.huggingface.co/social-thumbnails/models/openeurollm/prelude-base.png" alt="OpenEuroLLM Prelude 9B——欧盟首个全开源大模型：权重、训练数据、代码与日志全公开 的官方预览图" loading="eager" fetchpriority="high" decoding="async" referrerpolicy="no-referrer">
+  <figcaption><span>huggingface.co</span></figcaption>
+</figure>
   <div class="detail-columns">
-    <div class="detail-content"><p class="detail-lead">12 月 3 日正式发布：欧盟 20 家机构联合打造的 9B 基础模型，Qwen3 架构的稠密模型，约 10 万亿 token 训练（35 种语言），在 CINECA Leonardo 超算 1024 张 GPU 上训出；Apache 2.0 开源，权重、中间检查点、训练数据、配置代码与 W&amp;B 训练日志全部公开。注意：纯基础模型，未经指令微调与安全对齐，不能直接当聊天助手用；退火阶段数据尚在整理中。</p>
+    <div class="detail-content"><p class="detail-lead">12 月 3 日正式发布：欧盟 20 家机构联合打造的 9B 基础模型，采用 Qwen3 架构的稠密模型，约 10 万亿 token 训练，覆盖 35 种语言，在 CINECA Leonardo 超算的 1024 张 GPU 上训出。Apache 2.0 开源，权重、中间检查点、训练数据、配置代码与 W&amp;B 训练日志全部公开。</p>
 <section class="detail-block detail-highlights">
       <h2>先看这几点</h2>
-      <ul><li>Apache 2.0 开源，权重、中间检查点、训练数据、配置代码与 W&amp;B 训练日志全部公开。</li><li>注意：纯基础模型，未经指令微调与安全对齐，不能直接当聊天助手用；</li><li>归类在「前沿追踪 / AI 资讯与技术周刊」，12-04 早收录。</li><li>原始入口在 huggingface.co，收录时标记为「有效」。</li></ul>
+      <ul><li>欧盟 20 家机构联合打造，Qwen3 架构稠密模型，约 10 万亿 token、35 种语言训练</li><li>在 CINECA Leonardo 超算的 1024 张 GPU 上训出</li><li>Apache 2.0 开源，权重、中间检查点、训练数据、配置代码与 W&amp;B 训练日志全部公开</li><li>纯基础模型，未经指令微调与安全对齐，不能直接当聊天助手用</li></ul>
     </section>
-<p>前沿更新最容易被“首发”“最强”“颠覆”带走。这个分类保留发布日期、来源和官方口径，把“已经发生的事实”和“厂商自报的数字”分开写。 这条具体落在「AI 资讯与技术周刊」，不是单独的一条链接，而是放回主题脉络里一起看。</p>
-<p>适合开发者、研究者与内容创作者做趋势判断。先看论文、代码和可复现实验，再看二手解读；涉及跑分、价格和可用范围时，回到原始页面核对。</p>
+<p>值得看的点在公开的程度：权重之外，中间检查点、训练数据、配置代码与 W&amp;B 训练日志都放出来了，研究大模型训练过程的人能直接看到 10 万亿 token 规模的训练是怎么走的，而不是只拿到一个成品权重。35 种语言的覆盖也让它适合做多语言方向的实验和微调起点。适合想研究或复现大模型训练的研究者，以及做多语言模型微调的开发者。</p>
 <section class="detail-block detail-steps">
       <h2>怎么用</h2>
-      <ol><li>01 先看原始论文、仓库或官方博客，不看二手摘要</li><li>02 区分厂商自报、第三方复现与社区反馈</li><li>03 记录发布日期与版本，避免旧闻当新闻</li></ol>
+      <ol><li>打开 Hugging Face 模型页，先看模型卡里的训练配置与数据说明</li><li>按需下载权重或中间检查点，确认本地算力能跑 9B 规模</li><li>在自己的数据上做指令微调或安全对齐，再当助手用</li><li>对照 W&amp;B 训练日志，参考它的训练曲线调自己的训练</li></ol>
     </section>
 <aside class="detail-callout callout-warn">
-      <small>别忽略这一条</small>
-      <p>原站的额度、截止时间、可用地区或授权条款可能随时变化。收录状态只能代表整理时的判断，正式使用前请再核对一次原始页面。</p>
-    </aside>
-<p>如果这条和你的项目相关，建议先把它放进「前沿追踪」的待验证清单：先确认原始入口能打开，再用最小成本试一次。需要继续找同类资源时，从详情页右侧的同主题推荐或分类页继续浏览。</p></div>
+      <small>注意</small>
+      <p>退火阶段数据尚在整理中，下载前先确认模型页上数据的完整状态。它是纯基础模型，直接对话会答非所问，必须先做指令微调或对齐才能当助手用。</p>
+    </aside></div>
     <aside class="detail-aside">
       <div class="detail-aside-card">
         <small>收录信息</small>

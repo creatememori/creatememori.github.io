@@ -1,46 +1,52 @@
 {
-  "summary": "12 月 2 日进入 Beta：Chrome 160 默认启用 CSS corner 简写，一句 corner: squircle 24px 同时定圆角大小与形状，另有按角、按边、按书写方向…",
+  "summary": "Chrome 160 进入 Beta：CSS corner 简写一句写出苹果风圆角，SVG Path Data API 也不用再手解析 d 属性。",
   "blocks": [
     {
       "type": "lead",
-      "text": "12 月 2 日进入 Beta：Chrome 160 默认启用 CSS corner 简写，一句 corner: squircle 24px 同时定圆角大小与形状，另有按角、按边、按书写方向的分写形式；同版还有 SVG Path Data API（getPathData/setPathData/getPathSegmentAtLength），不用再手解析 d 属性字符串。注意：正式版定于 2027 年 1 月 5 日，corner 语法仍为 CSSWG 草案；corner-shape 本体 Chrome 139 起已有，Safari 要 27.3 才跟上，写正式站先以 border-radius 兜底。"
+      "text": "12 月 2 日进入 Beta。Chrome 160 启用 CSS corner 简写，一句 corner: squircle 24px 就能同时定圆角大小与形状；另有按角、按边、按书写方向的分写形式。同版还带来 SVG Path Data API，包括 getPathData、setPathData 和 getPathSegmentAtLength，不用再手解析 d 属性字符串。"
     },
     {
       "type": "highlights",
       "title": "先看这几点",
       "items": [
-        "同版还有 SVG Path Data API（getPathData/setPathData/getPathSegmentAtLength），不用再手解析 d 属性字符串。",
-        "注意：正式版定于 2027 年 1 月 5 日，corner 语法仍为 CSSWG 草案；",
-        "归类在「前端·AI / 工具与框架动态」，12-04 中午收录。",
-        "原始入口在 chromestatus.com，收录时标记为「有效」。"
+        "corner: squircle 24px 同时定圆角大小与形状",
+        "按角、按边、按书写方向都有分写形式",
+        "SVG Path Data API：getPathData / setPathData / getPathSegmentAtLength",
+        "正式版定于 2027 年 1 月 5 日"
       ]
     },
     {
       "type": "paragraph",
-      "text": "前端和 AI 的交叉已经不只是在编辑器里补全一行代码。这个分类关注 Agent 如何接进构建、测试、预览和部署，也关注框架、运行时与浏览器能力的新变化。 这条具体落在「工具与框架动态」，不是单独的一条链接，而是放回主题脉络里一起看。"
+      "text": "对前端来说，corner 简写最直接的价值是少写样板：以前要凑出 squircle 这类连续曲率圆角，得靠多层嵌套或 clip-path，现在一行声明就能表达。SVG 那边也一样，路径数据终于有了结构化读写接口，路径动画、按长度取点不用再自己写字符串解析。"
     },
     {
       "type": "paragraph",
-      "text": "适合前端工程师、独立开发者和技术负责人。先判断它解决的是哪一段流程，再看维护成本、团队迁移代价和失败回滚；演示很顺，不等于生产可用。"
+      "text": "路径数据的结构化读写对做动画与交互的前端同样有用：按长度取点、改写路径形状这类操作，以前要自己拆字符串，现在直接调接口就能完成，代码更短也更不容易写错；配合 corner 简写，卡片、按钮这类常见圆角与路径动效都能用更少的样板代码实现，值得在测试页里先跑一遍再决定用不用。"
+    },
+    {
+      "type": "paragraph",
+      "text": "不过这仍是 Beta 阶段的特性：corner 语法还是 CSSWG 草案，corner-shape 本体从 Chrome 139 起已有，Safari 要到 27.3 才跟上，正式站先以 border-radius 兜底。"
     },
     {
       "type": "steps",
       "title": "怎么用",
       "items": [
-        "01 先定位它改变的是开发、构建、测试还是部署",
-        "02 看维护者、Issue 活跃度与最小可复现示例",
-        "03 生产接入前准备回滚、权限与成本边界"
+        "装 Chrome 160 Beta，打开一个测试页",
+        "给元素写 corner: squircle 24px，对比 border-radius 的效果",
+        "试按角、按边、按书写方向的分写形式，看哪种贴合你的布局",
+        "用 getPathData 读一段 SVG 路径，再用 setPathData 回写验证"
       ]
     },
     {
       "type": "callout",
       "tone": "warn",
       "title": "别忽略这一条",
-      "text": "原站的额度、截止时间、可用地区或授权条款可能随时变化。收录状态只能代表整理时的判断，正式使用前请再核对一次原始页面。"
-    },
-    {
-      "type": "paragraph",
-      "text": "如果这条和你的项目相关，建议先把它放进「前端·AI」的待验证清单：先确认原始入口能打开，再用最小成本试一次。需要继续找同类资源时，从详情页右侧的同主题推荐或分类页继续浏览。"
+      "text": "注意：正式版 2027 年 1 月 5 日才发布，corner 语法仍为 CSSWG 草案；Safari 27.3 之前不支持，正式站先以 border-radius 兜底。"
     }
-  ]
+  ],
+  "cover": {
+    "src": "https://chromestatus.com/static/img/crstatus_192.png",
+    "alt": "Chrome 160 Beta——一行 CSS 写出苹果风圆角：corner 简写 + SVG 路径 API 来了 的官方预览图",
+    "credit": "chromestatus.com"
+  }
 }
