@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="12 月 2 日稳定版：可选的 WebAssembly 版语法高亮（Rust 重写的 vscode-textmate），官方称多数语言快 2–3 倍、内存约减半（20 万行 JS 文件从 9…">
+<meta name="description" content="VS Code 12 月 2 日稳定版：语法高亮换成 WASM，大文件着色快 2–3 倍，PDF 终于能在编辑器里直接预览。">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="theme-color" content="#0C0B11">
 <link rel="canonical" href="https://creatememori.blog/items/i-1tsy9ri.html">
@@ -16,18 +16,17 @@
 <meta property="og:site_name" content="创忆录 MEMORI">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:title" content="VS Code 1.149——语法高亮换成 WASM：大文件着色快 2–3 倍，PDF 直接在编辑器里看｜前端·AI · 创忆录">
-<meta property="og:description" content="12 月 2 日稳定版：可选的 WebAssembly 版语法高亮（Rust 重写的 vscode-textmate），官方称多数语言快 2–3 倍、内存约减半（20 万行 JS 文件从 9…">
+<meta property="og:description" content="VS Code 12 月 2 日稳定版：语法高亮换成 WASM，大文件着色快 2–3 倍，PDF 终于能在编辑器里直接预览。">
 <meta property="og:url" content="https://creatememori.blog/items/i-1tsy9ri.html">
-<meta property="og:image" content="https://creatememori.blog/og-cover.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="VS Code 1.149——语法高亮换成 WASM：大文件着色快 2–3 倍，PDF 直接在编辑器里看 预览图">
+<meta property="og:image" content="https://code.visualstudio.com/assets/updates/1_149/release-highlights.webp">
+
+<meta property="og:image:alt" content="VS Code 1.149——语法高亮换成 WASM：大文件着色快 2–3 倍，PDF 直接在编辑器里看 的官方预览图">
 <meta property="article:published_time" content="2026-12-05T12:00:00+08:00"><meta property="article:modified_time" content="2026-12-05T12:00:00+08:00">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="VS Code 1.149——语法高亮换成 WASM：大文件着色快 2–3 倍，PDF 直接在编辑器里看｜前端·AI · 创忆录">
-<meta name="twitter:description" content="12 月 2 日稳定版：可选的 WebAssembly 版语法高亮（Rust 重写的 vscode-textmate），官方称多数语言快 2–3 倍、内存约减半（20 万行 JS 文件从 9…">
-<meta name="twitter:image" content="https://creatememori.blog/og-cover.png">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://creatememori.blog/#organization","name":"创忆录 MEMORI","alternateName":"创忆录","url":"https://creatememori.blog/","logo":{"@type":"ImageObject","url":"https://creatememori.blog/logo.png","width":128,"height":128},"sameAs":["https://github.com/creatememori/creatememori.github.io"]},{"@type":"WebSite","@id":"https://creatememori.blog/#website","url":"https://creatememori.blog/","name":"创忆录 MEMORI","alternateName":"创忆录","inLanguage":"zh-CN","potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://creatememori.blog/library.html?q={search_term_string}"},"query-input":"required name=search_term_string"},"publisher":{"@id":"https://creatememori.blog/#organization"}},{"@type":"Article","@id":"https://creatememori.blog/items/i-1tsy9ri.html#article","headline":"VS Code 1.149——语法高亮换成 WASM：大文件着色快 2–3 倍，PDF 直接在编辑器里看","description":"12 月 2 日稳定版：可选的 WebAssembly 版语法高亮（Rust 重写的 vscode-textmate），官方称多数语言快 2–3 倍、内存约减半（20 万行 JS 文件从 9…","datePublished":"2026-12-05T12:00:00+08:00","dateModified":"2026-12-05T12:00:00+08:00","author":{"@id":"https://creatememori.blog/#organization"},"publisher":{"@id":"https://creatememori.blog/#organization"},"image":"https://creatememori.blog/og-cover.png","mainEntityOfPage":"https://creatememori.blog/items/i-1tsy9ri.html","articleSection":"前端·AI","keywords":["前端·AI","工具与框架动态","高"],"isPartOf":{"@id":"https://creatememori.blog/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://creatememori.blog/"},{"@type":"ListItem","position":2,"name":"资源库","item":"https://creatememori.blog/library.html"},{"@type":"ListItem","position":3,"name":"前端·AI","item":"https://creatememori.blog/c/frontend-ai.html"},{"@type":"ListItem","position":4,"name":"VS Code 1.149——语法高亮换成 WASM：大文件着色快 2–3 倍，PDF 直接在编辑器里看","item":"https://creatememori.blog/items/i-1tsy9ri.html"}]}]}</script>
+<meta name="twitter:description" content="VS Code 12 月 2 日稳定版：语法高亮换成 WASM，大文件着色快 2–3 倍，PDF 终于能在编辑器里直接预览。">
+<meta name="twitter:image" content="https://code.visualstudio.com/assets/updates/1_149/release-highlights.webp">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://creatememori.blog/#organization","name":"创忆录 MEMORI","alternateName":"创忆录","url":"https://creatememori.blog/","logo":{"@type":"ImageObject","url":"https://creatememori.blog/logo.png","width":128,"height":128},"sameAs":["https://github.com/creatememori/creatememori.github.io"]},{"@type":"WebSite","@id":"https://creatememori.blog/#website","url":"https://creatememori.blog/","name":"创忆录 MEMORI","alternateName":"创忆录","inLanguage":"zh-CN","potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://creatememori.blog/library.html?q={search_term_string}"},"query-input":"required name=search_term_string"},"publisher":{"@id":"https://creatememori.blog/#organization"}},{"@type":"Article","@id":"https://creatememori.blog/items/i-1tsy9ri.html#article","headline":"VS Code 1.149——语法高亮换成 WASM：大文件着色快 2–3 倍，PDF 直接在编辑器里看","description":"VS Code 12 月 2 日稳定版：语法高亮换成 WASM，大文件着色快 2–3 倍，PDF 终于能在编辑器里直接预览。","datePublished":"2026-12-05T12:00:00+08:00","dateModified":"2026-12-05T12:00:00+08:00","author":{"@id":"https://creatememori.blog/#organization"},"publisher":{"@id":"https://creatememori.blog/#organization"},"image":"https://code.visualstudio.com/assets/updates/1_149/release-highlights.webp","mainEntityOfPage":"https://creatememori.blog/items/i-1tsy9ri.html","articleSection":"前端·AI","keywords":["前端·AI","工具与框架动态","高"],"isPartOf":{"@id":"https://creatememori.blog/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://creatememori.blog/"},{"@type":"ListItem","position":2,"name":"资源库","item":"https://creatememori.blog/library.html"},{"@type":"ListItem","position":3,"name":"前端·AI","item":"https://creatememori.blog/c/frontend-ai.html"},{"@type":"ListItem","position":4,"name":"VS Code 1.149——语法高亮换成 WASM：大文件着色快 2–3 倍，PDF 直接在编辑器里看","item":"https://creatememori.blog/items/i-1tsy9ri.html"}]}]}</script>
 </head>
 <body style="--accent:#2F8F83">
 <a class="skip-link" href="#main">跳到正文</a>
@@ -51,7 +50,7 @@
   <header class="detail-hero">
     <div class="detail-kicker"><a href="/c/frontend-ai.html">前端·AI</a><span>工具与框架动态</span><em>MEMORI DETAIL / 025</em></div>
     <h1>VS Code 1.149——语法高亮换成 WASM：大文件着色快 2–3 倍，PDF 直接在编辑器里看</h1>
-    <p class="detail-summary">12 月 2 日稳定版：可选的 WebAssembly 版语法高亮（Rust 重写的 vscode-textmate），官方称多数语言快 2–3 倍、内存约减半（20 万行 JS 文件从 9…</p>
+    <p class="detail-summary">VS Code 12 月 2 日稳定版：语法高亮换成 WASM，大文件着色快 2–3 倍，PDF 终于能在编辑器里直接预览。</p>
     <div class="detail-meta">
       <span class="status status-ok">有效</span>
       <span>12-05 · 中午</span>
@@ -60,24 +59,26 @@
       <a href="https://code.visualstudio.com/updates/v1_149" target="_blank" rel="noopener noreferrer">原始来源 ↗</a>
     </div>
   </header>
-  <div class="detail-art" aria-hidden="true"><span>前端·AI</span><b>工具与框架动态</b><small>ARCHIVE / 025</small></div>
+  <figure class="detail-cover">
+  <img src="https://code.visualstudio.com/assets/updates/1_149/release-highlights.webp" alt="VS Code 1.149——语法高亮换成 WASM：大文件着色快 2–3 倍，PDF 直接在编辑器里看 的官方预览图" loading="eager" fetchpriority="high" decoding="async" referrerpolicy="no-referrer">
+  <figcaption><span>code.visualstudio.com</span></figcaption>
+</figure>
   <div class="detail-columns">
-    <div class="detail-content"><p class="detail-lead">12 月 2 日稳定版：可选的 WebAssembly 版语法高亮（Rust 重写的 vscode-textmate），官方称多数语言快 2–3 倍、内存约减半（20 万行 JS 文件从 9.0 秒降到 3.5 秒）；另有实验性 GPU 渲染，滚长行文件 CPU 少用 57%；PDF 终于能在编辑器内只读预览，带搜索、大纲与源码管理并排对比。注意：两项提速均为实验性、默认关闭，开 editor.textMateWebAssembly / editor.experimentalGpuAcceleration 后生效；另有模型路由器表单配置与 /security-review 密钥检测预览。</p>
+    <div class="detail-content"><p class="detail-lead">VS Code 1.149 是 12 月 2 日发布的稳定版，最大变化是语法高亮换成了 WebAssembly 版：Rust 重写的 vscode-textmate，官方称多数语言快 2–3 倍、内存约减半——20 万行 JS 文件的着色时间从 9.0 秒降到 3.5 秒。另外还有实验性 GPU 渲染，滚长行文件时 CPU 少用 57%；PDF 终于能在编辑器内只读预览，带搜索、大纲与源码管理并排对比。</p>
 <section class="detail-block detail-highlights">
       <h2>先看这几点</h2>
-      <ul><li>另有实验性 GPU 渲染，滚长行文件 CPU 少用 57%；</li><li>PDF 终于能在编辑器内只读预览，带搜索、大纲与源码管理并排对比。</li><li>归类在「前端·AI / 工具与框架动态」，12-05 中午收录。</li><li>原始入口在 code.visualstudio.com，收录时标记为「有效」。</li></ul>
+      <ul><li>可选的 WASM 版语法高亮，官方称多数语言快 2–3 倍、内存约减半。</li><li>实验性 GPU 渲染，滚长行文件时 CPU 少用 57%。</li><li>PDF 能在编辑器内只读预览，带搜索、大纲与源码管理并排对比。</li></ul>
     </section>
-<p>前端和 AI 的交叉已经不只是在编辑器里补全一行代码。这个分类关注 Agent 如何接进构建、测试、预览和部署，也关注框架、运行时与浏览器能力的新变化。 这条具体落在「工具与框架动态」，不是单独的一条链接，而是放回主题脉络里一起看。</p>
-<p>适合前端工程师、独立开发者和技术负责人。先判断它解决的是哪一段流程，再看维护成本、团队迁移代价和失败回滚；演示很顺，不等于生产可用。</p>
+<p>大文件着色慢是 VS Code 用户的老抱怨：几万行、几十万行的文件一打开，高亮要转半天。1.149 把高亮引擎换成 Rust 重写的 WASM 版，官方数据很实在——多数语言快 2–3 倍，内存约减半，20 万行 JS 文件从 9.0 秒降到 3.5 秒。GPU 渲染则瞄准了另一个痛点：滚长行文件时的卡顿，CPU 少用 57%。再加上编辑器内 PDF 只读预览，查文档、对照源码不用再切窗口，对日常开发是实打实的体验提升。对团队来说，这种升级的成本也很低：不用换编辑器、不用改配置习惯，开两个开关就能拿到提速。</p>
+<p>适合每天要打开大文件、长行文件的开发者，也适合经常要在编辑器里对照 PDF 文档的人。普通项目、普通大小的文件可能感觉不到差别，但文件一大，变化就明显了。</p>
 <section class="detail-block detail-steps">
       <h2>怎么用</h2>
-      <ol><li>01 先定位它改变的是开发、构建、测试还是部署</li><li>02 看维护者、Issue 活跃度与最小可复现示例</li><li>03 生产接入前准备回滚、权限与成本边界</li></ol>
+      <ol><li>升级到 VS Code 1.149 稳定版，具体版本信息以原站更新页面为准。</li><li>开 editor.textMateWebAssembly 启用 WASM 版语法高亮，再打开一个大文件感受速度变化。</li><li>需要 GPU 渲染的话，开 editor.experimentalGpuAcceleration，滚长行文件试试 CPU 占用。</li><li>直接在编辑器里打开一个 PDF，试试搜索、大纲与源码管理并排对比。</li></ol>
     </section>
 <aside class="detail-callout callout-warn">
-      <small>别忽略这一条</small>
-      <p>原站的额度、截止时间、可用地区或授权条款可能随时变化。收录状态只能代表整理时的判断，正式使用前请再核对一次原始页面。</p>
-    </aside>
-<p>如果这条和你的项目相关，建议先把它放进「前端·AI」的待验证清单：先确认原始入口能打开，再用最小成本试一次。需要继续找同类资源时，从详情页右侧的同主题推荐或分类页继续浏览。</p></div>
+      <small>默认是关闭的</small>
+      <p>两项提速均为实验性、默认关闭，必须手动开 editor.textMateWebAssembly 与 editor.experimentalGpuAcceleration 后才生效。另有模型路由器表单配置与 /security-review 密钥检测预览，同样以原站更新页面为准。</p>
+    </aside></div>
     <aside class="detail-aside">
       <div class="detail-aside-card">
         <small>收录信息</small>
