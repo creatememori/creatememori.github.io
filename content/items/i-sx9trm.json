@@ -1,46 +1,53 @@
 {
-  "summary": "子分类：AI 编程助手。",
   "blocks": [
     {
-      "type": "lead",
-      "text": "子分类：AI 编程助手。12 月 5 日登上 Hacker News：84 套开源 MIT 的 UI Skill Pack，装进 Claude Code、Cursor、Codex、Antigravity 就能按设计规范出界面——设计 token、动效规则、WCAG 2.2 AA 的 React 模板一次到位，还带反 vibecode 检查器（抓硬编码色值、占位图、无障碍漂移）。注意：100% 免费开源（MIT），一条 npx 命令装进项目；另有在线对比、调色、动效实验室等免费小工具。"
+      "text": "Uikits.tech 在 12 月 5 日登上 Hacker News：84 套开源的 UI Skill Pack，装进 Claude Code、Cursor、Codex 或 Antigravity，就能让编程助手按设计规范出界面，而不是凭感觉拼出又一个土味 vibecode 界面。它针对的是一个具体痛点：AI 生成的界面常常一眼就能看出是 AI 做的。",
+      "type": "lead"
     },
     {
-      "type": "highlights",
+      "text": "每套技能包里有设计 token、动效规则和符合 WCAG 2.2 AA 的 React 模板，生成时一次到位。还带一个反 vibecode 检查器，专门抓硬编码色值、占位图和无障碍漂移这类 AI 生成界面最常见的毛病，等于给 Agent 配了一个审稿人。这类技能包解决的是 AI 编程里最常见的落差：模型什么都能写，但写出来的界面常常没有设计系统。把 token、间距、动效规则写进技能包，等于先给 Agent 立了规矩，生成结果再差也有下限；再配上检查器兜底，常见的硬编码色值和占位图在提交前就能被拦下来。",
+      "type": "paragraph"
+    },
+    {
+      "items": [
+        "84 套 UI Skill Pack，全部开源 MIT",
+        "设计 token、动效规则、WCAG 2.2 AA 的 React 模板一次到位",
+        "反 vibecode 检查器：抓硬编码色值、占位图、无障碍漂移",
+        "一条 npx 命令装进项目",
+        "另有在线对比、调色、动效实验室等免费小工具"
+      ],
       "title": "先看这几点",
+      "type": "highlights"
+    },
+    {
       "items": [
-        "12 月 5 日登上 Hacker News：84 套开源 MIT 的 UI Skill Pack，装进 Claude Code、Cursor、Codex、Antigravity 就能按设计规范出界面——设计 token、动效规则、WCAG 2.2 AA 的 React 模板一次到位，还带反 vibecode 检查器（抓硬编码色值、占位图、无障碍漂移）。",
-        "注意：100% 免费开源（MIT），一条 npx 命令装进项目；",
-        "归类在「AI 实战 / AI 编程助手」，12-05 晚收录。",
-        "原始入口在 uikits.tech，收录时标记为「有效」。"
-      ]
-    },
-    {
-      "type": "paragraph",
-      "text": "这里收的是能动手的 AI：模型、API、Agent 框架、自动化工作流、提示词方法和本地部署方案。每一条尽量保留运行条件、额度、依赖和失败边界。 这条具体落在「AI 编程助手」，不是单独的一条链接，而是放回主题脉络里一起看。"
-    },
-    {
-      "type": "paragraph",
-      "text": "适合独立开发者、内容创作者与小团队。先做最小验证，再谈规模化；涉及数据、隐私和付费调用时，先算清成本与权限，别让一次演示变成长期账单。"
-    },
-    {
-      "type": "steps",
+        "到 uikits.tech 挑一套合眼缘的技能包",
+        "按文档用一条 npx 命令装进项目",
+        "在 Claude Code、Cursor 等工具里按技能包的规范让 Agent 生成界面",
+        "生成后跑一遍反 vibecode 检查器，把标出的问题修掉"
+      ],
       "title": "怎么用",
-      "items": [
-        "01 先用最小任务验证输入、输出和失败情况",
-        "02 核对额度、速率限制、数据去向与商用条款",
-        "03 把提示词、模型版本和依赖固定下来再复用"
-      ]
+      "type": "steps"
     },
     {
-      "type": "callout",
-      "tone": "warn",
-      "title": "别忽略这一条",
-      "text": "原站的额度、截止时间、可用地区或授权条款可能随时变化。收录状态只能代表整理时的判断，正式使用前请再核对一次原始页面。"
+      "text": "适合用 AI 编程助手做产品界面的人，尤其是被 AI 生成的界面丑到过、又不想每次都手写设计规范的人。技能包解决的是「规范进提示词」这一步，但审美判断还是你的：生成结果仍要自己看一眼，别直接上线。",
+      "type": "paragraph"
+    },
+    {
+      "text": "100% 免费开源（MIT）。技能包是规范和模板，不是现成的整站主题，装好之后界面长什么样，取决于你挑的包和给 Agent 的需求描述。",
+      "title": "说明",
+      "tone": "info",
+      "type": "callout"
     },
     {
       "type": "paragraph",
-      "text": "如果这条和你的项目相关，建议先把它放进「AI 实战」的待验证清单：先确认原始入口能打开，再用最小成本试一次。需要继续找同类资源时，从详情页右侧的同主题推荐或分类页继续浏览。"
+      "text": "八十四套技能包都带设计 token、动效规则与 WCAG 规范；装进助手后按规范出界面，土味 vibecode 少很多。"
     }
-  ]
+  ],
+  "cover": {
+    "alt": "Uikits.tech——84 套开源 UI 技能包：让编程助手一次生成生产级界面，不再出土味 vibecode 的官方预览图",
+    "credit": "uikits.tech",
+    "src": "https://uikits.tech/opengraph-image?9e2eacae2c667639"
+  },
+  "summary": "84 套开源 UI 技能包：装进编程助手后按设计规范生成生产级界面，还带反 vibecode 检查器。"
 }

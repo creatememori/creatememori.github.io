@@ -3,7 +3,7 @@ window.MEMORI_DEMO = {
     "sourceUrl": "https://creatememori.blog/library.html",
     "sourceUpdated": "2026-12-05T20:00:00+08:00",
     "total": 2052,
-    "active": 2011,
+    "active": 2009,
     "activePct": 98,
     "subCount": 145,
     "categoryCount": 12,
@@ -212,10 +212,10 @@ window.MEMORI_DEMO = {
       }
     ],
     "statusCounts": {
-      "有效": 2011,
+      "有效": 2009,
       "未核实": 10,
       "已过期": 27,
-      "即将过期": 3,
+      "即将过期": 5,
       "地区限定": 1
     },
     "demoCount": 96,
@@ -776,7 +776,7 @@ window.MEMORI_DEMO = {
       "desc": "12 月 1 日官宣：为庆祝 500 万美元 pre-seed 融资，ScaleDown 的 5 个任务专用小模型（压缩、摘要、抽取、分类、工具调用）12 月全月免费无限用，走一个 REST API；平时新账号送 50M tokens、免绑卡，之后 0.05 美元/百万 tokens。注意：免费的是任务专用模型、不是通用聊天模型；12 月免费结束后按量计费、需绑卡；官网价目页写 4 个模型、文档列 5 个，以文档为准。",
       "url": "https://scaledown.ai/",
       "deadline": "2026-12-31",
-      "deadlineDays": 26,
+      "deadlineDays": 25,
       "detail": "/items/i-102lii.html"
     },
     {
@@ -1181,7 +1181,7 @@ window.MEMORI_DEMO = {
       "desc": "建议标题「22 款正版软件全免费领！iPhone 管理终身版、备份录屏全齐，先到先得」。子分类：效率神器。12 月 1 日上线：WinXDVD 联合 13 个品牌圣诞赠送，22 款软件总价 1029 美元，第一轮（12 月 1–14 日）头奖是 WinX MediaTrans 8.6 终身版；每天每款限 1000 份，先到先得，部分授权码直接印在页面卡片上，不用留邮箱也能领。注意：赠送版无免费升级，第一轮 12 月 14 日结束、整场 12 月 28 日结束",
       "url": "https://www.winxdvd.com/giveaway/advent-calendar.htm",
       "deadline": "2026-12-28",
-      "deadlineDays": 23,
+      "deadlineDays": 22,
       "detail": "/items/i-1gzpba5.html"
     },
     {
