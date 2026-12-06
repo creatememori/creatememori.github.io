@@ -3,7 +3,7 @@ window.MEMORI_DEMO = {
     "sourceUrl": "https://creatememori.blog/library.html",
     "sourceUpdated": "2026-12-06T20:00:00+08:00",
     "total": 2165,
-    "active": 2120,
+    "active": 2119,
     "activePct": 98,
     "subCount": 147,
     "categoryCount": 12,
@@ -219,10 +219,10 @@ window.MEMORI_DEMO = {
       }
     ],
     "statusCounts": {
-      "即将过期": 7,
-      "有效": 2120,
+      "已过期": 31,
+      "有效": 2119,
       "未核实": 10,
-      "已过期": 27,
+      "即将过期": 4,
       "地区限定": 1
     },
     "demoCount": 96,
@@ -963,7 +963,7 @@ window.MEMORI_DEMO = {
       "desc": "12 月 1 日上线：WiseCleaner 联合 11 家开发商圣诞赠送，11 款正版软件总价 435.63 美元，每 3 天解锁一款，留邮箱就能领码，不用绑卡。今天是 Hasleo WinToUSB（把完整 Windows 装进 U 盘随身带）窗口最后一天，12 月 16–18 日还有 AOMEI Backupper Home，12 月 19–21 日有 VideoProc Converter AI。注意：一次只能领当期一款，5 个授权是 1 年期、其余未注明期限；领之前要点一下 Facebook 或 Twitter 分享按钮，整场 2027 年 1 月 2 日结束。",
       "url": "https://www.wisecleaner.com/cp/christmas2026/xmasgw.html",
       "deadline": "2027-01-02",
-      "deadlineDays": 27,
+      "deadlineDays": 26,
       "detail": "/items/i-ttkhye.html"
     },
     {
@@ -1499,11 +1499,11 @@ window.MEMORI_DEMO = {
       "date": "12-06",
       "period": "中午",
       "heat": "中",
-      "status": "即将过期",
+      "status": "已过期",
       "desc": "实时监控本地文件夹与共享目录的新增、修改、删除，Windows 小工具，原价 19 美元，今天免费领终身授权。注意：赠送今天（12 月 6 日）截止，过期就领不到了；只要安装包与授权码，不用注册账号。",
       "url": "https://softwaregiveaway.co.uk/product/vovsoft-directory-monitor/",
       "deadline": "2026-12-06",
-      "deadlineDays": 0,
+      "deadlineDays": -1,
       "detail": "/items/i-11c2mx5.html"
     },
     {
