@@ -8948,5 +8948,190 @@
     "src": "https://vetteletters.nl/site/wp-content/themes/vetteletters/img/vlnl_opengraph.png",
     "alt": "VetteLetters——阿姆斯特丹“快餐字库”：以街头小吃店招牌字为灵感，字体名字都带着吃的 的官方预览图",
     "credit": "vetteletters.nl"
+  },
+  "i-12v4oi1": {
+    "src": "https://gradientvault.github.io/brand/social.png",
+    "alt": "Gradient Vault——306 款免费 CSS 渐变：按色调筛选、复制 CSS 与下载 PNG 的官方预览图",
+    "credit": "gradientvault.github.io"
+  },
+  "i-1yzbstq": {
+    "src": "https://research.ibm.com/_next/image?url=https%3A%2F%2Fresearch-website-prod-cms-uploads.s3.us.cloud-object-storage.appdomain.cloud%2Fibm_research_art_lidar_field_hl_vermillion_heatmap_3840x2160_2_1_40d7fcc8b1.jpg&w=1200&q=75",
+    "alt": "IBM CoFrNets——连分数启发的神经网络开源了：换掉前馈层，参数少 30–50% 性能不降 的官方预览图",
+    "credit": "research.ibm.com"
+  },
+  "i-1in9zxy": {
+    "src": "https://fontba.se/social/og-main.png",
+    "alt": "FontBase——免费跨平台字体管理器：不用安装就能激活字体，内置 Google Fonts 一键调用 的官方预览图",
+    "credit": "fontba.se"
+  },
+  "i-1c03t4n": {
+    "src": "https://opengraph.githubassets.com/466f853f9b273557aff324a2226a511b42f9de16ea465846fa039a226a4118e1/anthropics/honeytokens",
+    "alt": "Anthropic 蜜罐令牌——给 Agent 沙箱埋假密钥：读到就立刻掐断，93% 的逃逸被拦下 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-1juct69": {
+    "src": "https://opengraph.githubassets.com/ce3845c01550e03dcf760044a7e659898da04adcd2388f3b24a86b31bc9a3d6f/Tencent-Hunyuan/Hyra-results",
+    "alt": "腾讯 Hy4 + HyProver——开源数学模型解出 52 道公开未解难题：1961 年几何难题被攻克，416 条推理轨迹全公开 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-1i5hnus": {
+    "src": "https://swayanta.com/static/images/og-home.92b836dd0caf.jpg",
+    "alt": "Swayanta——输入生日，看你出生那晚的真实星空 3D 之旅：从月相一路飞到可观测宇宙边缘 的官方预览图",
+    "credit": "swayanta.com"
+  },
+  "i-1quwm6f": {
+    "src": "https://bspicesim.com/assets/img/og-home.png",
+    "alt": "BetterSPICE——免费开源的 SPICE 电路仿真器：边画电路边看它跑起来，导线按电压着色、电流点流动，单片机跑真实固件 的官方预览图",
+    "credit": "bspicesim.com"
+  },
+  "i-5vx0k5": {
+    "src": "https://labversescience.com/opengraph-image",
+    "alt": "Labverse——免费物理化学模拟站：107 个物理实验与 9 个 3D 化学实验，按考试大纲编排、手机直接玩 的官方预览图",
+    "credit": "labversescience.com"
+  },
+  "i-6p0hg7": {
+    "src": "https://opengraph.githubassets.com/8785ff654481eaf0bdccc0b8821a92f03c6554879b55c386be6142a17207bbb4/openai/mcpfs",
+    "alt": "mcpfs——OpenAI 开源的 MCP 文件系统：把 MCP 服务器挂成只读目录，工具变 shell 命令直接跑 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-1t2a314": {
+    "src": "https://www.gladia.io/og-default.png",
+    "alt": "Gladia——语音转文字 API 新账号送 50 欧元额度：约 312 小时转写免费听，1 年内用完 的官方预览图",
+    "credit": "gladia.io"
+  },
+  "i-120t6uv": {
+    "src": "https://ai-purplemaple.com/assets/gallery/aily_03.jpg",
+    "alt": "Purple Maple Press AI 学习站——免费开源的 AI 工程自学站：10 章 AI 工程师实战指南 + 7 章 Python 数据结构算法手册，代码全部 CI 验证可跑 的官方预览图",
+    "credit": "ai-purplemaple.com"
+  },
+  "i-1oqmp8u": {
+    "src": "https://repository-images.githubusercontent.com/897268988/21cdb909-ce01-468d-85bd-bfc455e47ebc",
+    "alt": "OpenUI——让大模型直接“画”界面的开放标准：一套核心通吃 React/Vue/Svelte/Angular，token 比 JSON 省约一半 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-1fty6se": {
+    "src": "https://opengraph.githubassets.com/63f3eaec61889d48b6c72bae7ea433f7ab08772d76b6f074aa2c12b7e2ba1b38/theopenlauncher/open-study",
+    "alt": "open-study——开源的 macOS 学习工作台：笔记、闪卡、PDF 批注、测验与番茄钟全在一处，数据只存本机 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-1szgehw": {
+    "src": "https://www.gladia.io/og-default.png",
+    "alt": "Gladia——语音转文字 API 新账号送 50 欧元额度：约 312 小时转写免费听，1 年内用完 的官方预览图",
+    "credit": "gladia.io"
+  },
+  "i-1rwi990": {
+    "src": "https://opengraph.githubassets.com/92e9a7a3419f4315e3bf52a77ae06a08a340d819375caafa4fb49390b8173229/oil-oil/oil-motion",
+    "alt": "oil-motion——AI 视频变苹果官网式滚动动画：产品随滚动层层拆解，鼠标一动角色就转头 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-lnto0r": {
+    "src": "https://repository-images.githubusercontent.com/897268988/21cdb909-ce01-468d-85bd-bfc455e47ebc",
+    "alt": "OpenUI——让大模型直接“画”界面的开放标准：一套核心通吃 React/Vue/Svelte/Angular，token 比 JSON 省约一半 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-1g8fcpm": {
+    "src": "https://opengraph.githubassets.com/16afeed6945ac3ef32ae6967d1faa0431eaf25da56978eb83dc4b8ac594fec0d/Maxteabag/turbotap",
+    "alt": "Turbotap——AI 助手直接开你的真 iPhone：Wi-Fi 下一条命令跑完点按、滑动、读屏全套流程，比截图逐轮快约 4 倍，免费开源 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-krv4f5": {
+    "src": "https://vewo.io/og-image.png",
+    "alt": "vewo——免费视频直链托管：免账号传视频，链接在聊天/邮件里直接内嵌播放、无水印 的官方预览图",
+    "credit": "vewo.io"
+  },
+  "i-142na5s": {
+    "src": "https://opengraph.githubassets.com/c68c04f6e407028f838b46fa3d3bfd35863f35cc94813d651ce7dd984341b701/willdphan/willphan-skills",
+    "alt": "UI Wireframe Reveal——开源 Agent Skill：Figma 或截图变 8 秒 1080p 60fps 线框揭示动画 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-ey5zmm": {
+    "src": "https://opengraph.githubassets.com/b72b0be9c6a009121a153404eeaf8af6cff4bfadd2db7ed8ede8fee72cc1fcee/intuit/NightFalcon",
+    "alt": "NightFalcon——Intuit 联手 OpenAI 开源的安全审计 Agent 编排：九步跨仓库追业务流，专抓授权与业务逻辑漏洞 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-a5bmb3": {
+    "src": "https://opengraph.githubassets.com/8785ff654481eaf0bdccc0b8821a92f03c6554879b55c386be6142a17207bbb4/openai/mcpfs",
+    "alt": "mcpfs——OpenAI 开源的 MCP 文件系统：把 MCP 服务器挂成只读目录，工具变 shell 命令直接跑 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-1qnf6gz": {
+    "src": "https://toolsbox.com/toolsbox%20tool%20preview",
+    "alt": "Website Grader by toolsbox——网站免费体检：谷歌 SEO 与 AI 搜索得分一次出，不用注册 的官方预览图",
+    "credit": "toolsbox.com"
+  },
+  "i-6nvkad": {
+    "src": "https://yoshi-visuals.github.io/resonance/ogp.jpg",
+    "alt": "RESONANCE——音乐一响，百万粒子跟着节拍起舞：WebGPU 流体可视化，烟雾与颜料粉随鼓点翻卷 的官方预览图",
+    "credit": "yoshi-visuals.github.io"
+  },
+  "i-pru7g4": {
+    "src": "https://opengraph.githubassets.com/92e9a7a3419f4315e3bf52a77ae06a08a340d819375caafa4fb49390b8173229/oil-oil/oil-motion",
+    "alt": "oil-motion——AI 视频变苹果官网式滚动动画：产品随滚动层层拆解，鼠标一动角色就转头 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-lokpw": {
+    "src": "https://opengraph.githubassets.com/7a718f85448e4392a6cba247cc208f346de226a80cb8e94a89957894368d6c0a/sgl-project/sglang/releases/tag/v1.0.0",
+    "alt": "SGLang 1.0.0——大模型推理引擎首个 1.0：Rust 服务栈来了，DeepSeek-V4.1-Flash 吞吐最高涨 59% 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-f2qiit": {
+    "src": "https://arewepostquantum.com/_og/d/c_PostQuantum,s_3qVk5vAFD9tWH4IR.png",
+    "alt": "arewepostquantum.com——输个域名就知道网站抗不抗量子破解：免费免注册，还带 API 与 MCP 接进 Agent 的官方预览图",
+    "credit": "arewepostquantum.com"
+  },
+  "i-iodyii": {
+    "src": "https://dragonworld.web.app/assets/ui/share.jpg",
+    "alt": "Dragon World——骑龙飞越 76 公里真实山地：雪山火山、云海湖泊都能钻进去，手机也能飞 的官方预览图",
+    "credit": "dragonworld.web.app"
+  },
+  "i-1mhu78k": {
+    "src": "https://developers.google.com/static/search/blog/images/social-share-blog.png",
+    "alt": "Google Search Console AI Insights——AI 搜索终于能看点击了：AI Overviews 与 AI Mode 的点击、点击率与话题份额一次看清 的官方预览图",
+    "credit": "developers.google.com"
+  },
+  "i-1ysjuud": {
+    "src": "https://lumenals.com/img/hero-earth.jpg",
+    "alt": "Lumenals——浏览器里开飞船：WebGPU 太空游戏免费测试，对接空间站、离线也能玩 的官方预览图",
+    "credit": "lumenals.com"
+  },
+  "i-4uvb3p": {
+    "src": "https://www.parachutefonts.com/parachute.png",
+    "alt": "Parachute Typefoundry——希腊雅典独立字库：100 余款多文种字体，拉丁、希腊、西里尔、阿拉伯、希伯来全覆盖 的官方预览图",
+    "credit": "parachutefonts.com"
+  },
+  "i-19ryif0": {
+    "src": "https://nekos.best/api/v2/neko/fc2676c0-8031-42c7-addc-2483c7b9ae27.png",
+    "alt": "二次元装饰插图",
+    "credit": "装饰插图（来源：nekos.best，SFW）"
+  },
+  "i-11mb5is": {
+    "src": "https://nekos.best/api/v2/neko/99af3a4b-2bb7-4513-9570-1551c12e4962.png",
+    "alt": "二次元装饰插图",
+    "credit": "装饰插图（来源：nekos.best，SFW）"
+  },
+  "i-80qu4l": {
+    "src": "https://nekos.best/api/v2/neko/c4847ad2-c015-4daa-968c-5674287a469b.png",
+    "alt": "二次元装饰插图",
+    "credit": "装饰插图（来源：nekos.best，SFW）"
+  },
+  "i-1eklu3c": {
+    "src": "https://nekos.best/api/v2/neko/59d73c9b-b240-457f-8e42-e1082f254a84.png",
+    "alt": "二次元装饰插图",
+    "credit": "装饰插图（来源：nekos.best，SFW）"
+  },
+  "i-bb6j46": {
+    "src": "https://nekos.best/api/v2/neko/3585f3e7-20e6-4520-8b58-5de4024d00f5.png",
+    "alt": "二次元装饰插图",
+    "credit": "装饰插图（来源：nekos.best，SFW）"
+  },
+  "i-o13ke8": {
+    "src": "https://nekos.best/api/v2/neko/7cba1bfd-1e9d-4ccd-9519-4f523eb3af60.png",
+    "alt": "二次元装饰插图",
+    "credit": "装饰插图（来源：nekos.best，SFW）"
+  },
+  "i-n0q2ek": {
+    "src": "https://nekos.best/api/v2/neko/981d61b6-239e-4556-af64-25994ade3c1f.png",
+    "alt": "二次元装饰插图",
+    "credit": "装饰插图（来源：nekos.best，SFW）"
   }
 }

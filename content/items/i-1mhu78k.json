@@ -1,46 +1,52 @@
 {
-  "summary": "子分类：AI 搜索与知识库。",
   "blocks": [
     {
-      "type": "lead",
-      "text": "子分类：AI 搜索与知识库。12 月 1 日谷歌官宣、12 月 5 日登 Product Hunt：Search Console 新增 AI 搜索报告：AI Overviews 与 AI Mode 的点击与点击率（以前只有曝光数）、按话题归组的查询组与展示份额、YouTube/Instagram/TikTok/X 等平台内容在 AI 搜索里的表现，还能把网站与社媒账号并成一组看总览。注意：完全免费（Search Console 本身免费）；查询组与部分报告分批上线中，账号上暂时没看到属正常，先看点击与点击率两项。"
+      "text": "Google Search Console AI Insights 是 12 月 1 日谷歌官宣的新报告，12 月 5 日登上 Product Hunt。它给 Search Console 加上了 AI 搜索报告：AI Overviews 与 AI Mode 的点击与点击率，以前只能看到曝光数，现在终于能看到点击了。",
+      "type": "lead"
     },
     {
-      "type": "highlights",
+      "items": [
+        "AI Overviews 与 AI Mode 的点击与点击率",
+        "按话题归组的查询组与展示份额",
+        "YouTube、Instagram、TikTok、X 等平台内容在 AI 搜索里的表现",
+        "网站与社媒账号可并成一组看总览"
+      ],
       "title": "先看这几点",
+      "type": "highlights"
+    },
+    {
+      "text": "它适合做网站运营与内容的人。以前只知道自己的页面在 AI 搜索里被展示了多少次，却不知道有没有人真的点进来；现在有了点击与点击率，就能判断哪些话题与页面在 AI 搜索里真正带来了流量。按话题归组的查询组与展示份额，也方便看出自己在哪些话题上更有存在感。",
+      "type": "paragraph"
+    },
+    {
+      "text": "值得看的还有它把站外内容也纳入了视野：YouTube、Instagram、TikTok 与 X 等平台内容在 AI 搜索里的表现也能看到，还能把网站与社媒账号并成一组看总览。对同时运营网站与多个社媒账号的人来说，这比只看站内数据更完整。不过报告是分批上线，查询组与部分报告暂时看不到属于正常情况。",
+      "type": "paragraph"
+    },
+    {
+      "type": "paragraph",
+      "text": "对内容团队来说，这份报告还有一个实际用途：能看出哪些话题在 AI 搜索里有展示却没有点击。展示高、点击低的话题，往往是标题或摘要没写清楚，调整方向比盲目追新话题更划算，先把已有流量的页面改好再说。"
+    },
+    {
       "items": [
-        "12 月 1 日谷歌官宣、12 月 5 日登 Product Hunt：Search Console 新增 AI 搜索报告：AI Overviews 与 AI Mode 的点击与点击率（以前只有曝光数）、按话题归组的查询组与展示份额、YouTube/Instagram/TikTok/X 等平台内容在 AI 搜索里的表现，还能把网站与社媒账号并成一组看总览。",
-        "注意：完全免费（Search Console 本身免费）；",
-        "归类在「AI 实战 / AI 搜索与知识库」，12-06 早收录。",
-        "原始入口在 developers.google.com，收录时标记为「有效」。"
-      ]
-    },
-    {
-      "type": "paragraph",
-      "text": "这里收的是能动手的 AI：模型、API、Agent 框架、自动化工作流、提示词方法和本地部署方案。每一条尽量保留运行条件、额度、依赖和失败边界。 这条具体落在「AI 搜索与知识库」，不是单独的一条链接，而是放回主题脉络里一起看。"
-    },
-    {
-      "type": "paragraph",
-      "text": "适合独立开发者、内容创作者与小团队。先做最小验证，再谈规模化；涉及数据、隐私和付费调用时，先算清成本与权限，别让一次演示变成长期账单。"
-    },
-    {
-      "type": "steps",
+        "打开自己的 Search Console 账号，进入新增的 AI 搜索报告",
+        "先看点击与点击率两项，确认 AI 搜索带来的实际流量",
+        "再看按话题归组的查询组与展示份额，找出表现好的话题",
+        "把网站与社媒账号并成一组，对照总览调整内容方向"
+      ],
       "title": "怎么用",
-      "items": [
-        "01 先用最小任务验证输入、输出和失败情况",
-        "02 核对额度、速率限制、数据去向与商用条款",
-        "03 把提示词、模型版本和依赖固定下来再复用"
-      ]
+      "type": "steps"
     },
     {
-      "type": "callout",
-      "tone": "warn",
-      "title": "别忽略这一条",
-      "text": "原站的额度、截止时间、可用地区或授权条款可能随时变化。收录状态只能代表整理时的判断，正式使用前请再核对一次原始页面。"
-    },
-    {
-      "type": "paragraph",
-      "text": "如果这条和你的项目相关，建议先把它放进「AI 实战」的待验证清单：先确认原始入口能打开，再用最小成本试一次。需要继续找同类资源时，从详情页右侧的同主题推荐或分类页继续浏览。"
+      "text": "完全免费，因为 Search Console 本身免费。查询组与部分报告分批上线中，账号上暂时没看到属正常，先看点击与点击率两项。",
+      "title": "提示",
+      "tone": "info",
+      "type": "callout"
     }
-  ]
+  ],
+  "cover": {
+    "alt": "Google Search Console AI Insights——AI 搜索终于能看点击了：AI Overviews 与 AI Mode 的点击、点击率与话题份额一次看清 的官方预览图",
+    "credit": "developers.google.com",
+    "src": "https://developers.google.com/static/search/blog/images/social-share-blog.png"
+  },
+  "summary": "Search Console 新增 AI 搜索报告，终于能看到 AI Overviews 与 AI Mode 的点击与点击率，适合做网站与内容运营的人。"
 }
