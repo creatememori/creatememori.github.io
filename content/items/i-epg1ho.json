@@ -1,0 +1,49 @@
+{
+ "blocks": [
+  {
+   "text": "12 月 1 日开源（MIT）的 YouTube Autopilot，是给 Claude Code 与 Cowork 用的免费插件。它的卖点很直接：12 个技能打通写稿、免费 AI 配音、Whisper 字幕、FFmpeg 剪辑，一句话就能出一支可上传的 Shorts。",
+   "type": "lead"
+  },
+  {
+   "source": "创忆录选题建议",
+   "text": "一句话就能出 Shorts！免费开源 Claude 插件，本地跑、零付费 API",
+   "type": "quote"
+  },
+  {
+   "type": "paragraph",
+   "text": "配音用的是免费方案 edge-tts 与 Kokoro，覆盖 70 多种语言；剪辑走本地 FFmpeg，成片直接落到可上传文件夹。对想试水 Shorts 但不想先搭一整套剪辑流程的创作者来说，这个插件把“从想法到成片”的链路压到了一句话。 这条选题最适合想做 Shorts 的个人创作者，尤其是已经在用 Claude Code 的人：从想法到成片的链路被压到一句话，写稿、配音、字幕、剪辑都不用再换工具。配音走免费的 edge-tts 与 Kokoro，覆盖 70 多种语言，做多语言频道也不用另找配音方案；剪辑走本地 FFmpeg，成片直接落到可上传文件夹，流程上没有订阅与 API 账单。要注意的是项目很新，须自己装 Python 与 FFmpeg，动手之前先确认自己的电脑环境能不能跑通，跑通一支再决定是否放进日常流程。对做工具测评与 AI 教程的创作者来说，这个插件本身就是一期现成的内容：一句话出片的过程拍下来，观众一眼就能看懂它解决了什么问题，哪里还需要手动检查。先跑通一支片子，确认字幕与配音都过关，再把它放进日常的出片流程。跑通了再谈效率。"
+  },
+  {
+   "items": [
+    "12 个技能：写稿、配音、字幕、剪辑一次打通。",
+    "免费 AI 配音 edge-tts/Kokoro，支持 70+ 语言。",
+    "全程本地跑，零付费 API 密钥。",
+    "12 月 1 日开源，MIT 协议。"
+   ],
+   "title": "先看这几点",
+   "type": "highlights"
+  },
+  {
+   "items": [
+    "按仓库说明装好 Python 与 FFmpeg，再装插件",
+    "在 Claude Code 里一句话描述想做的 Shorts",
+    "检查成片的字幕与配音，确认无误再上传"
+   ],
+   "title": "怎么用",
+   "type": "steps"
+  },
+  {
+   "text": "项目很新，须自己装 Python 与 FFmpeg，动手能力弱的创作者要预留折腾时间。先跑通一支片子再决定是否把它放进日常流程。",
+   "title": "先跑通一支再说",
+   "tone": "warn",
+   "type": "callout"
+  }
+ ],
+ "cover": {
+  "alt": "YouTube Autopilot——开源免费的 Claude 插件：一句话把想法变成可上传的 Shorts，全程本地跑 的官方预览图",
+  "credit": "github.com",
+  "kind": "official",
+  "src": "https://opengraph.githubassets.com/b3723142448a38e0ace26c336d944aafd4ecef610f0b5d12ec297e3c1e2ad9eb/preetamvr1595/youtube-autopilot"
+ },
+ "summary": "Claude Code 的免费开源插件：12 个技能打通写稿、免费 AI 配音、Whisper 字幕与 FFmpeg 剪辑，一句话就能出一支可上传的 Shorts，全程本地跑、零付费 API。"
+}

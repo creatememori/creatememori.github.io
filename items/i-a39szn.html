@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="一位博主的常驻 Dot 没人要求就自己破了个数学纪录：12 秒找到 633 词的新构造，全部 20 万对校验通过，登上 Hacker News 当日头条。">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#0C0B11">
+<link rel="canonical" href="https://creatememori.blog/items/i-a39szn.html">
+<link rel="icon" href="/logo.png">
+<link rel="apple-touch-icon" href="/logo.png">
+<link rel="alternate" type="application/rss+xml" title="创忆录更新日志" href="https://creatememori.blog/feed.xml">
+<link rel="stylesheet" href="/seo.css">
+<title>OpenAI Dot 没人要求就自己破了个数学纪录：常重码 A(32,12,15) 下界从 630 推到 633｜前端·AI · 创忆录</title>
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="创忆录 MEMORI">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:title" content="OpenAI Dot 没人要求就自己破了个数学纪录：常重码 A(32,12,15) 下界从 630 推到 633｜前端·AI · 创忆录">
+<meta property="og:description" content="一位博主的常驻 Dot 没人要求就自己破了个数学纪录：12 秒找到 633 词的新构造，全部 20 万对校验通过，登上 Hacker News 当日头条。">
+<meta property="og:url" content="https://creatememori.blog/items/i-a39szn.html">
+<meta property="og:image" content="https://nekos.best/api/v2/neko/8835dd90-3669-4060-9feb-b52b00ef4125.png">
+
+<meta property="og:image:alt" content="二次元装饰插图">
+<meta property="article:published_time" content="2026-12-06T12:00:00+08:00"><meta property="article:modified_time" content="2026-12-06T12:00:00+08:00">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="OpenAI Dot 没人要求就自己破了个数学纪录：常重码 A(32,12,15) 下界从 630 推到 633｜前端·AI · 创忆录">
+<meta name="twitter:description" content="一位博主的常驻 Dot 没人要求就自己破了个数学纪录：12 秒找到 633 词的新构造，全部 20 万对校验通过，登上 Hacker News 当日头条。">
+<meta name="twitter:image" content="https://nekos.best/api/v2/neko/8835dd90-3669-4060-9feb-b52b00ef4125.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://creatememori.blog/#organization","name":"创忆录 MEMORI","alternateName":"创忆录","url":"https://creatememori.blog/","logo":{"@type":"ImageObject","url":"https://creatememori.blog/logo.png","width":128,"height":128},"sameAs":["https://github.com/creatememori/creatememori.github.io"]},{"@type":"WebSite","@id":"https://creatememori.blog/#website","url":"https://creatememori.blog/","name":"创忆录 MEMORI","alternateName":"创忆录","inLanguage":"zh-CN","potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://creatememori.blog/library.html?q={search_term_string}"},"query-input":"required name=search_term_string"},"publisher":{"@id":"https://creatememori.blog/#organization"}},{"@type":"Article","@id":"https://creatememori.blog/items/i-a39szn.html#article","headline":"OpenAI Dot 没人要求就自己破了个数学纪录：常重码 A(32,12,15) 下界从 630 推到 633","description":"一位博主的常驻 Dot 没人要求就自己破了个数学纪录：12 秒找到 633 词的新构造，全部 20 万对校验通过，登上 Hacker News 当日头条。","datePublished":"2026-12-06T12:00:00+08:00","dateModified":"2026-12-06T12:00:00+08:00","author":{"@id":"https://creatememori.blog/#organization"},"publisher":{"@id":"https://creatememori.blog/#organization"},"image":"https://nekos.best/api/v2/neko/8835dd90-3669-4060-9feb-b52b00ef4125.png","mainEntityOfPage":"https://creatememori.blog/items/i-a39szn.html","articleSection":"前端·AI","keywords":["前端·AI","AI 编程助手","高"],"isPartOf":{"@id":"https://creatememori.blog/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://creatememori.blog/"},{"@type":"ListItem","position":2,"name":"资源库","item":"https://creatememori.blog/library.html"},{"@type":"ListItem","position":3,"name":"前端·AI","item":"https://creatememori.blog/c/frontend-ai.html"},{"@type":"ListItem","position":4,"name":"OpenAI Dot 没人要求就自己破了个数学纪录：常重码 A(32,12,15) 下界从 630 推到 633","item":"https://creatememori.blog/items/i-a39szn.html"}]}]}</script>
+</head>
+<body style="--accent:#2F8F83">
+<a class="skip-link" href="#main">跳到正文</a>
+<header class="site-head">
+  <div class="shell head-in">
+    <a class="brand" href="/" aria-label="创忆录首页">
+      <img src="/logo.png" alt="创忆录标志" width="30" height="30">
+      <span><strong>创忆录</strong><small>MEMORI ARCHIVE</small></span>
+    </a>
+    <nav class="site-nav" aria-label="页面导航">
+      <a href="/library.html">资源库</a>
+      <a href="/c/">分类</a>
+      <a href="/updates/">更新日志</a>
+    </nav>
+    <a class="head-cta" href="/library.html">进入资源库 <span aria-hidden="true">↗</span></a>
+  </div>
+</header>
+<main id="main"><div class="shell detail-shell">
+<nav class="breadcrumbs" aria-label="面包屑"><a href="/">首页</a><span aria-hidden="true">/</span><a href="/library.html">资源库</a><span aria-hidden="true">/</span><a href="/c/frontend-ai.html">前端·AI</a><span aria-hidden="true">/</span><a href="/items/i-a39szn.html">OpenAI Dot 没人要求就自己破了个数学纪录：常重码 A(32,12,15) 下界从 630 推到 633</a></nav>
+<article class="detail-wrap">
+  <header class="detail-hero">
+    <div class="detail-kicker"><a href="/c/frontend-ai.html">前端·AI</a><span>AI 编程助手</span><em>MEMORI DETAIL / 018</em></div>
+    <h1>OpenAI Dot 没人要求就自己破了个数学纪录：常重码 A(32,12,15) 下界从 630 推到 633</h1>
+    <p class="detail-summary">一位博主的常驻 Dot 没人要求就自己破了个数学纪录：12 秒找到 633 词的新构造，全部 20 万对校验通过，登上 Hacker News 当日头条。</p>
+    <div class="detail-meta">
+      <span class="status status-ok">有效</span>
+      <span>12-06 · 中午</span>
+      <span>高热度</span>
+      
+      <a href="https://echo.ls/dots-cwc/" target="_blank" rel="noopener noreferrer">原始来源 ↗</a>
+    </div>
+  </header>
+  <figure class="detail-cover">
+  <img src="https://nekos.best/api/v2/neko/8835dd90-3669-4060-9feb-b52b00ef4125.png" alt="二次元装饰插图" loading="eager" fetchpriority="high" decoding="async" referrerpolicy="no-referrer">
+  <figcaption><span>装饰插图（来源：nekos.best，SFW）</span></figcaption>
+</figure>
+  <div class="detail-columns">
+    <div class="detail-content"><p class="detail-lead">12 月 4 日博主记录：他的常驻 Dot 只被要求“盯着感兴趣的数学问题、有新进展就汇报”，却自己拿 12 月 2 日刚公布的 630 词种子码做起点，在自带云端 JS 环境里枚举搜索，12 秒找到 633 词的新构造并完成全部 20 万对校验。作者按帖子复算验证无误，第三方也独立复核通过。</p>
+<section class="detail-block detail-highlights">
+      <h2>先看这几点</h2>
+      <ul><li>常驻 Dot 只被要求“盯着问题、有进展就汇报”</li><li>常重码 A(32,12,15) 下界从 630 推到 633</li><li>拿 12 月 2 日刚公布的 630 词种子码做起点</li><li>12 秒找到 633 词新构造，完成全部 20 万对校验</li><li>作者复算验证无误，第三方独立复核通过</li><li>消息登上 Hacker News 当日头条（788 分）</li></ul>
+    </section>
+<p>常重码 A(32,12,15) 的下界从 630 推到 633，数字本身很小，意思却不小：这是一次没人下指令的“自主”尝试，从发现问题到验证结果全程由 Agent 自己完成。它让人认真想一个问题——常驻 Agent 到底能走多远。更值得琢磨的是“常驻”这个设定：Dot 不是被叫来解一道题，而是长期盯着一类问题，有新进展就汇报。这种不用人下指令、自己找活干的 Agent，和“你问我答”的助手是两种用法。</p>
+<p>适合关注 Agent 自主能力边界的人，也适合对数学发现、编码理论感兴趣的读者，以及想了解“常驻 Agent”这种用法的人。对正在搭常驻 Agent、想让它长期值守某类任务的人，这条记录也是一份可参考的实例。</p>
+<aside class="detail-callout callout-warn">
+      <small>别急着下结论</small>
+      <p>这是个人博客的一手记录，“自主”的过程细节只有作者转述的对话，是否算“发现”在 HN 上仍有争论。结果本身是已验证的下界，不是“633 就是最优”的证明。看热闹可以，下结论要谨慎。</p>
+    </aside>
+<section class="detail-block detail-steps">
+      <h2>怎么跟进</h2>
+      <ol><li>读原博客了解完整经过</li><li>注意区分“已验证的下界”和“最优证明”是两回事</li><li>对“自主发现”的争论，可以去 HN 帖子（788 分）看看两边的说法</li></ol>
+    </section></div>
+    <aside class="detail-aside">
+      <div class="detail-aside-card">
+        <small>收录信息</small>
+        <strong>前端·AI · AI 编程助手</strong>
+        <p>12-06 中午批次收录。详情页由结构化内容生成，原始入口和最新限制以来源页为准。</p>
+        <a href="https://echo.ls/dots-cwc/" target="_blank" rel="noopener noreferrer">打开原始来源 ↗</a>
+      </div>
+      <div class="detail-aside-card">
+        <small>同主题继续看</small>
+        <div class="detail-related"><a class="detail-related-card" href="/items/i-1ix407p.html">
+    <small>YouTube 选题 · AI 编程助手</small>
+    <strong>Beacon——开源的编程 Agent 记忆层：20 多个编程工具的会话历史沉淀成可复用的知识，换工具也不丢经验</strong>
+    <span>12-06 · 高热度</span>
+  </a><a class="detail-related-card" href="/items/i-14a3bo3.html">
+    <small>前端·AI · 工具与框架动态</small>
+    <strong>OpenIDEA——开源 Rust 写的 IntelliJ 风格 IDE：自带 MCP 服务器，终端里的 Agent 直接调 IDE 的索引与运行工具</strong>
+    <span>12-06 · 高热度</span>
+  </a><a class="detail-related-card" href="/items/i-18ab48p.html">
+    <small>前端·AI · 工具与框架动态</small>
+    <strong>ESLint 官方发话：为什么不拿 Rust 重写</strong>
+    <span>12-06 · 高热度</span>
+  </a><a class="detail-related-card" href="/items/i-c10qbh.html">
+    <small>AI 实战 · AI 编程助手</small>
+    <strong>Beacon——开源的编程 Agent 记忆层：20 多个编程工具的会话历史沉淀成可复用的知识，换工具也不丢经验</strong>
+    <span>12-06 · 高热度</span>
+  </a></div>
+        <a class="all-link" href="/c/frontend-ai.html">回到「前端·AI」分类 <span aria-hidden="true">→</span></a>
+      </div>
+    </aside>
+  </div>
+  <nav class="detail-bottom" aria-label="详情页导航">
+    <a href="/library.html">← 返回资源库</a>
+    <a href="/c/frontend-ai.html">继续看 前端·AI →</a>
+  </nav>
+</article>
+</div></main>
+<footer class="site-foot">
+  <div class="shell">
+    <div class="foot-main">
+      <div>
+        <div class="foot-brand">
+          <img src="/logo-light.png" alt="创忆录标志" width="46" height="46">
+          <div><strong>创忆录</strong><small>MEMORI ARCHIVE</small></div>
+        </div>
+        <p>把今天的好资源，存成明天还能用的记忆。免费额度、AI 工具、网页动效、排版、设计、视频与前沿情报，按主题持续归档。</p>
+      </div>
+      <div class="foot-links">
+        <div><strong>站内</strong><a href="/">介绍页</a><a href="/library.html">资源库</a><a href="/c/">分类索引</a><a href="/updates/">更新日志</a><a href="https://creatememori.blog/feed.xml">RSS 订阅</a></div>
+        <div><strong>热门分类</strong><a href="/c/web-motion.html">网页动效</a><a href="/c/ai-workflows.html">AI 实战</a><a href="/c/design-assets.html">设计素材</a><a href="/c/free-resources.html">免费资源</a><a href="/c/frontier.html">前沿追踪</a><a href="/c/video-creation.html">视频创作</a></div>
+        <div><strong>关于</strong><a href="https://github.com/creatememori/creatememori.github.io" target="_blank" rel="noopener noreferrer">GitHub 仓库</a><a href="/library.html#aboutHeading">关于资源库</a><a href="/library.html#allHead">全部条目</a></div>
+      </div>
+    </div>
+    <div class="foot-cats" aria-label="全部分类"><a href="/c/free-resources.html">免费资源</a><a href="/c/web-motion.html">网页动效</a><a href="/c/typography.html">网站设计</a><a href="/c/youtube-topics.html">YouTube 选题</a><a href="/c/frontend-ai.html">前端·AI</a><a href="/c/ai-workflows.html">AI 实战</a><a href="/c/tools.html">黑科技工具</a><a href="/c/video-creation.html">视频创作</a><a href="/c/sci-vis.html">科学可视化</a><a href="/c/learning.html">学习成长</a><a href="/c/design-assets.html">设计素材</a><a href="/c/frontier.html">前沿追踪</a></div>
+    <div class="foot-base"><span>© 2026 创忆录 · MEMORI ARCHIVE</span><span>数据来自资源库 · 分类页与更新日志由构建脚本生成</span></div>
+  </div>
+</footer>
+</body>
+</html>

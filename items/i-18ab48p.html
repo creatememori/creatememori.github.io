@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="ESLint 维护者官方回应：为什么不拿 Rust 重写——团队全是业余志愿者，重写要另搭团队、丢掉测试回路，真正的诉求其实是“更快”。">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#0C0B11">
+<link rel="canonical" href="https://creatememori.blog/items/i-18ab48p.html">
+<link rel="icon" href="/logo.png">
+<link rel="apple-touch-icon" href="/logo.png">
+<link rel="alternate" type="application/rss+xml" title="创忆录更新日志" href="https://creatememori.blog/feed.xml">
+<link rel="stylesheet" href="/seo.css">
+<title>ESLint 官方发话：为什么不拿 Rust 重写｜前端·AI · 创忆录</title>
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="创忆录 MEMORI">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:title" content="ESLint 官方发话：为什么不拿 Rust 重写｜前端·AI · 创忆录">
+<meta property="og:description" content="ESLint 维护者官方回应：为什么不拿 Rust 重写——团队全是业余志愿者，重写要另搭团队、丢掉测试回路，真正的诉求其实是“更快”。">
+<meta property="og:url" content="https://creatememori.blog/items/i-18ab48p.html">
+<meta property="og:image" content="https://opengraph.githubassets.com/f2d3148fb0cd1eeddaab4ac9d02254c7053a6f7974b418a03f031a40a594d198/eslint/eslint/discussions/21626">
+
+<meta property="og:image:alt" content="ESLint 官方发话：为什么不拿 Rust 重写 的官方预览图">
+<meta property="article:published_time" content="2026-12-06T12:00:00+08:00"><meta property="article:modified_time" content="2026-12-06T12:00:00+08:00">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="ESLint 官方发话：为什么不拿 Rust 重写｜前端·AI · 创忆录">
+<meta name="twitter:description" content="ESLint 维护者官方回应：为什么不拿 Rust 重写——团队全是业余志愿者，重写要另搭团队、丢掉测试回路，真正的诉求其实是“更快”。">
+<meta name="twitter:image" content="https://opengraph.githubassets.com/f2d3148fb0cd1eeddaab4ac9d02254c7053a6f7974b418a03f031a40a594d198/eslint/eslint/discussions/21626">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://creatememori.blog/#organization","name":"创忆录 MEMORI","alternateName":"创忆录","url":"https://creatememori.blog/","logo":{"@type":"ImageObject","url":"https://creatememori.blog/logo.png","width":128,"height":128},"sameAs":["https://github.com/creatememori/creatememori.github.io"]},{"@type":"WebSite","@id":"https://creatememori.blog/#website","url":"https://creatememori.blog/","name":"创忆录 MEMORI","alternateName":"创忆录","inLanguage":"zh-CN","potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://creatememori.blog/library.html?q={search_term_string}"},"query-input":"required name=search_term_string"},"publisher":{"@id":"https://creatememori.blog/#organization"}},{"@type":"Article","@id":"https://creatememori.blog/items/i-18ab48p.html#article","headline":"ESLint 官方发话：为什么不拿 Rust 重写","description":"ESLint 维护者官方回应：为什么不拿 Rust 重写——团队全是业余志愿者，重写要另搭团队、丢掉测试回路，真正的诉求其实是“更快”。","datePublished":"2026-12-06T12:00:00+08:00","dateModified":"2026-12-06T12:00:00+08:00","author":{"@id":"https://creatememori.blog/#organization"},"publisher":{"@id":"https://creatememori.blog/#organization"},"image":"https://opengraph.githubassets.com/f2d3148fb0cd1eeddaab4ac9d02254c7053a6f7974b418a03f031a40a594d198/eslint/eslint/discussions/21626","mainEntityOfPage":"https://creatememori.blog/items/i-18ab48p.html","articleSection":"前端·AI","keywords":["前端·AI","工具与框架动态","高"],"isPartOf":{"@id":"https://creatememori.blog/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://creatememori.blog/"},{"@type":"ListItem","position":2,"name":"资源库","item":"https://creatememori.blog/library.html"},{"@type":"ListItem","position":3,"name":"前端·AI","item":"https://creatememori.blog/c/frontend-ai.html"},{"@type":"ListItem","position":4,"name":"ESLint 官方发话：为什么不拿 Rust 重写","item":"https://creatememori.blog/items/i-18ab48p.html"}]}]}</script>
+</head>
+<body style="--accent:#2F8F83">
+<a class="skip-link" href="#main">跳到正文</a>
+<header class="site-head">
+  <div class="shell head-in">
+    <a class="brand" href="/" aria-label="创忆录首页">
+      <img src="/logo.png" alt="创忆录标志" width="30" height="30">
+      <span><strong>创忆录</strong><small>MEMORI ARCHIVE</small></span>
+    </a>
+    <nav class="site-nav" aria-label="页面导航">
+      <a href="/library.html">资源库</a>
+      <a href="/c/">分类</a>
+      <a href="/updates/">更新日志</a>
+    </nav>
+    <a class="head-cta" href="/library.html">进入资源库 <span aria-hidden="true">↗</span></a>
+  </div>
+</header>
+<main id="main"><div class="shell detail-shell">
+<nav class="breadcrumbs" aria-label="面包屑"><a href="/">首页</a><span aria-hidden="true">/</span><a href="/library.html">资源库</a><span aria-hidden="true">/</span><a href="/c/frontend-ai.html">前端·AI</a><span aria-hidden="true">/</span><a href="/items/i-18ab48p.html">ESLint 官方发话：为什么不拿 Rust 重写</a></nav>
+<article class="detail-wrap">
+  <header class="detail-hero">
+    <div class="detail-kicker"><a href="/c/frontend-ai.html">前端·AI</a><span>工具与框架动态</span><em>MEMORI DETAIL / 019</em></div>
+    <h1>ESLint 官方发话：为什么不拿 Rust 重写</h1>
+    <p class="detail-summary">ESLint 维护者官方回应：为什么不拿 Rust 重写——团队全是业余志愿者，重写要另搭团队、丢掉测试回路，真正的诉求其实是“更快”。</p>
+    <div class="detail-meta">
+      <span class="status status-ok">有效</span>
+      <span>12-06 · 中午</span>
+      <span>高热度</span>
+      
+      <a href="https://github.com/eslint/eslint/discussions/21626" target="_blank" rel="noopener noreferrer">原始来源 ↗</a>
+    </div>
+  </header>
+  <figure class="detail-cover">
+  <img src="https://opengraph.githubassets.com/f2d3148fb0cd1eeddaab4ac9d02254c7053a6f7974b418a03f031a40a594d198/eslint/eslint/discussions/21626" alt="ESLint 官方发话：为什么不拿 Rust 重写 的官方预览图" loading="eager" fetchpriority="high" decoding="async" referrerpolicy="no-referrer">
+  <figcaption><span>github.com</span></figcaption>
+</figure>
+  <div class="detail-columns">
+    <div class="detail-content"><p class="detail-lead">12 月 5 日，ESLint 维护者在官方讨论帖里正面回应了被问过多次的问题：为什么不拿 Rust 重写 ESLint。答案很实在：团队全是业余时间维护的志愿者、没有全职成员，重写要另搭团队、丢掉“用 ESLint 检查 ESLint 自身”的测试回路，还要解决整个 JS 插件生态的互操作。</p>
+<section class="detail-block detail-highlights">
+      <h2>先看这几点</h2>
+      <ul><li>团队全是业余志愿者，没有全职成员</li><li>重写要另搭团队、丢掉自检测试回路</li><li>还要解决整个 JS 插件生态的互操作</li><li>真正的诉求是“更快”，而 V8 本就不慢</li><li>新版 AST 遍历自测在大仓库上已快 9–10%</li></ul>
+    </section>
+<p>这是一篇立场说明帖，不是版本发布，但它把“重写派”和“维护派”的分歧说清楚了：用户真正想要的其实是更快，而更快不一定要重写——靠修反优化与 GC 陷阱就能提速，新版 AST 遍历自测在大仓库上已快 9–10%。对关心工具链演进的人来说，这比单纯的“重写还是不重写”更有信息量。对普通用户来说，这篇帖子还有一个实际意义：它解释了为什么 ESLint 的性能优化走的是“修反优化与 GC 陷阱”这条路，而不是重写，新版 AST 遍历自测在大仓库上已快 9–10%，这就是那条路的阶段性成果。</p>
+<p>适合用 ESLint 的前端开发者，也适合关心开源项目维护现实的人，以及对“Rust 重写一切”这个话题有疑问的人。对维护开源项目的人，这篇帖子也值得一读：志愿者团队的取舍逻辑，和全职团队很不一样。</p>
+<aside class="detail-callout callout-info">
+      <small>Rust 还没出局</small>
+      <p>Rust 没被完全关门——新 TypeScript 解析器正用 TS + Rust 双写试验。这是一篇立场说明帖，不是版本发布，别把它当成路线图。</p>
+    </aside>
+<section class="detail-block detail-steps">
+      <h2>怎么看</h2>
+      <ol><li>去 GitHub 讨论帖（#21626）读原文</li><li>关注点可以放在“修反优化与 GC 陷阱”这类提速手段上</li><li>如果等的是性能提升，等新版 AST 遍历的实际表现比等重写更现实</li></ol>
+    </section></div>
+    <aside class="detail-aside">
+      <div class="detail-aside-card">
+        <small>收录信息</small>
+        <strong>前端·AI · 工具与框架动态</strong>
+        <p>12-06 中午批次收录。详情页由结构化内容生成，原始入口和最新限制以来源页为准。</p>
+        <a href="https://github.com/eslint/eslint/discussions/21626" target="_blank" rel="noopener noreferrer">打开原始来源 ↗</a>
+      </div>
+      <div class="detail-aside-card">
+        <small>同主题继续看</small>
+        <div class="detail-related"><a class="detail-related-card" href="/items/i-14a3bo3.html">
+    <small>前端·AI · 工具与框架动态</small>
+    <strong>OpenIDEA——开源 Rust 写的 IntelliJ 风格 IDE：自带 MCP 服务器，终端里的 Agent 直接调 IDE 的索引与运行工具</strong>
+    <span>12-06 · 高热度</span>
+  </a><a class="detail-related-card" href="/items/i-a39szn.html">
+    <small>前端·AI · AI 编程助手</small>
+    <strong>OpenAI Dot 没人要求就自己破了个数学纪录：常重码 A(32,12,15) 下界从 630 推到 633</strong>
+    <span>12-06 · 高热度</span>
+  </a><a class="detail-related-card" href="/items/i-1oqmp8u.html">
+    <small>YouTube 选题 · 工具与框架动态</small>
+    <strong>OpenUI——让大模型直接“画”界面的开放标准：一套核心通吃 React/Vue/Svelte/Angular，token 比 JSON 省约一半</strong>
+    <span>12-06 · 高热度</span>
+  </a><a class="detail-related-card" href="/items/i-lnto0r.html">
+    <small>前端·AI · 工具与框架动态</small>
+    <strong>OpenUI——让大模型直接“画”界面的开放标准：一套核心通吃 React/Vue/Svelte/Angular，token 比 JSON 省约一半</strong>
+    <span>12-06 · 高热度</span>
+  </a></div>
+        <a class="all-link" href="/c/frontend-ai.html">回到「前端·AI」分类 <span aria-hidden="true">→</span></a>
+      </div>
+    </aside>
+  </div>
+  <nav class="detail-bottom" aria-label="详情页导航">
+    <a href="/library.html">← 返回资源库</a>
+    <a href="/c/frontend-ai.html">继续看 前端·AI →</a>
+  </nav>
+</article>
+</div></main>
+<footer class="site-foot">
+  <div class="shell">
+    <div class="foot-main">
+      <div>
+        <div class="foot-brand">
+          <img src="/logo-light.png" alt="创忆录标志" width="46" height="46">
+          <div><strong>创忆录</strong><small>MEMORI ARCHIVE</small></div>
+        </div>
+        <p>把今天的好资源，存成明天还能用的记忆。免费额度、AI 工具、网页动效、排版、设计、视频与前沿情报，按主题持续归档。</p>
+      </div>
+      <div class="foot-links">
+        <div><strong>站内</strong><a href="/">介绍页</a><a href="/library.html">资源库</a><a href="/c/">分类索引</a><a href="/updates/">更新日志</a><a href="https://creatememori.blog/feed.xml">RSS 订阅</a></div>
+        <div><strong>热门分类</strong><a href="/c/web-motion.html">网页动效</a><a href="/c/ai-workflows.html">AI 实战</a><a href="/c/design-assets.html">设计素材</a><a href="/c/free-resources.html">免费资源</a><a href="/c/frontier.html">前沿追踪</a><a href="/c/video-creation.html">视频创作</a></div>
+        <div><strong>关于</strong><a href="https://github.com/creatememori/creatememori.github.io" target="_blank" rel="noopener noreferrer">GitHub 仓库</a><a href="/library.html#aboutHeading">关于资源库</a><a href="/library.html#allHead">全部条目</a></div>
+      </div>
+    </div>
+    <div class="foot-cats" aria-label="全部分类"><a href="/c/free-resources.html">免费资源</a><a href="/c/web-motion.html">网页动效</a><a href="/c/typography.html">网站设计</a><a href="/c/youtube-topics.html">YouTube 选题</a><a href="/c/frontend-ai.html">前端·AI</a><a href="/c/ai-workflows.html">AI 实战</a><a href="/c/tools.html">黑科技工具</a><a href="/c/video-creation.html">视频创作</a><a href="/c/sci-vis.html">科学可视化</a><a href="/c/learning.html">学习成长</a><a href="/c/design-assets.html">设计素材</a><a href="/c/frontier.html">前沿追踪</a></div>
+    <div class="foot-base"><span>© 2026 创忆录 · MEMORI ARCHIVE</span><span>数据来自资源库 · 分类页与更新日志由构建脚本生成</span></div>
+  </div>
+</footer>
+</body>
+</html>

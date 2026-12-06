@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="OpenSSH 开发树三天连改三处加密默认：ssh-keygen 不加参数不再生成 Ed25519，改成 ECDSA P-384，签名偏好也把后量子混合算法排到了第一位。">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#0C0B11">
+<link rel="canonical" href="https://creatememori.blog/items/i-1dgrxtw.html">
+<link rel="icon" href="/logo.png">
+<link rel="apple-touch-icon" href="/logo.png">
+<link rel="alternate" type="application/rss+xml" title="创忆录更新日志" href="https://creatememori.blog/feed.xml">
+<link rel="stylesheet" href="/seo.css">
+<title>OpenSSH 默认密钥改 ECDSA P-384——ssh-keygen 不加参数不再生成 Ed25519，签名首选后量子混合算法｜前沿追踪 · 创忆录</title>
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="创忆录 MEMORI">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:title" content="OpenSSH 默认密钥改 ECDSA P-384——ssh-keygen 不加参数不再生成 Ed25519，签名首选后量子混合算法｜前沿追踪 · 创忆录">
+<meta property="og:description" content="OpenSSH 开发树三天连改三处加密默认：ssh-keygen 不加参数不再生成 Ed25519，改成 ECDSA P-384，签名偏好也把后量子混合算法排到了第一位。">
+<meta property="og:url" content="https://creatememori.blog/items/i-1dgrxtw.html">
+<meta property="og:image" content="https://opengraph.githubassets.com/d56e23d470abcdd8daf4f01d75a0b1e6abfb5b078bf445023dfdb45da1b868c7/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8">
+
+<meta property="og:image:alt" content="OpenSSH 默认密钥改 ECDSA P-384——ssh-keygen 不加参数不再生成 Ed25519，签名首选后量子混合算法 的官方预览图">
+<meta property="article:published_time" content="2026-12-06T12:00:00+08:00"><meta property="article:modified_time" content="2026-12-06T12:00:00+08:00">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="OpenSSH 默认密钥改 ECDSA P-384——ssh-keygen 不加参数不再生成 Ed25519，签名首选后量子混合算法｜前沿追踪 · 创忆录">
+<meta name="twitter:description" content="OpenSSH 开发树三天连改三处加密默认：ssh-keygen 不加参数不再生成 Ed25519，改成 ECDSA P-384，签名偏好也把后量子混合算法排到了第一位。">
+<meta name="twitter:image" content="https://opengraph.githubassets.com/d56e23d470abcdd8daf4f01d75a0b1e6abfb5b078bf445023dfdb45da1b868c7/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://creatememori.blog/#organization","name":"创忆录 MEMORI","alternateName":"创忆录","url":"https://creatememori.blog/","logo":{"@type":"ImageObject","url":"https://creatememori.blog/logo.png","width":128,"height":128},"sameAs":["https://github.com/creatememori/creatememori.github.io"]},{"@type":"WebSite","@id":"https://creatememori.blog/#website","url":"https://creatememori.blog/","name":"创忆录 MEMORI","alternateName":"创忆录","inLanguage":"zh-CN","potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://creatememori.blog/library.html?q={search_term_string}"},"query-input":"required name=search_term_string"},"publisher":{"@id":"https://creatememori.blog/#organization"}},{"@type":"Article","@id":"https://creatememori.blog/items/i-1dgrxtw.html#article","headline":"OpenSSH 默认密钥改 ECDSA P-384——ssh-keygen 不加参数不再生成 Ed25519，签名首选后量子混合算法","description":"OpenSSH 开发树三天连改三处加密默认：ssh-keygen 不加参数不再生成 Ed25519，改成 ECDSA P-384，签名偏好也把后量子混合算法排到了第一位。","datePublished":"2026-12-06T12:00:00+08:00","dateModified":"2026-12-06T12:00:00+08:00","author":{"@id":"https://creatememori.blog/#organization"},"publisher":{"@id":"https://creatememori.blog/#organization"},"image":"https://opengraph.githubassets.com/d56e23d470abcdd8daf4f01d75a0b1e6abfb5b078bf445023dfdb45da1b868c7/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8","mainEntityOfPage":"https://creatememori.blog/items/i-1dgrxtw.html","articleSection":"前沿追踪","keywords":["前沿追踪","AI 资讯与技术周刊","高"],"isPartOf":{"@id":"https://creatememori.blog/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://creatememori.blog/"},{"@type":"ListItem","position":2,"name":"资源库","item":"https://creatememori.blog/library.html"},{"@type":"ListItem","position":3,"name":"前沿追踪","item":"https://creatememori.blog/c/frontier.html"},{"@type":"ListItem","position":4,"name":"OpenSSH 默认密钥改 ECDSA P-384——ssh-keygen 不加参数不再生成 Ed25519，签名首选后量子混合算法","item":"https://creatememori.blog/items/i-1dgrxtw.html"}]}]}</script>
+</head>
+<body style="--accent:#4E5D78">
+<a class="skip-link" href="#main">跳到正文</a>
+<header class="site-head">
+  <div class="shell head-in">
+    <a class="brand" href="/" aria-label="创忆录首页">
+      <img src="/logo.png" alt="创忆录标志" width="30" height="30">
+      <span><strong>创忆录</strong><small>MEMORI ARCHIVE</small></span>
+    </a>
+    <nav class="site-nav" aria-label="页面导航">
+      <a href="/library.html">资源库</a>
+      <a href="/c/">分类</a>
+      <a href="/updates/">更新日志</a>
+    </nav>
+    <a class="head-cta" href="/library.html">进入资源库 <span aria-hidden="true">↗</span></a>
+  </div>
+</header>
+<main id="main"><div class="shell detail-shell">
+<nav class="breadcrumbs" aria-label="面包屑"><a href="/">首页</a><span aria-hidden="true">/</span><a href="/library.html">资源库</a><span aria-hidden="true">/</span><a href="/c/frontier.html">前沿追踪</a><span aria-hidden="true">/</span><a href="/items/i-1dgrxtw.html">OpenSSH 默认密钥改 ECDSA P-384——ssh-keygen 不加参数不再生成 Ed25519，签名首选后量子混合算法</a></nav>
+<article class="detail-wrap">
+  <header class="detail-hero">
+    <div class="detail-kicker"><a href="/c/frontier.html">前沿追踪</a><span>AI 资讯与技术周刊</span><em>MEMORI DETAIL / 003</em></div>
+    <h1>OpenSSH 默认密钥改 ECDSA P-384——ssh-keygen 不加参数不再生成 Ed25519，签名首选后量子混合算法</h1>
+    <p class="detail-summary">OpenSSH 开发树三天连改三处加密默认：ssh-keygen 不加参数不再生成 Ed25519，改成 ECDSA P-384，签名偏好也把后量子混合算法排到了第一位。</p>
+    <div class="detail-meta">
+      <span class="status status-ok">有效</span>
+      <span>12-06 · 中午</span>
+      <span>高热度</span>
+      
+      <a href="https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8" target="_blank" rel="noopener noreferrer">原始来源 ↗</a>
+    </div>
+  </header>
+  <figure class="detail-cover">
+  <img src="https://opengraph.githubassets.com/d56e23d470abcdd8daf4f01d75a0b1e6abfb5b078bf445023dfdb45da1b868c7/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8" alt="OpenSSH 默认密钥改 ECDSA P-384——ssh-keygen 不加参数不再生成 Ed25519，签名首选后量子混合算法 的官方预览图" loading="eager" fetchpriority="high" decoding="async" referrerpolicy="no-referrer">
+  <figcaption><span>github.com</span></figcaption>
+</figure>
+  <div class="detail-columns">
+    <div class="detail-content"><p class="detail-lead">12 月 3 日提交、12 月 5 日同步到 portable 仓库：OpenSSH 开发树在三天里连改了三处加密默认。ssh-keygen 默认密钥从 Ed25519 改为 ECDSA P-384（384 位）；默认签名偏好把后量子混合算法 ML-DSA-44/Ed25519 排第一、P-384 第二；还新增了 ML-DSA-87/P-384 复合签名支持，不过默认未启用。</p>
+<p>背景是美国政府 12 月 2 日的后量子警告，以及两家 AI 实验室同期公布的加密发现。但要说清楚：OpenSSH 方面并没有确认 Ed25519 已被破解，这次改动是提前换防，不是事后补救。对普通用户来说，影响只在新生成的密钥上，旧密钥照常可用。</p>
+<p>对开发者和运维来说，这次改动的实际影响藏在“默认”两个字里：以后在新机器、新容器、新 CI 环境里不加参数生成的密钥，都会是 P-384 而不是 Ed25519。旧密钥、旧配置都不受影响，已经跑起来的服务不用动。真正要跟的是正式版的发布说明——这些改动还在开发树里，当前最新 10.6p2 并不包含，等它们进了正式版，各发行版再陆续跟进，到时候才是检查自己脚本与文档的时候。个人用户基本不用做什么，等正式版发布说明出来再看也不迟。</p>
+<section class="detail-block detail-highlights">
+      <h2>先看这几点</h2>
+      <ul><li>只影响新生成的密钥，旧密钥、旧配置都不受影响。</li><li>改动尚未进入任何正式发布版，当前最新 10.6p2 不含这些改动。</li><li>ML-DSA-87/P-384 复合签名已加入代码，但默认未启用。</li><li>签名偏好顺序：ML-DSA-44/Ed25519 第一，P-384 第二。</li></ul>
+    </section>
+<section class="detail-block detail-steps">
+      <h2>如果你在用 SSH</h2>
+      <ol><li>不用急着换密钥：旧 Ed25519 密钥继续能用，等正式版发布再说</li><li>新装机器留意默认变化：不加参数生成的将是 P-384 密钥</li><li>关注后续正式版发布说明，确认这三处改动何时落地</li></ol>
+    </section>
+<aside class="detail-callout callout-info">
+      <small>这不是安全事件通报</small>
+      <p>这是一次“默认配置”的调整，不是安全事件通报。真正值得跟的是正式版的发布说明，以及各发行版什么时候把新默认带进来。</p>
+    </aside></div>
+    <aside class="detail-aside">
+      <div class="detail-aside-card">
+        <small>收录信息</small>
+        <strong>前沿追踪 · AI 资讯与技术周刊</strong>
+        <p>12-06 中午批次收录。详情页由结构化内容生成，原始入口和最新限制以来源页为准。</p>
+        <a href="https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8" target="_blank" rel="noopener noreferrer">打开原始来源 ↗</a>
+      </div>
+      <div class="detail-aside-card">
+        <small>同主题继续看</small>
+        <div class="detail-related"><a class="detail-related-card" href="/items/i-pdztzl.html">
+    <small>前沿追踪 · AI 资讯与技术周刊</small>
+    <strong>Anthropic 与 OpenAI 联合声明——AI 发现互联网加密底层数学弱点，两家把后量子迁移提前到 2027 年上半年</strong>
+    <span>12-06 · 高热度</span>
+  </a><a class="detail-related-card" href="/items/i-wumz9n.html">
+    <small>前沿追踪 · AI 资讯与技术周刊</small>
+    <strong>Andon Labs MMM-Bench——三家前沿模型各开 5 家真公司：15 家全亏，零收入的反而排第一</strong>
+    <span>12-06 · 高热度</span>
+  </a><a class="detail-related-card" href="/items/i-1juct69.html">
+    <small>前沿追踪 · 大模型发布</small>
+    <strong>腾讯 Hy4 + HyProver——开源数学模型解出 52 道公开未解难题：1961 年几何难题被攻克，416 条推理轨迹全公开</strong>
+    <span>12-06 · 高热度</span>
+  </a><a class="detail-related-card" href="/items/i-1yzbstq.html">
+    <small>前沿追踪 · AI 资讯与技术周刊</small>
+    <strong>IBM CoFrNets——连分数启发的神经网络开源了：换掉前馈层，参数少 30–50% 性能不降</strong>
+    <span>12-06 · 高热度</span>
+  </a></div>
+        <a class="all-link" href="/c/frontier.html">回到「前沿追踪」分类 <span aria-hidden="true">→</span></a>
+      </div>
+    </aside>
+  </div>
+  <nav class="detail-bottom" aria-label="详情页导航">
+    <a href="/library.html">← 返回资源库</a>
+    <a href="/c/frontier.html">继续看 前沿追踪 →</a>
+  </nav>
+</article>
+</div></main>
+<footer class="site-foot">
+  <div class="shell">
+    <div class="foot-main">
+      <div>
+        <div class="foot-brand">
+          <img src="/logo-light.png" alt="创忆录标志" width="46" height="46">
+          <div><strong>创忆录</strong><small>MEMORI ARCHIVE</small></div>
+        </div>
+        <p>把今天的好资源，存成明天还能用的记忆。免费额度、AI 工具、网页动效、排版、设计、视频与前沿情报，按主题持续归档。</p>
+      </div>
+      <div class="foot-links">
+        <div><strong>站内</strong><a href="/">介绍页</a><a href="/library.html">资源库</a><a href="/c/">分类索引</a><a href="/updates/">更新日志</a><a href="https://creatememori.blog/feed.xml">RSS 订阅</a></div>
+        <div><strong>热门分类</strong><a href="/c/web-motion.html">网页动效</a><a href="/c/ai-workflows.html">AI 实战</a><a href="/c/design-assets.html">设计素材</a><a href="/c/free-resources.html">免费资源</a><a href="/c/frontier.html">前沿追踪</a><a href="/c/video-creation.html">视频创作</a></div>
+        <div><strong>关于</strong><a href="https://github.com/creatememori/creatememori.github.io" target="_blank" rel="noopener noreferrer">GitHub 仓库</a><a href="/library.html#aboutHeading">关于资源库</a><a href="/library.html#allHead">全部条目</a></div>
+      </div>
+    </div>
+    <div class="foot-cats" aria-label="全部分类"><a href="/c/free-resources.html">免费资源</a><a href="/c/web-motion.html">网页动效</a><a href="/c/typography.html">网站设计</a><a href="/c/youtube-topics.html">YouTube 选题</a><a href="/c/frontend-ai.html">前端·AI</a><a href="/c/ai-workflows.html">AI 实战</a><a href="/c/tools.html">黑科技工具</a><a href="/c/video-creation.html">视频创作</a><a href="/c/sci-vis.html">科学可视化</a><a href="/c/learning.html">学习成长</a><a href="/c/design-assets.html">设计素材</a><a href="/c/frontier.html">前沿追踪</a></div>
+    <div class="foot-base"><span>© 2026 创忆录 · MEMORI ARCHIVE</span><span>数据来自资源库 · 分类页与更新日志由构建脚本生成</span></div>
+  </div>
+</footer>
+</body>
+</html>
