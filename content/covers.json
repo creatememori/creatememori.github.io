@@ -9133,5 +9133,155 @@
     "src": "https://nekos.best/api/v2/neko/981d61b6-239e-4556-af64-25994ade3c1f.png",
     "alt": "二次元装饰插图",
     "credit": "装饰插图（来源：nekos.best，SFW）"
+  },
+  "i-1jwffan": {
+    "src": "https://img.itch.zone/aW1nLzMzMzUzNjQwLnBuZw==/original/kHcQ0K.png",
+    "alt": "North Atlantic Dock Pack——免费 3D 渔港码头：22 件道具双风格，商用免费 的官方预览图",
+    "credit": "cor-sys.itch.io"
+  },
+  "i-nikf4q": {
+    "src": "https://img.itch.zone/aW1nLzMzMzEwODUwLnBuZw==/original/kaXmDU.png",
+    "alt": "Lantern Festival Night Market Tileset——180 张免费像素灯会夜市贴图：商用免费、无需署名 的官方预览图",
+    "credit": "reodesuxz.itch.io"
+  },
+  "i-1rhsc8y": {
+    "src": "https://cdn-thumbnails.huggingface.co/social-thumbnails/spaces/IndexTeam/IndexTTS-2.5-Demo.png",
+    "alt": "IndexTTS 2.5——免费开源的声音克隆：5 秒录音克隆声音，情绪与时长都能精确控制，浏览器直接试玩 的官方预览图",
+    "credit": "huggingface.co"
+  },
+  "i-pdztzl": {
+    "src": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+    "alt": "Anthropic 与 OpenAI 联合声明——AI 发现互联网加密底层数学弱点，两家把后量子迁移提前到 2027 年上半年 的官方预览图",
+    "credit": "anthropic.com"
+  },
+  "i-wumz9n": {
+    "src": "https://andonlabs.com/mmm_bench_og.webp",
+    "alt": "Andon Labs MMM-Bench——三家前沿模型各开 5 家真公司：15 家全亏，零收入的反而排第一 的官方预览图",
+    "credit": "andonlabs.com"
+  },
+  "i-1dgrxtw": {
+    "src": "https://opengraph.githubassets.com/d56e23d470abcdd8daf4f01d75a0b1e6abfb5b078bf445023dfdb45da1b868c7/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+    "alt": "OpenSSH 默认密钥改 ECDSA P-384——ssh-keygen 不加参数不再生成 Ed25519，签名首选后量子混合算法 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-rlrya4": {
+    "src": "https://studio.launchloop.tech/og.jpg",
+    "alt": "LaunchLoop Studio——免注册做有出处的无脸纪录片：查资料、写稿、配音、渲染全在浏览器 的官方预览图",
+    "credit": "studio.launchloop.tech"
+  },
+  "i-epg1ho": {
+    "src": "https://opengraph.githubassets.com/b3723142448a38e0ace26c336d944aafd4ecef610f0b5d12ec297e3c1e2ad9eb/preetamvr1595/youtube-autopilot",
+    "alt": "YouTube Autopilot——开源免费的 Claude 插件：一句话把想法变成可上传的 Shorts，全程本地跑 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-1ix407p": {
+    "src": "https://opengraph.githubassets.com/1454a766fcff3ce8f641eb94f239b9412c8117b3442d3a46bf74602608a99f10/Asymptote-Labs/agent-beacon",
+    "alt": "Beacon——开源的编程 Agent 记忆层：20 多个编程工具的会话历史沉淀成可复用的知识，换工具也不丢经验 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-6nbwvd": {
+    "src": "https://hackertutorials.com/og.png",
+    "alt": "Hacker Tutorials——2425 篇 HN 高赞帖串成的 11 门免费动手课：从零手写数据库、编译器、GPT 与操作系统 的官方预览图",
+    "credit": "hackertutorials.com"
+  },
+  "i-1lijsvw": {
+    "src": "https://framerusercontent.com/images/Ttd6Nn6vqZ10row8gbdqkhCumM0.webp",
+    "alt": "La Bolde Vita——德国一人字库：概念展示字体，每款都有一个日常灵感故事 的官方预览图",
+    "credit": "laboldevita.com"
+  },
+  "i-11k64vt": {
+    "src": "https://farsideresearch.com/ebooks/before-you-buy-a-bigger-model/social-3e91453e1e.png",
+    "alt": "《Before You Buy a Bigger Model, Build a Better Harness》——免费电子书：别急着换大模型，先给小模型搭个好 harness 的官方预览图",
+    "credit": "farsideresearch.com"
+  },
+  "i-8j5cn3": {
+    "src": "https://opengraph.githubassets.com/e7fe02f80f156b25b0c292190ce61f5d4ed0d11b96d183cc114d9d8547348786/jundot/omlx/releases/tag/v0.8.5",
+    "alt": "oMLX 0.8.5——Mac 上本地跑大模型的推理服务器：菜单栏管模型、KV 缓存跨内存与 SSD 复用，12 月 4 日新版加 Qwen4 与实验性 Transformers 引擎 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-14a3bo3": {
+    "src": "https://opengraph.githubassets.com/843dd4c83501f2ec8f3d87dc3db7b28b0fa0d96d5b465c36bc705ccd1beeedcb/l0ng-ai/openidea",
+    "alt": "OpenIDEA——开源 Rust 写的 IntelliJ 风格 IDE：自带 MCP 服务器，终端里的 Agent 直接调 IDE 的索引与运行工具 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-18ab48p": {
+    "src": "https://opengraph.githubassets.com/f2d3148fb0cd1eeddaab4ac9d02254c7053a6f7974b418a03f031a40a594d198/eslint/eslint/discussions/21626",
+    "alt": "ESLint 官方发话：为什么不拿 Rust 重写 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-52ang0": {
+    "src": "https://opengraph.githubassets.com/b3723142448a38e0ace26c336d944aafd4ecef610f0b5d12ec297e3c1e2ad9eb/preetamvr1595/youtube-autopilot",
+    "alt": "YouTube Autopilot——开源免费的 Claude 插件：一句话把想法变成可上传的 Shorts，全程本地跑 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-hs7r74": {
+    "src": "https://studio.launchloop.tech/og.jpg",
+    "alt": "LaunchLoop Studio——免注册做有出处的无脸纪录片：查资料、写稿、配音、渲染全在浏览器 的官方预览图",
+    "credit": "studio.launchloop.tech"
+  },
+  "i-1kyywkv": {
+    "src": "https://bolidsystem.ch/wp-content/uploads/2026/07/LogoBaseline.jpg",
+    "alt": "Bolid System——巴黎与纳沙泰尔的年轻字体工作室：10 个字族、170 余款，全套免费试用 的官方预览图",
+    "credit": "bolidsystem.ch"
+  },
+  "i-1lf494y": {
+    "src": "https://yapped.devwithcoffee.com/og.png",
+    "alt": "Yapped——WhatsApp 年度总结自己做：导出的聊天记录在浏览器本地算，谁话多、谁先回、谁被已读不回一清二楚，免费 的官方预览图",
+    "credit": "yapped.devwithcoffee.com"
+  },
+  "i-1il03bg": {
+    "src": "https://imagetoexcel.io/imgs/og/homepage-og.jpg",
+    "alt": "Image to Excel——表格照片、扫描件一键变可编辑 Excel：AI 认表格结构，行列不跑偏，免费额度先试 的官方预览图",
+    "credit": "imagetoexcel.io"
+  },
+  "i-17gzbyv": {
+    "src": "https://img.itch.zone/aW1nLzMzMzE3ODY5LnBuZw==/original/jnfbK3.png",
+    "alt": "Quantum Field——免费浏览器薛定谔方程沙盒：扔概率云、看它坍缩，还能把粒子变成音乐 的官方预览图",
+    "credit": "scitsy.itch.io"
+  },
+  "i-1if9ix8": {
+    "src": "https://cdn-thumbnails.huggingface.co/social-thumbnails/spaces/IndexTeam/IndexTTS-2.5-Demo.png",
+    "alt": "IndexTTS 2.5——免费开源的声音克隆：5 秒录音克隆声音，情绪与时长都能精确控制，浏览器直接试玩 的官方预览图",
+    "credit": "huggingface.co"
+  },
+  "i-1ur970l": {
+    "src": "https://sharewareonsale.com/wp-content/uploads/2026/05/31566-3_01.png?9848",
+    "alt": "ANALOG Video #1 Professional——原价 99.95 美元的复古胶片视频软件，今日免费领终身版 的官方预览图",
+    "credit": "sharewareonsale.com"
+  },
+  "i-c10qbh": {
+    "src": "https://opengraph.githubassets.com/1454a766fcff3ce8f641eb94f239b9412c8117b3442d3a46bf74602608a99f10/Asymptote-Labs/agent-beacon",
+    "alt": "Beacon——开源的编程 Agent 记忆层：20 多个编程工具的会话历史沉淀成可复用的知识，换工具也不丢经验 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-f59kfm": {
+    "src": "https://www.catpassword.com/images/cat-password-social-v2.jpg",
+    "alt": "Cat Password——会动的猫帮你编密码：本地生成不上传，8–48 字符免费调 的官方预览图",
+    "credit": "catpassword.com"
+  },
+  "i-18sxk8p": {
+    "src": "https://oystro.com/assets/images/oystro-og-standard.png",
+    "alt": "Oystro——规约驱动开发 CLI：两道人工关卡加 10 项自动检查，Agent 写代码先锁 spec、再凭测试证据放行 的官方预览图",
+    "credit": "oystro.com"
+  },
+  "i-11c2mx5": {
+    "src": "https://media.softwaregiveaway.co.uk/wp-content/uploads/2025/09/vovsoft-directory-monitor-icon.png",
+    "alt": "Vovsoft Directory Monitor 2.2——文件夹变动实时监控，免费终身授权今天截止 的官方预览图",
+    "credit": "softwaregiveaway.co.uk"
+  },
+  "i-hlpqx5": {
+    "src": "https://taco-rush.pages.dev/cover.jpg",
+    "alt": "Taco Rush——第一人称 90 年代塔可餐厅：15 分钟午餐班全靠代码画，零素材文件 的官方预览图",
+    "credit": "taco-rush.pages.dev"
+  },
+  "i-ssqk7l": {
+    "src": "https://playaura.space/move/assets/og/move-og-1200x630-v4.jpg",
+    "alt": "MOVE——浏览器里直接开打的快节奏射击游戏：three.js + WebGPU 免安装，打开就能玩 的官方预览图",
+    "credit": "playaura.space"
+  },
+  "i-jl7jc": {
+    "src": "https://deevid.galite.io/global_cdn/57flm51d/25a822ac0c10ba21cdb289ec02f91372.jpg",
+    "alt": "Merry Wish——会转的 3D 圣诞许愿树：挂带语音的许愿挂件，圣诞当天解锁 的官方预览图",
+    "credit": "merrywish.net"
   }
 }
