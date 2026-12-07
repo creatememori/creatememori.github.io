@@ -9473,5 +9473,410 @@
     "src": "https://nekos.best/api/v2/neko/f7c357d2-1dc0-446c-9c69-51bcc4c93335.png",
     "alt": "装饰插图",
     "credit": "装饰插图（nekos.best）"
+  },
+  "i-h9m5r": {
+    "src": "https://img.itch.zone/aW1nLzMzMzc3NDQ5LnBuZw==/original/Cv1jzm.png",
+    "alt": "Floating Clockwork Fortress Tileset——177 张免费像素发条要塞贴图：黄铜浮岛、齿轮与蒸汽，商用免费无需署名 的官方预览图",
+    "credit": "reodesuxz.itch.io"
+  },
+  "i-ag90uw": {
+    "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/youtube-logo.width-1600.format-webp.max-1440x810.png",
+    "alt": "YouTube 全 AI 音乐退出订阅分成——纯 AI 歌曲不再分订阅费，歌声仿冒可检测下架 的官方预览图",
+    "credit": "blog.youtube"
+  },
+  "i-6xjljd": {
+    "src": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/allenai/vernier.png",
+    "alt": "Vernier——Ai2 天气降尺度模型：3 公里预报变 100 米精细图，风速误差降 59% 的官方预览图",
+    "credit": "huggingface.co"
+  },
+  "i-1aygouk": {
+    "src": "https://opengraph.githubassets.com/6dd96f419c01909305c99c6a681c61e03bebf39b718d9ef710aea1ebda7960f8/invoke-ai/InvokeAI/releases/tag/v7.0.0",
+    "alt": "InvokeAI 7.0.0——开源生图工具史上最大更新：小部件工作台 + 重写画布 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-8817nj": {
+    "src": "https://plain-form.com/media/pages/home/681eb60f49-1793281734/pf-www-ferronew-home.jpg",
+    "alt": "Plain Form——字库兼出版商：8 个字族各有性格，试用字体免费下载 的官方预览图",
+    "credit": "plain-form.com"
+  },
+  "i-1jtf761": {
+    "src": "https://signalfoundry.com/media/pages/home/79954ae9c7-1659372407/monstertruck_signal_3000px-1200x630-crop.jpg",
+    "alt": "Signal Type Foundry——都柏林一人字库：苏格兰罗马体 Reckham 字重与对比度都能微调，品牌定制字体是主业 的官方预览图",
+    "credit": "signalfoundry.com"
+  },
+  "i-voqq5w": {
+    "src": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F6ppp43kk5inn9mgq6525.png",
+    "alt": "Copilot Fusion 登顶独立编程 Agent 指数：60 分第一，每任务 4.13 美元、约 Claude Code 里 Opus 5.5 的三分之一 的官方预览图",
+    "credit": "dev.to"
+  },
+  "i-365ypw": {
+    "src": "https://img.itch.zone/aW1nLzMzMjEzNTA3LnBuZw==/original/ALmnqm.png",
+    "alt": "PixelCrucible——落沙物理画布：110 多种元素随便画，水火油、核反应堆与煎蛋做饭全在浏览器里实时跑 的官方预览图",
+    "credit": "geckostudiolab.itch.io"
+  },
+  "i-1mbzg60": {
+    "src": "https://3dsolarsystem.online/og-image.jpg?v=508ae4dc",
+    "alt": "3D Solar System——免费 3D 太阳系与天文馆：行星按 VSOP87 落在真实位置，1.66 万颗卫星与 ISS 实时追踪，日食可重演 的官方预览图",
+    "credit": "3dsolarsystem.online"
+  },
+  "i-1kwgfjy": {
+    "src": "https://scene.p10node.org/og.png",
+    "alt": "Scene——158 个电影镜头技法手册：每个技法配小模拟与出处 的官方预览图",
+    "credit": "scene.p10node.org"
+  },
+  "i-1k85j7u": {
+    "src": "https://softwarepatternslexicon.com/images/social/en/guides/go-foundations.56c7165461cd5bfe988c9d1c47412e324e515e99cb6d1f38acbd28c689fc917c.png",
+    "alt": "Go Foundations for Experienced Programmers——488 页免费 Go 入门书：12 月 4 日 1.0.1 版 的官方预览图",
+    "credit": "softwarepatternslexicon.com"
+  },
+  "i-t8o5te": {
+    "src": "https://physicsisawesome.com/img/og-default.jpg",
+    "alt": "Physics Is Awesome——58 个免费互动物理模拟：改个数字，图、答案与每步推导同步更新，11 个单元免注册即玩 的官方预览图",
+    "credit": "physicsisawesome.com"
+  },
+  "i-47hqtl": {
+    "src": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory/opengraph-image",
+    "alt": "Hatchery「Agent 记忆的苦涩教训」——别先提炼事实，让 Agent 直接在原始日志里搜：DolphinBench 85.7%，成本是 Mem0 的二十分之一 的官方预览图",
+    "credit": "hatchery.build"
+  },
+  "i-1lar3nq": {
+    "src": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/42V6UgULK6LEuEAaNNeJ48/35175635fe3644bc50b09cac2bcc52b9/image.png",
+    "alt": "Vercel AI SDK 7.1——Agent 不用等跑完再改：中途就能插话纠正，Codex、Cursor 等 5 个编程助手一并接进来 的官方预览图",
+    "credit": "vercel.com"
+  },
+  "i-10capoj": {
+    "src": "https://opengraph.githubassets.com/6b714cc011eabf0e79e1b00df3116beda47b52dc859541bfdd00969231f06937/vtomito/noedit",
+    "alt": "NoEdit——开源的 AI 视频组装引擎：Agent 一句话出片，3 分钟成片只需 2–4 轮对话 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-hz2rix": {
+    "src": "https://www.ultramock.io/META.jpg?v=2026-11-06",
+    "alt": "Ultramock——浏览器里做 3D 产品图：19 台设备全免费，每周 5 图 1 视频不用绑卡 的官方预览图",
+    "credit": "ultramock.io"
+  },
+  "i-17zma5x": {
+    "src": "https://www.ultramock.io/META.jpg?v=2026-11-06",
+    "alt": "Ultramock——浏览器里做 3D 产品图：19 台设备全免费，每周 5 图 1 视频不用绑卡 的官方预览图",
+    "credit": "ultramock.io"
+  },
+  "i-149ncan": {
+    "src": "https://contentful-images.code.org/hwu8vzk5v0g2/2GCnOMTztJDBzgDCN8T4B3/9dbd36729973b23e8daee3a2847c8fba/Hour_of_AI_opengraph.jpg?fm=webp",
+    "alt": "Hour of AI 2026——175 个免费一小时 AI 入门活动：本周计算机科学教育周正当时 的官方预览图",
+    "credit": "hourofai.org"
+  },
+  "i-14mtcvz": {
+    "src": "https://opengraph.githubassets.com/6b714cc011eabf0e79e1b00df3116beda47b52dc859541bfdd00969231f06937/vtomito/noedit",
+    "alt": "NoEdit——开源的 AI 视频组装引擎：Agent 一句话出片，3 分钟成片只需 2–4 轮对话 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-1mzj9l2": {
+    "src": "https://img.hookclaw.com/s_4h733u1736076y/share.f8aee963bb.png",
+    "alt": "HookClaw——免费测你视频前 3 秒够不够抓人：打分 + 5 种爆款开场 + 9:16 导出 的官方预览图",
+    "credit": "hookclaw.com"
+  },
+  "i-1rpxlox": {
+    "src": "https://opengraph.githubassets.com/764b07b68b8304300190ffbe1032dbdb81d9ce7c7ac7d01dfe7c6d8958b1f60f/satviksinha/dictate",
+    "alt": "Dictate——iPhone 听写键盘：说话变整洁文字，全程本机跑、不上传云端，免费开源 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-1wu5fq9": {
+    "src": "https://opengraph.githubassets.com/c53a4fbfa689c67f46cd5ea867aa45e8f9fb0d10a3f71bcb12bc5a79ecbb8447/andronaft/FileForge",
+    "alt": "FileForge——85 个文件工具全在浏览器本地跑：裁图、压 PDF、转 HEIC 都不用上传，免费开源 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-r5x8k": {
+    "src": "https://sharewareonsale.com/wp-content/uploads/2026/12/submit-3_snap17.png?9848",
+    "alt": "Ashampoo Snap 17——原价截图录屏全能工具，今日免费领终身版 的官方预览图",
+    "credit": "sharewareonsale.com"
+  },
+  "i-6aeuyg": {
+    "src": "https://sharewareonsale.com/wp-content/uploads/2026/12/submit-3_snap17.png?9848",
+    "alt": "Ashampoo Snap 17——原价截图录屏全能工具，今日免费领终身版 的官方预览图",
+    "credit": "sharewareonsale.com"
+  },
+  "i-16gztjk": {
+    "src": "https://spyfolio.tech/opengraph-image",
+    "alt": "Spyfolio——免费盯竞品：两个对手并排比价，每 48 小时邮件报变化 的官方预览图",
+    "credit": "spyfolio.tech"
+  },
+  "i-yimzgp": {
+    "src": "https://repository-images.githubusercontent.com/1466272233/d5c85074-b3c6-47e3-ac51-300e4c0d5cac",
+    "alt": "PiBot——本地优先的 AI 团队桌面应用：Claude Code、Codex 等当队员，群聊分工、手机批危险操作 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-mtiobu": {
+    "src": "https://img.hookclaw.com/s_4h733u1736076y/share.f8aee963bb.png",
+    "alt": "HookClaw——免费测你视频前 3 秒够不够抓人：打分 + 5 种爆款开场 + 9:16 导出 的官方预览图",
+    "credit": "hookclaw.com"
+  },
+  "i-10p16se": {
+    "src": "https://opengraph.githubassets.com/d4204401afbf5d05240f2af2e797cb8c7aa4f7d541f51fbd41043bac07db1cd1/nagisanzenin/nonhuman",
+    "alt": "nonhuman——700 token 的 Agent-first 编码技能：让编程 Agent 少花 18–23% 的 token 账单 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-19zgmxv": {
+    "src": "https://opengraph.githubassets.com/be9059e1cf20c5022a6b523178517da37fd1ef892b65af639c7d3635f8441b2a/duzhenxun/pop-agent",
+    "alt": "pop-agent——编程 Agent 的本地网页工作台：边跑边看推理流，中途随时打断纠正 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-18ni3h6": {
+    "src": "https://fabrickit.org/opengraph-image?fbc8a6c0808fdd5e",
+    "alt": "Fabric Kit——组件像布料、黏液和像素点一样动：日历垂落如布，滑杆捏出一滴 goo 的官方预览图",
+    "credit": "fabrickit.org"
+  },
+  "i-1lugvt3": {
+    "src": "https://sharewareonsale.com/wp-content/uploads/2026/11/ClipFrame-hero.png?9848",
+    "alt": "ClipFrame——长视频一键变竖屏短片：每月 120 分钟 AI 剪辑，导出无水印 的官方预览图",
+    "credit": "sharewareonsale.com"
+  },
+  "i-1pzer86": {
+    "src": "https://www.ghosthack.de/media/81/4e/c1/1793639479/gh-logo.png",
+    "alt": "Ghosthack 圣诞降临日历 2026——每天解锁一个免费音效/采样包，圣诞前天天有 的官方预览图",
+    "credit": "ghosthack.de"
+  },
+  "i-1syv8qf": {
+    "src": "https://newkrok.com/gamer-zone/1200",
+    "alt": "The Long Watch——在外星月球上守反应堆：three.js r187 + WebGPU 的第三人称基地防御射击，手机也能玩 的官方预览图",
+    "credit": "newkrok.com"
+  },
+  "i-11428o0": {
+    "src": "https://nekos.best/api/v2/neko/73a827e8-e019-486f-a765-4c4ac8f9992b.png",
+    "alt": "二次元装饰插图",
+    "credit": "装饰插图（来源：nekos.best，SFW）"
+  },
+  "i-b9fn0f": {
+    "src": "https://nekos.best/api/v2/neko/d675793c-7c9d-44d4-899d-d16459943b97.png",
+    "alt": "二次元装饰插图",
+    "credit": "装饰插图（来源：nekos.best，SFW）"
+  },
+  "i-10rue3d": {
+    "src": "https://nekos.best/api/v2/neko/91e1c6eb-2e9c-4c5f-b8cb-a25baaa0c6e0.png",
+    "alt": "二次元装饰插图",
+    "credit": "装饰插图（来源：nekos.best，SFW）"
+  },
+  "i-25z3q0": {
+    "src": "https://nekos.best/api/v2/neko/ab0e826c-3e69-464c-874e-3e9531f4a423.png",
+    "alt": "二次元装饰插图",
+    "credit": "装饰插图（来源：nekos.best，SFW）"
+  },
+  "i-1su7qq4": {
+    "src": "https://nekos.best/api/v2/neko/dc200bdc-7db2-46b9-bdbd-ccdbe87da6a3.png",
+    "alt": "二次元装饰插图",
+    "credit": "装饰插图（来源：nekos.best，SFW）"
+  },
+  "i-13xzi4q": {
+    "src": "https://nekos.best/api/v2/neko/57d83e6a-64cd-4247-9632-4b060719f055.png",
+    "alt": "二次元装饰插图",
+    "credit": "装饰插图（来源：nekos.best，SFW）"
+  },
+  "i-ay9alb": {
+    "src": "https://image.koreajoongangdaily.com/13007131.jpg?imageId=13007131&x=0&y=9.21&cropw=100&croph=84.87&panox=0&panoy=9.21&panow=100&panoh=84.87&width=1200&height=683",
+    "alt": "三星×谷歌 Intelligent Eyewear——Gemini 智能眼镜 12 月 10 日开售：395 美元起，对标 Meta Ray-Ban 的官方预览图",
+    "credit": "koreajoongangdaily.com"
+  },
+  "i-1xeda49": {
+    "src": "https://img.itch.zone/aW1nLzMzNDIyMDEwLnBuZw==/original/HPUbrs.png",
+    "alt": "North Atlantic Winter Pack——免费 3D 冬季木屋与雪林：39 件资产 204 个模型，可商用 的官方预览图",
+    "credit": "cor-sys.itch.io"
+  },
+  "i-17cus8y": {
+    "src": "https://opengraph.githubassets.com/11ff31c069356ab84f75e5c164c54cc0f008e2d29dfc68211998d561e2413e41/enraidev/lyricsenrai",
+    "alt": "LyricsEnrai——一句 /lyricsenrai 让 Claude Code 拍出 120fps 的 3D 曲面屏代码歌词视频 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-l37pt0": {
+    "src": "https://img.itch.zone/aW1nLzMzMzU2ODU0LnBuZw==/original/cUNmst.png",
+    "alt": "Drowned Archive Vol. 1: Submarine——免费 PSX 潜艇恐怖套件：模块舱室+血渍+音效，可商用 的官方预览图",
+    "credit": "drownedarchive.itch.io"
+  },
+  "i-1skyhg2": {
+    "src": "https://opengraph.githubassets.com/fe1cd9f83a445aef6457e66082a0b6e1487de37f0f75087218b25084e3fc4b0c/RinDig/icm-architect",
+    "alt": "icm-architect——把流程变成文件夹：一个 Agent 顶一个多 Agent 框架，登 GitHub 日榜第 1 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-1pz4pov": {
+    "src": "https://img.itch.zone/aW1nLzMzNDQ0NDI5LmdpZg==/original/Xjvu1Z.gif",
+    "alt": "30 Seamless 2K VFX Masks——免费无缝 2K 特效遮罩：噪波/溶解/焦散，可商用 的官方预览图",
+    "credit": "iampopo.itch.io"
+  },
+  "i-3hxdza": {
+    "src": "https://opengraph.githubassets.com/d2978ef211ed423cd803240fc7eec5ba3a70652024d2a993d44863aa3b9692e1/gelenmedya/rustyfiles",
+    "alt": "rustyfiles——10 万个文件的文件夹 0.1 秒打开：免费开源的 Rust 文件管理器 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-jhhwkf": {
+    "src": "https://opengraph.githubassets.com/1874dec4d5b980f276128fece942f3964b8b7679302c3a235fa93e23aa7e5437/editin-labs/editin-record",
+    "alt": "editin-record——免费开源的 AI 录屏 MCP：跟 Agent 说一句话就录出 60fps 产品演示 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-z6xsrx": {
+    "src": "https://www.sepe.gr/files/rss/22806823_1.jpg",
+    "alt": "Meta Muse Charm——299 美元的 AI 口袋机：不用掏手机就能跟 Muse 对话，今日起进 Meta 门店 的官方预览图",
+    "credit": "sepe.gr"
+  },
+  "i-2ncd56": {
+    "src": "https://learn-git.jrsjackson26.workers.dev/og-image.png",
+    "alt": "Learn Git in the Browser——免费互动 Git 入门课：浏览器里真刀真枪练 Git，面向零基础与非程序员 的官方预览图",
+    "credit": "learn-git.jrsjackson26.workers.dev"
+  },
+  "i-hwb81x": {
+    "src": "https://subqi.com/Logo.png",
+    "alt": "SUBQI Studio——字体工作室自带可调式字体试看墙：字号行距字距随手试排 的官方预览图",
+    "credit": "subqi.com"
+  },
+  "i-90nuuk": {
+    "src": "https://tropicaltype.com/cdn/shop/files/LOGO_5ac00fc1-0ad7-4aad-8293-07c8cf505550.png?crop=center&height=100&v=1655094309&width=100",
+    "alt": "Tropical Type——澳洲一人字库的平价复古展示字：单款十几美元起 的官方预览图",
+    "credit": "tropicaltype.com"
+  },
+  "i-1id30xt": {
+    "src": "https://sciencetinker.com/og/home-91769e3e.jpg",
+    "alt": "Science Tinker——免费理科实验站：13 块开发板面包板模拟 + 27 个 3D 探索器 + 43 个模拟器，免注册即玩 的官方预览图",
+    "credit": "sciencetinker.com"
+  },
+  "i-ygs46w": {
+    "src": "https://mattesontypographics.com/media/site/a03336a46f-1745592636/ybu4n57kinqnqgmrmcxkjloo_26de5e1a06cc1b6135772c8ce4bfd4f5-1200x630-crop-q80.png",
+    "alt": "Matteson Typographics——Open Sans 与 Segoe 设计师的个人字库：Goudy 冷门字体复刻 的官方预览图",
+    "credit": "mattesontypographics.com"
+  },
+  "i-1qofr1o": {
+    "src": "https://www.swissinnovation.academy/content/images/2026/12/Placeholder-cover-3.jpg",
+    "alt": "《What is the Service Designer Mindset》——免费书加课：20 堂短课讲清服务设计师的思维方式 的官方预览图",
+    "credit": "swissinnovation.academy"
+  },
+  "i-19wmemo": {
+    "src": "https://glidepathscience.org/_astro/water-rocket-lab.Bzp-Nlel.png",
+    "alt": "Water Rocket Lab——免费水火箭模拟：调注水量与气压，看推力怎样把 2 升水瓶送上天 的官方预览图",
+    "credit": "glidepathscience.org"
+  },
+  "i-1vetu1n": {
+    "src": "https://tokenharbor.ai/opengraph-image?0795dea213c547bc",
+    "alt": "Token Harbor——免费 AI 模型 API：DeepSeek、MiMo 等轮换模型免费用，免绑卡 的官方预览图",
+    "credit": "tokenharbor.ai"
+  },
+  "i-1hjxqn3": {
+    "src": "https://rohhtype.com/wp-content/uploads/2026/06/rohhtype-social.jpg",
+    "alt": "ROHH Type——克拉科夫一人字库：波兰复古字体与 40 多个字族的动效试看墙 的官方预览图",
+    "credit": "rohhtype.com"
+  },
+  "i-18uqsae": {
+    "src": "https://opengraph.githubassets.com/b423554713734d4a5f8f9968004a26ac3457967544ff57c3023f7e7bcd333bf8/welcome-to-the-sunny-side/misa77",
+    "alt": "misa77——解压比 zstd 快 3 倍的开源压缩库：一次压缩、反复读取的场景用 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-1nv6wiy": {
+    "src": "https://opengraph.githubassets.com/d2978ef211ed423cd803240fc7eec5ba3a70652024d2a993d44863aa3b9692e1/gelenmedya/rustyfiles",
+    "alt": "rustyfiles——10 万个文件的文件夹 0.1 秒打开：免费开源的 Rust 文件管理器 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-10rvhcg": {
+    "src": "https://repository-images.githubusercontent.com/1451867290/71429674-55da-4630-a09d-e4aca77c5271",
+    "alt": "Weavon——Pandoc 的 Rust 平替：8.68MB 单文件，不装 TeX 也能出 PDF 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-wxdp04": {
+    "src": "https://glidepathscience.org/_astro/static-electricity-lab.DXUzJCQS.png",
+    "alt": "Static Electricity Lab——免费静电实验台：摩擦起电、验电器、范德格拉夫，打火花到 3 MV/m 的官方预览图",
+    "credit": "glidepathscience.org"
+  },
+  "i-163zq2b": {
+    "src": "https://opengraph.githubassets.com/1874dec4d5b980f276128fece942f3964b8b7679302c3a235fa93e23aa7e5437/editin-labs/editin-record",
+    "alt": "editin-record——免费开源的 AI 录屏 MCP：跟 Agent 说一句话就录出 60fps 产品演示 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-1z02t36": {
+    "src": "https://tinysfo.com/og-takeoff.jpg",
+    "alt": "Tiny SFO——浏览器里看旧金山机场实时起降：真飞机、真塔台录音的小模型 的官方预览图",
+    "credit": "tinysfo.com"
+  },
+  "i-fpt4f8": {
+    "src": "https://blog.jetbrains.com/wp-content/uploads/2026/12/image-18.png",
+    "alt": "JetBrains Junie Local——16GB 显存跑 50 万上下文：KV 缓存分层卸载，本地编程 Agent 不再怕长对话 的官方预览图",
+    "credit": "blog.jetbrains.com"
+  },
+  "i-5gkj9p": {
+    "src": "https://github.githubassets.com/assets/gist-og-image-54fd7dc0713e.png",
+    "alt": "LLM UI Smells——AI 生成界面的 8 种“AI 味”清单：紫渐变、假遥测、营销腔全中招，贴给 Agent 就能自查 的官方预览图",
+    "credit": "gist.github.com"
+  },
+  "i-kkbiqy": {
+    "src": "https://giveawayoftheday.com/wp-content/uploads/og/2026/03/9212a71106ef9958e4d92f76e8b92fe4.png",
+    "alt": "ThunderSoft PC Optimizer 11.6.0——原价 39.99 美元的电脑清理优化工具，今日免费领终身版 的官方预览图",
+    "credit": "giveawayoftheday.com"
+  },
+  "i-imd0i8": {
+    "src": "https://tokenharbor.ai/opengraph-image?0795dea213c547bc",
+    "alt": "Token Harbor——免费 AI 模型 API：DeepSeek、MiMo 等轮换模型免费用，免绑卡 的官方预览图",
+    "credit": "tokenharbor.ai"
+  },
+  "i-1c5wr5x": {
+    "src": "https://ezcutclips.co.uk/cinematic/img/og.jpg",
+    "alt": "EZcutclips——浏览器里免费剪视频：Lite 永久免费、无水印、1080p 不限量导出 的官方预览图",
+    "credit": "ezcutclips.co.uk"
+  },
+  "i-zrz223": {
+    "src": "https://opengraph.githubassets.com/11ff31c069356ab84f75e5c164c54cc0f008e2d29dfc68211998d561e2413e41/enraidev/lyricsenrai",
+    "alt": "LyricsEnrai——一句 /lyricsenrai 让 Claude Code 拍出 120fps 的 3D 曲面屏代码歌词视频 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-r6bh0n": {
+    "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.width-1300.png",
+    "alt": "Gemini API 会话中改规则——system_input 来了：长对话中途换指令、增减工具，缓存不再作废 的官方预览图",
+    "credit": "blog.google"
+  },
+  "i-umi6sq": {
+    "src": "https://repository-images.githubusercontent.com/1433538793/15b2194d-96c0-4dc5-803b-90d84cab2c40",
+    "alt": "Cubebot——自托管的常驻 AI 团队：每个 Agent 有名字、记忆、工作区和自己的电脑 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-ztv6fg": {
+    "src": "https://opengraph.githubassets.com/938ed20175a5885227942f0d1defb8aca9a3936182662d7428093d26237ba899/Edge0-AI/Edge0",
+    "alt": "Edge0——单块显卡跑 145B 参数本地模型：RTX 5090 上 Agent 解码 121 token/秒 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-1n1bv2v": {
+    "src": "https://repository-images.githubusercontent.com/1441464241/f9986041-d8d6-4e9b-a610-788740b0d24e",
+    "alt": "Hisn——不用 root 的单文件 Linux 沙盒：把编程 Agent 关进带日志的隔离间 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-43c6pu": {
+    "src": "https://mobiusstrip-hologram.netlify.app/M%C3%B6bius%20Strip%20%C2%B7%20Interactive%203D%20WebGL%20Hologram%20by%20Vigneshwaran%20K",
+    "alt": "Mobius Strip——可交互的 3D 莫比乌斯环全息图：单面单边能剪开，拖着转还有 GLSL 火花 的官方预览图",
+    "credit": "mobiusstrip-hologram.netlify.app"
+  },
+  "i-1vxhlnb": {
+    "src": "https://img.itch.zone/aW1nLzMzMjg3NTYyLmpwZw==/original/9zPmZr.jpg",
+    "alt": "HakoniwaCity——输个地名就走进一座 3D 小镇：OpenStreetMap 数据现搭街道楼房，WASD 散步还能跳 的官方预览图",
+    "credit": "takafumina.itch.io"
+  },
+  "i-xgu4ad": {
+    "src": "https://builder.aws.com/og-images/3MyFfnPSX4WndPimxw5NiOI3e5i/en.jpg?d=eyJhdXRob3IiOiJQaWVycmUtWXZlcyBHaWxsaWVyIiwiaGFuZGxlIjoicGdpbGxpZXIiLCJhdmF0YXIiOiJodHRwczovL2F2YXRhcnMuYnVpbGRlcnByb2ZpbGUuYXdzLmRldi8zRVdtUUhaOTA5NlNsbVFMbkhFOHMxV1JxSUgud2VicCIsImhlcm8iOiJodHRwczovL3Byb2QtYXNzZXRzLmNvc21pYy5hd3MuZGV2L2EvM015R3NlTmJMd0FRWEhkczRTcjh2VmRhNW9UL0hlcm8ud2VicCIsImxpa2VzIjoiMjEiLCJjb21tZW50cyI6IjEwIiwibG9jYWxlIjoiZW4ifQ&sig=28f6a6d8cc2516d3",
+    "alt": "AWS Credential Daemon——别再让编程助手读你磁盘上的明文密钥：硬件封存、每次只发短期凭证 的官方预览图",
+    "credit": "builder.aws.com"
+  },
+  "i-2agcam": {
+    "src": "https://forcechains.jkool.dev/force-chains-share.png",
+    "alt": "Force Chains——偏振光下看塑料圆盘里的力链：拖圆盘、拉侧板加压，应力分布实时重排 的官方预览图",
+    "credit": "forcechains.jkool.dev"
+  },
+  "i-pv8ekh": {
+    "src": "https://nekos.best/api/v2/neko/0810dffa-f25c-474e-81c8-52d268c2c896.png",
+    "alt": "二次元装饰插图",
+    "credit": "装饰插图（来源：nekos.best，SFW）"
+  },
+  "i-1hfr80n": {
+    "src": "https://nekos.best/api/v2/neko/fb394b97-4522-4238-ac41-8e852d90e65f.png",
+    "alt": "二次元装饰插图",
+    "credit": "装饰插图（来源：nekos.best，SFW）"
+  },
+  "i-1l4xtpj": {
+    "src": "https://nekos.best/api/v2/neko/42a0603c-8092-428e-9c7b-3d20e9119a3b.png",
+    "alt": "二次元装饰插图",
+    "credit": "装饰插图（来源：nekos.best，SFW）"
+  },
+  "i-crtqci": {
+    "src": "https://nekos.best/api/v2/neko/b133099f-ddca-446a-b795-e914062ad695.png",
+    "alt": "二次元装饰插图",
+    "credit": "装饰插图（来源：nekos.best，SFW）"
   }
 }
