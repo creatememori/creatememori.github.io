@@ -1,5 +1,5 @@
 {
-  "summary": "12 月 3 日发布：Vercel 的 TypeScript Agent 开发套件 AI SDK 7.1，新增运行中转向（steering）：generateText/streamText …",
+  "summary": "Agent 开发套件的新版本：运行中就能插话纠正，还把 Cline、Cursor 等五个编程助手接进同一套 API。",
   "cover": {
     "src": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/42V6UgULK6LEuEAaNNeJ48/35175635fe3644bc50b09cac2bcc52b9/image.png",
     "alt": "Vercel AI SDK 7.1——Agent 不用等跑完再改：中途就能插话纠正，Codex、Cursor 等 5 个编程助手一并接进来 的官方预览图",
@@ -8,44 +8,45 @@
   "blocks": [
     {
       "type": "lead",
-      "text": "12 月 3 日发布：Vercel 的 TypeScript Agent 开发套件 AI SDK 7.1，新增运行中转向（steering）：generateText/streamText 跑着的时候就能插话纠正、排队后续任务，不用等整轮跑完或从头再来；HarnessAgent 新增 Cline、Cursor、fx、GitHub Copilot、Grok Build 五个编程助手适配器，同一套 API 换 harness 不改集成层；模型还能在沙箱里写 JS/TS 编排工具调用（Code Mode），再加类型化决策 experimental_decide 与固定月更节奏。注意：steering、decide、Code Mode 等新 API 多带 experimental_ 前缀，签名后续可能变，建议锁版本；AI SDK 5 支持到 2026 年底结束。"
+      "text": "12 月 3 日，Vercel 发布 AI SDK 7.1，这是它的 TypeScript Agent 开发套件。这一版的核心变化是运行中转向：generateText 与 streamText 跑着的时候就能插话纠正、排队后续任务，不用等整轮跑完或从头再来。HarnessAgent 还新增了 Cline、Cursor、fx、GitHub Copilot、Grok Build 五个编程助手适配器，同一套 API 就能换不同的 harness，不用改集成层。"
     },
     {
       "type": "highlights",
       "title": "先看这几点",
       "items": [
-        "HarnessAgent 新增 Cline、Cursor、fx、GitHub Copilot、Grok Build 五个编程助手适配器，同一套 API 换 harness 不改集成层；",
-        "模型还能在沙箱里写 JS/TS 编排工具调用（Code Mode），再加类型化决策 experimental_decide 与固定月更节奏。",
-        "归类在「前端·AI / 工具与框架动态」，12-07 早收录。",
-        "原始入口在 vercel.com，收录时标记为「有效」。"
+        "运行中转向：generateText/streamText 执行中可插话纠正、排队后续任务。",
+        "HarnessAgent 新增 Cline、Cursor、fx、GitHub Copilot、Grok Build 五个编程助手适配器。",
+        "Code Mode：模型在沙箱里写 JS/TS 编排工具调用。",
+        "新增类型化决策 experimental_decide，版本改为固定月更节奏。"
       ]
     },
     {
       "type": "paragraph",
-      "text": "前端和 AI 的交叉已经不只是在编辑器里补全一行代码。这个分类关注 Agent 如何接进构建、测试、预览和部署，也关注框架、运行时与浏览器能力的新变化。 这条具体落在「工具与框架动态」，不是单独的一条链接，而是放回主题脉络里一起看。"
+      "text": "转向功能解决的是 Agent 开发里一个很实际的痛点：Agent 跑偏了，以前只能等它跑完再纠正，或者干脆从头再来，时间和 token 都白白烧掉。现在中途就能插话，把方向掰回来，后续任务还能先排队。对做长流程 Agent 的人来说，这意味着调试与干预的成本直接降下来了。"
     },
     {
       "type": "paragraph",
-      "text": "适合前端工程师、独立开发者和技术负责人。先判断它解决的是哪一段流程，再看维护成本、团队迁移代价和失败回滚；演示很顺，不等于生产可用。"
+      "text": "适合用 TypeScript 写 Agent 的开发者，以及在项目里接编程助手的团队。已经在用 AI SDK 的人，可以重点看转向与 HarnessAgent 的适配器；还在选型的人，可以拿这一版对照自己的需求，看看同一套 API 换 harness 的能力值不值得引入。"
     },
     {
       "type": "steps",
       "title": "怎么用",
       "items": [
-        "01 先定位它改变的是开发、构建、测试还是部署",
-        "02 看维护者、Issue 活跃度与最小可复现示例",
-        "03 生产接入前准备回滚、权限与成本边界"
+        "去 Vercel 官方博客读 7.1 的完整更新说明。",
+        "在小项目里先试运行中转向，确认插话纠正的实际效果。",
+        "通过 HarnessAgent 的适配器接一个已有的编程助手，对照原有集成。",
+        "升级前锁定版本号，避免后续签名变化影响现有代码。"
       ]
+    },
+    {
+      "type": "paragraph",
+      "text": "固定月更节奏也是这一版值得留意的变化。版本更新有了固定节奏，升级计划就好安排，不用担心突然跳版本带来的变化。Code Mode 让模型在沙箱里写 JS 与 TS 来编排工具调用，等于把一部分编排逻辑交给了模型自己，开发者可以把精力放在更高层的流程设计上。"
     },
     {
       "type": "callout",
       "tone": "warn",
-      "title": "别忽略这一条",
-      "text": "原站的额度、截止时间、可用地区或授权条款可能随时变化。收录状态只能代表整理时的判断，正式使用前请再核对一次原始页面。"
-    },
-    {
-      "type": "paragraph",
-      "text": "如果这条和你的项目相关，建议先把它放进「前端·AI」的待验证清单：先确认原始入口能打开，再用最小成本试一次。需要继续找同类资源时，从详情页右侧的同主题推荐或分类页继续浏览。"
+      "title": "注意",
+      "text": "转向、决策与 Code Mode 等新 API 多带 experimental_ 前缀，签名后续可能变化，建议锁版本使用。另外 AI SDK 5 的支持到 2026 年底结束，还在用 5 的项目要安排升级时间。"
     }
   ]
 }
