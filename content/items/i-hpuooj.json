@@ -1,46 +1,47 @@
 {
-  "summary": "子分类：AI 编程助手。",
-  "blocks": [
-    {
-      "type": "lead",
-      "text": "子分类：AI 编程助手。12 月 6 日登上 Product Hunt：自托管、端到端加密的手机伴侣，Antigravity、Claude Code、Codex 与 OpenCode 的本地 Agent 都能在手机上发消息、预览 localhost 开发服务器（含 DOM 检查与 JS 控制台）、审 git diff、批准改动，还能实时看各家额度。注意：Product Hunt 标价 0 美元；须自托管服务端，数据不走第三方云。"
-    },
-    {
-      "type": "highlights",
-      "title": "先看这几点",
-      "items": [
-        "12 月 6 日登上 Product Hunt：自托管、端到端加密的手机伴侣，Antigravity、Claude Code、Codex 与 OpenCode 的本地 Agent 都能在手机上发消息、预览 localhost 开发服务器（含 DOM 检查与 JS 控制台）、审 git diff、批准改动，还能实时看各家额度。",
-        "注意：Product Hunt 标价 0 美元；",
-        "归类在「AI 实战 / AI 编程助手」，12-07 晚收录。",
-        "原始入口在 producthunt.com，收录时标记为「有效」。"
-      ]
-    },
-    {
-      "type": "paragraph",
-      "text": "这里收的是能动手的 AI：模型、API、Agent 框架、自动化工作流、提示词方法和本地部署方案。每一条尽量保留运行条件、额度、依赖和失败边界。 这条具体落在「AI 编程助手」，不是单独的一条链接，而是放回主题脉络里一起看。"
-    },
-    {
-      "type": "paragraph",
-      "text": "适合独立开发者、内容创作者与小团队。先做最小验证，再谈规模化；涉及数据、隐私和付费调用时，先算清成本与权限，别让一次演示变成长期账单。"
-    },
-    {
-      "type": "steps",
-      "title": "怎么用",
-      "items": [
-        "01 先用最小任务验证输入、输出和失败情况",
-        "02 核对额度、速率限制、数据去向与商用条款",
-        "03 把提示词、模型版本和依赖固定下来再复用"
-      ]
-    },
-    {
-      "type": "callout",
-      "tone": "warn",
-      "title": "别忽略这一条",
-      "text": "原站的额度、截止时间、可用地区或授权条款可能随时变化。收录状态只能代表整理时的判断，正式使用前请再核对一次原始页面。"
-    },
-    {
-      "type": "paragraph",
-      "text": "如果这条和你的项目相关，建议先把它放进「AI 实战」的待验证清单：先确认原始入口能打开，再用最小成本试一次。需要继续找同类资源时，从详情页右侧的同主题推荐或分类页继续浏览。"
-    }
-  ]
+ "summary": "12 月 6 日登 Product Hunt 的手机伴侣：自托管、端到端加密，本地 Agent 发消息、审 diff、批改动全在口袋里。",
+ "cover": {
+  "src": "https://nekos.best/api/v2/neko/a49b3b70-de9e-4d41-a61b-edb57c11bd79.png",
+  "alt": "二次元装饰插图",
+  "credit": "装饰插图（来源：nekos.best，SFW）"
+ },
+ "blocks": [
+  {
+   "text": "HippO 是 12 月 6 日登上 Product Hunt 的手机伴侣：自托管、端到端加密，Antigravity、Claude Code、Codex 与 OpenCode 的本地 Agent 都能在手机上发消息、预览 localhost 开发服务器（含 DOM 检查与 JS 控制台）、审 git diff、批准改动，还能实时看各家额度。",
+   "type": "lead"
+  },
+  {
+   "items": [
+    "手机就是编程助手的遥控器：发消息、审 diff、批改动全在口袋里",
+    "能预览 localhost 开发服务器，含 DOM 检查与 JS 控制台",
+    "实时看各家 Agent 的额度，用超了心里有数",
+    "自托管、端到端加密，数据不走第三方云"
+   ],
+   "title": "先看这几点",
+   "type": "highlights"
+  },
+  {
+   "text": "它值得看，因为它解决的是 Agent 时代的一个真实痛点：代码在电脑上跑，人却不在电脑前。HippO 把“看一眼、批一下”搬到了手机上——出门在外也能审 diff、批改动、看本地预览。对已经让 Agent 跑长任务的人来说，手机上能随时干预，比回家再收拾烂摊子强。",
+   "type": "paragraph"
+  },
+  {
+   "text": "适合让本地 Agent 跑长任务、又经常不在电脑前的开发者。先接一个最常用的 Agent，试一次手机上审 diff 再决定。",
+   "type": "paragraph"
+  },
+  {
+   "items": [
+    "自托管服务端，把 HippO 接进自己的 Antigravity 或 Claude Code",
+    "在手机上打开，试一次发消息、审 diff、批准改动",
+    "再试预览 localhost 开发服务器，看 DOM 检查与控制台是否顺手"
+   ],
+   "title": "怎么用",
+   "type": "steps"
+  },
+  {
+   "text": "Product Hunt 标价 0 美元；须自托管服务端，数据不走第三方云。手机上批改动很方便，但重要改动还是建议回电脑前再看一眼。",
+   "title": "注意",
+   "tone": "warn",
+   "type": "callout"
+  }
+ ]
 }

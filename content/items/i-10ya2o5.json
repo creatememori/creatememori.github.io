@@ -1,46 +1,47 @@
 {
-  "summary": "子分类：效率神器。",
-  "blocks": [
-    {
-      "type": "lead",
-      "text": "子分类：效率神器。12 月 3 日开源、12 月 7 日登 Product Hunt：Synder 自家每天在用的开源软件工厂（MIT），Research、Design、Plan、Implement、Review 五个阶段各跑一个 Claude Code、Codex 或 Gemini CLI 会话，前三阶段产出可读文档，Implement 先写失败测试再写代码、开 PR，评审、修构建、合冲突都包了。注意：须自托管（Docker 一条命令起），模型用量走自己的 Claude、Codex 账号另计费；每阶段都可人工审批或开 Autopilot，PR 仍须真人批准。"
-    },
-    {
-      "type": "highlights",
-      "title": "先看这几点",
-      "items": [
-        "12 月 3 日开源、12 月 7 日登 Product Hunt：Synder 自家每天在用的开源软件工厂（MIT），Research、Design、Plan、Implement、Review 五个阶段各跑一个 Claude Code、Codex 或 Gemini CLI 会话，前三阶段产出可读文档，Implement 先写失败测试再写代码、开 PR，评审、修构建、合冲突都包了。",
-        "注意：须自托管（Docker 一条命令起），模型用量走自己的 Claude、Codex 账号另计费；",
-        "归类在「免费资源 / 效率神器」，12-07 晚收录。",
-        "原始入口在 github.com，收录时标记为「有效」。"
-      ]
-    },
-    {
-      "type": "paragraph",
-      "text": "这里收的是“现在打开还能用”的免费资源：模型额度、API 试用、开源软件、限时课程、设计工具与学生包。不是把“免费”当标题，而是把额度、期限、绑卡要求和失效状态一起写清楚。 这条具体落在「效率神器」，不是单独的一条链接，而是放回主题脉络里一起看。"
-    },
-    {
-      "type": "paragraph",
-      "text": "适合想低成本试新工具、做副业验证或给学生项目找资源的人。看到“限时”先看截止日；看到“免费额度”先看用量上限；重要资料先导出，别把免费当永久。"
-    },
-    {
-      "type": "steps",
-      "title": "怎么用",
-      "items": [
-        "01 先看截止日、是否自动续费、是否需要绑卡",
-        "02 核对免费额度、速率限制、商用条款与地区限制",
-        "03 优先选有官方定价页或文档可查的项目"
-      ]
-    },
-    {
-      "type": "callout",
-      "tone": "warn",
-      "title": "别忽略这一条",
-      "text": "原站的额度、截止时间、可用地区或授权条款可能随时变化。收录状态只能代表整理时的判断，正式使用前请再核对一次原始页面。"
-    },
-    {
-      "type": "paragraph",
-      "text": "如果这条和你的项目相关，建议先把它放进「免费资源」的待验证清单：先确认原始入口能打开，再用最小成本试一次。需要继续找同类资源时，从详情页右侧的同主题推荐或分类页继续浏览。"
-    }
-  ]
+ "summary": "12 月 7 日登 Product Hunt 的开源软件工厂：Research、Design、Plan、Implement、Review 五个阶段各跑一个编程助手会话，工单一进门，评审过的 PR 出来。",
+ "cover": {
+  "src": "https://opengraph.githubassets.com/61b71ca68aa04f1192def76719a364fa35247d19dd4e45b9a4b90318e693220d/SynderAccounting/cruise",
+  "alt": "Cruise——免费开源的软件工厂：工单一进门，评审过的 PR 出来 的官方预览图",
+  "credit": "github.com"
+ },
+ "blocks": [
+  {
+   "text": "Cruise 是 12 月 3 日开源、12 月 7 日登上 Product Hunt 的软件工厂（MIT），Synder 自家每天在用的系统：Research、Design、Plan、Implement、Review 五个阶段各跑一个 Claude Code、Codex 或 Gemini CLI 会话，前三阶段产出可读文档，Implement 先写失败测试再写代码、开 PR，评审、修构建、合冲突都包了。",
+   "type": "lead"
+  },
+  {
+   "items": [
+    "五个阶段各跑一个编程助手会话，像一条小型流水线",
+    "前三阶段产出可读文档，Implement 先写失败测试再写代码、开 PR",
+    "评审、修构建、合冲突都包了，每阶段可人工审批或开 Autopilot",
+    "Synder 自家每天在用，不是只跑过演示的样品"
+   ],
+   "title": "先看这几点",
+   "type": "highlights"
+  },
+  {
+   "text": "它值得看，因为它把“让 Agent 写代码”从单次对话升级成了一条有分工的流水线：研究、设计、计划先出文档，实现再动手，评审单独负责收尾。对已经在用多 Agent 写代码的团队来说，这种结构比“一个 Agent 全包”更容易定位问题出在哪一步。",
+   "type": "paragraph"
+  },
+  {
+   "text": "适合已经在用 Claude Code、Codex 或 Gemini CLI 的开发者与小团队，尤其适合想把重复开发流程固定下来的项目。先在非核心需求上跑一轮，再决定要不要接进主力流程。",
+   "type": "paragraph"
+  },
+  {
+   "items": [
+    "用 Docker 一条命令起一个自托管实例",
+    "挑一个小需求，从 Research 走到 Review 全流程跑一遍",
+    "看前三阶段的文档是否可读、Implement 的测试是否真先失败再通过"
+   ],
+   "title": "怎么用",
+   "type": "steps"
+  },
+  {
+   "text": "须自托管（Docker 一条命令起），模型用量走自己的 Claude、Codex 账号另计费。PR 仍须真人批准——Autopilot 再顺，也别把合入权限交出去。",
+   "title": "注意",
+   "tone": "warn",
+   "type": "callout"
+  }
+ ]
 }
