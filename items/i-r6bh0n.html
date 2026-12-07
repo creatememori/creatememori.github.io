@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="12 月 3 日谷歌官方博客：Gemini API 的 Interactions API 新增 system_input 步骤，公开预览：长跑几十上百轮的 Agent 会话中途可以追加系统指…">
+<meta name="description" content="Gemini API 的 Interactions API 新增 system_input 步骤，公开预览：长跑几十上百轮的 Agent 会话中途可以追加系统指令、增减函数工具，且之前轮次的提示词缓存保持有效。">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="theme-color" content="#0C0B11">
 <link rel="canonical" href="https://creatememori.blog/items/i-r6bh0n.html">
@@ -16,7 +16,7 @@
 <meta property="og:site_name" content="创忆录 MEMORI">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:title" content="Gemini API 会话中改规则——system_input 来了：长对话中途换指令、增减工具，缓存不再作废｜前端·AI · 创忆录">
-<meta property="og:description" content="12 月 3 日谷歌官方博客：Gemini API 的 Interactions API 新增 system_input 步骤，公开预览：长跑几十上百轮的 Agent 会话中途可以追加系统指…">
+<meta property="og:description" content="Gemini API 的 Interactions API 新增 system_input 步骤，公开预览：长跑几十上百轮的 Agent 会话中途可以追加系统指令、增减函数工具，且之前轮次的提示词缓存保持有效。">
 <meta property="og:url" content="https://creatememori.blog/items/i-r6bh0n.html">
 <meta property="og:image" content="https://creatememori.blog/og-cover.png">
 <meta property="og:image:width" content="1200">
@@ -25,9 +25,9 @@
 <meta property="article:published_time" content="2026-12-07T12:00:00+08:00"><meta property="article:modified_time" content="2026-12-07T12:00:00+08:00">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Gemini API 会话中改规则——system_input 来了：长对话中途换指令、增减工具，缓存不再作废｜前端·AI · 创忆录">
-<meta name="twitter:description" content="12 月 3 日谷歌官方博客：Gemini API 的 Interactions API 新增 system_input 步骤，公开预览：长跑几十上百轮的 Agent 会话中途可以追加系统指…">
+<meta name="twitter:description" content="Gemini API 的 Interactions API 新增 system_input 步骤，公开预览：长跑几十上百轮的 Agent 会话中途可以追加系统指令、增减函数工具，且之前轮次的提示词缓存保持有效。">
 <meta name="twitter:image" content="https://creatememori.blog/og-cover.png">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://creatememori.blog/#organization","name":"创忆录 MEMORI","alternateName":"创忆录","url":"https://creatememori.blog/","logo":{"@type":"ImageObject","url":"https://creatememori.blog/logo.png","width":128,"height":128},"sameAs":["https://github.com/creatememori/creatememori.github.io"]},{"@type":"WebSite","@id":"https://creatememori.blog/#website","url":"https://creatememori.blog/","name":"创忆录 MEMORI","alternateName":"创忆录","inLanguage":"zh-CN","potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://creatememori.blog/library.html?q={search_term_string}"},"query-input":"required name=search_term_string"},"publisher":{"@id":"https://creatememori.blog/#organization"}},{"@type":"Article","@id":"https://creatememori.blog/items/i-r6bh0n.html#article","headline":"Gemini API 会话中改规则——system_input 来了：长对话中途换指令、增减工具，缓存不再作废","description":"12 月 3 日谷歌官方博客：Gemini API 的 Interactions API 新增 system_input 步骤，公开预览：长跑几十上百轮的 Agent 会话中途可以追加系统指…","datePublished":"2026-12-07T12:00:00+08:00","dateModified":"2026-12-07T12:00:00+08:00","author":{"@id":"https://creatememori.blog/#organization"},"publisher":{"@id":"https://creatememori.blog/#organization"},"image":"https://creatememori.blog/og-cover.png","mainEntityOfPage":"https://creatememori.blog/items/i-r6bh0n.html","articleSection":"前端·AI","keywords":["前端·AI","工具与框架动态","高"],"isPartOf":{"@id":"https://creatememori.blog/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://creatememori.blog/"},{"@type":"ListItem","position":2,"name":"资源库","item":"https://creatememori.blog/library.html"},{"@type":"ListItem","position":3,"name":"前端·AI","item":"https://creatememori.blog/c/frontend-ai.html"},{"@type":"ListItem","position":4,"name":"Gemini API 会话中改规则——system_input 来了：长对话中途换指令、增减工具，缓存不再作废","item":"https://creatememori.blog/items/i-r6bh0n.html"}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://creatememori.blog/#organization","name":"创忆录 MEMORI","alternateName":"创忆录","url":"https://creatememori.blog/","logo":{"@type":"ImageObject","url":"https://creatememori.blog/logo.png","width":128,"height":128},"sameAs":["https://github.com/creatememori/creatememori.github.io"]},{"@type":"WebSite","@id":"https://creatememori.blog/#website","url":"https://creatememori.blog/","name":"创忆录 MEMORI","alternateName":"创忆录","inLanguage":"zh-CN","potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://creatememori.blog/library.html?q={search_term_string}"},"query-input":"required name=search_term_string"},"publisher":{"@id":"https://creatememori.blog/#organization"}},{"@type":"Article","@id":"https://creatememori.blog/items/i-r6bh0n.html#article","headline":"Gemini API 会话中改规则——system_input 来了：长对话中途换指令、增减工具，缓存不再作废","description":"Gemini API 的 Interactions API 新增 system_input 步骤，公开预览：长跑几十上百轮的 Agent 会话中途可以追加系统指令、增减函数工具，且之前轮次的提示词缓存保持有效。","datePublished":"2026-12-07T12:00:00+08:00","dateModified":"2026-12-07T12:00:00+08:00","author":{"@id":"https://creatememori.blog/#organization"},"publisher":{"@id":"https://creatememori.blog/#organization"},"image":"https://creatememori.blog/og-cover.png","mainEntityOfPage":"https://creatememori.blog/items/i-r6bh0n.html","articleSection":"前端·AI","keywords":["前端·AI","工具与框架动态","高"],"isPartOf":{"@id":"https://creatememori.blog/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://creatememori.blog/"},{"@type":"ListItem","position":2,"name":"资源库","item":"https://creatememori.blog/library.html"},{"@type":"ListItem","position":3,"name":"前端·AI","item":"https://creatememori.blog/c/frontend-ai.html"},{"@type":"ListItem","position":4,"name":"Gemini API 会话中改规则——system_input 来了：长对话中途换指令、增减工具，缓存不再作废","item":"https://creatememori.blog/items/i-r6bh0n.html"}]}]}</script>
 </head>
 <body style="--accent:#2F8F83">
 <a class="skip-link" href="#main">跳到正文</a>
@@ -51,7 +51,7 @@
   <header class="detail-hero">
     <div class="detail-kicker"><a href="/c/frontend-ai.html">前端·AI</a><span>工具与框架动态</span><em>MEMORI DETAIL / 028</em></div>
     <h1>Gemini API 会话中改规则——system_input 来了：长对话中途换指令、增减工具，缓存不再作废</h1>
-    <p class="detail-summary">12 月 3 日谷歌官方博客：Gemini API 的 Interactions API 新增 system_input 步骤，公开预览：长跑几十上百轮的 Agent 会话中途可以追加系统指…</p>
+    <p class="detail-summary">Gemini API 的 Interactions API 新增 system_input 步骤，公开预览：长跑几十上百轮的 Agent 会话中途可以追加系统指令、增减函数工具，且之前轮次的提示词缓存保持有效。</p>
     <div class="detail-meta">
       <span class="status status-ok">有效</span>
       <span>12-07 · 中午</span>
@@ -62,22 +62,21 @@
   </header>
   <div class="detail-art" aria-hidden="true"><span>前端·AI</span><b>工具与框架动态</b><small>ARCHIVE / 028</small></div>
   <div class="detail-columns">
-    <div class="detail-content"><p class="detail-lead">12 月 3 日谷歌官方博客：Gemini API 的 Interactions API 新增 system_input 步骤，公开预览：长跑几十上百轮的 Agent 会话中途可以追加系统指令、增减函数工具，且之前轮次的提示词缓存保持有效——以前要么把新规则塞进用户消息（权重不够、还会被用户模仿），要么重写顶层指令（缓存作废、全量重算）。注意：仅 Gemini 4 系列、走 v1beta 的 Interactions API；每轮限一个 system_input、须紧贴在 user_input 之前；目前只支持自定义函数工具、不支持 MCP 服务工具；改工具不等同于授权，后端仍须自己校验每次调用。</p>
+    <div class="detail-content"><p class="detail-lead">12 月 3 日谷歌官方博客：Gemini API 的 Interactions API 新增 system_input 步骤，公开预览。长跑几十上百轮的 Agent 会话中途可以追加系统指令、增减函数工具，且之前轮次的提示词缓存保持有效——以前要么把新规则塞进用户消息（权重不够，还会被用户模仿），要么重写顶层指令（缓存作废、全量重算）。</p>
 <section class="detail-block detail-highlights">
       <h2>先看这几点</h2>
-      <ul><li>注意：仅 Gemini 4 系列、走 v1beta 的 Interactions API；</li><li>每轮限一个 system_input、须紧贴在 user_input 之前；</li><li>归类在「前端·AI / 工具与框架动态」，12-07 中午收录。</li><li>原始入口在 blog.google，收录时标记为「有效」。</li></ul>
+      <ul><li>会话中途追加系统指令、增减函数工具</li><li>之前轮次的提示词缓存保持有效</li><li>不用再把新规则塞进用户消息</li><li>也不用重写顶层指令导致缓存作废</li></ul>
     </section>
-<p>前端和 AI 的交叉已经不只是在编辑器里补全一行代码。这个分类关注 Agent 如何接进构建、测试、预览和部署，也关注框架、运行时与浏览器能力的新变化。 这条具体落在「工具与框架动态」，不是单独的一条链接，而是放回主题脉络里一起看。</p>
-<p>适合前端工程师、独立开发者和技术负责人。先判断它解决的是哪一段流程，再看维护成本、团队迁移代价和失败回滚；演示很顺，不等于生产可用。</p>
+<p>长会话 Agent 最头疼的是“中途改规则”：任务跑到一半要加一条约束、换一个工具，过去只能二选一——塞进用户消息，模型不一定当回事；重写系统指令，缓存全作废、账单重算。system_input 把系统指令变成会话里的一个正式步骤，规则有了应有的权重，缓存还保住了。对跑几十上百轮的 Agent 来说，这是成本和稳定性双赢。</p>
+<p>适合用 Gemini API 做多轮 Agent 的开发者，尤其是会话长、工具多、规则会中途变的场景：客服 Agent、编码 Agent、长流程自动化都可以看看。</p>
 <section class="detail-block detail-steps">
       <h2>怎么用</h2>
-      <ol><li>01 先定位它改变的是开发、构建、测试还是部署</li><li>02 看维护者、Issue 活跃度与最小可复现示例</li><li>03 生产接入前准备回滚、权限与成本边界</li></ol>
+      <ol><li>确认用的是 Gemini 4 系列，走 v1beta 的 Interactions API</li><li>在需要改规则的那一轮插入 system_input，紧贴在 user_input 之前</li><li>每轮只放一个 system_input，改完确认缓存仍然命中</li><li>改工具后在后端校验每次调用，别把授权交给模型</li></ol>
     </section>
 <aside class="detail-callout callout-warn">
       <small>别忽略这一条</small>
-      <p>原站的额度、截止时间、可用地区或授权条款可能随时变化。收录状态只能代表整理时的判断，正式使用前请再核对一次原始页面。</p>
-    </aside>
-<p>如果这条和你的项目相关，建议先把它放进「前端·AI」的待验证清单：先确认原始入口能打开，再用最小成本试一次。需要继续找同类资源时，从详情页右侧的同主题推荐或分类页继续浏览。</p></div>
+      <p>目前只支持自定义函数工具，不支持 MCP 服务工具；每轮限一个 system_input，且须紧贴在 user_input 之前。改工具不等同于授权，后端仍须自己校验每次调用，别把安全检查省了。</p>
+    </aside></div>
     <aside class="detail-aside">
       <div class="detail-aside-card">
         <small>收录信息</small>
