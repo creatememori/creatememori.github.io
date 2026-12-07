@@ -1,5 +1,10 @@
 {
   "summary": "免费网站，把旧金山机场缩成浏览器里的小模型：真飞机按实时数据起降滑行，还能听塔台录音、看 BART 与 AirTrain 进站，另有电视模式跟拍单架航班与彩蛋收集。",
+  "cover": {
+    "src": "https://tinysfo.com/og-takeoff.jpg",
+    "alt": "Tiny SFO——浏览器里看旧金山机场实时起降：真飞机、真塔台录音的小模型 的官方预览图",
+    "credit": "tinysfo.com"
+  },
   "blocks": [
     {
       "text": "Tiny SFO 是个免费网站，11 月 28 日登 Hacker News Show HN（600+ 分）。它把旧金山机场缩成浏览器里的小模型：真飞机按实时数据起降、滑行，还能听塔台录音、看 BART 与 AirTrain 进站，另有电视模式跟拍单架航班与彩蛋收集。免费免注册，打开就能玩。",

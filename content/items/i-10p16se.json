@@ -1,5 +1,10 @@
 {
   "summary": "子分类：AI 编程助手。",
+  "cover": {
+    "src": "https://opengraph.githubassets.com/d4204401afbf5d05240f2af2e797cb8c7aa4f7d541f51fbd41043bac07db1cd1/nagisanzenin/nonhuman",
+    "alt": "nonhuman——700 token 的 Agent-first 编码技能：让编程 Agent 少花 18–23% 的 token 账单 的官方预览图",
+    "credit": "github.com"
+  },
   "blocks": [
     {
       "type": "lead",

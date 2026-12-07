@@ -1,5 +1,10 @@
 {
   "summary": "12 月 7–11 日计算机科学教育周正当时：CodeAI（原 Code.org）办的 Hour of AI，175 个免费一小时活动，从幼儿园到职场人都能上手：训模型辨海洋垃圾、Minec…",
+  "cover": {
+    "src": "https://contentful-images.code.org/hwu8vzk5v0g2/2GCnOMTztJDBzgDCN8T4B3/9dbd36729973b23e8daee3a2847c8fba/Hour_of_AI_opengraph.jpg?fm=webp",
+    "alt": "Hour of AI 2026——175 个免费一小时 AI 入门活动：本周计算机科学教育周正当时 的官方预览图",
+    "credit": "hourofai.org"
+  },
   "blocks": [
     {
       "type": "lead",

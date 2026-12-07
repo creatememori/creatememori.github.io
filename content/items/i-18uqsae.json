@@ -1,5 +1,10 @@
 {
   "summary": "MIT 开源的 C++ 压缩库，专为“写一次、读很多次”设计：同等压缩率下解压比 zstd 快约 3 倍、比 LZ4 更小更快，12 月 3 日已有独立复测证实。",
+  "cover": {
+    "src": "https://opengraph.githubassets.com/b423554713734d4a5f8f9968004a26ac3457967544ff57c3023f7e7bcd333bf8/welcome-to-the-sunny-side/misa77",
+    "alt": "misa77——解压比 zstd 快 3 倍的开源压缩库：一次压缩、反复读取的场景用 的官方预览图",
+    "credit": "github.com"
+  },
   "blocks": [
     {
       "text": "misa77 是 12 月 3 日登 Hacker News Show HN 的 MIT 开源 C++ 压缩库，专为“写一次、读很多次”设计：同等压缩率下，解压比 zstd 快约 3 倍，比 LZ4 更小更快；12 月 3 日已有独立复测证实。适合打包分发、游戏资源、静态数据这类压缩一次、反复解压的场景。",

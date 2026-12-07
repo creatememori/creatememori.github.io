@@ -1,5 +1,10 @@
 {
   "summary": "独立字库兼出版商：Ferro、Grandmaster、Keyframe、Petit Frère 等 8 个字族，从 24 款的 Ferro 到只有 2 款的 Nostra，各有明确性格；",
+  "cover": {
+    "src": "https://plain-form.com/media/pages/home/681eb60f49-1793281734/pf-www-ferronew-home.jpg",
+    "alt": "Plain Form——字库兼出版商：8 个字族各有性格，试用字体免费下载 的官方预览图",
+    "credit": "plain-form.com"
+  },
   "blocks": [
     {
       "type": "lead",

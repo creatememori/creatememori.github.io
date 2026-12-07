@@ -1,5 +1,10 @@
 {
   "summary": "本周 GitHub 趋势榜上的免费开源 Rust 文件管理器，十万文件文件夹 0.1 秒打开，附标题方向与拍前验证步骤。",
+  "cover": {
+    "src": "https://opengraph.githubassets.com/d2978ef211ed423cd803240fc7eec5ba3a70652024d2a993d44863aa3b9692e1/gelenmedya/rustyfiles",
+    "alt": "rustyfiles——10 万个文件的文件夹 0.1 秒打开：免费开源的 Rust 文件管理器 的官方预览图",
+    "credit": "github.com"
+  },
   "blocks": [
     {
       "text": "rustyfiles 是本周登上 GitHub 趋势榜的免费开源文件管理器（MIT 开源），用 Rust 写成，面向 Windows 与 macOS。它有标签页、双栏、压缩包当文件夹打开、按空格快速预览，号称 10 万个文件的文件夹 0.1 秒打开，小文件复制比系统资源管理器快 17 倍，全程本地运行、不上传数据。",

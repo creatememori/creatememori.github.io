@@ -1,5 +1,10 @@
 {
   "summary": "12 月 3 日上线的免费 React 组件库（MIT），只做布料、抖动像素和黏液三种质感：日历像一块布垂落展开、地图像纸质步行图一样摊开、滑杆捏住会拉出一滴 goo、加载圆环用 1-bit…",
+  "cover": {
+    "src": "https://fabrickit.org/opengraph-image?fbc8a6c0808fdd5e",
+    "alt": "Fabric Kit——组件像布料、黏液和像素点一样动：日历垂落如布，滑杆捏出一滴 goo 的官方预览图",
+    "credit": "fabrickit.org"
+  },
   "blocks": [
     {
       "type": "lead",

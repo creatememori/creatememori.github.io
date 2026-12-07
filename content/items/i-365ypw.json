@@ -1,5 +1,10 @@
 {
   "summary": "12 月 3 日 itch.io 发布：免费落沙物理画布，浏览器直接玩（HTML5）：110 多种元素随便画——水流、油、酸、熔岩、蒸汽按真实热传导互动；",
+  "cover": {
+    "src": "https://img.itch.zone/aW1nLzMzMjEzNTA3LnBuZw==/original/ALmnqm.png",
+    "alt": "PixelCrucible——落沙物理画布：110 多种元素随便画，水火油、核反应堆与煎蛋做饭全在浏览器里实时跑 的官方预览图",
+    "credit": "geckostudiolab.itch.io"
+  },
   "blocks": [
     {
       "type": "lead",

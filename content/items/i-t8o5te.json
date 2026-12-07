@@ -1,5 +1,10 @@
 {
   "summary": "12 月 2 日登 Product Hunt：58 个免费互动物理模拟与计算器，覆盖运动、力、能量、转动、流体、热学、波、光、电与近代物理 11 个单元：改一个数字，图、答案与每步推导同步更…",
+  "cover": {
+    "src": "https://physicsisawesome.com/img/og-default.jpg",
+    "alt": "Physics Is Awesome——58 个免费互动物理模拟：改个数字，图、答案与每步推导同步更新，11 个单元免注册即玩 的官方预览图",
+    "credit": "physicsisawesome.com"
+  },
   "blocks": [
     {
       "type": "lead",

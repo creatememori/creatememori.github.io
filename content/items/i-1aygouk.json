@@ -1,5 +1,10 @@
 {
   "summary": "子分类：AI 资讯与技术周刊。",
+  "cover": {
+    "src": "https://opengraph.githubassets.com/6dd96f419c01909305c99c6a681c61e03bebf39b718d9ef710aea1ebda7960f8/invoke-ai/InvokeAI/releases/tag/v7.0.0",
+    "alt": "InvokeAI 7.0.0——开源生图工具史上最大更新：小部件工作台 + 重写画布 的官方预览图",
+    "credit": "github.com"
+  },
   "blocks": [
     {
       "type": "lead",

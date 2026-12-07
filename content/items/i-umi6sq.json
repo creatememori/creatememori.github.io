@@ -1,5 +1,10 @@
 {
   "summary": "11 月 30 日公开的开源平台（Apache-2.0），把一支有名字、有长期记忆的 AI 团队养在自己的服务器上。",
+  "cover": {
+    "src": "https://repository-images.githubusercontent.com/1433538793/15b2194d-96c0-4dc5-803b-90d84cab2c40",
+    "alt": "Cubebot——自托管的常驻 AI 团队：每个 Agent 有名字、记忆、工作区和自己的电脑 的官方预览图",
+    "credit": "github.com"
+  },
   "blocks": [
     {
       "text": "Cubebot 是一个自托管的常驻 AI 团队平台：每个 Agent 都有名字、长期记忆和自己的工作区，跑在独立的 KVM 虚拟机或容器里，带终端、浏览器和一块可以实时观看的桌面。它不是一次性的聊天助手，而是一支长期在线、持续干活的队伍。",

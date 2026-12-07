@@ -1,5 +1,10 @@
 {
   "summary": "在浏览器里直接剪视频的在线剪辑器，Lite 档永久免费、无水印、1080p 导出不限量。",
+  "cover": {
+    "src": "https://ezcutclips.co.uk/cinematic/img/og.jpg",
+    "alt": "EZcutclips——浏览器里免费剪视频：Lite 永久免费、无水印、1080p 不限量导出 的官方预览图",
+    "credit": "ezcutclips.co.uk"
+  },
   "blocks": [
     {
       "text": "EZcutclips 是 12 月 2 日登 Product Hunt 的在线剪辑器：打开浏览器就能剪，不用装软件。Lite 档永久免费、无水印、1080p 导出不限量，还带转场与文字特效，轻量剪辑够用。",

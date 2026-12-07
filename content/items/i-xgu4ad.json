@@ -1,5 +1,10 @@
 {
   "summary": "AWS 开源的本地守护进程 credsd：把长期密钥封进硬件密钥库，编程助手、MCP 服务器、临时 npx 脚本每次只拿到有时效的短期凭证，拿不到能铸造新凭证的密钥本身。",
+  "cover": {
+    "src": "https://builder.aws.com/og-images/3MyFfnPSX4WndPimxw5NiOI3e5i/en.jpg?d=eyJhdXRob3IiOiJQaWVycmUtWXZlcyBHaWxsaWVyIiwiaGFuZGxlIjoicGdpbGxpZXIiLCJhdmF0YXIiOiJodHRwczovL2F2YXRhcnMuYnVpbGRlcnByb2ZpbGUuYXdzLmRldi8zRVdtUUhaOTA5NlNsbVFMbkhFOHMxV1JxSUgud2VicCIsImhlcm8iOiJodHRwczovL3Byb2QtYXNzZXRzLmNvc21pYy5hd3MuZGV2L2EvM015R3NlTmJMd0FRWEhkczRTcjh2VmRhNW9UL0hlcm8ud2VicCIsImxpa2VzIjoiMjEiLCJjb21tZW50cyI6IjEwIiwibG9jYWxlIjoiZW4ifQ&sig=28f6a6d8cc2516d3",
+    "alt": "AWS Credential Daemon——别再让编程助手读你磁盘上的明文密钥：硬件封存、每次只发短期凭证 的官方预览图",
+    "credit": "builder.aws.com"
+  },
   "blocks": [
     {
       "text": "credsd 是 AWS 开源的本地守护进程（Apache 2.0），12 月 1 日在 re:Invent 预览、12 月 3 日官方详解。它把长期密钥封进硬件密钥库（macOS 用钥匙串、Linux 用 TPM 2.0），编程助手、MCP 服务器、临时 npx 脚本每次只拿到有时效的短期凭证，拿不到能铸造新凭证的密钥本身；每次取用都记本地审计日志，换密钥须 Touch ID 或 sudo 确认。",

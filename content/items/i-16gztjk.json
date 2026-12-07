@@ -1,5 +1,10 @@
 {
   "summary": "子分类：效率神器。",
+  "cover": {
+    "src": "https://spyfolio.tech/opengraph-image",
+    "alt": "Spyfolio——免费盯竞品：两个对手并排比价，每 48 小时邮件报变化 的官方预览图",
+    "credit": "spyfolio.tech"
+  },
   "blocks": [
     {
       "type": "lead",

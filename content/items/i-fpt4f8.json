@@ -1,5 +1,10 @@
 {
   "summary": "JetBrains 的本地编程助手 Junie Local：用双层 KV 缓存卸载，让 26.4B 参数的 Inkling-2-Mini 在 16GB 显存显卡上跑满 50 万 token 上下文，显存占用从 32K 的 14.8GiB 到 500K 仅涨到 15.5GiB。",
+  "cover": {
+    "src": "https://blog.jetbrains.com/wp-content/uploads/2026/12/image-18.png",
+    "alt": "JetBrains Junie Local——16GB 显存跑 50 万上下文：KV 缓存分层卸载，本地编程 Agent 不再怕长对话 的官方预览图",
+    "credit": "blog.jetbrains.com"
+  },
   "blocks": [
     {
       "text": "Junie Local 是 JetBrains 的本地编程助手，12 月 3 日官方博客介绍了它的运行方案：一套双层 KV 缓存卸载，让 Thinking Machines 的 Inkling-2-Mini（26.4B 参数、3.4B 激活）在 16GB 显存显卡上跑满 50 万 token 上下文；显存占用从 32K 的 14.8GiB 到 500K 仅涨到 15.5GiB，RTX 4090 上 384K 上下文仍有 2679/76 token 每秒。",

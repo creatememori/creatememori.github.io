@@ -1,5 +1,10 @@
 {
   "summary": "一句指令把一首歌做成 120fps 的 3D 曲面屏歌词视频的开源插件，附可用的标题方向与拍前验证步骤。",
+  "cover": {
+    "src": "https://opengraph.githubassets.com/11ff31c069356ab84f75e5c164c54cc0f008e2d29dfc68211998d561e2413e41/enraidev/lyricsenrai",
+    "alt": "LyricsEnrai——一句 /lyricsenrai 让 Claude Code 拍出 120fps 的 3D 曲面屏代码歌词视频 的官方预览图",
+    "credit": "github.com"
+  },
   "blocks": [
     {
       "text": "LyricsEnrai 是 12 月 2 日上线的开源插件与技能（MIT 开源）。装进 Google Antigravity、Claude Code、Cursor 或 Codex 后，一句 /lyricsenrai 就能把一首歌做成 1080×1920、120fps 的 3D 曲面 OLED 屏 VS Code 风格歌词视频，另附 TikTok 60fps 版，还有参考视频克隆模式，可以拆解任意参考片的镜头与配色再复刻。",

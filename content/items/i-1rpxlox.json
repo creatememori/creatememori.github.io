@@ -1,5 +1,10 @@
 {
   "summary": "12 月 1 日登 Hacker News Show HN：免费开源（MIT）的 iPhone 听写键盘，苹果本机语音转写 + 手机里的小模型（Qwen3.5 2B）自动去掉嗯啊、断句排版，…",
+  "cover": {
+    "src": "https://opengraph.githubassets.com/764b07b68b8304300190ffbe1032dbdb81d9ce7c7ac7d01dfe7c6d8958b1f60f/satviksinha/dictate",
+    "alt": "Dictate——iPhone 听写键盘：说话变整洁文字，全程本机跑、不上传云端，免费开源 的官方预览图",
+    "credit": "github.com"
+  },
   "blocks": [
     {
       "type": "lead",

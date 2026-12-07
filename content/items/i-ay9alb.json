@@ -1,5 +1,10 @@
 {
   "summary": "12 月 10 日在美国与韩国开售：三星硬件加谷歌 Gemini 4 Live 的首款 Android XR 消费硬件，约 41 克，语音问答与实时翻译是主打用法。",
+  "cover": {
+    "src": "https://image.koreajoongangdaily.com/13007131.jpg?imageId=13007131&x=0&y=9.21&cropw=100&croph=84.87&panox=0&panoy=9.21&panow=100&panoh=84.87&width=1200&height=683",
+    "alt": "三星×谷歌 Intelligent Eyewear——Gemini 智能眼镜 12 月 10 日开售：395 美元起，对标 Meta Ray-Ban 的官方预览图",
+    "credit": "koreajoongangdaily.com"
+  },
   "blocks": [
     {
       "text": "三星与谷歌合作的 Intelligent Eyewear 将于 12 月 10 日在美国与韩国开售：这是首款面向消费者的 Android XR 硬件，搭载谷歌 Gemini 4 Live，没有镜片显示，重约 41 克，配 1200 万像素摄像头、开放式耳机与四麦克风。",

@@ -1,5 +1,10 @@
 {
   "summary": "一份登上 Hacker News 首页的 Gist 指南，把 AI 生成界面最常见的 8 种毛病逐条点名，每条都讲“为什么模型会这么写”和“怎么改”，末尾附一张出图前自查表。",
+  "cover": {
+    "src": "https://github.githubassets.com/assets/gist-og-image-54fd7dc0713e.png",
+    "alt": "LLM UI Smells——AI 生成界面的 8 种“AI 味”清单：紫渐变、假遥测、营销腔全中招，贴给 Agent 就能自查 的官方预览图",
+    "credit": "gist.github.com"
+  },
   "blocks": [
     {
       "text": "LLM UI Smells 是一份 Gist 指南，12 月 6 日登上 Hacker News 首页（311 分）。它把 AI 生成界面最常见的 8 种毛病逐条点名：等宽小字眉题、文案泄露技术栈、常亮状态乱闪脉冲点、#6366f1 紫渐变极光、卡片套卡片、标题全挂 emoji、“Supercharge”式营销腔，以及矫枉过正的“燕麦米色 + 衬线体”伪精致风；每条都给“为什么模型会这么写”和“怎么改”，末尾附一张出图前自查表。",

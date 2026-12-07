@@ -1,5 +1,10 @@
 {
   "summary": "子分类：AI 编程助手。",
+  "cover": {
+    "src": "https://opengraph.githubassets.com/be9059e1cf20c5022a6b523178517da37fd1ef892b65af639c7d3635f8441b2a/duzhenxun/pop-agent",
+    "alt": "pop-agent——编程 Agent 的本地网页工作台：边跑边看推理流，中途随时打断纠正 的官方预览图",
+    "credit": "github.com"
+  },
   "blocks": [
     {
       "type": "lead",

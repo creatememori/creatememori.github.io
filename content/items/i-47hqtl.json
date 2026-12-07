@@ -1,5 +1,10 @@
 {
   "summary": "12 月 2 日发表、12 月 6 日登上 Hacker News 首页：Hatchery 的研究认为 Agent 记忆不必先抽事实、建向量库或图谱——把每次对话原样存进不可变的 SQLit…",
+  "cover": {
+    "src": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory/opengraph-image",
+    "alt": "Hatchery「Agent 记忆的苦涩教训」——别先提炼事实，让 Agent 直接在原始日志里搜：DolphinBench 85.7%，成本是 Mem0 的二十分之一 的官方预览图",
+    "credit": "hatchery.build"
+  },
   "blocks": [
     {
       "type": "lead",

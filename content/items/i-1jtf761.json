@@ -1,5 +1,10 @@
 {
   "summary": "2012 年创立于纽约、现居都柏林的 Max Phillips 一人字库：零售字体不多但每款都有来头——Reckham 是苏格兰罗马体的“变种”，48 款、字重与对比度双轴可变；",
+  "cover": {
+    "src": "https://signalfoundry.com/media/pages/home/79954ae9c7-1659372407/monstertruck_signal_3000px-1200x630-crop.jpg",
+    "alt": "Signal Type Foundry——都柏林一人字库：苏格兰罗马体 Reckham 字重与对比度都能微调，品牌定制字体是主业 的官方预览图",
+    "credit": "signalfoundry.com"
+  },
   "blocks": [
     {
       "type": "lead",

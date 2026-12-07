@@ -1,5 +1,10 @@
 {
   "summary": "12 月 5 日上架的免费 VFX 遮罩包：30 张 2048×2048 无缝噪波、Voronoi 裂纹、水面焦散与烟雾遮罩，附溶解与 UV 流动 Shader 及 Unity 6 演示场景。",
+  "cover": {
+    "src": "https://img.itch.zone/aW1nLzMzNDQ0NDI5LmdpZg==/original/Xjvu1Z.gif",
+    "alt": "30 Seamless 2K VFX Masks——免费无缝 2K 特效遮罩：噪波/溶解/焦散，可商用 的官方预览图",
+    "credit": "iampopo.itch.io"
+  },
   "blocks": [
     {
       "text": "30 Seamless 2K VFX Masks 是一个 12 月 5 日上架的免费特效遮罩包：30 张 2048×2048 的无缝噪波、Voronoi 裂纹、水面焦散与烟雾遮罩，附带溶解与 UV 流动 Shader，还有一个 Unity 6 演示场景可以直接跑起来看效果。",

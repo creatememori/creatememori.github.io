@@ -1,5 +1,10 @@
 {
   "summary": "年度活动已上线：每天开一格，免费领一个采样包或限时特惠，全部 100% 免版税、可商用，音效、Loop、人声、MIDI 都有，剪视频、做 BGM 都能用；",
+  "cover": {
+    "src": "https://www.ghosthack.de/media/81/4e/c1/1793639479/gh-logo.png",
+    "alt": "Ghosthack 圣诞降临日历 2026——每天解锁一个免费音效/采样包，圣诞前天天有 的官方预览图",
+    "credit": "ghosthack.de"
+  },
   "blocks": [
     {
       "type": "lead",

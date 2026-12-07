@@ -1,5 +1,10 @@
 {
   "summary": "建议标题「Agent 一句话出片！",
+  "cover": {
+    "src": "https://opengraph.githubassets.com/6b714cc011eabf0e79e1b00df3116beda47b52dc859541bfdd00969231f06937/vtomito/noedit",
+    "alt": "NoEdit——开源的 AI 视频组装引擎：Agent 一句话出片，3 分钟成片只需 2–4 轮对话 的官方预览图",
+    "credit": "github.com"
+  },
   "blocks": [
     {
       "type": "lead",

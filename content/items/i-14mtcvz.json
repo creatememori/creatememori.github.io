@@ -1,5 +1,10 @@
 {
   "summary": "12 月 3 日发布（Apache-2.0 开源）：AI Agent 只写一份 edit_spec.json 蓝图、跑 schema/preview/render/patch 四条命令就能出…",
+  "cover": {
+    "src": "https://opengraph.githubassets.com/6b714cc011eabf0e79e1b00df3116beda47b52dc859541bfdd00969231f06937/vtomito/noedit",
+    "alt": "NoEdit——开源的 AI 视频组装引擎：Agent 一句话出片，3 分钟成片只需 2–4 轮对话 的官方预览图",
+    "credit": "github.com"
+  },
   "blocks": [
     {
       "type": "lead",

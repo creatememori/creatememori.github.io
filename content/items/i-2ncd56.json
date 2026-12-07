@@ -1,5 +1,10 @@
 {
   "summary": "在仿 VS Code 的浏览器编辑器里直接敲真实 Git 命令的免费互动课，从建仓库讲到分支与合并冲突。",
+  "cover": {
+    "src": "https://learn-git.jrsjackson26.workers.dev/og-image.png",
+    "alt": "Learn Git in the Browser——免费互动 Git 入门课：浏览器里真刀真枪练 Git，面向零基础与非程序员 的官方预览图",
+    "credit": "learn-git.jrsjackson26.workers.dev"
+  },
   "blocks": [
     {
       "text": "Learn Git in the Browser 是 12 月 5 日登上 Hacker News 的免费互动 Git 入门课。它在仿 VS Code 的浏览器编辑器里让你直接敲真实 Git 命令，从建仓库、提交讲到分支与合并冲突，每步配挑战，提交图实时更新。完全免费、免安装免注册，MIT 开源。",

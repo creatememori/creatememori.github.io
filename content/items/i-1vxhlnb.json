@@ -1,5 +1,10 @@
 {
   "summary": "输个地名就按 OpenStreetMap 的道路与建筑轮廓现搭一座 3D 小镇，WASD 散步、Shift 跑、空格跳，还能改昼夜。",
+  "cover": {
+    "src": "https://img.itch.zone/aW1nLzMzMjg3NTYyLmpwZw==/original/9zPmZr.jpg",
+    "alt": "HakoniwaCity——输个地名就走进一座 3D 小镇：OpenStreetMap 数据现搭街道楼房，WASD 散步还能跳 的官方预览图",
+    "credit": "takafumina.itch.io"
+  },
   "blocks": [
     {
       "text": "HakoniwaCity 是 12 月 4 日登 three.js 论坛的开源 Three.js 项目：输个地名，就按 OpenStreetMap 的道路与建筑轮廓现搭一座 3D 小镇，WASD 或方向键散步、Shift 跑、空格跳，还能改昼夜，自带动画 GLB 角色。",

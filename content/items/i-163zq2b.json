@@ -1,5 +1,10 @@
 {
   "summary": "把产品演示交给 Agent 演一遍、存成脚本，再由它以 60fps 稳稳重录一遍的开源录屏工具；同一脚本改版后可直接重录。",
+  "cover": {
+    "src": "https://opengraph.githubassets.com/1874dec4d5b980f276128fece942f3964b8b7679302c3a235fa93e23aa7e5437/editin-labs/editin-record",
+    "alt": "editin-record——免费开源的 AI 录屏 MCP：跟 Agent 说一句话就录出 60fps 产品演示 的官方预览图",
+    "credit": "github.com"
+  },
   "blocks": [
     {
       "text": "editin-record 是 11 月 30 日登 Product Hunt 的开源录屏工具（MIT）。你告诉 Claude 或 Cursor 想展示什么，Agent 先走一遍操作流程并存成脚本，editin-record 再按脚本以 60fps 回放录制：光标平滑移动、点击处自动放大，还能一键导出 9:16 竖版。",

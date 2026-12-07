@@ -1,5 +1,10 @@
 {
   "summary": "一个 API 调多个大模型的服务：免费档 0 美元/月、免绑卡，7 天滚动重置免费额度，走 OpenAI 兼容接口。",
+  "cover": {
+    "src": "https://tokenharbor.ai/opengraph-image?0795dea213c547bc",
+    "alt": "Token Harbor——免费 AI 模型 API：DeepSeek、MiMo 等轮换模型免费用，免绑卡 的官方预览图",
+    "credit": "tokenharbor.ai"
+  },
   "blocks": [
     {
       "text": "Token Harbor 是一个 API 调多个大模型的服务：免费档 0 美元/月、不用绑卡，7 天滚动重置的免费额度，可用 DeepSeek V4.1 Flash、MiMo V2.6 Flash 与 Rudder 等轮换模型，走 OpenAI 兼容接口。",

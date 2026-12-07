@@ -1,5 +1,10 @@
 {
   "summary": "免费开源的 Pandoc 平替：8.68MB 单文件读 52 种格式、写 77 种，与 Pandoc 3.14 的一致性 99.93%，内置 PDF 引擎，不装 TeX 就能把 Markdown 转 PDF。",
+  "cover": {
+    "src": "https://repository-images.githubusercontent.com/1451867290/71429674-55da-4630-a09d-e4aca77c5271",
+    "alt": "Weavon——Pandoc 的 Rust 平替：8.68MB 单文件，不装 TeX 也能出 PDF 的官方预览图",
+    "credit": "github.com"
+  },
   "blocks": [
     {
       "text": "Weavon 是免费开源（MIT/Apache-2.0）的 Pandoc 平替，12 月 4 日登 Hacker News Show HN（348 分），12 月 6 日发 v0.3.0。8.68MB 单文件，读 52 种格式、写 77 种，与 Pandoc 3.14 的一致性 99.93%；内置 PDF 引擎，不装 TeX 就能把 Markdown 转 PDF，还能导 Word、EPUB，做 RAG 切块与语义 diff。",

@@ -1,5 +1,10 @@
 {
   "summary": "11 月 13 日发布的开源流式 MoE 推理框架（Apache-2.0，1.1 万星）：145B 与 120B 模型从 SSD 流式加载专家权重，单块显卡就能跑。",
+  "cover": {
+    "src": "https://opengraph.githubassets.com/938ed20175a5885227942f0d1defb8aca9a3936182662d7428093d26237ba899/Edge0-AI/Edge0",
+    "alt": "Edge0——单块显卡跑 145B 参数本地模型：RTX 5090 上 Agent 解码 121 token/秒 的官方预览图",
+    "credit": "github.com"
+  },
   "blocks": [
     {
       "text": "Edge0 是一个开源的流式 MoE 推理框架：145B 与 120B 的潜在 MoE 模型从 SSD 流式加载专家权重，不用把全部参数塞进显存，单块 NVIDIA GPU 或一台 Apple Silicon Mac 就能跑起来。它的目标是让超大模型在普通硬件上也能本地运行。",

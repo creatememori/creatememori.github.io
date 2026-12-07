@@ -1,5 +1,10 @@
 {
   "summary": "Three.js + Next.js 做的交互式莫比乌斯环全息实验：单面单边的环能拖着转、能用 3D 剪刀沿中线剪开。",
+  "cover": {
+    "src": "https://mobiusstrip-hologram.netlify.app/M%C3%B6bius%20Strip%20%C2%B7%20Interactive%203D%20WebGL%20Hologram%20by%20Vigneshwaran%20K",
+    "alt": "Mobius Strip——可交互的 3D 莫比乌斯环全息图：单面单边能剪开，拖着转还有 GLSL 火花 的官方预览图",
+    "credit": "mobiusstrip-hologram.netlify.app"
+  },
   "blocks": [
     {
       "text": "Mobius Strip 是 12 月 4 日登 three.js 论坛的交互式莫比乌斯环全息实验，用 Three.js + Next.js 实现：参数化 Darboux 几何画出单面单边的环，拖着转、能用 3D 剪刀沿中线剪开，配 GLSL 火花特效与静态蓝图全息垫。",

@@ -1,5 +1,10 @@
 {
   "summary": "子分类：AI 资讯与技术周刊。",
+  "cover": {
+    "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/youtube-logo.width-1600.format-webp.max-1440x810.png",
+    "alt": "YouTube 全 AI 音乐退出订阅分成——纯 AI 歌曲不再分订阅费，歌声仿冒可检测下架 的官方预览图",
+    "credit": "blog.youtube"
+  },
   "blocks": [
     {
       "type": "lead",

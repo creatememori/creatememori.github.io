@@ -1,5 +1,10 @@
 {
   "summary": "11 月 30 日登上 Show HN 的开源沙盒（Apache-2.0，当前 0.7.1 版）：不用 root，也不用守护进程，就能把编程 Agent 关进带日志的隔离间。",
+  "cover": {
+    "src": "https://repository-images.githubusercontent.com/1441464241/f9986041-d8d6-4e9b-a610-788740b0d24e",
+    "alt": "Hisn——不用 root 的单文件 Linux 沙盒：把编程 Agent 关进带日志的隔离间 的官方预览图",
+    "credit": "github.com"
+  },
   "blocks": [
     {
       "text": "Hisn 是一个给编程 Agent 用的 Linux 沙盒：单个二进制文件，不用守护进程也不用 root，用命名空间、seccomp 与 Landlock 把每次 Agent 任务关进独立的会话里。Agent 在里面改代码、跑命令，外面的系统不受牵连。",

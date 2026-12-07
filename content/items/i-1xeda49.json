@@ -1,5 +1,10 @@
 {
   "summary": "12 月 6 日上架的免费 3D 包：可走入的原木小屋、石砌壁炉、雪松雪林与模块化雪地，写实与卡通双风格一一对应，Unity、Godot、Unreal、Blender 通用。",
+  "cover": {
+    "src": "https://img.itch.zone/aW1nLzMzNDIyMDEwLnBuZw==/original/HPUbrs.png",
+    "alt": "North Atlantic Winter Pack——免费 3D 冬季木屋与雪林：39 件资产 204 个模型，可商用 的官方预览图",
+    "credit": "cor-sys.itch.io"
+  },
   "blocks": [
     {
       "text": "North Atlantic Winter Pack 是一个 12 月 6 日上架的免费 3D 冬季场景包：可走入的原木小屋、石砌壁炉、雪松雪林与模块化雪地，39 件资产、204 个模型，写实与卡通两种风格一一对应，Unity、Godot、Unreal、Blender 都能用。",

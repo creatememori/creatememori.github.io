@@ -1,5 +1,10 @@
 {
   "summary": "子分类：AI 工作流自动化。",
+  "cover": {
+    "src": "https://repository-images.githubusercontent.com/1466272233/d5c85074-b3c6-47e3-ac51-300e4c0d5cac",
+    "alt": "PiBot——本地优先的 AI 团队桌面应用：Claude Code、Codex 等当队员，群聊分工、手机批危险操作 的官方预览图",
+    "credit": "github.com"
+  },
   "blocks": [
     {
       "type": "lead",

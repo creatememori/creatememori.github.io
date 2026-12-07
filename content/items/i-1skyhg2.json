@@ -1,5 +1,10 @@
 {
   "summary": "12 月 5 日登 GitHub 日榜第 1、单日新增 2464 星：免费开源（MIT）的 Agent Skill，把任意流程变成编号文件夹加 Markdown 文件，一个 Agent 就能按文件办事。",
+  "cover": {
+    "src": "https://opengraph.githubassets.com/fe1cd9f83a445aef6457e66082a0b6e1487de37f0f75087218b25084e3fc4b0c/RinDig/icm-architect",
+    "alt": "icm-architect——把流程变成文件夹：一个 Agent 顶一个多 Agent 框架，登 GitHub 日榜第 1 的官方预览图",
+    "credit": "github.com"
+  },
   "blocks": [
     {
       "text": "icm-architect 是一个免费开源（MIT）的 Agent Skill：它把任意流程、想法或问题设计成一个 ICM 工作区——编号文件夹管顺序，Markdown 文件存状态，一个 Agent 按文件办事，就能顶一个多 Agent 框架。12 月 5 日它登上 GitHub 日榜第 1，单日新增 2464 星。",

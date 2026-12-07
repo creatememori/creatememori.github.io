@@ -1,5 +1,10 @@
 {
   "summary": "12 月 6 日登 Hacker News：158 个电影技法按 11 组编排——景别、机位、运动、镜头、光线、剪辑与声音，每个技法配小模拟、用途说明与试拍建议，还能按想让观众感受到的情绪反…",
+  "cover": {
+    "src": "https://scene.p10node.org/og.png",
+    "alt": "Scene——158 个电影镜头技法手册：每个技法配小模拟与出处 的官方预览图",
+    "credit": "scene.p10node.org"
+  },
   "blocks": [
     {
       "type": "lead",

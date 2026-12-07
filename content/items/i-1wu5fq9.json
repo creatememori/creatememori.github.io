@@ -1,5 +1,10 @@
 {
   "summary": "12 月 7 日登 Hacker News Show HN：免费开源（MIT）的本地文件工具箱，85 个工具全在浏览器里跑——裁图、压缩、转格式（含 iPhone 的 HEIC）、合并拆分 …",
+  "cover": {
+    "src": "https://opengraph.githubassets.com/c53a4fbfa689c67f46cd5ea867aa45e8f9fb0d10a3f71bcb12bc5a79ecbb8447/andronaft/FileForge",
+    "alt": "FileForge——85 个文件工具全在浏览器本地跑：裁图、压 PDF、转 HEIC 都不用上传，免费开源 的官方预览图",
+    "credit": "github.com"
+  },
   "blocks": [
     {
       "type": "lead",

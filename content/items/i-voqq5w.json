@@ -1,5 +1,10 @@
 {
   "summary": "12 月 4 日 Artificial Analysis 公布 Coding Agent Index v2.1：GitHub Copilot CLI 里的 Copilot Fusion Ma…",
+  "cover": {
+    "src": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F6ppp43kk5inn9mgq6525.png",
+    "alt": "Copilot Fusion 登顶独立编程 Agent 指数：60 分第一，每任务 4.13 美元、约 Claude Code 里 Opus 5.5 的三分之一 的官方预览图",
+    "credit": "dev.to"
+  },
   "blocks": [
     {
       "type": "lead",

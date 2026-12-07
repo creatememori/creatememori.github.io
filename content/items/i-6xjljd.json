@@ -1,5 +1,10 @@
 {
   "summary": "子分类：大模型发布。",
+  "cover": {
+    "src": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/allenai/vernier.png",
+    "alt": "Vernier——Ai2 天气降尺度模型：3 公里预报变 100 米精细图，风速误差降 59% 的官方预览图",
+    "credit": "huggingface.co"
+  },
   "blocks": [
     {
       "type": "lead",

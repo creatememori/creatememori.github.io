@@ -1,5 +1,10 @@
 {
   "summary": "建议标题「浏览器里做 3D 产品图！",
+  "cover": {
+    "src": "https://www.ultramock.io/META.jpg?v=2026-11-06",
+    "alt": "Ultramock——浏览器里做 3D 产品图：19 台设备全免费，每周 5 图 1 视频不用绑卡 的官方预览图",
+    "credit": "ultramock.io"
+  },
   "blocks": [
     {
       "type": "lead",

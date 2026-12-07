@@ -1,5 +1,10 @@
 {
   "summary": "免费的静电实验台：PVC、玻璃、气球轮流摩擦起电，金箔验电器、法拉第冰桶、纸屑与水流都按真实电荷守恒算，范德格拉夫起电机充到空气击穿极限 3 MV/m 打火花。",
+  "cover": {
+    "src": "https://glidepathscience.org/_astro/static-electricity-lab.DXUzJCQS.png",
+    "alt": "Static Electricity Lab——免费静电实验台：摩擦起电、验电器、范德格拉夫，打火花到 3 MV/m 的官方预览图",
+    "credit": "glidepathscience.org"
+  },
   "blocks": [
     {
       "text": "Static Electricity Lab 是 glidepathscience.org 的免费静电实验台，12 月 1 日发布 v1.4。PVC、玻璃、气球轮流摩擦起电，金箔验电器、法拉第冰桶、纸屑与水流都按真实电荷守恒算；范德格拉夫起电机能充到空气击穿极限 3 MV/m 打出火花，地毯静电与飞机加油 ESD 也有对应场景。带引导讲解、沙盒与虚拟实验，单文件 HTML 可下载离线用，CC BY-NC-SA 许可。",

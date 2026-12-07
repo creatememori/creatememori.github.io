@@ -1,5 +1,10 @@
 {
   "summary": "Gemini API 的 Interactions API 新增 system_input 步骤，公开预览：长跑几十上百轮的 Agent 会话中途可以追加系统指令、增减函数工具，且之前轮次的提示词缓存保持有效。",
+  "cover": {
+    "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.width-1300.png",
+    "alt": "Gemini API 会话中改规则——system_input 来了：长对话中途换指令、增减工具，缓存不再作废 的官方预览图",
+    "credit": "blog.google"
+  },
   "blocks": [
     {
       "text": "12 月 3 日谷歌官方博客：Gemini API 的 Interactions API 新增 system_input 步骤，公开预览。长跑几十上百轮的 Agent 会话中途可以追加系统指令、增减函数工具，且之前轮次的提示词缓存保持有效——以前要么把新规则塞进用户消息（权重不够，还会被用户模仿），要么重写顶层指令（缓存作废、全量重算）。",

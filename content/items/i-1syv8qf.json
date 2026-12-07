@@ -1,5 +1,10 @@
 {
   "summary": "12 月 4 日登 three.js 论坛：第三人称基地防御射击，守一座外星月球上的殖民地反应堆，虫群一波波来袭。",
+  "cover": {
+    "src": "https://newkrok.com/gamer-zone/1200",
+    "alt": "The Long Watch——在外星月球上守反应堆：three.js r187 + WebGPU 的第三人称基地防御射击，手机也能玩 的官方预览图",
+    "credit": "newkrok.com"
+  },
   "blocks": [
     {
       "type": "lead",

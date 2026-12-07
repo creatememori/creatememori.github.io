@@ -1,5 +1,10 @@
 {
   "summary": "告诉 AI 一句话就能录出 60fps 产品演示的免费开源录屏 MCP，附标题方向与拍前验证步骤。",
+  "cover": {
+    "src": "https://opengraph.githubassets.com/1874dec4d5b980f276128fece942f3964b8b7679302c3a235fa93e23aa7e5437/editin-labs/editin-record",
+    "alt": "editin-record——免费开源的 AI 录屏 MCP：跟 Agent 说一句话就录出 60fps 产品演示 的官方预览图",
+    "credit": "github.com"
+  },
   "blocks": [
     {
       "text": "editin-record 是 11 月 30 日登上 Product Hunt 的免费开源录屏 MCP（MIT 开源）。告诉 Claude 或 Cursor 想展示什么，Agent 走一遍流程存成脚本，editin-record 再以 60fps 回放录制：光标平滑移动、点击自动放大，还能一键出 9:16 竖版；同一脚本在 UI 改版后可直接重录。",

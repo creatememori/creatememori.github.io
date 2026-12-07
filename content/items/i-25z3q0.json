@@ -1,5 +1,10 @@
 {
   "summary": "一人经营的展示字体字库：16 款字体每款都有出处——Cassette 源自一把吉他效果器的面板字，Excavate 挖自 1960 年一本 2 美元平装书的手写字，Cluster 是没有一条…",
+  "cover": {
+    "src": "https://nekos.best/api/v2/neko/ab0e826c-3e69-464c-874e-3e9531f4a423.png",
+    "alt": "二次元装饰插图",
+    "credit": "装饰插图（来源：nekos.best，SFW）"
+  },
   "blocks": [
     {
       "type": "lead",

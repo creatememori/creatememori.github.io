@@ -1,5 +1,10 @@
 {
   "summary": "免费的水火箭模拟：调注水量、气压、喷口、质量与发射角，推力按动量流实时算，燃烧过程 25 倍慢放，Fill Optimizer 一扫找出约 30% 的最佳注水量。",
+  "cover": {
+    "src": "https://glidepathscience.org/_astro/water-rocket-lab.Bzp-Nlel.png",
+    "alt": "Water Rocket Lab——免费水火箭模拟：调注水量与气压，看推力怎样把 2 升水瓶送上天 的官方预览图",
+    "credit": "glidepathscience.org"
+  },
   "blocks": [
     {
       "text": "Water Rocket Lab 是 glidepathscience.org 出的免费水火箭模拟，12 月 2 日发布 v1.4。注水量、气压、喷口、质量与发射角都能调，推力按动量流实时算，燃烧过程可以 25 倍慢放看清每一瞬；Fill Optimizer 扫一遍就能找出约 30% 的最佳注水量。带初级与高级引导讲解、自由沙盒、含测量噪声的虚拟实验和打靶预测挑战，单文件 HTML 可下载离线用，CC BY-NC-SA 许可。",

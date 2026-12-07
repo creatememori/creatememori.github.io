@@ -1,5 +1,10 @@
 {
   "summary": "字体工作室的首页就是可交互的字体试看墙，字号行距字距随手调，另有浏览器内矢量排版实验台。",
+  "cover": {
+    "src": "https://subqi.com/Logo.png",
+    "alt": "SUBQI Studio——字体工作室自带可调式字体试看墙：字号行距字距随手试排 的官方预览图",
+    "credit": "subqi.com"
+  },
   "blocks": [
     {
       "text": "SUBQI Studio 是一家字体工作室，官网首页就是一面可交互的字体试看墙：Royal Grande、Rotten Banquet、Kovanov 等字族的字号、行距、字距都能随手调着试排。站内另有浏览器内 FontCanvas 矢量排版实验台，适合看字体试排怎么做得顺手。",

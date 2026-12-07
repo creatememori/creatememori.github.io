@@ -1,5 +1,10 @@
 {
   "summary": "12 月 3 日发布：Vercel 的 TypeScript Agent 开发套件 AI SDK 7.1，新增运行中转向（steering）：generateText/streamText …",
+  "cover": {
+    "src": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/42V6UgULK6LEuEAaNNeJ48/35175635fe3644bc50b09cac2bcc52b9/image.png",
+    "alt": "Vercel AI SDK 7.1——Agent 不用等跑完再改：中途就能插话纠正，Codex、Cursor 等 5 个编程助手一并接进来 的官方预览图",
+    "credit": "vercel.com"
+  },
   "blocks": [
     {
       "type": "lead",

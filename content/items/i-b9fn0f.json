@@ -1,5 +1,10 @@
 {
   "summary": "12 月 6 日上架 FontPicnic：复刻 DEC VT330 终端的像素等宽字体，475 个字符，36KB 单文件 TTF，复古终端与像素风标题直接用。",
+  "cover": {
+    "src": "https://nekos.best/api/v2/neko/d675793c-7c9d-44d4-899d-d16459943b97.png",
+    "alt": "二次元装饰插图",
+    "credit": "装饰插图（来源：nekos.best，SFW）"
+  },
   "blocks": [
     {
       "type": "lead",

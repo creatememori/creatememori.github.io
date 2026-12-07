@@ -1,5 +1,10 @@
 {
   "summary": "12 月 4 日发布 1.0.1 版：写给会写代码、想学 Go 的人的免费教材，488 页、23 章，从值与存储、接口与泛型讲到并发、测试与性能分析，每章先预测再跑代码验证；",
+  "cover": {
+    "src": "https://softwarepatternslexicon.com/images/social/en/guides/go-foundations.56c7165461cd5bfe988c9d1c47412e324e515e99cb6d1f38acbd28c689fc917c.png",
+    "alt": "Go Foundations for Experienced Programmers——488 页免费 Go 入门书：12 月 4 日 1.0.1 版 的官方预览图",
+    "credit": "softwarepatternslexicon.com"
+  },
   "blocks": [
     {
       "type": "lead",

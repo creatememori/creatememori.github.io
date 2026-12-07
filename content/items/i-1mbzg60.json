@@ -1,5 +1,10 @@
 {
   "summary": "12 月 6 日更新：免费 3D 太阳系与天文馆，免注册、无广告：行星按 VSOP87 理论落在真实位置，可切真实比例、任意日期 1800–2200 年；",
+  "cover": {
+    "src": "https://3dsolarsystem.online/og-image.jpg?v=508ae4dc",
+    "alt": "3D Solar System——免费 3D 太阳系与天文馆：行星按 VSOP87 落在真实位置，1.66 万颗卫星与 ISS 实时追踪，日食可重演 的官方预览图",
+    "credit": "3dsolarsystem.online"
+  },
   "blocks": [
     {
       "type": "lead",

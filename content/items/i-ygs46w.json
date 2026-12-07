@@ -1,5 +1,10 @@
 {
   "summary": "设计过 Segoe、Open Sans、Droid 与 Aptos 的 Steve Matteson 在 2020 年自立的字库，主打 Goudy 冷门字体的现代复刻。",
+  "cover": {
+    "src": "https://mattesontypographics.com/media/site/a03336a46f-1745592636/ybu4n57kinqnqgmrmcxkjloo_26de5e1a06cc1b6135772c8ce4bfd4f5-1200x630-crop-q80.png",
+    "alt": "Matteson Typographics——Open Sans 与 Segoe 设计师的个人字库：Goudy 冷门字体复刻 的官方预览图",
+    "credit": "mattesontypographics.com"
+  },
   "blocks": [
     {
       "text": "Matteson Typographics 是字体设计师 Steve Matteson 在 2020 年自立的字库。Matteson 设计过 Segoe、Open Sans、Droid 与 Aptos；这家字库的零售字体多为 Frederic Goudy 冷门字体的现代复刻，如 Open Serif、Provan 等。站内还有 Segoe、丰田、Xbox 定制字体的幕后故事与活版印刷手记。",

@@ -1,5 +1,10 @@
 {
   "summary": "12 月 6 日发布：黄铜、铜、铁、铜绿四套浮空要塞地形，配蒸汽云平台、时钟塔、齿轮机关、13 个角色与 14 种收集物，附 Tiled 配置与精灵表 JSON。",
+  "cover": {
+    "src": "https://img.itch.zone/aW1nLzMzMzc3NDQ5LnBuZw==/original/Cv1jzm.png",
+    "alt": "Floating Clockwork Fortress Tileset——177 张免费像素发条要塞贴图：黄铜浮岛、齿轮与蒸汽，商用免费无需署名 的官方预览图",
+    "credit": "reodesuxz.itch.io"
+  },
   "blocks": [
     {
       "type": "lead",
