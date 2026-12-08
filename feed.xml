@@ -5,10 +5,314 @@
   <link>https://creatememori.blog/updates/</link>
   <description>创忆录每天新增的免费资源、AI 工具、网页动效、设计素材与前沿情报。</description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 07 Dec 2026 12:00:00 GMT</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 00:00:00 GMT</lastBuildDate>
   <generator>MEMORI build-seo</generator>
   <image><url>https://creatememori.blog/logo.png</url><title>创忆录 MEMORI</title><link>https://creatememori.blog/</link></image>
   <atom:link href="https://creatememori.blog/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Vidu S3——生数实时 1080p 视频三件套：数字人、直播改片、代码驱动游戏</title>
+    <link>https://creatememori.blog/items/i-8ri4m8.html</link>
+    <guid isPermaLink="true">https://creatememori.blog/items/i-8ri4m8.html</guid>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    <category>前沿追踪</category>
+    <description><![CDATA[子分类：大模型发布。12 月 7 日发布：生数科技 Vidu S3 一次放出三个模型——S3-Avatar 凭语音与参考图让数字人边聊边动、S3-Editing 在直播流里实时换装换景、S3-Game 由 Agent 写游戏代码、视频模型实时渲染可玩画面；三者共用 130B+ MoE 骨干，号称消费级显卡上实时出 1080p。注意：权重已上 Hugging Face、代码已上 GitHub，但协议把美国、欧盟、英国、韩国列为排除地区，当地使用须书面授权；画质与速度均为论文自述口径，未经第三方实测。]]></description>
+  </item>
+  <item>
+    <title>阿里 HappyWan——Wan 3 接班人：一次生成 45 秒带声视频，70 个参考一次喂齐</title>
+    <link>https://creatememori.blog/items/i-4t86w4.html</link>
+    <guid isPermaLink="true">https://creatememori.blog/items/i-4t86w4.html</guid>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    <category>前沿追踪</category>
+    <description><![CDATA[子分类：大模型发布。12 月 7 日上线：阿里 HappyWan（曾被传为 Wan 4）接替 Wan 3，文生/图生/参考生视频、剪辑与续写一次最长 45 秒、1080p，带原生对白、音乐与音效，一次最多挂 70 个参考（50 图 + 10 视频 + 10 音频）锁定角色、场景与声音；已上 fal、Runway 与阿里 Model Studio。注意：按秒计费，1080p 每秒 0.20 美元、45 秒约 9 美元，fal 首周半价至 12 月 14 日；剪辑与续写会把输入与输出时长分开计费，改片比新生成更贵。]]></description>
+  </item>
+  <item>
+    <title>Cohere Transcribe 2——开源语音转写新标杆：2B 与 450M 双版本，词级时间戳</title>
+    <link>https://creatememori.blog/items/i-11rg33.html</link>
+    <guid isPermaLink="true">https://creatememori.blog/items/i-11rg33.html</guid>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    <category>前沿追踪</category>
+    <description><![CDATA[子分类：大模型发布。12 月 7 日发布：Cohere Transcribe 2 与 Transcribe 2 Nano（2B / 450M），Apache 2.0 开源，14 种语言、词级时间戳（10 毫秒精度）、自动语种识别与逐字/净化两种转写模式；2B 版登顶 Hugging Face 开源 ASR 榜，7 个英文公开数据集平均词错率 4.39%，Nano 版仅 450M 参数、准确率仍胜过上一代。注意：与微软 12 月 4 日已分享的 MAI Transcribe 2.5 是不同产品；榜单分数为 Cohere 官方口径，未经独立验证。]]></description>
+  </item>
+  <item>
+    <title>Legible Sans——混搭 Roboto 的易读无衬线：窄字母加宽防认错，OFL 商用免费</title>
+    <link>https://creatememori.blog/items/i-19z8gk1.html</link>
+    <guid isPermaLink="true">https://creatememori.blog/items/i-19z8gk1.html</guid>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    <category>设计素材</category>
+    <description><![CDATA[12 月 7 日上架 FontPicnic：把 Roboto 与 Roboto Mono 混搭的无衬线字体，窄字母 i、j、l、t 取等宽造型加宽、宽字母略收，I/l/1 与 0/O 各有不同形状，小字号界面与正文直接用；Regular、Medium、Bold 三字重，924 个字符。SIL OFL 1.1 协议，商用、嵌入与改版都可用。注意：作者说明尚未经过读者实测，易读性为基于研究的推测，非实测结论；只有三个静态字重，无斜体。]]></description>
+  </item>
+  <item>
+    <title>Vigil Serif——八档字重免费衬线：Vollkorn 衍生，OFL 商用免费</title>
+    <link>https://creatememori.blog/items/i-sjtzh4.html</link>
+    <guid isPermaLink="true">https://creatememori.blog/items/i-sjtzh4.html</guid>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    <category>设计素材</category>
+    <description><![CDATA[12 月 7 日上架 FontPicnic：Vollkorn 衍生的免费衬线体，200 到 900 共八档字重、各带斜体，16 个文件，1256 个字符，正文与标题都够用。SIL OFL 1.1 协议，商用、嵌入与改版都可用。注意：为拉丁字符集，无中文。]]></description>
+  </item>
+  <item>
+    <title>CyberHUD——16 个免费科幻像素图标：三套霓虹配色，PNG+SVG，CC0 商用</title>
+    <link>https://creatememori.blog/items/i-133ab2h.html</link>
+    <guid isPermaLink="true">https://creatememori.blog/items/i-133ab2h.html</guid>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    <category>设计素材</category>
+    <description><![CDATA[12 月 8 日发布：16 个 16×16 科幻/赛博朋克像素图标（芯片、激光枪、能量盾、雷达、机器人、无人机等），青、绯红、终端绿三套霓虹配色，16×16 与 64×64 PNG 加可缩放 SVG，另附即切精灵表，共 144+ 个文件。免费下载（Pay What You Want，可 0 元）、CC0 协议，商用无需署名。注意：完整版 48 图标 Pro 包与 HUD 套件另售 2 美元，本包 16 个图标完整免费。]]></description>
+  </item>
+  <item>
+    <title>Chill Type——萨尔茨堡一人字库：4 个字族个个有性格，12 月新字 Scepter 刚发布</title>
+    <link>https://creatememori.blog/items/i-dsswjg.html</link>
+    <guid isPermaLink="true">https://creatememori.blog/items/i-dsswjg.html</guid>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    <category>网站设计</category>
+    <description><![CDATA[2024 年创立于奥地利萨尔茨堡的 Vedad Siljak 一人字库：全站只有 4 个字族——Chill Sans 16 款、Bufano 斜体带花饰大写、Sektor 源自东德水彩厂标志的巨石衬线，2026 年 12 月新字 Scepter 把雕刻字的笔画末端做成喇叭口。站内每款字体都能在线改例句、开关 OpenType 特性试排，试用字体免费下载，适合看小字库怎么做少而精的目录。]]></description>
+  </item>
+  <item>
+    <title>Arillatype——马拉加字体工作室：给西甲定制过字体，试看墙能随手调字距行距</title>
+    <link>https://creatememori.blog/items/i-zfqcxp.html</link>
+    <guid isPermaLink="true">https://creatememori.blog/items/i-zfqcxp.html</guid>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    <category>网站设计</category>
+    <description><![CDATA[西班牙马拉加的字体工作室：为西甲 LALIGA 定制过官方字体，零售目录支持拉丁、西里尔、阿拉伯等多文种扩展；首页就是字体试看墙，Royal Grande、Rotten Banquet 等字族的字号、行距、字距都能随手调。另有 LAB 实验栏目探索非常规字母造型，全部字体都可免费下载字符集受限的试用版，适合看字体试排与多文种怎么做。]]></description>
+  </item>
+  <item>
+    <title>Fincker Font Cuisine——法国设计师的一人字库：做字体像做菜，11 个字族字重齐全</title>
+    <link>https://creatememori.blog/items/i-mnhmwc.html</link>
+    <guid isPermaLink="true">https://creatememori.blog/items/i-mnhmwc.html</guid>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    <category>网站设计</category>
+    <description><![CDATA[法国设计师 Julien Fincker 2019 年创立的一人字库：品牌就叫“字体厨房”，把做字体比作做菜——细节都在火候里；11 个字族从 35 欧元起，Nestor、Marblis、Royalis 等多为 10 字重 20 款的完整家族，另有木刻与活版印刷工作坊手记。站内提供免费试用字体下载，适合找气质干净、字重齐全的正文与标题字体。]]></description>
+  </item>
+  <item>
+    <title>Visited Links Are Purple——已访问链接为什么是紫色：一段被浏览器“阉割”的排版史</title>
+    <link>https://creatememori.blog/items/i-1jxib3r.html</link>
+    <guid isPermaLink="true">https://creatememori.blog/items/i-1jxib3r.html</guid>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    <category>网站设计</category>
+    <description><![CDATA[2026 年 11 月 16 日发表的设计随笔：作者 David Bushell 被问到还用不用 :visited 后，干脆把正文已访问链接染成紫色，并考证了维基百科、MDN、GOV.UK 为何至今保留这套蓝紫区分，以及 WCAG 2.2 为何特批“只用颜色区分已访问链接”可以不计对比度。还讲到 :visited 曾被用来嗅探浏览记录、浏览器如今只允许改颜色的历史，适合做链接样式时翻一翻。]]></description>
+  </item>
+  <item>
+    <title>Orbital Traffic——免费 3D 卫星追踪：2600 多颗卫星各有手写档案，连间谍卫星的故事都有，还能看星链列车过顶提醒</title>
+    <link>https://creatememori.blog/items/i-si7klz.html</link>
+    <guid isPermaLink="true">https://creatememori.blog/items/i-si7klz.html</guid>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    <category>科学可视化</category>
+    <description><![CDATA[12 月 4 日上线：免费 3D 卫星追踪，1.9 万多颗在轨物体实时位置全在本机算出；2600 多颗卫星各有手写档案——是干什么的、谁发射的、为什么上天，连间谍卫星的故事都有；还能看星链与柯伊伯列车过顶提醒、ISS 与天宫实时位置和在轨人员、近距离交会与再入预报。注意：浏览器直接玩、免费；另有 iPhone 应用]]></description>
+  </item>
+  <item>
+    <title>Equation Motion——免费 3D 方程图：波、轨道、球面与马鞍面都能转着看、动起来，自己输公式也行</title>
+    <link>https://creatememori.blog/items/i-dxdeji.html</link>
+    <guid isPermaLink="true">https://creatememori.blog/items/i-dxdeji.html</guid>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    <category>科学可视化</category>
+    <description><![CDATA[12 月 6 日上线：免费 3D 方程绘图，浏览器直接玩：径向波纹随时间向外扩散、圆形轨道配牛顿引力公式、单位球面与马鞍面都能旋转、暂停、调速，还能自己输曲面公式看形状变化。注意：每例配文字讲解与小实验；免费免注册]]></description>
+  </item>
+  <item>
+    <title>The Brain Bug Files——认知偏差互动实验：先被自己的直觉骗一次，再看原研究怎么解释</title>
+    <link>https://creatememori.blog/items/i-1n0to9t.html</link>
+    <guid isPermaLink="true">https://creatememori.blog/items/i-1n0to9t.html</guid>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    <category>科学可视化</category>
+    <description><![CDATA[12 月 1 日上线：6 个 10–15 分钟的认知偏差互动实验，像点开案卷一样玩——先凭直觉作答，再看复盘用你自己的答案讲清你是怎么被骗的，并引用原始研究、注明哪些场景是改编而非复刻；音效全部由代码实时合成。注意：No.07 与 No.11 两个档案完整免费、免注册；其余 4 个档案各 5 美元一次性买断]]></description>
+  </item>
+  <item>
+    <title>Inference Engineering, from Scratch——免费的 LLM 推理工程实战课：从一行 naive 矩阵乘法讲起，60 倍慢于 cuBLAS 讲清差距在哪</title>
+    <link>https://creatememori.blog/items/i-1yyhht2.html</link>
+    <guid isPermaLink="true">https://creatememori.blog/items/i-1yyhht2.html</guid>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    <category>学习成长</category>
+    <description><![CDATA[子分类：免费课程平台。12 月 5 日登 Hacker News：从第一性原理讲大模型推理性能——GPU 显存、带宽、KV 缓存、批处理与路由，每章配可交互模拟器、NumPy/CUDA/Triton/vLLM 代码实验、来源与测验。注意：全站免费开放；Level 1 全程笔记本 CPU 就能跑]]></description>
+  </item>
+  <item>
+    <title>JHU CS 601.471/671 自监督模型课——约翰斯·霍普金斯大学 2026 秋季 NLP 课：24 讲录像、讲义与幻灯片全公开</title>
+    <link>https://creatememori.blog/items/i-no7uwh.html</link>
+    <guid isPermaLink="true">https://creatememori.blog/items/i-no7uwh.html</guid>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    <category>学习成长</category>
+    <description><![CDATA[子分类：免费课程平台。2026 年 9 月 1 日–12 月 10 日秋季学期：Daniel Khashabi 主讲，从语言建模、神经网络、Transformer 讲到大模型训练与部署标准流程，24 讲每讲都有录像、PPT/PDF 讲义与带隐藏答案的长篇讲义，另有课堂测验样题。注意：课程站全部公开免费自学；无作业批改与证书，适合有 Python 与微积分、线代、概率基础的人]]></description>
+  </item>
+  <item>
+    <title>Verduni——读什么学什么的外语阅读器：PDF、电子书、纸质书拍照点词即译，1000+ 篇分级文章</title>
+    <link>https://creatememori.blog/items/i-1eswg48.html</link>
+    <guid isPermaLink="true">https://creatememori.blog/items/i-1eswg48.html</guid>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    <category>学习成长</category>
+    <description><![CDATA[子分类：语言学习。12 月 6 日登 Product Hunt：打开 EPUB、PDF 或用相机拍纸质书页，点任意生词即看翻译、词形与常见含义；另有 1000+ 篇 A1–进阶分级文章（德、英、西、法、意、日六语）、每日练词与生词本，离线词典永久免费。注意：免费下载；照片与 PDF 里无限点译、全部级别合集与去广告需 Premium（月付/年付/买断可选），快速翻译保持免费]]></description>
+  </item>
+  <item>
+    <title>OpenBrackets Winter 2026——免费少儿编程直播课：Python、Java、网页与 AI 入门，12 月 6 日–2027 年 2 月 1 日</title>
+    <link>https://creatememori.blog/items/i-fricry.html</link>
+    <guid isPermaLink="true">https://creatememori.blog/items/i-fricry.html</guid>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    <category>学习成长</category>
+    <description><![CDATA[子分类：免费课程平台。冬季班 12 月 6 日开课：面向 4–12 年级学生的免费在线直播课，初级 Python、Java、网页开发（HTML/CSS）与 AI 入门四门，每周固定时段上课、零基础可听。注意：全部免费；须提前在 Eventbrite 上报名占位，2027 年 2 月 1 日结课]]></description>
+  </item>
+  <item>
+    <title>Audio Silence Cutter——原价 39.99 美元的语音静音批量剪除工具，12 月 10 日前免费领终身版</title>
+    <link>https://creatememori.blog/items/i-ec8nju.html</link>
+    <guid isPermaLink="true">https://creatememori.blog/items/i-ec8nju.html</guid>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    <category>YouTube 选题</category>
+    <description><![CDATA[建议标题「播客网课里的静音一键剪掉！原价 40 美元工具，12 月 10 日前免费领终身版」。子分类：效率神器。WinningPC 赠送：语音感知识别讲话声、批量剪掉播客、网课、会议录音里的静音段，音视频都支持、全程离线不上传。验证步骤：打开赠送页填邮箱领码，12 月 10 日截止。注意：终身授权只限 1.0 版个人非商用、无后续升级；仅 Windows]]></description>
+  </item>
+  <item>
+    <title>KeepSimp——浏览器里免费剪片：按词剪辑、混音台、遮罩调色全都有，免账号无水印不上传</title>
+    <link>https://creatememori.blog/items/i-12c2ui6.html</link>
+    <guid isPermaLink="true">https://creatememori.blog/items/i-12c2ui6.html</guid>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    <category>YouTube 选题</category>
+    <description><![CDATA[建议标题「浏览器里免费剪片！按词剪辑+混音台+遮罩调色，免账号无水印」。子分类：剪辑工具与插件预设。12 月 5 日大更新：浏览器里跑的免费剪辑器，不用注册、没有水印、素材不上传；Whisper 在本机转写，按词点选就能剪片，混音台带 LUFS 响度，遮罩可手绘跟随。验证步骤：直接打开编辑器页，不用注册就能用。注意：项目与素材只存在本机浏览器里，换设备带不走]]></description>
+  </item>
+  <item>
+    <title>InspectMyDevice——浏览器里免费给二手手机、笔记本做体检：坏点、键盘、电池 3 分钟测完，还能出带二维码的报告</title>
+    <link>https://creatememori.blog/items/i-16keb5p.html</link>
+    <guid isPermaLink="true">https://creatememori.blog/items/i-16keb5p.html</guid>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    <category>YouTube 选题</category>
+    <description><![CDATA[建议标题「买二手手机先免费验机！浏览器 3 分钟测完坏点键盘电池，还能出报告」。子分类：系统优化工具。12 月 1 日上线：浏览器里免费给二手手机、笔记本做体检，3 分钟内测完屏幕坏点、触屏、键盘连击、麦克风、电池健康，还能出一份带二维码的体检报告贴进闲鱼/转转帖子。验证步骤：打开 Product Hunt 页确认免费（标价 0 美元），点进官网直接在浏览器里跑检测。注意：全部检测在浏览器本地跑、不上传数据]]></description>
+  </item>
+  <item>
+    <title>Kapelle——多编程 Agent 的终端指挥室：一个聊天室指挥 pi、Claude Code、Codex 等分工干活，每人一个 worktree 与分支，互不干扰</title>
+    <link>https://creatememori.blog/items/i-102nbcw.html</link>
+    <guid isPermaLink="true">https://creatememori.blog/items/i-102nbcw.html</guid>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    <category>YouTube 选题</category>
+    <description><![CDATA[建议标题「一个聊天室指挥 6 个编程 AI 分工干活！免费开源，12 月 6 日上线」。子分类：AI 工作流自动化。12 月 6 日上线的免费开源终端工作台（MIT）：一个聊天室里同时指挥 pi、Claude Code、Copilot、opencode、Codex、Kimi 六种编程 Agent，每人分一个 git worktree 与分支、互不打架。验证步骤：打开官网确认 MIT 开源与免费口径，按文档装 Node 24+ 后启动。注意：不支持原生 Windows（macOS/Linux/WSL）]]></description>
+  </item>
+  <item>
+    <title>FmtShift——iPhone 照片的 HEIC 一键批量转 JPG/PNG/WebP：免费开源命令行工具，本机跑不上传</title>
+    <link>https://creatememori.blog/items/i-49sv42.html</link>
+    <guid isPermaLink="true">https://creatememori.blog/items/i-49sv42.html</guid>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    <category>黑科技工具</category>
+    <description><![CDATA[子分类：效率神器。12 月 3 日 Product Hunt 上线：免费开源的命令行工具，iPhone 照片的 HEIC 一键批量转 JPG、PNG 或 WebP，也能在 JPEG、PNG、WebP 之间互转，全程本机跑、不上传、原图不动。注意：命令行工具，需在终端里用；0.1 首版，功能聚焦格式转换。]]></description>
+  </item>
+  <item>
+    <title>InspectMyDevice——浏览器里免费给二手手机、笔记本做体检：坏点、键盘、电池 3 分钟测完，还能出带二维码的报告</title>
+    <link>https://creatememori.blog/items/i-1x16gjj.html</link>
+    <guid isPermaLink="true">https://creatememori.blog/items/i-1x16gjj.html</guid>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    <category>黑科技工具</category>
+    <description><![CDATA[子分类：系统优化工具。12 月 1 日 Product Hunt 上线：浏览器里免费给二手手机、笔记本做体检，3 分钟内测完屏幕坏点、触屏、键盘连击、麦克风、电池健康，还能出一份带二维码的体检报告贴进闲鱼/转转帖子。注意：全部检测在浏览器本地跑、不上传数据；买二手前验机最实用。]]></description>
+  </item>
+  <item>
+    <title>BentoPDF——免费开源的浏览器 PDF 工具箱：50 多个工具全在本地跑，文件不上传，还能自己搭</title>
+    <link>https://creatememori.blog/items/i-fe18yz.html</link>
+    <guid isPermaLink="true">https://creatememori.blog/items/i-fe18yz.html</guid>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    <category>黑科技工具</category>
+    <description><![CDATA[子分类：效率神器。免费开源的浏览器 PDF 工具箱：合并、拆分、编辑、压缩、OCR、转 Word/图片等 50 多个工具全在浏览器里跑，文件不上传服务器，也能一条 Docker 命令自己搭。注意：AGPL-3.0 开源，个人用完全免费；改了源码再公开部署须同样开源，商用闭源部署另有 79 美元一次性授权。]]></description>
+  </item>
+  <item>
+    <title>Platen Reader——免费开源电子书阅读器：双击书 1 秒打开，不建书库不注册不联网</title>
+    <link>https://creatememori.blog/items/i-k82b7c.html</link>
+    <guid isPermaLink="true">https://creatememori.blog/items/i-k82b7c.html</guid>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    <category>黑科技工具</category>
+    <description><![CDATA[子分类：手机小众神器。12 月 2 日登 Hacker News Show HN：免费开源的电子书阅读器，像系统预览一样双击书 1 秒内打开，不建书库、不注册、不联网，支持 EPUB、MOBI、AZW3、PDF，朗读全在本机跑。注意：目前 Mac 版可直接下载，iOS 版还在上架准备中；MPL-2.0 开源，刚起步。]]></description>
+  </item>
+  <item>
+    <title>MiniTool Video Converter 6.1——原价 39.99 美元的音视频全能转换器，今日免费领 6 个月授权</title>
+    <link>https://creatememori.blog/items/i-3r6eqh.html</link>
+    <guid isPermaLink="true">https://creatememori.blog/items/i-3r6eqh.html</guid>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    <category>免费资源</category>
+    <description><![CDATA[子分类：效率神器。12 月 8 日 Giveaway of the Day 今日赠送：1000+ 音视频格式互转、批量转换、压缩、最高 4K 录屏、AI 生成字幕、剪切合并一站式搞定。注意：赠送为 6 个月授权、非终身版，须今日内下载安装并激活；仅 Windows 10/11（x64），需 i5 以上 CPU 与 4GB 内存]]></description>
+  </item>
+  <item>
+    <title>Audio Silence Cutter——原价 39.99 美元的语音静音批量剪除工具，12 月 10 日前免费领终身版</title>
+    <link>https://creatememori.blog/items/i-puxmdi.html</link>
+    <guid isPermaLink="true">https://creatememori.blog/items/i-puxmdi.html</guid>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    <category>免费资源</category>
+    <description><![CDATA[子分类：效率神器。WinningPC 赠送：语音感知识别讲话声、批量剪掉播客、网课、会议录音里的静音段，音视频都支持、全程离线不上传，原文件不动只出新副本。注意：终身授权只限 1.0 版个人非商用、无后续升级；12 月 10 日截止，填邮箱领码；仅 Windows，不适合音乐]]></description>
+  </item>
+  <item>
+    <title>Abelssoft HappyCard——原价 29.95 欧元的圣诞贺卡制作工具，圣诞礼物免费领完整版</title>
+    <link>https://creatememori.blog/items/i-11d7mcm.html</link>
+    <guid isPermaLink="true">https://creatememori.blog/items/i-11d7mcm.html</guid>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    <category>免费资源</category>
+    <description><![CDATA[子分类：效率神器。Abelssoft 圣诞赠送：贺卡、邀请函、礼品卡 50 套模板，拖图换字就能做，还能按名单批量印名字导出，装完用姓名加邮箱注册即解锁、无水印、不用绑卡。注意：仅 Windows；授权期限与更新政策官方未写明，领到后以软件内显示为准]]></description>
+  </item>
+  <item>
+    <title>Abelssoft ScreenVideo 2027——原价 29.95 欧元的 4K 录屏工具，免费领完整版</title>
+    <link>https://creatememori.blog/items/i-1hoyxel.html</link>
+    <guid isPermaLink="true">https://creatememori.blog/items/i-1hoyxel.html</guid>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    <category>免费资源</category>
+    <description><![CDATA[子分类：效率神器。Abelssoft 限时赠送：录全屏、窗口或指定区域，最高 4K，带摄像头画中画与麦克风、系统音，导出 MP4、MKV、WebM 无水印，装完用姓名加邮箱注册即解锁、不用绑卡。注意：仅 Windows、个人使用；授权时长官方未写明，限时领取，看到就领]]></description>
+  </item>
+  <item>
+    <title>KeepSimp——浏览器里免费剪片：按词剪辑、混音台、遮罩调色全都有，免账号无水印不上传</title>
+    <link>https://creatememori.blog/items/i-uqvvzm.html</link>
+    <guid isPermaLink="true">https://creatememori.blog/items/i-uqvvzm.html</guid>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    <category>视频创作</category>
+    <description><![CDATA[子分类：剪辑工具与插件预设。12 月 5 日发布大更新：浏览器里跑的免费剪辑器，不用注册、没有水印、素材不上传；Whisper 在本机转写，按词点选就能剪片、找口头禅、给句子加变焦，混音台带 LUFS 响度与一键人声均衡，遮罩可手绘跟随、调色带波形图与 LUT，导出 480p 到 4K、24–60fps。注意：项目与素材只存在本机浏览器里，换设备带不走；Whisper 转写偶有误听，字幕要通读一遍。]]></description>
+  </item>
+  <item>
+    <title>Centaur Video——真人出镜、AI 包办其余：写稿、提词、剪辑 10 分钟出片，首支免费无水印</title>
+    <link>https://creatememori.blog/items/i-1ejn7yd.html</link>
+    <guid isPermaLink="true">https://creatememori.blog/items/i-1ejn7yd.html</guid>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    <category>视频创作</category>
+    <description><![CDATA[子分类：剪辑工具与插件预设。12 月 7 日登 Product Hunt 当日第 5：半人半 AI 的口播短视频工作台，你真人出镜、用自己的声音讲，AI 调研写稿、给提词器与发音提示、剪辑调光调音；说错一句只重录该句，不用整段重拍，改片直接用提示词说一声。注意：免费档 Starter 含 1 支免费视频、无水印、任意模板可多改；之后 Hustler 50 美元/月、Growth 299 美元/月，官网未写免费档是否永久有效，按次计费不按天算。]]></description>
+  </item>
+  <item>
+    <title>Materia-UI——《最终幻想 7》风 React 组件库：45 个 shadcn 风格组件 + 6 款经典窗口配色，连菜单音效都自带</title>
+    <link>https://creatememori.blog/items/i-11z6ek7.html</link>
+    <guid isPermaLink="true">https://creatememori.blog/items/i-11z6ek7.html</guid>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    <category>前端·AI</category>
+    <description><![CDATA[子分类：工具与框架动态。12 月 6 日建库、12 月 7 日登 Hacker News 首页 700 分：MIT 开源的 React 19 组件库，复刻 1997 年 PS 版 FF7 蓝底渐变窗口 UI，45 个组件带无障碍键盘交互、6 款经典窗口配色与 Web Audio 菜单音效；另有不依赖框架的纯 CSS 包。注意：非官方同人作品，FF7 商标属 Square Enix；刚建库仅 272 星]]></description>
+  </item>
+  <item>
+    <title>Claude Code 会自动替你给 Anthropic 写 Bug 报告——起草花的是你自己的 token</title>
+    <link>https://creatememori.blog/items/i-1eiukqs.html</link>
+    <guid isPermaLink="true">https://creatememori.blog/items/i-1eiukqs.html</guid>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    <category>前端·AI</category>
+    <description><![CDATA[子分类：AI 编程助手。12 月 7 日 Hacker News 577 分热议：工具反复失败、被你指出错误等情况下，Claude Code 会自动调用 SendFeedback 起草反馈报告（官方文档有载，需 v2.1.238+），起草过程消耗你自己的 token 与上下文；报告先存本地、须你确认才发出，不想被自动起草可在 /config 里关掉。注意：多位用户证实确实会主动起草，但也有人 400 场会话一次都没触发，触发频率因人而异]]></description>
+  </item>
+  <item>
+    <title>Kapelle——多编程 Agent 的终端指挥室：一个聊天室指挥 pi、Claude Code、Codex 等分工干活，每人一个 worktree 与分支，互不干扰</title>
+    <link>https://creatememori.blog/items/i-6yk9my.html</link>
+    <guid isPermaLink="true">https://creatememori.blog/items/i-6yk9my.html</guid>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    <category>AI 实战</category>
+    <description><![CDATA[子分类：AI 工作流自动化。12 月 6 日上线的免费开源终端工作台（MIT）：一个聊天室里同时指挥 pi、Claude Code、Copilot、opencode、Codex、Kimi 六种编程 Agent，每人分一个 git worktree 与分支、互不打架；可把“一人写、一人审”写成 Markdown 配方循环跑，后台守护进程让房间关掉终端也不散，合并前什么都不落盘。注意：权限模式只是过滤器、不是沙箱，且不支持原生 Windows（macOS/Linux/WSL，需 Node 24+）。]]></description>
+  </item>
+  <item>
+    <title>Pithio——给编程 Agent 省 token 的本地压缩器：测试日志、API 返回先压短再给模型读，原件留本地随时取回</title>
+    <link>https://creatememori.blog/items/i-1hhre83.html</link>
+    <guid isPermaLink="true">https://creatememori.blog/items/i-1hhre83.html</guid>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    <category>AI 实战</category>
+    <description><![CDATA[子分类：AI 编程助手。12 月 6 日上线的免费开源工具（Apache-2.0）：测试结果、报错日志、JSON 返回等工具输出先在本地压短再喂给模型，短文档约省 30%、长文档约省 75% token，删掉的部分都标明出处、原件留本地一键取回；接 Claude Code、Codex、Cursor、Copilot CLI、Gemini CLI，也可作 MCP 网关与本地代理。注意：省 token 幅度与答题准确率为作者自测（Claude Haiku、5 项公开基准、每题数据已公开），效果因任务而异。]]></description>
+  </item>
+  <item>
+    <title>Status Pane——Claude Code 会话的实时计划看板：目标、等你拍板的事、待办清单常驻侧边栏，不打断也能插话</title>
+    <link>https://creatememori.blog/items/i-1twe193.html</link>
+    <guid isPermaLink="true">https://creatememori.blog/items/i-1twe193.html</guid>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    <category>AI 实战</category>
+    <description><![CDATA[子分类：AI 编程助手。12 月 5 日建库的免费开源小工具（MIT）：让 Claude Code 把目标、等你的事和待办清单写进一个 Markdown 计划文件，终端侧边栏实时重绘；不用打断当前轮次就能在栏里插话排队，计划过期或自相矛盾时钩子会拦住回合结束，还能审 diff、批计划。注意：刚建库仅 2 星、目前只支持 Claude Code，pi、opencode 与 Codex 还在计划中。]]></description>
+  </item>
+  <item>
+    <title>agent-librarian——Claude Code 记忆的图书管理员：给过时笔记标来源、查矛盾、定期修剪，工具按意图归类</title>
+    <link>https://creatememori.blog/items/i-gtfs3w.html</link>
+    <guid isPermaLink="true">https://creatememori.blog/items/i-gtfs3w.html</guid>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    <category>AI 实战</category>
+    <description><![CDATA[子分类：AI 编程助手。12 月 7 日登上 Show HN 的免费开源工具（MIT）：专治编程助手记忆越积越旧——给每条笔记标来源评级、发现新旧矛盾、按 git 与 PR 状态筛查过期内容，写记忆前先查重；还把 Agent 的工具按“你想干什么”归类、标出长期不用的。注意：刚上线仅 2 星、非常早期，记忆改动须手动确认才写入。]]></description>
+  </item>
+  <item>
+    <title>FFT Ocean——浏览器里的真大海：Tessendorf FFT 海浪 + 阳光碎金 + 白浪花</title>
+    <link>https://creatememori.blog/items/i-1rs4xd1.html</link>
+    <guid isPermaLink="true">https://creatememori.blog/items/i-1rs4xd1.html</guid>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    <category>网页动效</category>
+    <description><![CDATA[12 月 5 日更新的 three.js WebGL2 海洋技术演示：JONSWAP 风浪谱加涌浪经 3–4 级 Tessendorf FFT 级联算出几十万道波，LEAN 算法让阳光在海面的碎金随距离变宽成柔光、而不是闪成噪点，波峰翻卷处按雅可比行列式生成白浪花并随风漂移；附可玩小游戏、完整三模块源码与高度探针（可做浮力与相机跟随）。注意：FFT 需 EXT_color_buffer_float 浮点渲染目标，桌面档每帧 74 次小渲染加 21 万三角面，低端机建议用缩放档]]></description>
+  </item>
   <item>
     <title>Game-Anything——港大开源：想学什么就让 AI 把它变成浏览器游戏，12 月 6 日上线一天涨 1500 星</title>
     <link>https://creatememori.blog/items/i-1jvis4g.html</link>
@@ -104,310 +408,6 @@
     <pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate>
     <category>前端·AI</category>
     <description><![CDATA[子分类：工具与框架动态。12 月 3 日 TanStack 博客发布早期预览：Oracles 让开发者把软件应有的行为写成 law（一句带依据与边界的 plain-English 规则），再由编程 Agent 生成操作序列、用极简独立模型算出预期答案、与真实代码逐项比对；融合属性测试、模型测试、模糊测试与变异测试，附 oracles-explore 等 Agent Skills，装 @tanstack/oracles 包即用。注意：早期预览（0.0.1），API 可能变；作者称在 100+ 个仓库（含热门 npm 包）里都找到了 Bug，但为作者自测、未列出具体仓库与 Bug。]]></description>
-  </item>
-  <item>
-    <title>agento11y——给本地编程 Agent 加一道安检门：危险操作先拦截，会话花费全记账</title>
-    <link>https://creatememori.blog/items/i-17vigz1.html</link>
-    <guid isPermaLink="true">https://creatememori.blog/items/i-17vigz1.html</guid>
-    <pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate>
-    <category>前端·AI</category>
-    <description><![CDATA[子分类：AI 编程助手。12 月 2 日 Grafana Labs 开源的 CLI（Apache-2.0）：用 agento11y claude --local 这类方式启动 Claude Code、Cursor、Codex 等 Agent，读 .env、git reset --hard、强推、rm -rf 等危险操作执行前先拦截、密钥自动打码；每轮工具、MCP 与技能调用、token 与花费都记在本地看板，还能一键回填过去 90 天的会话，数据默认不出本机。注意：本地规则是模式匹配、看不懂 shell 脚本内部；与 Grafana Cloud 的 Agent Observability 是两个产品，别混淆。]]></description>
-  </item>
-  <item>
-    <title>“本地模型现在够用了”——Qwen3.8-27B 让作者退订 Claude，HN 596 分热议</title>
-    <link>https://creatememori.blog/items/i-1rvt56m.html</link>
-    <guid isPermaLink="true">https://creatememori.blog/items/i-1rvt56m.html</guid>
-    <pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate>
-    <category>前端·AI</category>
-    <description><![CDATA[子分类：AI 编程助手。12 月 6 日登 Hacker News 首页：作者称开源权重模型 Qwen3.8-27B 已能解决他日常遇到的大多数任务，于是取消 Claude 订阅、全面转本地；帖子 596 分、460 余条评论，最高赞回复提醒这只是个人经验、别照此买显卡，先花 10 美元在 OpenRouter 上实测再决定。注意：作者经验仅限他自己的任务范围，本地版约为 Haiku 水平、远不及 Sonnet/Opus；是否够用取决于你的任务，先自测再下结论。]]></description>
-  </item>
-  <item>
-    <title>Revline——跟 AI 说句话就能剪片：真时间线可手改，还能接 Claude/Codex 用 MCP 驱动</title>
-    <link>https://creatememori.blog/items/i-1tig3p9.html</link>
-    <guid isPermaLink="true">https://creatememori.blog/items/i-1tig3p9.html</guid>
-    <pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate>
-    <category>视频创作</category>
-    <description><![CDATA[子分类：剪辑工具与插件预设。12 月 7 日上线：上传原片、用口语描述想要的剪法，Agent 在真时间线上做去口头禅、逐词字幕、9:16 重构与动效，每步可撤销、可手改；Claude Code、Codex、Cursor 可经 MCP 直接驱动同一编辑器。注意：每档都从 3 天免费试用开始，之后 Starter 19 美元/月起、可随时取消；官网自称开源并挂了 GitHub 链接，但仓库目前打不开（404），自托管免费暂无法核实。]]></description>
-  </item>
-  <item>
-    <title>Hook Demo——把自家 App 素材剪成 TikTok/Reels：读官网出创意、按爆款版式成片，首条视频免费</title>
-    <link>https://creatememori.blog/items/i-sp43ut.html</link>
-    <guid isPermaLink="true">https://creatememori.blog/items/i-sp43ut.html</guid>
-    <pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate>
-    <category>视频创作</category>
-    <description><![CDATA[子分类：剪辑工具与插件预设。12 月 6 日登 Product Hunt：读你的 App 介绍页出创意，按钩子+演示、清单、轮播等版式把已有实拍与录屏剪成可直接发的短视频，改法是跟聊天机器人说一声或自己进编辑器换片段、改文案、加配音；不生成假人假界面、不代发。注意：首条视频免费、不用绑卡；后续套餐价格官网没有公开页，本场未核实。]]></description>
-  </item>
-  <item>
-    <title>PavoAI——一个账号调 Seedance、Wan、Nano Banana 等模型：文生视频、图生视频与出图一次搞定</title>
-    <link>https://creatememori.blog/items/i-19ccvvh.html</link>
-    <guid isPermaLink="true">https://creatememori.blog/items/i-19ccvvh.html</guid>
-    <pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate>
-    <category>视频创作</category>
-    <description><![CDATA[子分类：AI 绘画/视频/音乐生成。12 月 7 日上线：Seedance 2.0 与 Wan 2.7 出 5–15 秒视频（720p/1080p），Nano Banana 2 与 Seedream 4 出图，提示词、时长与画质一次选好、按积分扣费。注意：官网首页免登录就能试生成（访客结果只留在当前页，记得当场下载）；正式用量买积分包，一次付费 9.90 美元起、不订阅，积分不过期。]]></description>
-  </item>
-  <item>
-    <title>Opaline——给 Claude Code 和 Codex 做本地用量分析：每条消息花了多少 token、卡在哪一眼看清</title>
-    <link>https://creatememori.blog/items/i-1puh57k.html</link>
-    <guid isPermaLink="true">https://creatememori.blog/items/i-1puh57k.html</guid>
-    <pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate>
-    <category>AI 实战</category>
-    <description><![CDATA[子分类：AI 编程助手。12 月 7 日登上 Product Hunt：本地优先的编程助手用量分析工具，读你本机已有的 Claude Code、Codex 与 Antigravity 会话记录，按天、仓库与模型拆 token 花费与耗时，逐条消息看提示词、工具调用与技能使用，还能自动标出死循环、失败与反复纠正的会话。注意：开源 CLI（MIT），免费档含 3 名成员、每月 5 万次 Agent 运行；团队功能 21 美元/成员/月起；数据全在本地跑，不上传云端。]]></description>
-  </item>
-  <item>
-    <title>HippO——手机就是编程助手的遥控器：本地 Agent 发消息、审 diff、批改动全在口袋里</title>
-    <link>https://creatememori.blog/items/i-hpuooj.html</link>
-    <guid isPermaLink="true">https://creatememori.blog/items/i-hpuooj.html</guid>
-    <pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate>
-    <category>AI 实战</category>
-    <description><![CDATA[子分类：AI 编程助手。12 月 6 日登上 Product Hunt：自托管、端到端加密的手机伴侣，Antigravity、Claude Code、Codex 与 OpenCode 的本地 Agent 都能在手机上发消息、预览 localhost 开发服务器（含 DOM 检查与 JS 控制台）、审 git diff、批准改动，还能实时看各家额度。注意：Product Hunt 标价 0 美元；须自托管服务端，数据不走第三方云。]]></description>
-  </item>
-  <item>
-    <title>Creatune AI——一句话或一段歌词就能生成整首歌：免费试玩不用绑卡，还能做音乐视频</title>
-    <link>https://creatememori.blog/items/i-1472zcw.html</link>
-    <guid isPermaLink="true">https://creatememori.blog/items/i-1472zcw.html</guid>
-    <pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate>
-    <category>AI 实战</category>
-    <description><![CDATA[子分类：AI 绘画/视频/音乐生成。12 月 7 日登上 Product Hunt：浏览器里的 AI 音乐工作室，写一句提示词或粘贴自己的歌词就能生成带人声的完整歌曲，另附 AI 写词、混音、伴奏提取、人声分离、翻唱与音乐视频工具，还能接进 Claude、ChatGPT 或 Codex 里调用。注意：免费注册送 15 积分（够生成一次标准歌曲）、每天签到再领 10–30 积分，不用绑卡；但免费歌曲只能在线听、公开存放 14 天，下载 MP3/WAV 与商用证书须付费（Basic 14.90 美元/月起）。]]></description>
-  </item>
-  <item>
-    <title>Dial——本地优先的开源编程助手：改动可检查、可撤销，先跑测试再说做完</title>
-    <link>https://creatememori.blog/items/i-1uq9mqu.html</link>
-    <guid isPermaLink="true">https://creatememori.blog/items/i-1uq9mqu.html</guid>
-    <pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate>
-    <category>AI 实战</category>
-    <description><![CDATA[子分类：AI 编程助手。12 月 1 日登上 Hacker News Show HN：免费开源（MIT）的 Rust 编程助手，改动按检查点保存、随时检查或撤销，宣称做完前先跑相关测试、把命令与结果摊在对话里给你看；模型任选，本地走 MLX、llama.cpp、Ollama 或 LM Studio，也能接 Claude、ChatGPT、Gemini 等托管模型。注意：macOS 桌面应用 + 终端，一行命令安装；支持 Windows、macOS 与 Linux。]]></description>
-  </item>
-  <item>
-    <title>Rail Speeder——坐轨道小车 3D 兜风：自选线路、桥梁与隧道，Three.js + Angular 的互动铁路骑行</title>
-    <link>https://creatememori.blog/items/i-hyki5w.html</link>
-    <guid isPermaLink="true">https://creatememori.blog/items/i-hyki5w.html</guid>
-    <pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate>
-    <category>网页动效</category>
-    <description><![CDATA[12 月 4 日登 three.js 论坛：互动铁路骑行体验，用 Three.js + Angular 做成：自选铁路线路、桥梁与隧道，再坐上轨道小车在 3D 场景里兜风，GLB 模型与自定义场景逻辑全在浏览器里跑。注意：免费免注册，演示托管在 Cloudflare Pages，桌面与手机都能打开]]></description>
-  </item>
-  <item>
-    <title>Felt City——整个多人开放城市装进一个约 1MB 的 HTML 文件：步行开车坐缆车，还能和别人一起搭城</title>
-    <link>https://creatememori.blog/items/i-185ihyv.html</link>
-    <guid isPermaLink="true">https://creatememori.blog/items/i-185ihyv.html</guid>
-    <pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate>
-    <category>网页动效</category>
-    <description><![CDATA[12 月 4 日登 three.js 论坛：免费开放城市，整个游戏只有一个约 1MB 的 HTML 文件（three.js r149）：步行、开车、坐空中缆车、乘渡轮去安静小岛，还能和其他玩家聊天、做表情、一起搭建城市；湿沥青路面带水洼反光，帧率低时自动降质。注意：免费免注册免下载，多人靠 Cloudflare Worker 同步，手机性能仍在优化中]]></description>
-  </item>
-  <item>
-    <title>Enrichr 滚动动画 46 例——不用任何库，纯 JS + CSS 做滚动驱动动画：逐词点亮、滚动计数、速度倾斜都能直接复制</title>
-    <link>https://creatememori.blog/items/i-k27brh.html</link>
-    <guid isPermaLink="true">https://creatememori.blog/items/i-k27brh.html</guid>
-    <pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate>
-    <category>网页动效</category>
-    <description><![CDATA[12 月 3 日发布：不用 GSAP、零依赖，纯 JavaScript + CSS 做滚动驱动动画的 46 个例子：逐词点亮、标题逐词升起、滚动计数、速度倾斜、折叠 3D 面板、滚动飞越低多边形山地，每个都带在线演示、可复制代码与 CodePen；核心就一个思路——把元素位置换算成 0 到 1 的进度再写进 CSS 变量。注意：预览期内个人与客户项目免费使用，含减弱动效与无障碍说明；复杂时间线与联动仍建议用 GSAP]]></description>
-  </item>
-  <item>
-    <title>GPT-6.2 Cyber——OpenAI 网络安全专用新模型：授权安全测试专做找漏洞、写验证利用代码，12 月 1 日宣布、即将上 Bedrock</title>
-    <link>https://creatememori.blog/items/i-f83lw4.html</link>
-    <guid isPermaLink="true">https://creatememori.blog/items/i-f83lw4.html</guid>
-    <pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate>
-    <category>前沿追踪</category>
-    <description><![CDATA[子分类：大模型发布。12 月 1 日在 AWS re:Invent 宣布：OpenAI 网络安全专用模型 GPT-6.2 Cyber，专做授权安全工作——找自家应用漏洞、红队测试、验证防御，官方称网络安全任务更强、token 用得更省；符合条件的客户可经 API、Codex 与 Amazon Bedrock 提前体验，另设 2500 万美元 AWS 积分计划（每家关键行业客户最高 5 万美元，2027 年 3 月 31 日到期）帮医院、水务、能源等关键服务做安全防护。注意：尚未公布模型 ID、定价、基准分数与上线日期，Bedrock 上目前能用的是上一代 GPT-6 Cyber；“更强、更省”仅为官方定性说法、无数字佐证]]></description>
-  </item>
-  <item>
-    <title>Game-Anything——港大开源：想学什么就让 AI 把它变成浏览器游戏，12 月 6 日上线一天涨 1500 星</title>
-    <link>https://creatememori.blog/items/i-yonmzx.html</link>
-    <guid isPermaLink="true">https://creatememori.blog/items/i-yonmzx.html</guid>
-    <pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate>
-    <category>前沿追踪</category>
-    <description><![CDATA[子分类：AI 资讯与技术周刊。12 月 6 日发布：港大 HKUDS 实验室开源的游戏化学习框架 Game-Anything（MIT）：对编程助手说一句话想学的内容，它就生成一款规则里嵌着知识点的浏览器游戏——仓库机器人分拣练大 O 复杂度、街头乐队练乐理、法庭辩论练证据规则；附 16 款首发游戏、ga 命令行校验（能跑、能看懂、好玩、规则说了算等六项检查）与 AGX 在线平台，Agent 也能在同一规则下训练进化。注意：仓库 12 月 6 日新建、仅 14 次提交，首发当日即登 GitHub 病毒榜；游戏须自己用编程助手生成，质量随模型与提示词浮动]]></description>
-  </item>
-  <item>
-    <title>AhmiCode——八样式免费代码字体：815 字符，OFL 商用免费</title>
-    <link>https://creatememori.blog/items/i-ewbeji.html</link>
-    <guid isPermaLink="true">https://creatememori.blog/items/i-ewbeji.html</guid>
-    <pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate>
-    <category>设计素材</category>
-    <description><![CDATA[12 月 5 日上架的免费代码字体：Light 到 Bold 四档字重各带斜体共 8 样式，815 个字符，终端与代码编辑器直接用；SIL OFL 1.1 协议，商用、嵌入与改版都可用]]></description>
-  </item>
-  <item>
-    <title>Rundum——三字重免费无衬线：885 字符，OFL 商用免费</title>
-    <link>https://creatememori.blog/items/i-1sbq3m9.html</link>
-    <guid isPermaLink="true">https://creatememori.blog/items/i-1sbq3m9.html</guid>
-    <pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate>
-    <category>设计素材</category>
-    <description><![CDATA[12 月 5 日上架的免费无衬线字体：Medium、SemiBold、Bold 三字重，885 个字符，标题与界面直接用；SIL OFL 1.1 协议，免费商用。注意：只有中粗三档，无 Regular 与 Light]]></description>
-  </item>
-  <item>
-    <title>20 Free Combat Animations for UE5 Manny——免费战斗动画 20 段：根运动双格式，可商用</title>
-    <link>https://creatememori.blog/items/i-1swpjyn.html</link>
-    <guid isPermaLink="true">https://creatememori.blog/items/i-1swpjyn.html</guid>
-    <pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate>
-    <category>设计素材</category>
-    <description><![CDATA[12 月 7 日发布的免费战斗动画包：20 段 UE5 Manny 骨架动作（拳腿、剑术、闪避、受击与倒地），每段 3–5 秒带根运动，FBX 与 GLB 双格式，Manny 与 Quinn 无需重定向；商用免费、无需署名，不可转售动画文件本身。注意：只含身体动画，不含剑模型]]></description>
-  </item>
-  <item>
-    <title>CodeRigor——免费编程课加刷题站：46 门课、501 课、978 道练习题，C++/Python/SQL/Git/Bash/Go 都能从零学起</title>
-    <link>https://creatememori.blog/items/i-243bp3.html</link>
-    <guid isPermaLink="true">https://creatememori.blog/items/i-243bp3.html</guid>
-    <pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate>
-    <category>学习成长</category>
-    <description><![CDATA[子分类：编程学习与刷题。12 月 4 日上线 Product Hunt：每课从概念讲到查错、补代码、做项目，配交互图解看代码怎么跑，还有闪卡与间隔复习。注意：全站免费、免安装，进度存在浏览器里]]></description>
-  </item>
-  <item>
-    <title>EODHD Academy——免费金融课加 AI 编程 Builder 路线：240 课约 30 小时，零基础用 AI 助手搭自己的行情工具</title>
-    <link>https://creatememori.blog/items/i-8zv7y6.html</link>
-    <guid isPermaLink="true">https://creatememori.blog/items/i-8zv7y6.html</guid>
-    <pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate>
-    <category>学习成长</category>
-    <description><![CDATA[子分类：免费课程平台。12 月 4 日上线：Builder 路线 8 门课从零起步、结对 AI 编程，到自选股、筛选器、策略回测与仪表盘，另有 59 门金融市场课共 13 个主题。注意：全站免费、免注册，5 课试读约 17 分钟]]></description>
-  </item>
-  <item>
-    <title>Nimbo——每天 5 分钟学软件工程的 iPhone 应用：22 门微课覆盖系统设计、云与考证、DevOps 与算法</title>
-    <link>https://creatememori.blog/items/i-199icyn.html</link>
-    <guid isPermaLink="true">https://creatememori.blog/items/i-199icyn.html</guid>
-    <pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate>
-    <category>学习成长</category>
-    <description><![CDATA[子分类：编程学习与刷题。12 月 4 日上线 Product Hunt：云、系统设计、Git/Linux/SQL、DevOps、算法与 AI 编程助手，每课 5 分钟、带连胜与周联赛。注意：每节课免费；答错扣“水滴”（会随时间恢复），Pro 内购解锁无限水滴与模拟考试；仅 iPhone、需 iOS 16.4+]]></description>
-  </item>
-  <item>
-    <title>Contrast Foundry——旧金山湾区多文种字库：一个家族覆盖 8 种文字，试用字体免费领一年</title>
-    <link>https://creatememori.blog/items/i-1vppaaq.html</link>
-    <guid isPermaLink="true">https://creatememori.blog/items/i-1vppaaq.html</guid>
-    <pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate>
-    <category>网站设计</category>
-    <description><![CDATA[2014 年创立于旧金山湾区的字体工作室：CoFo Sans Global 一个超大家族覆盖拉丁、西里尔、阿拉伯、亚美尼亚等 8 种文字、95 款；CoFo Robert Sans 把百年 Clarendon 衬线翻成现代无衬线，2026 年新作 CoFo Raffine 刚获 TDC 奖。站内每款字体都有长篇制作手记，试用字体可免费领一年，适合看多文种字体怎么做。]]></description>
-  </item>
-  <item>
-    <title>Okay Type——芝加哥一人字库的 4 款精品：Harriet 是 Baskerville 的现代重释</title>
-    <link>https://creatememori.blog/items/i-9h3f6y.html</link>
-    <guid isPermaLink="true">https://creatememori.blog/items/i-9h3f6y.html</guid>
-    <pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate>
-    <category>网站设计</category>
-    <description><![CDATA[2009 年创立的芝加哥一人字库，创始人 Jackson Showalter-Cavanaugh：全站只有 4 个字族、个个拿奖——Alright 是人性化无衬线与新怪诞体的混合，Harriet 是 Baskerville 的现代重释、拿过 TDC 奖章，Euchre 是为正文而生的超大字重无衬线。站内每款字体都有设计手记与搭配建议，适合看“少而精”的字库怎么做。]]></description>
-  </item>
-  <item>
-    <title>NM type——西班牙-瑞典双人字库：新字 Sastre 花 11 年打磨，源自裁缝父亲的粉笔线</title>
-    <link>https://creatememori.blog/items/i-1lnw5lb.html</link>
-    <guid isPermaLink="true">https://creatememori.blog/items/i-1lnw5lb.html</guid>
-    <pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate>
-    <category>网站设计</category>
-    <description><![CDATA[西班牙-瑞典双人字库，María Ramos 与 Noel Pretorius：2026 年新字 Sastre 源自 María 父亲在西班牙裁缝铺六十年粉笔划线，2014 年在雷丁大学读研时起笔、打磨 11 年才公开发布，5 个字重加可变字体；站内另有为 Sastre 做的专题故事站，适合看字体背后的叙事怎么做。]]></description>
-  </item>
-  <item>
-    <title>Latinotype——智利字库的拉美风情：Recoleta 复古衬线风靡全球，300 多个字族</title>
-    <link>https://creatememori.blog/items/i-4tvomh.html</link>
-    <guid isPermaLink="true">https://creatememori.blog/items/i-4tvomh.html</guid>
-    <pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate>
-    <category>网站设计</category>
-    <description><![CDATA[2008 年创立于智利康塞普西翁的拉美字库：300 多个字族、5000 多款字体，招牌 Recoleta 是 2018 年发布的复古衬线、被全球大品牌广泛采用；2026 年新字 Marsella 入围 TDC72，另有为 Zoom 定制的 Happy Display 等品牌定制案例。适合找带拉美风情的复古与展示字体。]]></description>
-  </item>
-  <item>
-    <title>Amazon FAR-1——62B 机器人基础模型：已上岗约 500 台生产机器人，明年扩 10 倍</title>
-    <link>https://creatememori.blog/items/i-1ari2fq.html</link>
-    <guid isPermaLink="true">https://creatememori.blog/items/i-1ari2fq.html</guid>
-    <pubDate>Mon, 07 Dec 2026 04:00:00 GMT</pubDate>
-    <category>前沿追踪</category>
-    <description><![CDATA[子分类：大模型发布。12 月 4 日发布技术报告：亚马逊 Frontier AI & Robotics 团队的 62B 参数机器人原生全模态模型 FAR-1，文本、图像、深度图、分割掩码与机器人动作全当 token 处理，同一模型既能感知理解又能做世界模型生成；具身推理 ERQA 思考模式 69.9 分，超过 π0.5、GR00T N1.7 所用视觉语言骨干。注意：已在约 500 台生产机器人上运行、明年计划扩大约 10 倍，但暂无权重、API 与对外开放时间，分数为亚马逊自测且在修正版基准上跑出]]></description>
-  </item>
-  <item>
-    <title>三星×谷歌 Intelligent Eyewear——Gemini 智能眼镜 12 月 10 日开售：395 美元起，对标 Meta Ray-Ban</title>
-    <link>https://creatememori.blog/items/i-15ineu8.html</link>
-    <guid isPermaLink="true">https://creatememori.blog/items/i-15ineu8.html</guid>
-    <pubDate>Mon, 07 Dec 2026 04:00:00 GMT</pubDate>
-    <category>前沿追踪</category>
-    <description><![CDATA[子分类：AI 资讯与技术周刊。12 月 10 日在美国与韩国开售：三星硬件 + 谷歌 Gemini 4 Live 的首款 Android XR 消费硬件，无镜片显示，1200 万像素摄像头、开放式耳机、四麦克风，约 41 克；语音问看到的东西、实时翻译 70 多种语言、谷歌地图耳内导航。注意：Warby Parker 款 395 美元起、Gentle Monster 款 449 美元起，预售 11 月 12 日开卖数小时内售罄；首发仅美韩两地，欧洲、日本暂无时间表]]></description>
-  </item>
-  <item>
-    <title>Meta Muse Charm——299 美元的 AI 口袋机：不用掏手机就能跟 Muse 对话，今日起进 Meta 门店</title>
-    <link>https://creatememori.blog/items/i-7lgrs2.html</link>
-    <guid isPermaLink="true">https://creatememori.blog/items/i-7lgrs2.html</guid>
-    <pubDate>Mon, 07 Dec 2026 04:00:00 GMT</pubDate>
-    <category>前沿追踪</category>
-    <description><![CDATA[子分类：AI 资讯与技术周刊。12 月 3 日开售：Meta 为 Muse AI 助手做的 2×2 英寸口袋设备，299 美元，前后双摄、续航约 24 小时，语音操控为主，买它不用进结账页、直接让 Muse 助手下单，还含 12 个月 Verizon 5G。注意：首批限量，今日起在 Meta 门店有售；须年满 18 岁，12 个月后流量须另付费]]></description>
-  </item>
-  <item>
-    <title>icm-architect——把流程变成文件夹：一个 Agent 顶一个多 Agent 框架，登 GitHub 日榜第 1</title>
-    <link>https://creatememori.blog/items/i-nikhdv.html</link>
-    <guid isPermaLink="true">https://creatememori.blog/items/i-nikhdv.html</guid>
-    <pubDate>Mon, 07 Dec 2026 04:00:00 GMT</pubDate>
-    <category>前沿追踪</category>
-    <description><![CDATA[子分类：AI 资讯与技术周刊。12 月 5 日登 GitHub 日榜第 1、单日 +2464 星：免费开源（MIT）的 Agent Skill，把任意流程、想法或问题设计成 ICM 工作区——编号文件夹管顺序、Markdown 文件存状态，一个 Agent 按文件办事，顶一个多 Agent 框架，人打开文件夹就能看到进行到哪一步；也能把现有仓库重构成这种结构。注意：仓库 7 月建库，本次为 12 月热度走红、非新发布；基于 Van Clief & McDermott 的 ICM 方法论文，兼容 Claude Code、Codex、Cursor、Gemini CLI 等]]></description>
-  </item>
-  <item>
-    <title>North Atlantic Winter Pack——免费 3D 冬季木屋与雪林：39 件资产 204 个模型，可商用</title>
-    <link>https://creatememori.blog/items/i-1xeda49.html</link>
-    <guid isPermaLink="true">https://creatememori.blog/items/i-1xeda49.html</guid>
-    <pubDate>Mon, 07 Dec 2026 04:00:00 GMT</pubDate>
-    <category>设计素材</category>
-    <description><![CDATA[12 月 6 日上架的免费 3D 包：可走入的原木小屋、石砌壁炉、雪松雪林与模块化雪地，写实与卡通双风格一一对应，Unity/Godot/Unreal/Blender 通用；免费商用，不可转售素材本身]]></description>
-  </item>
-  <item>
-    <title>Drowned Archive Vol. 1: Submarine——免费 PSX 潜艇恐怖套件：模块舱室+血渍+音效，可商用</title>
-    <link>https://creatememori.blog/items/i-l37pt0.html</link>
-    <guid isPermaLink="true">https://creatememori.blog/items/i-l37pt0.html</guid>
-    <pubDate>Mon, 07 Dec 2026 04:00:00 GMT</pubDate>
-    <category>设计素材</category>
-    <description><![CDATA[12 月 6 日发布的免费 PS1 风恐怖素材：19 件 2 米网格模块化潜艇舱室、8 张血渍贴花、21 个物品图标各带低模 3D 版、21 段深海音效与 4×4 米演示舱；免费商用，代码程序化制作、非生成式 AI]]></description>
-  </item>
-  <item>
-    <title>30 Seamless 2K VFX Masks——免费无缝 2K 特效遮罩：噪波/溶解/焦散，可商用</title>
-    <link>https://creatememori.blog/items/i-1pz4pov.html</link>
-    <guid isPermaLink="true">https://creatememori.blog/items/i-1pz4pov.html</guid>
-    <pubDate>Mon, 07 Dec 2026 04:00:00 GMT</pubDate>
-    <category>设计素材</category>
-    <description><![CDATA[12 月 5 日上架的免费 VFX 遮罩包：30 张 2048×2048 无缝噪波、Voronoi 裂纹、水面焦散与烟雾遮罩，附溶解与 UV 流动 Shader 及 Unity 6 演示场景；免版税商用许可，不可转售原文件]]></description>
-  </item>
-  <item>
-    <title>LyricsEnrai——一句 /lyricsenrai 让 Claude Code 拍出 120fps 的 3D 曲面屏代码歌词视频</title>
-    <link>https://creatememori.blog/items/i-17cus8y.html</link>
-    <guid isPermaLink="true">https://creatememori.blog/items/i-17cus8y.html</guid>
-    <pubDate>Mon, 07 Dec 2026 04:00:00 GMT</pubDate>
-    <category>YouTube 选题</category>
-    <description><![CDATA[建议标题「一句话让 AI 拍出 120fps 的 3D 歌词视频！免费开源，Claude Code 就能用」；12 月 2 日上线（MIT 开源）：装进 Claude Code、Cursor 或 Codex 后一句 /lyricsenrai 就能把一首歌做成 1080×1920 @120fps 的 3D 曲面 OLED 屏歌词视频，另附 TikTok 60fps 版与参考视频克隆模式。验证步骤：打开仓库页确认 MIT 开源，装插件后在 Claude Code 里敲 /lyricsenrai，须自备 Node 18+、FFmpeg 与 Playwright。注意：仓库仅 1 个提交，非常新]]></description>
-  </item>
-  <item>
-    <title>rustyfiles——10 万个文件的文件夹 0.1 秒打开：免费开源的 Rust 文件管理器</title>
-    <link>https://creatememori.blog/items/i-3hxdza.html</link>
-    <guid isPermaLink="true">https://creatememori.blog/items/i-3hxdza.html</guid>
-    <pubDate>Mon, 07 Dec 2026 04:00:00 GMT</pubDate>
-    <category>YouTube 选题</category>
-    <description><![CDATA[建议标题「10 万个文件的文件夹 0.1 秒打开！免费开源 Rust 文件管理器」；本周 GitHub 趋势榜新品（MIT 开源）：标签页、双栏、压缩包当文件夹打开、按空格快速预览，10 万个文件的文件夹 0.1 秒打开，小文件复制比资源管理器快 17 倍。验证步骤：打开仓库页确认 MIT 协议与免费口径，下载 Windows/macOS 版直接用，全程本地、不上传数据。注意：macOS 版仍是 beta]]></description>
-  </item>
-  <item>
-    <title>editin-record——免费开源的 AI 录屏 MCP：跟 Agent 说一句话就录出 60fps 产品演示</title>
-    <link>https://creatememori.blog/items/i-jhhwkf.html</link>
-    <guid isPermaLink="true">https://creatememori.blog/items/i-jhhwkf.html</guid>
-    <pubDate>Mon, 07 Dec 2026 04:00:00 GMT</pubDate>
-    <category>YouTube 选题</category>
-    <description><![CDATA[建议标题「跟 AI 说一句话就录出 60fps 产品演示！免费开源录屏 MCP」；11 月 30 日登 Product Hunt（MIT 开源）：告诉 Claude 或 Cursor 想展示什么，Agent 走一遍流程存成脚本，editin-record 再以 60fps 回放录制，光标平滑移动、点击自动放大，还能一键出 9:16 竖版。验证步骤：打开仓库页确认 MIT 开源与免费口径，装 Node.js 20+、pnpm 与 ffmpeg 后在本地跑。注意：只录浏览器标签页、不录声音]]></description>
-  </item>
-  <item>
-    <title>Token Harbor——免费 AI 模型 API：DeepSeek、MiMo 等轮换模型免费用，免绑卡</title>
-    <link>https://creatememori.blog/items/i-1vetu1n.html</link>
-    <guid isPermaLink="true">https://creatememori.blog/items/i-1vetu1n.html</guid>
-    <pubDate>Mon, 07 Dec 2026 04:00:00 GMT</pubDate>
-    <category>YouTube 选题</category>
-    <description><![CDATA[建议标题「免费 AI 模型 API！DeepSeek 等轮换模型免费用，免绑卡」；一个 API 调多个大模型：免费档 0 美元/月，不用绑卡，7 天滚动重置的免费额度，可用 DeepSeek V4.1 Flash、MiMo V2.6 Flash 与 Rudder 等轮换模型，走 OpenAI 兼容接口。验证步骤：打开官网定价页确认免费档 0 美元/月、免绑卡，注册后在免费模型处单独 opt-in 即可调用。注意：免费额度按 7 天窗口发放、不用不累积；免费模型提示词可能被留存用于诊断改进；付费档 1.99 美元/月起]]></description>
-  </item>
-  <item>
-    <title>SUBQI Studio——字体工作室自带可调式字体试看墙：字号行距字距随手试排</title>
-    <link>https://creatememori.blog/items/i-hwb81x.html</link>
-    <guid isPermaLink="true">https://creatememori.blog/items/i-hwb81x.html</guid>
-    <pubDate>Mon, 07 Dec 2026 04:00:00 GMT</pubDate>
-    <category>网站设计</category>
-    <description><![CDATA[字体工作室，首页就是可交互的字体试看墙：Royal Grande、Rotten Banquet、Kovanov 等字族的字号、行距、字距都能随手调着试排；另有浏览器内 FontCanvas 矢量排版实验台，适合看字体试排怎么做得顺手]]></description>
-  </item>
-  <item>
-    <title>ROHH Type——克拉科夫一人字库：波兰复古字体与 40 多个字族的动效试看墙</title>
-    <link>https://creatememori.blog/items/i-1hjxqn3.html</link>
-    <guid isPermaLink="true">https://creatememori.blog/items/i-1hjxqn3.html</guid>
-    <pubDate>Mon, 07 Dec 2026 04:00:00 GMT</pubDate>
-    <category>网站设计</category>
-    <description><![CDATA[2015 年创立于克拉科夫的一人字库，40 多个字族、1500 多款字体：Paneuropa 1931 复活波兰 1930 年代印刷体，Kefir 是圆润复古展示字；首页有动效字体试看墙与定制案例，Givenchy、Sony 等都用过他家定制字体，适合看小字库怎么做品牌定制]]></description>
-  </item>
-  <item>
-    <title>Matteson Typographics——Open Sans 与 Segoe 设计师的个人字库：Goudy 冷门字体复刻</title>
-    <link>https://creatememori.blog/items/i-ygs46w.html</link>
-    <guid isPermaLink="true">https://creatememori.blog/items/i-ygs46w.html</guid>
-    <pubDate>Mon, 07 Dec 2026 04:00:00 GMT</pubDate>
-    <category>网站设计</category>
-    <description><![CDATA[Steve Matteson——设计过 Segoe、Open Sans、Droid 与 Aptos 的字体设计师——2020 年自立的字库：零售字体多为 Frederic Goudy 冷门字体的现代复刻（Open Serif、Provan 等），站内还有 Segoe、丰田、Xbox 定制字体的幕后故事与活版印刷手记，适合看大师怎么做字体复刻]]></description>
   </item>
 </channel>
 </rss>

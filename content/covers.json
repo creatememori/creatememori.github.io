@@ -10023,5 +10023,140 @@
     "src": "https://cdn.sanity.io/images/62985v1k/production/e48b2c28b59f903158fd50b455aa906662901ba2-720x720.png?rect=0,171,720,378&w=1200&h=630",
     "alt": "Latinotype——智利字库的拉美风情：Recoleta 复古衬线风靡全球，300 多个字族 的官方预览图",
     "credit": "latinotype.com"
+  },
+  "i-8ri4m8": {
+    "src": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/GensPI/Vidu-S3.png",
+    "alt": "Vidu S3——生数实时 1080p 视频三件套：数字人、直播改片、代码驱动游戏 的官方预览图",
+    "credit": "huggingface.co"
+  },
+  "i-133ab2h": {
+    "src": "https://img.itch.zone/aW1nLzMzNDg5MzgyLnBuZw==/original/YqEt5%2B.png",
+    "alt": "CyberHUD——16 个免费科幻像素图标：三套霓虹配色，PNG+SVG，CC0 商用 的官方预览图",
+    "credit": "retroforgeui.itch.io"
+  },
+  "i-zfqcxp": {
+    "src": "https://arillatype.studio/social.jpg",
+    "alt": "Arillatype——马拉加字体工作室：给西甲定制过字体，试看墙能随手调字距行距 的官方预览图",
+    "credit": "arillatype.studio"
+  },
+  "i-1jxib3r": {
+    "src": "https://dbushell.com/images/articles/2026-11-16-visited-links.png",
+    "alt": "Visited Links Are Purple——已访问链接为什么是紫色：一段被浏览器“阉割”的排版史 的官方预览图",
+    "credit": "dbushell.com"
+  },
+  "i-11rg33": {
+    "src": "https://cdn.sanity.io/images/rjtqmwfu/web3-prod/37b39b4dbc602a7cf4db2d5034439fec63629787-3840x2160.png?rect=0,72,3840,2016&w=1200&h=630&q=80&fit=crop&auto=format",
+    "alt": "Cohere Transcribe 2——开源语音转写新标杆：2B 与 450M 双版本，词级时间戳 的官方预览图",
+    "credit": "cohere.com"
+  },
+  "i-si7klz": {
+    "src": "https://orbitaltraffic.app/screenshots/screenshot-desktop.png",
+    "alt": "Orbital Traffic——免费 3D 卫星追踪：2600 多颗卫星各有手写档案，连间谍卫星的故事都有，还能看星链列车过顶提醒 的官方预览图",
+    "credit": "orbitaltraffic.app"
+  },
+  "i-1yyhht2": {
+    "src": "https://ai-inference-engineering-from-scrat.vercel.app/og.jpg",
+    "alt": "Inference Engineering, from Scratch——免费的 LLM 推理工程实战课：从一行 naive 矩阵乘法讲起，60 倍慢于 cuBLAS 讲清差距在哪 的官方预览图",
+    "credit": "ai-inference-engineering-from-scrat.vercel.app"
+  },
+  "i-1n0to9t": {
+    "src": "https://thebrainbugfiles.pages.dev/assets/img/og/index.jpg",
+    "alt": "The Brain Bug Files——认知偏差互动实验：先被自己的直觉骗一次，再看原研究怎么解释 的官方预览图",
+    "credit": "thebrainbugfiles.pages.dev"
+  },
+  "i-1eswg48": {
+    "src": "https://play-lh.googleusercontent.com/zqhT6auhmeeuSAgp4-mNkQR-ODzKNKUX2pGUNHFBx1bhIY5JV2crgutyLCrG57BPFybTX9pwYCEpsLBHOAoW=s0-br30",
+    "alt": "Verduni——读什么学什么的外语阅读器：PDF、电子书、纸质书拍照点词即译，1000+ 篇分级文章 的官方预览图",
+    "credit": "play.google.com"
+  },
+  "i-fricry": {
+    "src": "https://www.eventbrite.com/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1197965307%252F3021289961622%252F1%252Foriginal.20261114-053223%3Fcrop%3Dfocalpoint%26fit%3Dcrop%26w%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26fp-x%3D0.505%26fp-y%3D0.02%26s%3D91242851fdd17770a49afeb5ef338fc9&w=940&q=75",
+    "alt": "OpenBrackets Winter 2026——免费少儿编程直播课：Python、Java、网页与 AI 入门，12 月 6 日–2027 年 2 月 1 日 的官方预览图",
+    "credit": "eventbrite.com"
+  },
+  "i-12c2ui6": {
+    "src": "https://www.keepsimp.com/images/social/tool-video-editor.png",
+    "alt": "KeepSimp——浏览器里免费剪片：按词剪辑、混音台、遮罩调色全都有，免账号无水印不上传 的官方预览图",
+    "credit": "keepsimp.com"
+  },
+  "i-dsswjg": {
+    "src": "https://chilltype.com/wp-content/uploads/2025/03/chill-type-logo-seo.png",
+    "alt": "Chill Type——萨尔茨堡一人字库：4 个字族个个有性格，12 月新字 Scepter 刚发布 的官方预览图",
+    "credit": "chilltype.com"
+  },
+  "i-49sv42": {
+    "src": "https://fmtshift.app/og-image.png",
+    "alt": "FmtShift——iPhone 照片的 HEIC 一键批量转 JPG/PNG/WebP：免费开源命令行工具，本机跑不上传 的官方预览图",
+    "credit": "fmtshift.app"
+  },
+  "i-uqvvzm": {
+    "src": "https://www.keepsimp.com/images/social/tool-video-editor.png",
+    "alt": "KeepSimp——浏览器里免费剪片：按词剪辑、混音台、遮罩调色全都有，免账号无水印不上传 的官方预览图",
+    "credit": "keepsimp.com"
+  },
+  "i-puxmdi": {
+    "src": "https://winningpc.com/wp-content/uploads/2026/12/audio-silence-cutter.png",
+    "alt": "Audio Silence Cutter——原价 39.99 美元的语音静音批量剪除工具，12 月 10 日前免费领终身版 的官方预览图",
+    "credit": "winningpc.com"
+  },
+  "i-ec8nju": {
+    "src": "https://winningpc.com/wp-content/uploads/2026/12/audio-silence-cutter.png",
+    "alt": "Audio Silence Cutter——原价 39.99 美元的语音静音批量剪除工具，12 月 10 日前免费领终身版 的官方预览图",
+    "credit": "winningpc.com"
+  },
+  "i-3r6eqh": {
+    "src": "https://giveawayoftheday.com/wp-content/uploads/og/2026/06/d525c393d1728bff6fc9628c78ae6c10.png",
+    "alt": "MiniTool Video Converter 6.1——原价 39.99 美元的音视频全能转换器，今日免费领 6 个月授权 的官方预览图",
+    "credit": "giveawayoftheday.com"
+  },
+  "i-k82b7c": {
+    "src": "https://opengraph.githubassets.com/e0519893da6c286789c801a20869df8bb2cca887929d9776dba457b2afdc4d08/shahidhussain/platen-reader",
+    "alt": "Platen Reader——免费开源电子书阅读器：双击书 1 秒打开，不建书库不注册不联网 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-11z6ek7": {
+    "src": "https://materia-ui.com/og.png",
+    "alt": "Materia-UI——《最终幻想 7》风 React 组件库：45 个 shadcn 风格组件 + 6 款经典窗口配色，连菜单音效都自带 的官方预览图",
+    "credit": "materia-ui.com"
+  },
+  "i-fe18yz": {
+    "src": "https://www.bentopdf.com/images/og-tools.png",
+    "alt": "BentoPDF——免费开源的浏览器 PDF 工具箱：50 多个工具全在本地跑，文件不上传，还能自己搭 的官方预览图",
+    "credit": "bentopdf.com"
+  },
+  "i-1ejn7yd": {
+    "src": "https://centaur.video/og-image.png",
+    "alt": "Centaur Video——真人出镜、AI 包办其余：写稿、提词、剪辑 10 分钟出片，首支免费无水印 的官方预览图",
+    "credit": "centaur.video"
+  },
+  "i-1hhre83": {
+    "src": "https://pithio.dev/assets/social-preview.png",
+    "alt": "Pithio——给编程 Agent 省 token 的本地压缩器：测试日志、API 返回先压短再给模型读，原件留本地随时取回 的官方预览图",
+    "credit": "pithio.dev"
+  },
+  "i-1twe193": {
+    "src": "https://opengraph.githubassets.com/3a0df6af7702d5365eee3750b54b9be4d3afa1aa75ea80df8efeae26b67223ae/naorlov/status-pane",
+    "alt": "Status Pane——Claude Code 会话的实时计划看板：目标、等你拍板的事、待办清单常驻侧边栏，不打断也能插话 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-1eiukqs": {
+    "src": "https://pbs.twimg.com/media/HY4_5paakAAVvlp?format=webp&name=large",
+    "alt": "Claude Code 会自动替你给 Anthropic 写 Bug 报告——起草花的是你自己的 token 的官方预览图",
+    "credit": "twitter.com"
+  },
+  "i-gtfs3w": {
+    "src": "https://opengraph.githubassets.com/367ca1db9013b5c2d89ac8f7ad54601f2e20bf3533e0890e8bcf4e0b0d5cc4c3/gesposito/agent-librarian",
+    "alt": "agent-librarian——Claude Code 记忆的图书管理员：给过时笔记标来源、查矛盾、定期修剪，工具按意图归类 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-1rs4xd1": {
+    "src": "https://gamecrew.ai/techniques/three/fft-ocean-cascades/og.png",
+    "alt": "FFT Ocean——浏览器里的真大海：Tessendorf FFT 海浪 + 阳光碎金 + 白浪花 的官方预览图",
+    "credit": "gamecrew.ai"
+  },
+  "i-4t86w4": {
+    "src": "https://fal.ai/api/models/thumbnail/alibaba/happy-wan/text-to-video",
+    "alt": "阿里 HappyWan——Wan 3 接班人：一次生成 45 秒带声视频，70 个参考一次喂齐 的官方预览图",
+    "credit": "fal.ai"
   }
 }
