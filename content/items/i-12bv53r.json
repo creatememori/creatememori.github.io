@@ -1,51 +1,48 @@
 {
-  "summary": "子分类：大模型发布。",
-  "blocks": [
-    {
-      "type": "lead",
-      "text": "子分类：大模型发布。12 月 7 日英伟达 NeurIPS 博客：Nemotron-Cascade 用逐领域级联强化学习训练，14B 思考版在 LiveCodeBench v5/v6/Pro 上超过 671B 的教师模型 DeepSeek-R1-0528，2025 年 IOI 达银牌水平；权重与训练数据已开源。注意：分数为英伟达自测，模型本体 2025 年 12 月已上线，本次新闻是最佳论文奖与官方重点推介。"
-    },
-    {
-      "type": "highlights",
-      "title": "先看这几点",
-      "items": [
-        "12 月 7 日英伟达 NeurIPS 博客：Nemotron-Cascade 用逐领域级联强化学习训练，14B 思考版在 LiveCodeBench v5/v6/Pro 上超过 671B 的教师模型 DeepSeek-R1-0528，2025 年 IOI 达银牌水平；",
-        "权重与训练数据已开源。",
-        "归类在「前端·AI / 大模型发布」，12-08 中午收录。",
-        "原始入口在 huggingface.co，收录时标记为「有效」。"
-      ]
-    },
-    {
-      "type": "paragraph",
-      "text": "前端和 AI 的交叉已经不只是在编辑器里补全一行代码。这个分类关注 Agent 如何接进构建、测试、预览和部署，也关注框架、运行时与浏览器能力的新变化。 这条具体落在「大模型发布」，不是单独的一条链接，而是放回主题脉络里一起看。"
-    },
-    {
-      "type": "paragraph",
-      "text": "适合前端工程师、独立开发者和技术负责人。先判断它解决的是哪一段流程，再看维护成本、团队迁移代价和失败回滚；演示很顺，不等于生产可用。"
-    },
-    {
-      "type": "steps",
-      "title": "怎么用",
-      "items": [
-        "01 先定位它改变的是开发、构建、测试还是部署",
-        "02 看维护者、Issue 活跃度与最小可复现示例",
-        "03 生产接入前准备回滚、权限与成本边界"
-      ]
-    },
-    {
-      "type": "callout",
-      "tone": "warn",
-      "title": "别忽略这一条",
-      "text": "原站的额度、截止时间、可用地区或授权条款可能随时变化。收录状态只能代表整理时的判断，正式使用前请再核对一次原始页面。"
-    },
-    {
-      "type": "paragraph",
-      "text": "如果这条和你的项目相关，建议先把它放进「前端·AI」的待验证清单：先确认原始入口能打开，再用最小成本试一次。需要继续找同类资源时，从详情页右侧的同主题推荐或分类页继续浏览。"
-    }
-  ],
+  "summary": "英伟达 14B 开源推理模型 Nemotron-Cascade 拿下 NeurIPS 2026 最佳论文：编码上跑赢 671B 的 DeepSeek-R1，2025 年 IOI 达银牌水平，权重与训练数据已开源。",
   "cover": {
     "src": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/nvidia/Nemotron-Cascade-14B-Thinking.png",
     "alt": "Nemotron-Cascade——英伟达 14B 开源推理模型拿下 NeurIPS 2026 最佳论文：编码跑赢 671B 的 DeepSeek-R1 的官方预览图",
     "credit": "huggingface.co"
-  }
+  },
+  "blocks": [
+    {
+      "text": "Nemotron-Cascade 是英伟达的 14B 开源推理模型，在 12 月 7 日的 NeurIPS 博客中宣布拿下 NeurIPS 2026 最佳论文。它用逐领域级联强化学习训练，14B 思考版在 LiveCodeBench v5、v6 与 Pro 上超过 671B 的教师模型 DeepSeek-R1-0528，2025 年 IOI 达银牌水平。",
+      "type": "lead"
+    },
+    {
+      "items": [
+        "14B 思考版在 LiveCodeBench v5、v6 与 Pro 上超过 671B 的 DeepSeek-R1-0528。",
+        "2025 年 IOI 达银牌水平，编码能力是这次的亮点。",
+        "用逐领域级联强化学习训练，小模型跑赢大教师模型。",
+        "权重与训练数据已开源。"
+      ],
+      "title": "先看这几点",
+      "type": "highlights"
+    },
+    {
+      "text": "值得看的点在于它挑战了一个常见假设：推理能力不一定非要靠堆参数。14B 的模型在编码基准上超过 671B 的教师模型，说明逐领域级联强化学习这条训练路线值得研究。适合关注模型训练方法与开源推理模型的研究者与开发者；想直接用的话，权重与训练数据已开源，可以先在自己的编码任务上实测。",
+      "type": "paragraph"
+    },
+    {
+      "items": [
+        "打开 Hugging Face 上的 nvidia/Nemotron-Cascade-14B-Thinking 页面，确认权重与模型卡。",
+        "按页面说明拉取权重，先在自己的编码任务上跑一轮小规模测试。",
+        "对照 LiveCodeBench 的口径，看实测结果与官方分数差多少。",
+        "需要研究训练方法的话，再去看开源的训练数据与相关说明。"
+      ],
+      "title": "怎么用",
+      "type": "steps"
+    },
+    {
+      "text": "分数为英伟达自测；模型本体 2025 年 12 月已上线，本次新闻是最佳论文奖与官方重点推介。别把自测分数当成第三方结论，关键任务先自己实测再决定。",
+      "title": "注意",
+      "tone": "warn",
+      "type": "callout"
+    },
+    {
+      "text": "总体判断：这是一次值得关注的发布，但更像研究进展而非开箱即用的产品。14B 跑赢 671B 的故事很抓眼球，真正的考验是权重放出后，社区能不能在自己的任务上复现接近官方的水平。",
+      "type": "paragraph"
+    }
+  ]
 }

@@ -1,45 +1,48 @@
 {
-  "summary": "2026 年 11 月刚在 TypeDrawers 宣布出道的莱比锡新字库，Sheehan Sista 一人经营：首发 Koralle Neue 与 Halfblood 两个字族，Koral…",
+  "summary": "2026 年 11 月刚出道的莱比锡一人字库，首发复兴百年老 Grotesque 的 Koralle Neue 与 Halfblood 两个字族，9 个字重里还留着 ch、ck 连字这些老味道。",
+  "cover": {
+    "src": "https://nekos.best/api/v2/neko/9b93d0d7-2d30-4f20-86ba-ddc887928d6c.png",
+    "alt": "二次元装饰插图",
+    "credit": "装饰插图（来源：nekos.best，SFW）"
+  },
   "blocks": [
     {
-      "type": "lead",
-      "text": "2026 年 11 月刚在 TypeDrawers 宣布出道的莱比锡新字库，Sheehan Sista 一人经营：首发 Koralle Neue 与 Halfblood 两个字族，Koralle Neue 复兴了 20 世纪初莱比锡 Schelter & Giesecke 的老 Grotesque，9 个字重保留了 ch、ck 连字等老味道，适合看新字库的第一炮怎么打。"
+      "text": "Metriculous 是 2026 年 11 月经 TypeDrawers 宣布出道的莱比锡新字库，由 Sheehan Sista 一人经营。首发 Koralle Neue 与 Halfblood 两个字族，其中 Koralle Neue 复兴了 20 世纪初莱比锡 Schelter & Giesecke 的老 Grotesque。",
+      "type": "lead"
     },
     {
-      "type": "highlights",
+      "items": [
+        "Koralle Neue：复兴百年前的老 Grotesque，9 个字重。",
+        "保留了 ch、ck 连字等老味道，细节里有历史感。",
+        "Halfblood 同期首发，两个字族一起亮相。",
+        "一人经营的新字库，出道第一炮值得留意。"
+      ],
       "title": "先看这几点",
+      "type": "highlights"
+    },
+    {
+      "text": "值得看的点在于这是一次“复兴”而非“仿古”：Koralle Neue 取材于 20 世纪初的莱比锡老 Grotesque，但以 9 个字重重新梳理，ch、ck 连字这类老味道被有意识地保留下来。适合关注字体设计与独立字库的人——看一个新字库的第一炮怎么打，选字、定字重、处理历史细节，都能看出主理人的取向。对普通用户来说，先看官网样张，感受字形气质再说。",
+      "type": "paragraph"
+    },
+    {
       "items": [
-        "归类在「网站设计 / 独立字库」，12-08 中午收录。",
-        "原始入口在 metriculous.de，收录时标记为「有效」。",
-        "这条适合先做小范围验证，再决定是否放进长期工作流。"
-      ]
-    },
-    {
-      "type": "paragraph",
-      "text": "这里不是一份“好看字体清单”，而是排版工作会用到的入口：独立字库、免费字体、试排工具、字符集检查、版式参考与中文排版实践。 这条具体落在「独立字库」，不是单独的一条链接，而是放回主题脉络里一起看。"
-    },
-    {
-      "type": "paragraph",
-      "text": "适合品牌、编辑、前端与独立开发者。标题字先看气质，正文字体先看长时间阅读；商用前确认授权范围、嵌入方式和字符覆盖，别等上线后才发现缺字。"
-    },
-    {
-      "type": "steps",
+        "打开 metriculous.de，先看 Koralle Neue 的字重样张与连字细节。",
+        "对照 Halfblood，看两个字族的风格分野。",
+        "在原站确认授权、价格与试用方式，再决定是否入手。",
+        "留意 TypeDrawers 上的出道帖，了解主理人的设计思路。"
+      ],
       "title": "怎么用",
-      "items": [
-        "01 先用真实中英混排段落试排，不只看单字展示",
-        "02 检查字符集、字重、行高与移动端显示",
-        "03 商用前确认授权、嵌入方式与再分发限制"
-      ]
+      "type": "steps"
     },
     {
-      "type": "callout",
-      "tone": "warn",
-      "title": "别忽略这一条",
-      "text": "原站的额度、截止时间、可用地区或授权条款可能随时变化。收录状态只能代表整理时的判断，正式使用前请再核对一次原始页面。"
+      "text": "新字库刚出道，字族数量还少，覆盖的语种与字重范围以原站页面为准。入手前先核对授权范围与试用条件，别只看样张就下单。",
+      "title": "注意",
+      "tone": "tip",
+      "type": "callout"
     },
     {
-      "type": "paragraph",
-      "text": "如果这条和你的项目相关，建议先把它放进「网站设计」的待验证清单：先确认原始入口能打开，再用最小成本试一次。需要继续找同类资源时，从详情页右侧的同主题推荐或分类页继续浏览。"
+      "text": "总体判断：这是一次小而清晰的出道——两个字族、一条复兴路线、一个人的经营。Koralle Neue 能不能立住，要看它在实际排版里是否耐看；先收藏官网，等字族慢慢长大也不迟。",
+      "type": "paragraph"
     }
   ]
 }

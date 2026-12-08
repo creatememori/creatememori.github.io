@@ -1,51 +1,49 @@
 {
-  "summary": "2004 年创立于德国加兴，Tim Ahrens 与 Shoko Mugikura 两人经营：JAF Herb 是对德国黑体传统的当代改写，JAF Lapture 拿过 ATypI lett…",
+  "summary": "2004 年创立于德国加兴的独立字库，Tim Ahrens 与 Shoko Mugikura 两人经营：JAF Herb 改写德国黑体传统，JAF Lapture 与 JAF Bernini Sans 均获过奖，首页就是字体大样墙。",
+  "cover": {
+    "src": "https://justanotherfoundry.com/img/social-media/2014-08-index.png",
+    "alt": "Just Another Foundry——德国老牌独立字库：黑体复兴与高 x 字高无衬线，TDC 获奖常客 的官方预览图",
+    "credit": "justanotherfoundry.com"
+  },
   "blocks": [
     {
       "type": "lead",
-      "text": "2004 年创立于德国加兴，Tim Ahrens 与 Shoko Mugikura 两人经营：JAF Herb 是对德国黑体传统的当代改写，JAF Lapture 拿过 ATypI letter.2 奖，JAF Bernini Sans 曾获 TDC 奖；新字 JAF Cupidus 以极高 x 字高著称。首页就是字体大样墙，适合看小字库怎么做少而全的目录。"
+      "text": "Just Another Foundry 是 2004 年创立于德国加兴的独立字库，Tim Ahrens 与 Shoko Mugikura 两人经营：JAF Herb 是对德国黑体传统的当代改写，JAF Lapture 拿过 ATypI letter.2 奖，JAF Bernini Sans 曾获 TDC 奖；新字 JAF Cupidus 以极高 x 字高著称。"
     },
     {
       "type": "highlights",
       "title": "先看这几点",
       "items": [
-        "新字 JAF Cupidus 以极高 x 字高著称。",
-        "首页就是字体大样墙，适合看小字库怎么做少而全的目录。",
-        "归类在「网站设计 / 独立字库」，12-08 中午收录。",
-        "原始入口在 justanotherfoundry.com，收录时标记为「有效」。"
+        "2004 年创立于德国加兴，两人经营的小字库",
+        "JAF Herb：对德国黑体传统的当代改写",
+        "JAF Lapture 拿过 ATypI letter.2 奖，JAF Bernini Sans 曾获 TDC 奖",
+        "新字 JAF Cupidus 以极高 x 字高著称",
+        "首页就是字体大样墙，少而全的目录一目了然"
       ]
     },
     {
       "type": "paragraph",
-      "text": "这里不是一份“好看字体清单”，而是排版工作会用到的入口：独立字库、免费字体、试排工具、字符集检查、版式参考与中文排版实践。 这条具体落在「独立字库」，不是单独的一条链接，而是放回主题脉络里一起看。"
-    },
-    {
-      "type": "paragraph",
-      "text": "适合品牌、编辑、前端与独立开发者。标题字先看气质，正文字体先看长时间阅读；商用前确认授权范围、嵌入方式和字符覆盖，别等上线后才发现缺字。"
+      "text": "值得看的不只是字体本身，还有小字库的经营方式：两个人、二十年、屈指可数的字族，每一款都有明确的定位与获奖背书。首页直接摆字体大样墙，目录少而全，找字不绕弯。适合想看小字库怎么做目录的人，也适合找有历史感的黑体与高 x 字高无衬线的设计师。"
     },
     {
       "type": "steps",
       "title": "怎么用",
       "items": [
-        "01 先用真实中英混排段落试排，不只看单字展示",
-        "02 检查字符集、字重、行高与移动端显示",
-        "03 商用前确认授权、嵌入方式与再分发限制"
+        "打开官网，先看首页的字体大样墙",
+        "按 JAF Herb、JAF Lapture、JAF Bernini Sans、JAF Cupidus 逐个试排",
+        "看清每款字体的授权与价格，确认是否符合自己的使用场景",
+        "需要商用授权的，先在原站确认条款再下手"
       ]
     },
     {
       "type": "callout",
-      "tone": "warn",
-      "title": "别忽略这一条",
-      "text": "原站的额度、截止时间、可用地区或授权条款可能随时变化。收录状态只能代表整理时的判断，正式使用前请再核对一次原始页面。"
+      "tone": "tip",
+      "title": "提示",
+      "text": "这是零售字库站，字体多为付费授权；试用与购买条款以原站页面为准，免费商用字体不在这篇的讨论范围。"
     },
     {
       "type": "paragraph",
-      "text": "如果这条和你的项目相关，建议先把它放进「网站设计」的待验证清单：先确认原始入口能打开，再用最小成本试一次。需要继续找同类资源时，从详情页右侧的同主题推荐或分类页继续浏览。"
+      "text": "总体判断：一家值得收藏的独立字库，字体少而精，获奖背书也实在；找字时先试排，合眼缘再谈授权。"
     }
-  ],
-  "cover": {
-    "src": "https://justanotherfoundry.com/img/social-media/2014-08-index.png",
-    "alt": "Just Another Foundry——德国老牌独立字库：黑体复兴与高 x 字高无衬线，TDC 获奖常客 的官方预览图",
-    "credit": "justanotherfoundry.com"
-  }
+  ]
 }

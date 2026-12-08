@@ -1,51 +1,48 @@
 {
-  "summary": "12 月 5 日发布 1.1.5：Apple Silicon Mac 上的开源推理服务器（Apache-2.0），一条命令按内存挑模型、启动并把 OpenCode、Claude Code、C…",
-  "blocks": [
-    {
-      "type": "lead",
-      "text": "12 月 5 日发布 1.1.5：Apple Silicon Mac 上的开源推理服务器（Apache-2.0），一条命令按内存挑模型、启动并把 OpenCode、Claude Code、Codex、Cursor 直接连上，不动原有 Agent 设置；新上的 Qwen4-35B-A3B 比上版快 35%。注意：免费；仅限 Apple Silicon Mac（macOS 14+），Windows/Linux 用不了；“快 4 倍”为官方跑分（Mac mini M4 Pro 上 Qwen3.5-9B 每秒 198 token 对 46），社区有 170 多人实测榜单可对照。"
-    },
-    {
-      "type": "highlights",
-      "title": "先看这几点",
-      "items": [
-        "新上的 Qwen4-35B-A3B 比上版快 35%。",
-        "注意：免费；",
-        "归类在「AI 实战 / 本地部署大模型」，12-08 中午收录。",
-        "原始入口在 rapidmlx.com，收录时标记为「有效」。"
-      ]
-    },
-    {
-      "type": "paragraph",
-      "text": "这里收的是能动手的 AI：模型、API、Agent 框架、自动化工作流、提示词方法和本地部署方案。每一条尽量保留运行条件、额度、依赖和失败边界。 这条具体落在「本地部署大模型」，不是单独的一条链接，而是放回主题脉络里一起看。"
-    },
-    {
-      "type": "paragraph",
-      "text": "适合独立开发者、内容创作者与小团队。先做最小验证，再谈规模化；涉及数据、隐私和付费调用时，先算清成本与权限，别让一次演示变成长期账单。"
-    },
-    {
-      "type": "steps",
-      "title": "怎么用",
-      "items": [
-        "01 先用最小任务验证输入、输出和失败情况",
-        "02 核对额度、速率限制、数据去向与商用条款",
-        "03 把提示词、模型版本和依赖固定下来再复用"
-      ]
-    },
-    {
-      "type": "callout",
-      "tone": "warn",
-      "title": "别忽略这一条",
-      "text": "原站的额度、截止时间、可用地区或授权条款可能随时变化。收录状态只能代表整理时的判断，正式使用前请再核对一次原始页面。"
-    },
-    {
-      "type": "paragraph",
-      "text": "如果这条和你的项目相关，建议先把它放进「AI 实战」的待验证清单：先确认原始入口能打开，再用最小成本试一次。需要继续找同类资源时，从详情页右侧的同主题推荐或分类页继续浏览。"
-    }
-  ],
+  "summary": "Apple Silicon Mac 上的开源推理服务器，12 月 5 日发布 1.1.5：一条命令按内存挑模型、把编程助手直接连上；新上的 Qwen4-35B-A3B 比上版快 35%。",
   "cover": {
     "src": "https://rapidmlx.com/og.png?v=2026-11-12",
     "alt": "Rapid-MLX——Mac 上本地跑大模型接编程助手：比官方 MLX 快 4 倍，Qwen4-35B 一条命令就起来 的官方预览图",
     "credit": "rapidmlx.com"
-  }
+  },
+  "blocks": [
+    {
+      "text": "Rapid-MLX 是 Apple Silicon Mac 上的开源推理服务器（Apache-2.0），12 月 5 日发布 1.1.5。一条命令按内存挑模型、启动，并把 OpenCode、Claude Code、Codex、Cursor 直接连上，不动原有 Agent 设置；新上的 Qwen4-35B-A3B 比上版快 35%。",
+      "type": "lead"
+    },
+    {
+      "items": [
+        "一条命令按内存挑模型并启动，上手成本低。",
+        "直接连 OpenCode、Claude Code、Codex、Cursor，不动原有设置。",
+        "新上的 Qwen4-35B-A3B 比上版快 35%。",
+        "开源（Apache-2.0），免费使用。"
+      ],
+      "title": "先看这几点",
+      "type": "highlights"
+    },
+    {
+      "text": "值得看的点是它把“本地跑大模型接编程助手”这件事压到了一条命令。很多 Mac 用户想用本地模型，又怕折腾环境与配置，Rapid-MLX 按内存推荐模型、自动接好助手，省掉了最烦的几步。适合有 Apple Silicon Mac、想让编程助手走本地模型的人。",
+      "type": "paragraph"
+    },
+    {
+      "items": [
+        "先确认自己的 Mac 是 Apple Silicon、macOS 14 或以上。",
+        "按原站说明一条命令启动，让它按内存挑一个合适的模型。",
+        "把 OpenCode、Claude Code、Codex 或 Cursor 连上，核对助手确实走了本地模型。",
+        "想试新模型就换 Qwen4-35B-A3B，对照社区实测榜单看速度是否符合预期。"
+      ],
+      "title": "怎么用",
+      "type": "steps"
+    },
+    {
+      "text": "免费；仅限 Apple Silicon Mac（macOS 14+），Windows/Linux 用不了；“快 4 倍”为官方跑分（Mac mini M4 Pro 上 Qwen3.5-9B 每秒 198 token 对 46），社区有 170 多人实测榜单可对照。官方跑分看看就好，自己的机型与模型组合跑多少分，以实测与社区榜单为准。",
+      "title": "注意",
+      "tone": "info",
+      "type": "callout"
+    },
+    {
+      "text": "总体判断：Mac 用户本地跑模型的省事入口，免费开源值得一试。先按内存跑一个推荐模型，确认助手接得上、速度合意，再慢慢换更大的模型。",
+      "type": "paragraph"
+    }
+  ]
 }

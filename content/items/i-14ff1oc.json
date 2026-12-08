@@ -1,51 +1,48 @@
 {
-  "summary": "子分类：效率神器。",
-  "blocks": [
-    {
-      "type": "lead",
-      "text": "子分类：效率神器。12 月 8 日登 Product Hunt：上传自己拥有的专辑（Bandcamp、Qobuz 或 CD 抓轨），在 iPhone、Apple Watch、CarPlay、Mac、Windows 与便携播放器上按原品质流式播放，也支持 Subsonic 应用；文件不改动、不重编码，高解析保持高解析，每晚备份、随时可整库下载。注意：免费档 25GB（约 80 张 CD 品质 FLAC），1TB 4.99 美元/月、2TB 9.99 美元/月；另有免账号的免费在线格式转换器。"
-    },
-    {
-      "type": "highlights",
-      "title": "先看这几点",
-      "items": [
-        "12 月 8 日登 Product Hunt：上传自己拥有的专辑（Bandcamp、Qobuz 或 CD 抓轨），在 iPhone、Apple Watch、CarPlay、Mac、Windows 与便携播放器上按原品质流式播放，也支持 Subsonic 应用；",
-        "文件不改动、不重编码，高解析保持高解析，每晚备份、随时可整库下载。",
-        "归类在「黑科技工具 / 效率神器」，12-08 中午收录。",
-        "原始入口在 losslesslocker.com，收录时标记为「有效」。"
-      ]
-    },
-    {
-      "type": "paragraph",
-      "text": "“黑科技”不等于来路不明。这个分类收的是能解决具体小问题的工具：截图、搜索、窗口管理、文件处理、浏览器增强、快捷操作与自动化。 这条具体落在「效率神器」，不是单独的一条链接，而是放回主题脉络里一起看。"
-    },
-    {
-      "type": "paragraph",
-      "text": "适合愿意折腾但不想踩坑的人。安装前看平台、权限、更新频率与开源情况；涉及账号、剪贴板和本地文件时，先确认数据去哪，再决定要不要长期用。"
-    },
-    {
-      "type": "steps",
-      "title": "怎么用",
-      "items": [
-        "01 先确认系统、浏览器与权限要求",
-        "02 看更新频率、开源情况和数据是否出本机",
-        "03 免费版够用再考虑买断，别先绑定长期订阅"
-      ]
-    },
-    {
-      "type": "callout",
-      "tone": "warn",
-      "title": "别忽略这一条",
-      "text": "原站的额度、截止时间、可用地区或授权条款可能随时变化。收录状态只能代表整理时的判断，正式使用前请再核对一次原始页面。"
-    },
-    {
-      "type": "paragraph",
-      "text": "如果这条和你的项目相关，建议先把它放进「黑科技工具」的待验证清单：先确认原始入口能打开，再用最小成本试一次。需要继续找同类资源时，从详情页右侧的同主题推荐或分类页继续浏览。"
-    }
-  ],
+  "summary": "12 月 8 日登 Product Hunt 的个人音乐云：把自己买的专辑存进云端按原品质流式听，免费档 25GB，iPhone、CarPlay、Mac、Windows 都能播，文件不转码不降质。",
   "cover": {
     "src": "https://losslesslocker.com/og-image.png?v=2026-11-26b",
     "alt": "Lossless Locker——把自己买的音乐存进云端随时流式听：25GB 免费，iPhone、CarPlay、Mac、Windows 都能播，文件不转码不降质 的官方预览图",
     "credit": "losslesslocker.com"
-  }
+  },
+  "blocks": [
+    {
+      "text": "Lossless Locker 是一个把自己买的音乐存进云端、随时流式听的服务，12 月 8 日登上 Product Hunt。上传自己拥有的专辑——Bandcamp、Qobuz 或 CD 抓轨——在 iPhone、Apple Watch、CarPlay、Mac、Windows 与便携播放器上按原品质流式播放，也支持 Subsonic 应用。",
+      "type": "lead"
+    },
+    {
+      "items": [
+        "上传自己拥有的专辑，iPhone、Apple Watch、CarPlay、Mac、Windows 与便携播放器都能播。",
+        "文件不改动、不重编码，高解析保持高解析。",
+        "每晚备份，随时可整库下载。",
+        "免费档 25GB，约 80 张 CD 品质 FLAC；另有免账号的免费在线格式转换器。"
+      ],
+      "title": "先看这几点",
+      "type": "highlights"
+    },
+    {
+      "text": "值得看的点在于它解决的是“买了无损音乐却不好随时听”的问题：专辑存在云端，手机、车机、电脑都能按原品质播，文件不转码、不降质，高解析还是高解析。适合已经在 Bandcamp、Qobuz 买专辑，或自己抓轨 CD 的人；每晚备份与整库下载也给了退路，不用担心音乐被锁在平台里。",
+      "type": "paragraph"
+    },
+    {
+      "items": [
+        "打开 losslesslocker.com，先确认免费档 25GB 与各档价格是否符合自己的库大小。",
+        "上传自己拥有的专辑文件，留意原站对来源与格式的说明。",
+        "在 iPhone、CarPlay、Mac 或 Windows 上登录，试播几首确认音质与同步。",
+        "顺手试试免账号的免费在线格式转换器，看是否合用。"
+      ],
+      "title": "怎么用",
+      "type": "steps"
+    },
+    {
+      "text": "免费档 25GB，约 80 张 CD 品质 FLAC；1TB 4.99 美元/月、2TB 9.99 美元/月。价格与额度以原站页面为准，上传前先核对自己的音乐库大小，确认超出免费档后是否愿意付费。",
+      "title": "注意",
+      "tone": "warn",
+      "type": "callout"
+    },
+    {
+      "text": "总体判断：这是一个定位很专的工具——不卖音乐，只帮你把自己买的音乐随时按原品质播出来。手里已有无损收藏的人值得一试；先从免费档开始，够用再考虑扩容。",
+      "type": "paragraph"
+    }
+  ]
 }
