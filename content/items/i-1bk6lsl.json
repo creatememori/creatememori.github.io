@@ -1,46 +1,47 @@
 {
-  "summary": "12 月 7 日上线：CodeRabbit 的 v2 评审引擎把流程从 5 步扩到 7 步，新增 Investigate（多轮深挖代码库、派研究 Agent 追线索）与 Reconcile（…",
+  "summary": "CodeRabbit 的 v2 评审引擎 12 月 7 日上线，流程从 5 步扩到 7 步，跨文件 Bug 官方自测多抓 70%。",
+  "cover": {
+    "src": "https://coderabbit.mintlify.site/_mintlify/api/og/v2?division=Documentation&title=Changelog&description=Track+CodeRabbit%27s+latest+releases%2C+including+new+features%2C+integrations%2C+agent+capabilities%2C+and+product+updates+across+GitHub%2C+GitLab%2C+Azure%2C+and+Bitbucket.&theme=e25dc9e67170d7dae31e0b2f&signature=bafdb8e3c216c2cb1c9feb5711649e8a8a58fa131546258fbfac71d87dfd0f29",
+    "alt": "CodeRabbit v2 评审引擎——PR 评审多查两轮：跨文件 Bug 多抓 70%，还能用 Lean/TLA+ 形式化验证 的官方预览图",
+    "credit": "docs.coderabbit.ai"
+  },
   "blocks": [
     {
       "type": "lead",
-      "text": "12 月 7 日上线：CodeRabbit 的 v2 评审引擎把流程从 5 步扩到 7 步，新增 Investigate（多轮深挖代码库、派研究 Agent 追线索）与 Reconcile（通盘复核整份 PR）两步；官方自测称跨文件 Bug 多抓 70%、重大问题召回率相对提升 16%，涉及时序与边界条件的发现还能写 Lean/TLA+ 证明佐证。注意：分数均为厂商自测；新客改按次计费、每审 1 美元起，不再按小时限流。"
+      "text": "12 月 7 日上线的 CodeRabbit v2 评审引擎，把 PR 评审流程从 5 步扩到 7 步，新增 Investigate 与 Reconcile 两步：前者多轮深挖代码库、派研究 Agent 追线索，后者通盘复核整份 PR。官方自测称跨文件 Bug 多抓 70%、重大问题召回率相对提升 16%，涉及时序与边界条件的发现还能写 Lean 或 TLA+ 证明佐证。"
     },
     {
       "type": "highlights",
       "title": "先看这几点",
       "items": [
-        "官方自测称跨文件 Bug 多抓 70%、重大问题召回率相对提升 16%，涉及时序与边界条件的发现还能写 Lean/TLA+ 证明佐证。",
-        "注意：分数均为厂商自测；",
-        "归类在「前端·AI / AI 编程助手」，12-09 早收录。",
-        "原始入口在 docs.coderabbit.ai，收录时标记为「有效」。"
+        "评审流程从 5 步扩到 7 步，新增 Investigate 与 Reconcile",
+        "Investigate 多轮深挖代码库，派研究 Agent 追线索",
+        "官方自测：跨文件 Bug 多抓 70%，重大问题召回率相对提升 16%",
+        "涉及时序与边界条件的发现能写 Lean/TLA+ 证明佐证"
       ]
     },
     {
       "type": "paragraph",
-      "text": "前端和 AI 的交叉已经不只是在编辑器里补全一行代码。这个分类关注 Agent 如何接进构建、测试、预览和部署，也关注框架、运行时与浏览器能力的新变化。 这条具体落在「AI 编程助手」，不是单独的一条链接，而是放回主题脉络里一起看。"
+      "text": "PR 评审最难的是跨文件问题：改动在 A 文件，坑在 B 文件，单看 diff 根本看不出来。v2 的思路是让评审多查两轮：Investigate 像侦探一样追线索，把相关的代码都翻出来；Reconcile 再通盘复核一遍，防止前面查漏了。能写 Lean 或 TLA+ 证明佐证，说明它不只是在“猜”问题，而是能把时序与边界条件的发现形式化，这在 AI 评审工具里比较少见。"
     },
     {
       "type": "paragraph",
-      "text": "适合前端工程师、独立开发者和技术负责人。先判断它解决的是哪一段流程，再看维护成本、团队迁移代价和失败回滚；演示很顺，不等于生产可用。"
+      "text": "适合用 CodeRabbit 做 PR 评审的团队，尤其是代码库大、跨文件改动多的项目。也适合关心 AI 评审效果的人，对照官方自测数据看看实际体验是不是真提升了。"
     },
     {
       "type": "steps",
       "title": "怎么用",
       "items": [
-        "01 先定位它改变的是开发、构建、测试还是部署",
-        "02 看维护者、Issue 活跃度与最小可复现示例",
-        "03 生产接入前准备回滚、权限与成本边界"
+        "去 CodeRabbit 更新日志页看 v2 的完整说明",
+        "在仓库里启用 v2 评审引擎，跑几份真实 PR 对比效果",
+        "重点看跨文件 Bug 与时序、边界类问题的检出情况"
       ]
     },
     {
       "type": "callout",
       "tone": "warn",
       "title": "别忽略这一条",
-      "text": "原站的额度、截止时间、可用地区或授权条款可能随时变化。收录状态只能代表整理时的判断，正式使用前请再核对一次原始页面。"
-    },
-    {
-      "type": "paragraph",
-      "text": "如果这条和你的项目相关，建议先把它放进「前端·AI」的待验证清单：先确认原始入口能打开，再用最小成本试一次。需要继续找同类资源时，从详情页右侧的同主题推荐或分类页继续浏览。"
+      "text": "分数均为厂商自测，实际效果要看自己的代码库。另外注意计费变了：新客改按次计费、每审 1 美元起，不再按小时限流，用之前先算好评审量，别月底才发现账单超了。"
     }
   ]
 }

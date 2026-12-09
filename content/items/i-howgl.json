@@ -1,46 +1,48 @@
 {
-  "summary": "子分类：独立字库。",
+  "cover": {
+    "src": "https://carterandcone.com/banners/carterandcone.png",
+    "alt": "Carter & Cone——Verdana 与 Georgia 的娘家：Matthew Carter 的字库，屏显字体课的活教材 的官方预览图",
+    "credit": "carterandcone.com"
+  },
+  "summary": "Verdana 与 Georgia 的娘家：站上 14 个字族全是报刊与屏幕正文字体的经典，适合翻“好正文字体长什么样”。",
   "blocks": [
     {
       "type": "lead",
-      "text": "子分类：独立字库。Matthew Carter 与 Cherie Cone 在剑桥（马萨诸塞）经营的字库：Verdana、Georgia、Charter、Miller、Skia、Big Caslon 都出自这里；站上 14 个字族全是报刊与屏幕正文字体的经典——Miller 是 19 世纪苏格兰罗马体的复兴，Richmond 是为英国大报重做的衬线，Georgia Pro 与 Verdana Pro 把当年的屏幕字体补成完整字族。客户名单有《纽约时报》、MoMA、微软与耶鲁，适合翻“好正文字体长什么样”。注意：单款 35.99 美元起，网页授权按年订阅。"
+      "text": "Carter & Cone 是 Matthew Carter 与 Cherie Cone 在剑桥（马萨诸塞）经营的字库。Verdana、Georgia、Charter、Miller、Skia、Big Caslon 都出自这里——你每天在屏幕上读到的很多字，很可能就来自这间工作室。站上只有 14 个字族，但全是报刊与屏幕正文字体的经典。"
     },
     {
       "type": "highlights",
       "title": "先看这几点",
       "items": [
-        "Matthew Carter 与 Cherie Cone 在剑桥（马萨诸塞）经营的字库：Verdana、Georgia、Charter、Miller、Skia、Big Caslon 都出自这里；",
-        "站上 14 个字族全是报刊与屏幕正文字体的经典——Miller 是 19 世纪苏格兰罗马体的复兴，Richmond 是为英国大报重做的衬线，Georgia Pro 与 Verdana Pro 把当年的屏幕字体补成完整字族。",
-        "归类在「网站设计 / 独立字库」，12-09 早收录。",
-        "原始入口在 carterandcone.com，收录时标记为「有效」。"
+        "Verdana、Georgia、Charter、Miller、Skia、Big Caslon 都出自这里",
+        "站上 14 个字族，全是报刊与屏幕正文字体的经典",
+        "Miller 是 19 世纪苏格兰罗马体的复兴",
+        "客户名单有《纽约时报》、MoMA、微软与耶鲁"
       ]
     },
     {
       "type": "paragraph",
-      "text": "这里不是一份“好看字体清单”，而是排版工作会用到的入口：独立字库、免费字体、试排工具、字符集检查、版式参考与中文排版实践。 这条具体落在「独立字库」，不是单独的一条链接，而是放回主题脉络里一起看。"
+      "text": "Matthew Carter 是屏幕字体史上绕不开的名字：Verdana 与 Georgia 是为早期低分辨率屏幕专门设计的，笔画开口大、字怀宽，在小字号下依然清晰；Georgia Pro 与 Verdana Pro 又把当年的屏幕字体补成完整字族。Miller 则是 19 世纪苏格兰罗马体的复兴，报纸正文的味道很正；Richmond 是为英国大报重做的衬线。"
     },
     {
       "type": "paragraph",
-      "text": "适合品牌、编辑、前端与独立开发者。标题字先看气质，正文字体先看长时间阅读；商用前确认授权范围、嵌入方式和字符覆盖，别等上线后才发现缺字。"
+      "text": "这个站更适合当教材而不是字体超市：字族少，但每个都有明确的来历与用途。想学“好正文字体长什么样”，从这里的 14 个字族入手比在几千款字体里翻要高效得多。客户名单里有《纽约时报》、MoMA、微软与耶鲁，算是这些字体在报刊、机构与屏幕场景里都被验证过的注脚。"
     },
     {
       "type": "steps",
       "title": "怎么用",
       "items": [
-        "01 先用真实中英混排段落试排，不只看单字展示",
-        "02 检查字符集、字重、行高与移动端显示",
-        "03 商用前确认授权、嵌入方式与再分发限制"
+        "先看 Miller 与 Georgia：一个代表报纸正文，一个代表屏幕正文",
+        "对比 Georgia Pro 与 Verdana Pro，看当年的屏幕字体如何补成完整字族",
+        "做长文排版前先试读小字号段落，确认屏幕清晰度",
+        "确认授权：单款 35.99 美元起，网页授权按年订阅"
       ]
     },
     {
       "type": "callout",
-      "tone": "warn",
-      "title": "别忽略这一条",
-      "text": "原站的额度、截止时间、可用地区或授权条款可能随时变化。收录状态只能代表整理时的判断，正式使用前请再核对一次原始页面。"
-    },
-    {
-      "type": "paragraph",
-      "text": "如果这条和你的项目相关，建议先把它放进「网站设计」的待验证清单：先确认原始入口能打开，再用最小成本试一次。需要继续找同类资源时，从详情页右侧的同主题推荐或分类页继续浏览。"
+      "tone": "info",
+      "title": "注意",
+      "text": "单款 35.99 美元起，网页授权按年订阅。买之前先确认授权范围覆盖你的使用场景，商业项目不要只按桌面授权的价格估算。"
     }
   ]
 }
