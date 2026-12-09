@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="子分类：工具与框架动态。">
+<meta name="description" content="轻量 Web 框架 Hono 的 5.0 大版本，12 月 8 日发布，安装体积从 1.32MB 压到 0.71MB，首个主打 Agent-first 的版本。">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="theme-color" content="#0C0B11">
 <link rel="canonical" href="https://creatememori.blog/items/i-1ycjju4.html">
@@ -16,18 +16,17 @@
 <meta property="og:site_name" content="创忆录 MEMORI">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:title" content="Hono v5.0.0——轻量 Web 框架出 5.0 大版本：包体砍半、首个 Agent-first 版本｜前端·AI · 创忆录">
-<meta property="og:description" content="子分类：工具与框架动态。">
+<meta property="og:description" content="轻量 Web 框架 Hono 的 5.0 大版本，12 月 8 日发布，安装体积从 1.32MB 压到 0.71MB，首个主打 Agent-first 的版本。">
 <meta property="og:url" content="https://creatememori.blog/items/i-1ycjju4.html">
-<meta property="og:image" content="https://creatememori.blog/og-cover.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Hono v5.0.0——轻量 Web 框架出 5.0 大版本：包体砍半、首个 Agent-first 版本 预览图">
+<meta property="og:image" content="https://opengraph.githubassets.com/9475a8a31f483b594e4053a28a78a69f790c4ae7c52574634edba6148598f451/honojs/hono/releases/tag/v5.0.0">
+
+<meta property="og:image:alt" content="Hono v5.0.0——轻量 Web 框架出 5.0 大版本：包体砍半、首个 Agent-first 版本 的官方预览图">
 <meta property="article:published_time" content="2026-12-09T20:00:00+08:00"><meta property="article:modified_time" content="2026-12-09T20:00:00+08:00">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Hono v5.0.0——轻量 Web 框架出 5.0 大版本：包体砍半、首个 Agent-first 版本｜前端·AI · 创忆录">
-<meta name="twitter:description" content="子分类：工具与框架动态。">
-<meta name="twitter:image" content="https://creatememori.blog/og-cover.png">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://creatememori.blog/#organization","name":"创忆录 MEMORI","alternateName":"创忆录","url":"https://creatememori.blog/","logo":{"@type":"ImageObject","url":"https://creatememori.blog/logo.png","width":128,"height":128},"sameAs":["https://github.com/creatememori/creatememori.github.io"]},{"@type":"WebSite","@id":"https://creatememori.blog/#website","url":"https://creatememori.blog/","name":"创忆录 MEMORI","alternateName":"创忆录","inLanguage":"zh-CN","potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://creatememori.blog/library.html?q={search_term_string}"},"query-input":"required name=search_term_string"},"publisher":{"@id":"https://creatememori.blog/#organization"}},{"@type":"Article","@id":"https://creatememori.blog/items/i-1ycjju4.html#article","headline":"Hono v5.0.0——轻量 Web 框架出 5.0 大版本：包体砍半、首个 Agent-first 版本","description":"子分类：工具与框架动态。","datePublished":"2026-12-09T20:00:00+08:00","dateModified":"2026-12-09T20:00:00+08:00","author":{"@id":"https://creatememori.blog/#organization"},"publisher":{"@id":"https://creatememori.blog/#organization"},"image":"https://creatememori.blog/og-cover.png","mainEntityOfPage":"https://creatememori.blog/items/i-1ycjju4.html","articleSection":"前端·AI","keywords":["前端·AI","工具与框架动态","高"],"isPartOf":{"@id":"https://creatememori.blog/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://creatememori.blog/"},{"@type":"ListItem","position":2,"name":"资源库","item":"https://creatememori.blog/library.html"},{"@type":"ListItem","position":3,"name":"前端·AI","item":"https://creatememori.blog/c/frontend-ai.html"},{"@type":"ListItem","position":4,"name":"Hono v5.0.0——轻量 Web 框架出 5.0 大版本：包体砍半、首个 Agent-first 版本","item":"https://creatememori.blog/items/i-1ycjju4.html"}]}]}</script>
+<meta name="twitter:description" content="轻量 Web 框架 Hono 的 5.0 大版本，12 月 8 日发布，安装体积从 1.32MB 压到 0.71MB，首个主打 Agent-first 的版本。">
+<meta name="twitter:image" content="https://opengraph.githubassets.com/9475a8a31f483b594e4053a28a78a69f790c4ae7c52574634edba6148598f451/honojs/hono/releases/tag/v5.0.0">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://creatememori.blog/#organization","name":"创忆录 MEMORI","alternateName":"创忆录","url":"https://creatememori.blog/","logo":{"@type":"ImageObject","url":"https://creatememori.blog/logo.png","width":128,"height":128},"sameAs":["https://github.com/creatememori/creatememori.github.io"]},{"@type":"WebSite","@id":"https://creatememori.blog/#website","url":"https://creatememori.blog/","name":"创忆录 MEMORI","alternateName":"创忆录","inLanguage":"zh-CN","potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://creatememori.blog/library.html?q={search_term_string}"},"query-input":"required name=search_term_string"},"publisher":{"@id":"https://creatememori.blog/#organization"}},{"@type":"Article","@id":"https://creatememori.blog/items/i-1ycjju4.html#article","headline":"Hono v5.0.0——轻量 Web 框架出 5.0 大版本：包体砍半、首个 Agent-first 版本","description":"轻量 Web 框架 Hono 的 5.0 大版本，12 月 8 日发布，安装体积从 1.32MB 压到 0.71MB，首个主打 Agent-first 的版本。","datePublished":"2026-12-09T20:00:00+08:00","dateModified":"2026-12-09T20:00:00+08:00","author":{"@id":"https://creatememori.blog/#organization"},"publisher":{"@id":"https://creatememori.blog/#organization"},"image":"https://opengraph.githubassets.com/9475a8a31f483b594e4053a28a78a69f790c4ae7c52574634edba6148598f451/honojs/hono/releases/tag/v5.0.0","mainEntityOfPage":"https://creatememori.blog/items/i-1ycjju4.html","articleSection":"前端·AI","keywords":["前端·AI","工具与框架动态","高"],"isPartOf":{"@id":"https://creatememori.blog/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://creatememori.blog/"},{"@type":"ListItem","position":2,"name":"资源库","item":"https://creatememori.blog/library.html"},{"@type":"ListItem","position":3,"name":"前端·AI","item":"https://creatememori.blog/c/frontend-ai.html"},{"@type":"ListItem","position":4,"name":"Hono v5.0.0——轻量 Web 框架出 5.0 大版本：包体砍半、首个 Agent-first 版本","item":"https://creatememori.blog/items/i-1ycjju4.html"}]}]}</script>
 </head>
 <body style="--accent:#2F8F83">
 <a class="skip-link" href="#main">跳到正文</a>
@@ -51,7 +50,7 @@
   <header class="detail-hero">
     <div class="detail-kicker"><a href="/c/frontend-ai.html">前端·AI</a><span>工具与框架动态</span><em>MEMORI DETAIL / 016</em></div>
     <h1>Hono v5.0.0——轻量 Web 框架出 5.0 大版本：包体砍半、首个 Agent-first 版本</h1>
-    <p class="detail-summary">子分类：工具与框架动态。</p>
+    <p class="detail-summary">轻量 Web 框架 Hono 的 5.0 大版本，12 月 8 日发布，安装体积从 1.32MB 压到 0.71MB，首个主打 Agent-first 的版本。</p>
     <div class="detail-meta">
       <span class="status status-ok">有效</span>
       <span>12-09 · 晚</span>
@@ -60,24 +59,26 @@
       <a href="https://github.com/honojs/hono/releases/tag/v5.0.0" target="_blank" rel="noopener noreferrer">原始来源 ↗</a>
     </div>
   </header>
-  <div class="detail-art" aria-hidden="true"><span>前端·AI</span><b>工具与框架动态</b><small>ARCHIVE / 016</small></div>
+  <figure class="detail-cover">
+  <img src="https://opengraph.githubassets.com/9475a8a31f483b594e4053a28a78a69f790c4ae7c52574634edba6148598f451/honojs/hono/releases/tag/v5.0.0" alt="Hono v5.0.0——轻量 Web 框架出 5.0 大版本：包体砍半、首个 Agent-first 版本 的官方预览图" loading="eager" fetchpriority="high" decoding="async" referrerpolicy="no-referrer">
+  <figcaption><span>github.com</span></figcaption>
+</figure>
   <div class="detail-columns">
-    <div class="detail-content"><p class="detail-lead">子分类：工具与框架动态。12 月 8 日发布：Hono 5.0 改 ESM-only、运行适配器拆成 @hono/* 独立包，安装体积从 1.32MB 压到 0.71MB；新增 defineHandler()（返回值即响应、Zod/Valibot 校验一次到位）与 Hono JSX Signals。主打 Agent-first：Hono CLI 1.0 让 Agent 不用起开发服务器就能测应用，脚手架模板自带 AGENTS.md。注意：破坏性升级，需 Node 22.12+，v4 只修安全到 2027 年 4 月底，升级前先读迁移指南。</p>
+    <div class="detail-content"><p class="detail-lead">Hono 5.0 在 12 月 8 日发布，这是一次有破坏性变更的大版本：改 ESM-only，运行适配器拆成 @hono/* 独立包，安装体积从 1.32MB 压到 0.71MB，接近砍半。对用 Hono 做 API 与边缘服务的项目来说，这次更新值得认真看一遍。</p>
 <section class="detail-block detail-highlights">
       <h2>先看这几点</h2>
-      <ul><li>12 月 8 日发布：Hono 5.0 改 ESM-only、运行适配器拆成 @hono/* 独立包，安装体积从 1.32MB 压到 0.71MB；</li><li>新增 defineHandler()（返回值即响应、Zod/Valibot 校验一次到位）与 Hono JSX Signals。</li><li>归类在「前端·AI / 工具与框架动态」，12-09 晚收录。</li><li>原始入口在 github.com，收录时标记为「有效」。</li></ul>
+      <ul><li>defineHandler()：返回值即响应，Zod/Valibot 校验一次到位</li><li>新增 Hono JSX Signals</li><li>Hono CLI 1.0：Agent 不用起开发服务器就能测应用</li><li>脚手架模板自带 AGENTS.md</li></ul>
     </section>
-<p>前端和 AI 的交叉已经不只是在编辑器里补全一行代码。这个分类关注 Agent 如何接进构建、测试、预览和部署，也关注框架、运行时与浏览器能力的新变化。 这条具体落在「工具与框架动态」，不是单独的一条链接，而是放回主题脉络里一起看。</p>
-<p>适合前端工程师、独立开发者和技术负责人。先判断它解决的是哪一段流程，再看维护成本、团队迁移代价和失败回滚；演示很顺，不等于生产可用。</p>
+<p>为什么值得看：重点在“Agent-first”这个定位。脚手架自带 AGENTS.md、CLI 让 Agent 能直接测应用，等于把 AI 协作写进了框架的工作流里，Agent 接手项目时不用再靠猜。对已经在用 Hono 的项目，包体缩水也是实打实的收益：适配器拆成独立包之后，只装自己用的那部分，部署体积和冷启动都有好处。新 API 也值得留意：defineHandler() 让返回值就是响应，配合 Zod 或 Valibot 做校验一次到位，写接口的代码能更短；Hono JSX Signals 则给 JSX 侧补上了响应式能力。两处改动都不算大，但都是朝着“少写样板代码”的方向走。</p>
+<p>适合谁：用 Hono 做 API、边缘函数或全栈小应用的开发者；想让 AI 编程助手直接参与项目开发的团队。还在用 v4 且短期内不想动的人，可以先观望，等迁移成本明朗再说，反正 v4 还会继续修安全问题。</p>
 <section class="detail-block detail-steps">
-      <h2>怎么用</h2>
-      <ol><li>01 先定位它改变的是开发、构建、测试还是部署</li><li>02 看维护者、Issue 活跃度与最小可复现示例</li><li>03 生产接入前准备回滚、权限与成本边界</li></ol>
+      <h2>怎么升级</h2>
+      <ol><li>先读官方迁移指南，确认破坏性变更的影响范围</li><li>本地升级后跑测试，确认适配器改为 @hono/* 独立包后的引入方式</li><li>确认 Node 版本不低于 22.12，再部署上线</li></ol>
     </section>
 <aside class="detail-callout callout-warn">
-      <small>别忽略这一条</small>
-      <p>原站的额度、截止时间、可用地区或授权条款可能随时变化。收录状态只能代表整理时的判断，正式使用前请再核对一次原始页面。</p>
-    </aside>
-<p>如果这条和你的项目相关，建议先把它放进「前端·AI」的待验证清单：先确认原始入口能打开，再用最小成本试一次。需要继续找同类资源时，从详情页右侧的同主题推荐或分类页继续浏览。</p></div>
+      <small>注意</small>
+      <p>破坏性升级，需 Node 22.12+；v4 只修安全到 2027 年 4 月底，升级前先读迁移指南，别直接升生产项目。ESM-only 意味着旧的引入方式不再支持，升级时要顺带检查一遍。</p>
+    </aside></div>
     <aside class="detail-aside">
       <div class="detail-aside-card">
         <small>收录信息</small>

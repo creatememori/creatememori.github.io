@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="子分类：工具与框架动态。">
+<meta name="description" content="开源推理引擎 vLLM 的 0.35.0 大更新，12 月 8 日发布，1709 次提交、571 位贡献者，新模型支持与提速齐上。">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="theme-color" content="#0C0B11">
 <link rel="canonical" href="https://creatememori.blog/items/i-1dv99sn.html">
@@ -16,18 +16,17 @@
 <meta property="og:site_name" content="创忆录 MEMORI">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:title" content="vLLM v0.35.0——开源推理引擎大更新：1709 次提交，新模型与提速齐上｜前端·AI · 创忆录">
-<meta property="og:description" content="子分类：工具与框架动态。">
+<meta property="og:description" content="开源推理引擎 vLLM 的 0.35.0 大更新，12 月 8 日发布，1709 次提交、571 位贡献者，新模型支持与提速齐上。">
 <meta property="og:url" content="https://creatememori.blog/items/i-1dv99sn.html">
-<meta property="og:image" content="https://creatememori.blog/og-cover.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="vLLM v0.35.0——开源推理引擎大更新：1709 次提交，新模型与提速齐上 预览图">
+<meta property="og:image" content="https://opengraph.githubassets.com/281c7e1bbca45f186f170d4f1775dace48527ba2aa895f58d3a4f3a7b4416a7d/vllm-project/vllm/releases/tag/v0.35.0">
+
+<meta property="og:image:alt" content="vLLM v0.35.0——开源推理引擎大更新：1709 次提交，新模型与提速齐上 的官方预览图">
 <meta property="article:published_time" content="2026-12-09T20:00:00+08:00"><meta property="article:modified_time" content="2026-12-09T20:00:00+08:00">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="vLLM v0.35.0——开源推理引擎大更新：1709 次提交，新模型与提速齐上｜前端·AI · 创忆录">
-<meta name="twitter:description" content="子分类：工具与框架动态。">
-<meta name="twitter:image" content="https://creatememori.blog/og-cover.png">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://creatememori.blog/#organization","name":"创忆录 MEMORI","alternateName":"创忆录","url":"https://creatememori.blog/","logo":{"@type":"ImageObject","url":"https://creatememori.blog/logo.png","width":128,"height":128},"sameAs":["https://github.com/creatememori/creatememori.github.io"]},{"@type":"WebSite","@id":"https://creatememori.blog/#website","url":"https://creatememori.blog/","name":"创忆录 MEMORI","alternateName":"创忆录","inLanguage":"zh-CN","potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://creatememori.blog/library.html?q={search_term_string}"},"query-input":"required name=search_term_string"},"publisher":{"@id":"https://creatememori.blog/#organization"}},{"@type":"Article","@id":"https://creatememori.blog/items/i-1dv99sn.html#article","headline":"vLLM v0.35.0——开源推理引擎大更新：1709 次提交，新模型与提速齐上","description":"子分类：工具与框架动态。","datePublished":"2026-12-09T20:00:00+08:00","dateModified":"2026-12-09T20:00:00+08:00","author":{"@id":"https://creatememori.blog/#organization"},"publisher":{"@id":"https://creatememori.blog/#organization"},"image":"https://creatememori.blog/og-cover.png","mainEntityOfPage":"https://creatememori.blog/items/i-1dv99sn.html","articleSection":"前端·AI","keywords":["前端·AI","工具与框架动态","高"],"isPartOf":{"@id":"https://creatememori.blog/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://creatememori.blog/"},{"@type":"ListItem","position":2,"name":"资源库","item":"https://creatememori.blog/library.html"},{"@type":"ListItem","position":3,"name":"前端·AI","item":"https://creatememori.blog/c/frontend-ai.html"},{"@type":"ListItem","position":4,"name":"vLLM v0.35.0——开源推理引擎大更新：1709 次提交，新模型与提速齐上","item":"https://creatememori.blog/items/i-1dv99sn.html"}]}]}</script>
+<meta name="twitter:description" content="开源推理引擎 vLLM 的 0.35.0 大更新，12 月 8 日发布，1709 次提交、571 位贡献者，新模型支持与提速齐上。">
+<meta name="twitter:image" content="https://opengraph.githubassets.com/281c7e1bbca45f186f170d4f1775dace48527ba2aa895f58d3a4f3a7b4416a7d/vllm-project/vllm/releases/tag/v0.35.0">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://creatememori.blog/#organization","name":"创忆录 MEMORI","alternateName":"创忆录","url":"https://creatememori.blog/","logo":{"@type":"ImageObject","url":"https://creatememori.blog/logo.png","width":128,"height":128},"sameAs":["https://github.com/creatememori/creatememori.github.io"]},{"@type":"WebSite","@id":"https://creatememori.blog/#website","url":"https://creatememori.blog/","name":"创忆录 MEMORI","alternateName":"创忆录","inLanguage":"zh-CN","potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://creatememori.blog/library.html?q={search_term_string}"},"query-input":"required name=search_term_string"},"publisher":{"@id":"https://creatememori.blog/#organization"}},{"@type":"Article","@id":"https://creatememori.blog/items/i-1dv99sn.html#article","headline":"vLLM v0.35.0——开源推理引擎大更新：1709 次提交，新模型与提速齐上","description":"开源推理引擎 vLLM 的 0.35.0 大更新，12 月 8 日发布，1709 次提交、571 位贡献者，新模型支持与提速齐上。","datePublished":"2026-12-09T20:00:00+08:00","dateModified":"2026-12-09T20:00:00+08:00","author":{"@id":"https://creatememori.blog/#organization"},"publisher":{"@id":"https://creatememori.blog/#organization"},"image":"https://opengraph.githubassets.com/281c7e1bbca45f186f170d4f1775dace48527ba2aa895f58d3a4f3a7b4416a7d/vllm-project/vllm/releases/tag/v0.35.0","mainEntityOfPage":"https://creatememori.blog/items/i-1dv99sn.html","articleSection":"前端·AI","keywords":["前端·AI","工具与框架动态","高"],"isPartOf":{"@id":"https://creatememori.blog/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://creatememori.blog/"},{"@type":"ListItem","position":2,"name":"资源库","item":"https://creatememori.blog/library.html"},{"@type":"ListItem","position":3,"name":"前端·AI","item":"https://creatememori.blog/c/frontend-ai.html"},{"@type":"ListItem","position":4,"name":"vLLM v0.35.0——开源推理引擎大更新：1709 次提交，新模型与提速齐上","item":"https://creatememori.blog/items/i-1dv99sn.html"}]}]}</script>
 </head>
 <body style="--accent:#2F8F83">
 <a class="skip-link" href="#main">跳到正文</a>
@@ -51,7 +50,7 @@
   <header class="detail-hero">
     <div class="detail-kicker"><a href="/c/frontend-ai.html">前端·AI</a><span>工具与框架动态</span><em>MEMORI DETAIL / 017</em></div>
     <h1>vLLM v0.35.0——开源推理引擎大更新：1709 次提交，新模型与提速齐上</h1>
-    <p class="detail-summary">子分类：工具与框架动态。</p>
+    <p class="detail-summary">开源推理引擎 vLLM 的 0.35.0 大更新，12 月 8 日发布，1709 次提交、571 位贡献者，新模型支持与提速齐上。</p>
     <div class="detail-meta">
       <span class="status status-ok">有效</span>
       <span>12-09 · 晚</span>
@@ -60,24 +59,26 @@
       <a href="https://github.com/vllm-project/vllm/releases/tag/v0.35.0" target="_blank" rel="noopener noreferrer">原始来源 ↗</a>
     </div>
   </header>
-  <div class="detail-art" aria-hidden="true"><span>前端·AI</span><b>工具与框架动态</b><small>ARCHIVE / 017</small></div>
+  <figure class="detail-cover">
+  <img src="https://opengraph.githubassets.com/281c7e1bbca45f186f170d4f1775dace48527ba2aa895f58d3a4f3a7b4416a7d/vllm-project/vllm/releases/tag/v0.35.0" alt="vLLM v0.35.0——开源推理引擎大更新：1709 次提交，新模型与提速齐上 的官方预览图" loading="eager" fetchpriority="high" decoding="async" referrerpolicy="no-referrer">
+  <figcaption><span>github.com</span></figcaption>
+</figure>
   <div class="detail-columns">
-    <div class="detail-content"><p class="detail-lead">子分类：工具与框架动态。12 月 8 日发布：vLLM 0.35.0 共 1709 次提交、571 位贡献者：新增 Kimi K3.1 Pro、腾讯 HY4、Thinking Machines Inkling 2 等模型支持，DeepSeek-V4/V4.1 下放到 A100/H100 老卡；默认镜像升 Python 3.14、CUDA 13.2，另修 24 处安全问题（含 API 鉴权绕过）。注意：有破坏性变更，Mamba1、DBRX 等模型与一批旧入口被移除，升级前先核对发布说明。</p>
+    <div class="detail-content"><p class="detail-lead">vLLM 0.35.0 在 12 月 8 日发布，规模不小：1709 次提交、571 位贡献者。新模型支持和底层提速是这次的重点，跑推理服务的人值得看一眼。</p>
 <section class="detail-block detail-highlights">
       <h2>先看这几点</h2>
-      <ul><li>12 月 8 日发布：vLLM 0.35.0 共 1709 次提交、571 位贡献者：新增 Kimi K3.1 Pro、腾讯 HY4、Thinking Machines Inkling 2 等模型支持，DeepSeek-V4/V4.1 下放到 A100/H100 老卡；</li><li>默认镜像升 Python 3.14、CUDA 13.2，另修 24 处安全问题（含 API 鉴权绕过）。</li><li>归类在「前端·AI / 工具与框架动态」，12-09 晚收录。</li><li>原始入口在 github.com，收录时标记为「有效」。</li></ul>
+      <ul><li>新增 Kimi K3.1 Pro、腾讯 HY4、Thinking Machines Inkling 2 等模型支持</li><li>DeepSeek-V4/V4.1 下放到 A100/H100 老卡</li><li>默认镜像升 Python 3.14、CUDA 13.2</li><li>修复 24 处安全问题，含 API 鉴权绕过</li></ul>
     </section>
-<p>前端和 AI 的交叉已经不只是在编辑器里补全一行代码。这个分类关注 Agent 如何接进构建、测试、预览和部署，也关注框架、运行时与浏览器能力的新变化。 这条具体落在「工具与框架动态」，不是单独的一条链接，而是放回主题脉络里一起看。</p>
-<p>适合前端工程师、独立开发者和技术负责人。先判断它解决的是哪一段流程，再看维护成本、团队迁移代价和失败回滚；演示很顺，不等于生产可用。</p>
+<p>为什么值得看：对跑推理服务的人来说，老卡能跑 DeepSeek-V4/V4.1 是最实在的变化，手头 A100/H100 的利用率能再往上提一截，不用为了新模型先换卡。新模型支持也跟得很紧，Kimi K3.1 Pro、腾讯 HY4、Thinking Machines Inkling 2 都在这一版里，想第一时间试这些模型的人可以直接跟进。底层也在同步升级：默认镜像升到 Python 3.14、CUDA 13.2，等于把运行环境一起带到了新版本。安全方面修了 24 处问题，其中含 API 鉴权绕过，暴露在公网的服务值得优先看一眼，别只盯着新模型，安全修复同样重要。</p>
+<p>适合谁：自己部署大模型推理服务的开发者与团队；关注新模型支持进度、想第一时间试 Kimi K3.1 Pro、HY4 等模型的人；负责 vLLM 运维、要排升级计划的人。</p>
 <section class="detail-block detail-steps">
-      <h2>怎么用</h2>
-      <ol><li>01 先定位它改变的是开发、构建、测试还是部署</li><li>02 看维护者、Issue 活跃度与最小可复现示例</li><li>03 生产接入前准备回滚、权限与成本边界</li></ol>
+      <h2>怎么升级</h2>
+      <ol><li>读发布说明，核对被移除的模型与旧入口</li><li>测试环境先升级，确认常用模型与接口正常</li><li>再滚动到生产，别直接全量升</li></ol>
     </section>
 <aside class="detail-callout callout-warn">
-      <small>别忽略这一条</small>
-      <p>原站的额度、截止时间、可用地区或授权条款可能随时变化。收录状态只能代表整理时的判断，正式使用前请再核对一次原始页面。</p>
-    </aside>
-<p>如果这条和你的项目相关，建议先把它放进「前端·AI」的待验证清单：先确认原始入口能打开，再用最小成本试一次。需要继续找同类资源时，从详情页右侧的同主题推荐或分类页继续浏览。</p></div>
+      <small>注意</small>
+      <p>有破坏性变更，Mamba1、DBRX 等模型与一批旧入口被移除，升级前先核对发布说明，别直接升生产环境。如果生产上还在用被移除的模型，先找到替代方案再升级。</p>
+    </aside></div>
     <aside class="detail-aside">
       <div class="detail-aside-card">
         <small>收录信息</small>
