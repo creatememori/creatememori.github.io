@@ -1,46 +1,56 @@
 {
-  "summary": "子分类：AI 编程助手。",
   "blocks": [
     {
-      "type": "lead",
-      "text": "子分类：AI 编程助手。12 月 8 日登 Show HN 的免费开源本地 CLI（MIT）：npx stackx doctor 45 毫秒扫一遍 Cursor、Claude Code、Codex 的配置——常驻 MCP 服务吃掉的 token、指向已删文件或脚本的过期规则、.cursorrules 与 CLAUDE.md 互相矛盾的包管理器，三类问题一次列清；doctor --fix 先给改动预览、确认后才把 mcp.json 里硬编码的密钥抽进 .env，use minimal 一秒切到零重型 MCP 配置，sync 让三家客户端共用同一份指令。注意：免费开源、零遥测、零联网；刚建库仅 5 星、v0.1.0 非常早期，示例里的“每轮省 3.8 万 token”为作者自测。"
+      "text": "AI 编程助手越用越慢，有时不是模型的问题，是配置在悄悄烧钱：常驻 MCP 服务每轮都在吃 token、规则指向早已删掉的文件、.cursorrules 与 CLAUDE.md 对包管理器的说法互相打架。StackX 就是给这套配置做体检的本地 CLI，一条 npx stackx doctor，45 毫秒扫一遍 Cursor、Claude Code、Codex 的配置，三类问题一次列清。",
+      "type": "lead"
     },
     {
-      "type": "highlights",
+      "items": [
+        "npx stackx doctor：45 毫秒扫三家客户端配置",
+        "揪出常驻 MCP 服务吃掉的 token",
+        "找出指向已删文件或脚本的过期规则",
+        "发现 .cursorrules 与 CLAUDE.md 的矛盾指令",
+        "doctor --fix 先预览改动，确认后才把密钥抽进 .env",
+        "use minimal 一秒切到零重型 MCP 配置",
+        "sync 让三家客户端共用同一份指令"
+      ],
       "title": "先看这几点",
+      "type": "highlights"
+    },
+    {
+      "text": "为什么值得看：MCP 与规则文件是越攒越多的东西，装的时候一时爽，之后没人清理。StackX 的价值在于把隐形成本变成看得见的清单：哪个 MCP 在烧 token、哪条规则早已失效、哪两处指令在互相矛盾，先看清再动手。--fix 先给改动预览、确认后才执行，这个设计也很关键，配置这东西改错了比不改更糟。",
+      "type": "paragraph"
+    },
+    {
+      "text": "适合谁：同时用 Cursor、Claude Code、Codex 里两家以上的人，MCP 装了一堆、规则文件攒了很久的人，以及想在多台客户端之间保持同一套指令的团队。只用一家客户端、配置还很干净的新手，暂时用不上。",
+      "type": "paragraph"
+    },
+    {
+      "type": "paragraph",
+      "text": "有什么坑：v0.1.0 非常早期，命令与输出格式都可能变，别把它写进关键流程当固定依赖。doctor --fix 虽然先给预览，但改的是真实配置文件，动手前先备份一份 .cursorrules 与 mcp.json。另外它只扫配置，不管模型本身的质量：配置再干净，模型答得差还是差。"
+    },
+    {
       "items": [
-        "12 月 8 日登 Show HN 的免费开源本地 CLI（MIT）：npx stackx doctor 45 毫秒扫一遍 Cursor、Claude Code、Codex 的配置——常驻 MCP 服务吃掉的 token、指向已删文件或脚本的过期规则、.cursorrules 与 CLAUDE.md 互相矛盾的包管理器，三类问题一次列清；",
-        "doctor --fix 先给改动预览、确认后才把 mcp.json 里硬编码的密钥抽进 .env，use minimal 一秒切到零重型 MCP 配置，sync 让三家客户端共用同一份指令。",
-        "归类在「AI 实战 / AI 编程助手」，12-09 中午收录。",
-        "原始入口在 github.com，收录时标记为「有效」。"
-      ]
-    },
-    {
-      "type": "paragraph",
-      "text": "这里收的是能动手的 AI：模型、API、Agent 框架、自动化工作流、提示词方法和本地部署方案。每一条尽量保留运行条件、额度、依赖和失败边界。 这条具体落在「AI 编程助手」，不是单独的一条链接，而是放回主题脉络里一起看。"
-    },
-    {
-      "type": "paragraph",
-      "text": "适合独立开发者、内容创作者与小团队。先做最小验证，再谈规模化；涉及数据、隐私和付费调用时，先算清成本与权限，别让一次演示变成长期账单。"
-    },
-    {
-      "type": "steps",
+        "在项目里跑 npx stackx doctor，看三类问题清单",
+        "先看 token 消耗最大的 MCP，判断是不是真的需要常驻",
+        "跑 doctor --fix 看改动预览，确认无误后再执行",
+        "想轻装上阵时用 use minimal 切到零重型 MCP 配置",
+        "多客户端共用指令时用 sync 同步一次"
+      ],
       "title": "怎么用",
-      "items": [
-        "01 先用最小任务验证输入、输出和失败情况",
-        "02 核对额度、速率限制、数据去向与商用条款",
-        "03 把提示词、模型版本和依赖固定下来再复用"
-      ]
+      "type": "steps"
     },
     {
-      "type": "callout",
+      "text": "项目 12 月 8 日刚登 Show HN，仓库仅 5 星、v0.1.0 非常早期，功能与稳定性都可能大变。示例里的“每轮省 3.8 万 token”是作者自测数据，别当成普遍承诺。",
+      "title": "注意",
       "tone": "warn",
-      "title": "别忽略这一条",
-      "text": "原站的额度、截止时间、可用地区或授权条款可能随时变化。收录状态只能代表整理时的判断，正式使用前请再核对一次原始页面。"
-    },
-    {
-      "type": "paragraph",
-      "text": "如果这条和你的项目相关，建议先把它放进「AI 实战」的待验证清单：先确认原始入口能打开，再用最小成本试一次。需要继续找同类资源时，从详情页右侧的同主题推荐或分类页继续浏览。"
+      "type": "callout"
     }
-  ]
+  ],
+  "cover": {
+    "alt": "StackX——给 AI 编程助手做体检：一条命令揪出烧掉 2 万 token 的 MCP 配置与过期规则，还能一键同步三家客户端 的官方预览图",
+    "credit": "github.com",
+    "src": "https://opengraph.githubassets.com/a42fa652c2e1c2b564b1372556a8e7c7b25f1d75fcd6178f0d53d605fd90c58b/nisarg1212/StackX"
+  },
+  "summary": "一条命令给 AI 编程助手做体检：npx stackx doctor 45 毫秒扫一遍 Cursor、Claude Code、Codex 的配置，揪出烧 token 的 MCP 与过期规则，还能一键同步三家客户端。"
 }

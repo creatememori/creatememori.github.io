@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="今日 17:00（北京时间，UTC 09:00）起：Hugging Face 轮换 Hub 全部 SSH 主机密钥（hf.co、ssh.hf.space、ssh.hf.jobs），新密钥集含…">
+<meta name="description" content="Hugging Face 今日 17:00（北京时间）起轮换 Hub 全部 SSH 主机密钥并启用抗量子加密，用 SSH 拉取或推送的用户须先按官方博客更新 known_hosts，否则会连接失败。">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="theme-color" content="#0C0B11">
 <link rel="canonical" href="https://creatememori.blog/items/i-f0qjiy.html">
@@ -16,18 +16,17 @@
 <meta property="og:site_name" content="创忆录 MEMORI">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:title" content="Hugging Face 今天换 SSH 主机密钥：全站上抗量子加密，不更新 known_hosts 就连不上｜前沿追踪 · 创忆录">
-<meta property="og:description" content="今日 17:00（北京时间，UTC 09:00）起：Hugging Face 轮换 Hub 全部 SSH 主机密钥（hf.co、ssh.hf.space、ssh.hf.jobs），新密钥集含…">
+<meta property="og:description" content="Hugging Face 今日 17:00（北京时间）起轮换 Hub 全部 SSH 主机密钥并启用抗量子加密，用 SSH 拉取或推送的用户须先按官方博客更新 known_hosts，否则会连接失败。">
 <meta property="og:url" content="https://creatememori.blog/items/i-f0qjiy.html">
-<meta property="og:image" content="https://creatememori.blog/og-cover.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Hugging Face 今天换 SSH 主机密钥：全站上抗量子加密，不更新 known_hosts 就连不上 预览图">
+<meta property="og:image" content="https://huggingface.co/blog/assets/ssh-post-quantum/thumbnail.png">
+
+<meta property="og:image:alt" content="Hugging Face 今天换 SSH 主机密钥：全站上抗量子加密，不更新 known_hosts 就连不上 的官方预览图">
 <meta property="article:published_time" content="2026-12-09T12:00:00+08:00"><meta property="article:modified_time" content="2026-12-09T12:00:00+08:00">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Hugging Face 今天换 SSH 主机密钥：全站上抗量子加密，不更新 known_hosts 就连不上｜前沿追踪 · 创忆录">
-<meta name="twitter:description" content="今日 17:00（北京时间，UTC 09:00）起：Hugging Face 轮换 Hub 全部 SSH 主机密钥（hf.co、ssh.hf.space、ssh.hf.jobs），新密钥集含…">
-<meta name="twitter:image" content="https://creatememori.blog/og-cover.png">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://creatememori.blog/#organization","name":"创忆录 MEMORI","alternateName":"创忆录","url":"https://creatememori.blog/","logo":{"@type":"ImageObject","url":"https://creatememori.blog/logo.png","width":128,"height":128},"sameAs":["https://github.com/creatememori/creatememori.github.io"]},{"@type":"WebSite","@id":"https://creatememori.blog/#website","url":"https://creatememori.blog/","name":"创忆录 MEMORI","alternateName":"创忆录","inLanguage":"zh-CN","potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://creatememori.blog/library.html?q={search_term_string}"},"query-input":"required name=search_term_string"},"publisher":{"@id":"https://creatememori.blog/#organization"}},{"@type":"Article","@id":"https://creatememori.blog/items/i-f0qjiy.html#article","headline":"Hugging Face 今天换 SSH 主机密钥：全站上抗量子加密，不更新 known_hosts 就连不上","description":"今日 17:00（北京时间，UTC 09:00）起：Hugging Face 轮换 Hub 全部 SSH 主机密钥（hf.co、ssh.hf.space、ssh.hf.jobs），新密钥集含…","datePublished":"2026-12-09T12:00:00+08:00","dateModified":"2026-12-09T12:00:00+08:00","author":{"@id":"https://creatememori.blog/#organization"},"publisher":{"@id":"https://creatememori.blog/#organization"},"image":"https://creatememori.blog/og-cover.png","mainEntityOfPage":"https://creatememori.blog/items/i-f0qjiy.html","articleSection":"前沿追踪","keywords":["前沿追踪","AI 资讯与技术周刊","高"],"isPartOf":{"@id":"https://creatememori.blog/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://creatememori.blog/"},{"@type":"ListItem","position":2,"name":"资源库","item":"https://creatememori.blog/library.html"},{"@type":"ListItem","position":3,"name":"前沿追踪","item":"https://creatememori.blog/c/frontier.html"},{"@type":"ListItem","position":4,"name":"Hugging Face 今天换 SSH 主机密钥：全站上抗量子加密，不更新 known_hosts 就连不上","item":"https://creatememori.blog/items/i-f0qjiy.html"}]}]}</script>
+<meta name="twitter:description" content="Hugging Face 今日 17:00（北京时间）起轮换 Hub 全部 SSH 主机密钥并启用抗量子加密，用 SSH 拉取或推送的用户须先按官方博客更新 known_hosts，否则会连接失败。">
+<meta name="twitter:image" content="https://huggingface.co/blog/assets/ssh-post-quantum/thumbnail.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://creatememori.blog/#organization","name":"创忆录 MEMORI","alternateName":"创忆录","url":"https://creatememori.blog/","logo":{"@type":"ImageObject","url":"https://creatememori.blog/logo.png","width":128,"height":128},"sameAs":["https://github.com/creatememori/creatememori.github.io"]},{"@type":"WebSite","@id":"https://creatememori.blog/#website","url":"https://creatememori.blog/","name":"创忆录 MEMORI","alternateName":"创忆录","inLanguage":"zh-CN","potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://creatememori.blog/library.html?q={search_term_string}"},"query-input":"required name=search_term_string"},"publisher":{"@id":"https://creatememori.blog/#organization"}},{"@type":"Article","@id":"https://creatememori.blog/items/i-f0qjiy.html#article","headline":"Hugging Face 今天换 SSH 主机密钥：全站上抗量子加密，不更新 known_hosts 就连不上","description":"Hugging Face 今日 17:00（北京时间）起轮换 Hub 全部 SSH 主机密钥并启用抗量子加密，用 SSH 拉取或推送的用户须先按官方博客更新 known_hosts，否则会连接失败。","datePublished":"2026-12-09T12:00:00+08:00","dateModified":"2026-12-09T12:00:00+08:00","author":{"@id":"https://creatememori.blog/#organization"},"publisher":{"@id":"https://creatememori.blog/#organization"},"image":"https://huggingface.co/blog/assets/ssh-post-quantum/thumbnail.png","mainEntityOfPage":"https://creatememori.blog/items/i-f0qjiy.html","articleSection":"前沿追踪","keywords":["前沿追踪","AI 资讯与技术周刊","高"],"isPartOf":{"@id":"https://creatememori.blog/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://creatememori.blog/"},{"@type":"ListItem","position":2,"name":"资源库","item":"https://creatememori.blog/library.html"},{"@type":"ListItem","position":3,"name":"前沿追踪","item":"https://creatememori.blog/c/frontier.html"},{"@type":"ListItem","position":4,"name":"Hugging Face 今天换 SSH 主机密钥：全站上抗量子加密，不更新 known_hosts 就连不上","item":"https://creatememori.blog/items/i-f0qjiy.html"}]}]}</script>
 </head>
 <body style="--accent:#4E5D78">
 <a class="skip-link" href="#main">跳到正文</a>
@@ -51,7 +50,7 @@
   <header class="detail-hero">
     <div class="detail-kicker"><a href="/c/frontier.html">前沿追踪</a><span>AI 资讯与技术周刊</span><em>MEMORI DETAIL / 005</em></div>
     <h1>Hugging Face 今天换 SSH 主机密钥：全站上抗量子加密，不更新 known_hosts 就连不上</h1>
-    <p class="detail-summary">今日 17:00（北京时间，UTC 09:00）起：Hugging Face 轮换 Hub 全部 SSH 主机密钥（hf.co、ssh.hf.space、ssh.hf.jobs），新密钥集含…</p>
+    <p class="detail-summary">Hugging Face 今日 17:00（北京时间）起轮换 Hub 全部 SSH 主机密钥并启用抗量子加密，用 SSH 拉取或推送的用户须先按官方博客更新 known_hosts，否则会连接失败。</p>
     <div class="detail-meta">
       <span class="status status-ok">有效</span>
       <span>12-09 · 中午</span>
@@ -60,24 +59,27 @@
       <a href="https://huggingface.co/blog/ssh-post-quantum" target="_blank" rel="noopener noreferrer">原始来源 ↗</a>
     </div>
   </header>
-  <div class="detail-art" aria-hidden="true"><span>前沿追踪</span><b>AI 资讯与技术周刊</b><small>ARCHIVE / 005</small></div>
+  <figure class="detail-cover">
+  <img src="https://huggingface.co/blog/assets/ssh-post-quantum/thumbnail.png" alt="Hugging Face 今天换 SSH 主机密钥：全站上抗量子加密，不更新 known_hosts 就连不上 的官方预览图" loading="eager" fetchpriority="high" decoding="async" referrerpolicy="no-referrer">
+  <figcaption><span>huggingface.co</span></figcaption>
+</figure>
   <div class="detail-columns">
-    <div class="detail-content"><p class="detail-lead">今日 17:00（北京时间，UTC 09:00）起：Hugging Face 轮换 Hub 全部 SSH 主机密钥（hf.co、ssh.hf.space、ssh.hf.jobs），新密钥集含抗量子主机密钥；同时停用 SHA-1 的 RSA 签名与 DSA 密钥，服务器已支持 ML-KEM 混合密钥交换，用户也可添加 ssh-mldsa44-ed25519 密钥。注意：用 SSH 拉取/推送的用户须先按官方博客更新 known_hosts，否则下次连接会报 REMOTE HOST IDENTIFICATION HAS CHANGED；HTTPS 与 token 不受影响。</p>
+    <div class="detail-content"><p class="detail-lead">Hugging Face 今天 17:00（北京时间，UTC 09:00）起轮换 Hub 全部 SSH 主机密钥，涉及 hf.co、ssh.hf.space、ssh.hf.jobs。新密钥集包含抗量子主机密钥，同时停用 SHA-1 的 RSA 签名与 DSA 密钥，服务器已支持 ML-KEM 混合密钥交换。</p>
 <section class="detail-block detail-highlights">
       <h2>先看这几点</h2>
-      <ul><li>同时停用 SHA-1 的 RSA 签名与 DSA 密钥，服务器已支持 ML-KEM 混合密钥交换，用户也可添加 ssh-mldsa44-ed25519 密钥。</li><li>注意：用 SSH 拉取/推送的用户须先按官方博客更新 known_hosts，否则下次连接会报 REMOTE HOST IDENTIFICATION HAS CHANGED；</li><li>归类在「前沿追踪 / AI 资讯与技术周刊」，12-09 中午收录。</li><li>原始入口在 huggingface.co，收录时标记为「有效」。</li></ul>
+      <ul><li>轮换范围：hf.co、ssh.hf.space、ssh.hf.jobs 全部 SSH 主机密钥</li><li>新密钥集含抗量子主机密钥，服务器支持 ML-KEM 混合密钥交换</li><li>停用 SHA-1 的 RSA 签名与 DSA 密钥</li><li>用户也可添加 ssh-mldsa44-ed25519 密钥</li><li>HTTPS 与 token 不受影响</li></ul>
     </section>
-<p>前沿更新最容易被“首发”“最强”“颠覆”带走。这个分类保留发布日期、来源和官方口径，把“已经发生的事实”和“厂商自报的数字”分开写。 这条具体落在「AI 资讯与技术周刊」，不是单独的一条链接，而是放回主题脉络里一起看。</p>
-<p>适合开发者、研究者与内容创作者做趋势判断。先看论文、代码和可复现实验，再看二手解读；涉及跑分、价格和可用范围时，回到原始页面核对。</p>
+<p>这是 Hugging Face 全站上抗量子加密的一步。量子计算对传统加密的威胁还停留在未来，但主机密钥这类基础设施越早换越好。对普通用户来说，它更像一次例行提醒：SSH 主机密钥轮换是平台安全的基本操作，真正受影响的只有用 SSH 方式与 Hub 交互的人。</p>
+<p>适合用 SSH 拉取或推送 Hugging Face 模型与 Space 的开发者与团队。只用 HTTPS 或 token 的用户不受影响，可以直接跳过。经常在 Space 里部署应用、或用 CI 自动拉取模型的人，也要把更新 known_hosts 写进部署流程，别只更新自己的电脑。</p>
 <section class="detail-block detail-steps">
       <h2>怎么用</h2>
-      <ol><li>01 先看原始论文、仓库或官方博客，不看二手摘要</li><li>02 区分厂商自报、第三方复现与社区反馈</li><li>03 记录发布日期与版本，避免旧闻当新闻</li></ol>
+      <ol><li>打开 Hugging Face 官方博客《ssh-post-quantum》，按文中的方法更新 known_hosts</li><li>更新后重新连接一次，确认不再报 REMOTE HOST IDENTIFICATION HAS CHANGED</li><li>有需要的话按博客指引添加 ssh-mldsa44-ed25519 密钥</li></ol>
     </section>
 <aside class="detail-callout callout-warn">
       <small>别忽略这一条</small>
-      <p>原站的额度、截止时间、可用地区或授权条款可能随时变化。收录状态只能代表整理时的判断，正式使用前请再核对一次原始页面。</p>
+      <p>没更新 known_hosts 就直接连接，会报 REMOTE HOST IDENTIFICATION HAS CHANGED。这是预期的密钥变更提示，不是中间人攻击，但也不要顺手删掉旧密钥了事，按官方博客的步骤换新密钥才稳妥。</p>
     </aside>
-<p>如果这条和你的项目相关，建议先把它放进「前沿追踪」的待验证清单：先确认原始入口能打开，再用最小成本试一次。需要继续找同类资源时，从详情页右侧的同主题推荐或分类页继续浏览。</p></div>
+<p>轮换时间点是今日 17:00（北京时间），卡在截止前后的操作最容易出问题：正在跑的自动化脚本、CI 任务如果用 SSH 方式拉取模型，记得先把 known_hosts 更新写进部署流程。团队共用服务器的，通知要发到所有人。也可以顺手检查一下文档里写死的旧密钥指纹，有引用的地方一并更新，免得下次部署时才发现连不上。</p></div>
     <aside class="detail-aside">
       <div class="detail-aside-card">
         <small>收录信息</small>

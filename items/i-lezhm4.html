@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="子分类：AI 编程助手。">
+<meta name="description" content="0.175.0 把云端任务从交互式对话里解放出来：一条命令就能在脚本里跑云端任务、续接已有线程，结果以 JSON 流式吐出，方便接进 CI 与自动化流程。">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="theme-color" content="#0C0B11">
 <link rel="canonical" href="https://creatememori.blog/items/i-lezhm4.html">
@@ -16,18 +16,17 @@
 <meta property="og:site_name" content="创忆录 MEMORI">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:title" content="Codex CLI 0.175.0——云端任务终于能写进脚本：codex exec --cloud 跑完直接吐 JSON｜前端·AI · 创忆录">
-<meta property="og:description" content="子分类：AI 编程助手。">
+<meta property="og:description" content="0.175.0 把云端任务从交互式对话里解放出来：一条命令就能在脚本里跑云端任务、续接已有线程，结果以 JSON 流式吐出，方便接进 CI 与自动化流程。">
 <meta property="og:url" content="https://creatememori.blog/items/i-lezhm4.html">
-<meta property="og:image" content="https://creatememori.blog/og-cover.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Codex CLI 0.175.0——云端任务终于能写进脚本：codex exec --cloud 跑完直接吐 JSON 预览图">
+<meta property="og:image" content="https://opengraph.githubassets.com/3e9652b7c793444d3376bb6f8a3fea187a3eb919f63673f69443186994580d49/openai/codex/releases/tag/rust-v0.175.0">
+
+<meta property="og:image:alt" content="Codex CLI 0.175.0——云端任务终于能写进脚本：codex exec --cloud 跑完直接吐 JSON 的官方预览图">
 <meta property="article:published_time" content="2026-12-09T12:00:00+08:00"><meta property="article:modified_time" content="2026-12-09T12:00:00+08:00">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Codex CLI 0.175.0——云端任务终于能写进脚本：codex exec --cloud 跑完直接吐 JSON｜前端·AI · 创忆录">
-<meta name="twitter:description" content="子分类：AI 编程助手。">
-<meta name="twitter:image" content="https://creatememori.blog/og-cover.png">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://creatememori.blog/#organization","name":"创忆录 MEMORI","alternateName":"创忆录","url":"https://creatememori.blog/","logo":{"@type":"ImageObject","url":"https://creatememori.blog/logo.png","width":128,"height":128},"sameAs":["https://github.com/creatememori/creatememori.github.io"]},{"@type":"WebSite","@id":"https://creatememori.blog/#website","url":"https://creatememori.blog/","name":"创忆录 MEMORI","alternateName":"创忆录","inLanguage":"zh-CN","potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://creatememori.blog/library.html?q={search_term_string}"},"query-input":"required name=search_term_string"},"publisher":{"@id":"https://creatememori.blog/#organization"}},{"@type":"Article","@id":"https://creatememori.blog/items/i-lezhm4.html#article","headline":"Codex CLI 0.175.0——云端任务终于能写进脚本：codex exec --cloud 跑完直接吐 JSON","description":"子分类：AI 编程助手。","datePublished":"2026-12-09T12:00:00+08:00","dateModified":"2026-12-09T12:00:00+08:00","author":{"@id":"https://creatememori.blog/#organization"},"publisher":{"@id":"https://creatememori.blog/#organization"},"image":"https://creatememori.blog/og-cover.png","mainEntityOfPage":"https://creatememori.blog/items/i-lezhm4.html","articleSection":"前端·AI","keywords":["前端·AI","AI 编程助手","中"],"isPartOf":{"@id":"https://creatememori.blog/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://creatememori.blog/"},{"@type":"ListItem","position":2,"name":"资源库","item":"https://creatememori.blog/library.html"},{"@type":"ListItem","position":3,"name":"前端·AI","item":"https://creatememori.blog/c/frontend-ai.html"},{"@type":"ListItem","position":4,"name":"Codex CLI 0.175.0——云端任务终于能写进脚本：codex exec --cloud 跑完直接吐 JSON","item":"https://creatememori.blog/items/i-lezhm4.html"}]}]}</script>
+<meta name="twitter:description" content="0.175.0 把云端任务从交互式对话里解放出来：一条命令就能在脚本里跑云端任务、续接已有线程，结果以 JSON 流式吐出，方便接进 CI 与自动化流程。">
+<meta name="twitter:image" content="https://opengraph.githubassets.com/3e9652b7c793444d3376bb6f8a3fea187a3eb919f63673f69443186994580d49/openai/codex/releases/tag/rust-v0.175.0">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://creatememori.blog/#organization","name":"创忆录 MEMORI","alternateName":"创忆录","url":"https://creatememori.blog/","logo":{"@type":"ImageObject","url":"https://creatememori.blog/logo.png","width":128,"height":128},"sameAs":["https://github.com/creatememori/creatememori.github.io"]},{"@type":"WebSite","@id":"https://creatememori.blog/#website","url":"https://creatememori.blog/","name":"创忆录 MEMORI","alternateName":"创忆录","inLanguage":"zh-CN","potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://creatememori.blog/library.html?q={search_term_string}"},"query-input":"required name=search_term_string"},"publisher":{"@id":"https://creatememori.blog/#organization"}},{"@type":"Article","@id":"https://creatememori.blog/items/i-lezhm4.html#article","headline":"Codex CLI 0.175.0——云端任务终于能写进脚本：codex exec --cloud 跑完直接吐 JSON","description":"0.175.0 把云端任务从交互式对话里解放出来：一条命令就能在脚本里跑云端任务、续接已有线程，结果以 JSON 流式吐出，方便接进 CI 与自动化流程。","datePublished":"2026-12-09T12:00:00+08:00","dateModified":"2026-12-09T12:00:00+08:00","author":{"@id":"https://creatememori.blog/#organization"},"publisher":{"@id":"https://creatememori.blog/#organization"},"image":"https://opengraph.githubassets.com/3e9652b7c793444d3376bb6f8a3fea187a3eb919f63673f69443186994580d49/openai/codex/releases/tag/rust-v0.175.0","mainEntityOfPage":"https://creatememori.blog/items/i-lezhm4.html","articleSection":"前端·AI","keywords":["前端·AI","AI 编程助手","中"],"isPartOf":{"@id":"https://creatememori.blog/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://creatememori.blog/"},{"@type":"ListItem","position":2,"name":"资源库","item":"https://creatememori.blog/library.html"},{"@type":"ListItem","position":3,"name":"前端·AI","item":"https://creatememori.blog/c/frontend-ai.html"},{"@type":"ListItem","position":4,"name":"Codex CLI 0.175.0——云端任务终于能写进脚本：codex exec --cloud 跑完直接吐 JSON","item":"https://creatememori.blog/items/i-lezhm4.html"}]}]}</script>
 </head>
 <body style="--accent:#2F8F83">
 <a class="skip-link" href="#main">跳到正文</a>
@@ -51,7 +50,7 @@
   <header class="detail-hero">
     <div class="detail-kicker"><a href="/c/frontend-ai.html">前端·AI</a><span>AI 编程助手</span><em>MEMORI DETAIL / 025</em></div>
     <h1>Codex CLI 0.175.0——云端任务终于能写进脚本：codex exec --cloud 跑完直接吐 JSON</h1>
-    <p class="detail-summary">子分类：AI 编程助手。</p>
+    <p class="detail-summary">0.175.0 把云端任务从交互式对话里解放出来：一条命令就能在脚本里跑云端任务、续接已有线程，结果以 JSON 流式吐出，方便接进 CI 与自动化流程。</p>
     <div class="detail-meta">
       <span class="status status-ok">有效</span>
       <span>12-09 · 中午</span>
@@ -60,24 +59,27 @@
       <a href="https://github.com/openai/codex/releases/tag/rust-v0.175.0" target="_blank" rel="noopener noreferrer">原始来源 ↗</a>
     </div>
   </header>
-  <div class="detail-art" aria-hidden="true"><span>前端·AI</span><b>AI 编程助手</b><small>ARCHIVE / 025</small></div>
+  <figure class="detail-cover">
+  <img src="https://opengraph.githubassets.com/3e9652b7c793444d3376bb6f8a3fea187a3eb919f63673f69443186994580d49/openai/codex/releases/tag/rust-v0.175.0" alt="Codex CLI 0.175.0——云端任务终于能写进脚本：codex exec --cloud 跑完直接吐 JSON 的官方预览图" loading="eager" fetchpriority="high" decoding="async" referrerpolicy="no-referrer">
+  <figcaption><span>github.com</span></figcaption>
+</figure>
   <div class="detail-columns">
-    <div class="detail-content"><p class="detail-lead">子分类：AI 编程助手。12 月 9 日发布：codex exec --cloud 让云端任务能从脚本里非交互跑、续接已有云端线程、结果以 JSON 流式输出，旧的 codex cloud / codex apply 命令同时移除；/diff 改为整工作区范围，子目录里也能看到全部改动；插件可在 plugin.json 里声明 hooks。注意：0.174.0 的交互式 codex --cloud 已于 12 月 4 日分享过，本次是脚本化入口的补位；-c/--config 改为仅限旧配置键。</p>
+    <div class="detail-content"><p class="detail-lead">Codex CLI 0.175.0 的主角是 codex exec --cloud。之前的云端能力要留在交互式会话里用，这次终于给了脚本化入口：非交互跑任务、续接已有的云端线程、结果以 JSON 流式输出。云端 Agent 从此可以当成流水线里的一环，而不是只能坐在终端前陪聊的工具。</p>
 <section class="detail-block detail-highlights">
       <h2>先看这几点</h2>
-      <ul><li>12 月 9 日发布：codex exec --cloud 让云端任务能从脚本里非交互跑、续接已有云端线程、结果以 JSON 流式输出，旧的 codex cloud / codex apply 命令同时移除；</li><li>/diff 改为整工作区范围，子目录里也能看到全部改动；</li><li>归类在「前端·AI / AI 编程助手」，12-09 中午收录。</li><li>原始入口在 github.com，收录时标记为「有效」。</li></ul>
+      <ul><li>codex exec --cloud：脚本里非交互跑云端任务</li><li>可续接已有云端线程，不必每次从头开始</li><li>结果以 JSON 流式输出，方便下游解析与落盘</li><li>/diff 改为整工作区范围，子目录里也能看到全部改动</li><li>插件可在 plugin.json 里声明 hooks</li><li>旧的 codex cloud 与 codex apply 命令同时移除</li></ul>
     </section>
-<p>前端和 AI 的交叉已经不只是在编辑器里补全一行代码。这个分类关注 Agent 如何接进构建、测试、预览和部署，也关注框架、运行时与浏览器能力的新变化。 这条具体落在「AI 编程助手」，不是单独的一条链接，而是放回主题脉络里一起看。</p>
-<p>适合前端工程师、独立开发者和技术负责人。先判断它解决的是哪一段流程，再看维护成本、团队迁移代价和失败回滚；演示很顺，不等于生产可用。</p>
+<p>为什么值得看：云端任务一旦能进脚本，就能进 CI、定时任务和批量处理流程。比如 nightly 跑一遍代码审查、给一批 issue 批量生成修复草案，结果直接以 JSON 落盘，后续步骤按字段消费，不用再靠人盯着终端复制粘贴。JSON 流式输出还意味着长任务可以边跑边处理，不必等全部跑完。</p>
+<p>适合谁：已经在用 Codex 云端能力的开发者、想把 Agent 接进 CI 的团队，以及写自动化脚本时需要稳定机器可读输出的人。如果只是偶尔在终端里问两句，这次更新感知不强；但一旦开始批量化、流程化，它就是缺的那块拼图。</p>
+<p>有什么坑：脚本化不等于无人值守。云端任务跑在远端，失败、超时与权限问题都要在脚本里处理：JSON 流式输出要按行解析、异常行要容错；旧命令的移除意味着存量脚本必须改；-c/--config 只认旧键，新配置别直接套旧写法。先在小任务上跑通，再放进定时流程。</p>
 <section class="detail-block detail-steps">
       <h2>怎么用</h2>
-      <ol><li>01 先定位它改变的是开发、构建、测试还是部署</li><li>02 看维护者、Issue 活跃度与最小可复现示例</li><li>03 生产接入前准备回滚、权限与成本边界</li></ol>
+      <ol><li>升级到 0.175.0，用 codex --version 确认版本</li><li>用 codex exec --cloud 加任务描述，跑一次云端任务</li><li>需要继续上次的任务时，按官方文档的线程续接方式接回已有线程</li><li>把 JSON 流式输出接到脚本里，按行解析、落盘或触发下一步</li><li>旧脚本里还在用 codex cloud 或 codex apply 的，改成 exec --cloud</li></ol>
     </section>
 <aside class="detail-callout callout-warn">
-      <small>别忽略这一条</small>
-      <p>原站的额度、截止时间、可用地区或授权条款可能随时变化。收录状态只能代表整理时的判断，正式使用前请再核对一次原始页面。</p>
-    </aside>
-<p>如果这条和你的项目相关，建议先把它放进「前端·AI」的待验证清单：先确认原始入口能打开，再用最小成本试一次。需要继续找同类资源时，从详情页右侧的同主题推荐或分类页继续浏览。</p></div>
+      <small>注意</small>
+      <p>0.174.0 的交互式 codex --cloud 已在 12 月 4 日分享过，本次是脚本化入口的补位，不是云端能力首次出现。另外 -c/--config 改为仅限旧配置键，新配置写法先看官方文档再迁移。</p>
+    </aside></div>
     <aside class="detail-aside">
       <div class="detail-aside-card">
         <small>收录信息</small>

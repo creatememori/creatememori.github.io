@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="12 月 8 日登 Hacker News Show HN：免费开源（Apache-2.0）的命令行工具，把 Claude Code、Codex 等编程助手装进沙箱像 Docker 容器一样…">
+<meta name="description" content="免费开源的命令行工具，把编程助手装进沙箱跑，任意时刻冻结、分叉、换模型继续，最后用测试打分只留最优的一路。">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="theme-color" content="#0C0B11">
 <link rel="canonical" href="https://creatememori.blog/items/i-otwgbj.html">
@@ -16,18 +16,17 @@
 <meta property="og:site_name" content="创忆录 MEMORI">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:title" content="Ooz——AI Agent 像容器一样跑、像 Git 分支一样分叉：多路并行、评测留优，免费开源｜黑科技工具 · 创忆录">
-<meta property="og:description" content="12 月 8 日登 Hacker News Show HN：免费开源（Apache-2.0）的命令行工具，把 Claude Code、Codex 等编程助手装进沙箱像 Docker 容器一样…">
+<meta property="og:description" content="免费开源的命令行工具，把编程助手装进沙箱跑，任意时刻冻结、分叉、换模型继续，最后用测试打分只留最优的一路。">
 <meta property="og:url" content="https://creatememori.blog/items/i-otwgbj.html">
-<meta property="og:image" content="https://creatememori.blog/og-cover.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Ooz——AI Agent 像容器一样跑、像 Git 分支一样分叉：多路并行、评测留优，免费开源 预览图">
+<meta property="og:image" content="https://opengraph.githubassets.com/fc47fe157ce4f994b3fdccc59d1cebf299f573f357f813ca3c62b601d09018d0/jb41/ooz">
+
+<meta property="og:image:alt" content="Ooz——AI Agent 像容器一样跑、像 Git 分支一样分叉：多路并行、评测留优，免费开源 的官方预览图">
 <meta property="article:published_time" content="2026-12-09T12:00:00+08:00"><meta property="article:modified_time" content="2026-12-09T12:00:00+08:00">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Ooz——AI Agent 像容器一样跑、像 Git 分支一样分叉：多路并行、评测留优，免费开源｜黑科技工具 · 创忆录">
-<meta name="twitter:description" content="12 月 8 日登 Hacker News Show HN：免费开源（Apache-2.0）的命令行工具，把 Claude Code、Codex 等编程助手装进沙箱像 Docker 容器一样…">
-<meta name="twitter:image" content="https://creatememori.blog/og-cover.png">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://creatememori.blog/#organization","name":"创忆录 MEMORI","alternateName":"创忆录","url":"https://creatememori.blog/","logo":{"@type":"ImageObject","url":"https://creatememori.blog/logo.png","width":128,"height":128},"sameAs":["https://github.com/creatememori/creatememori.github.io"]},{"@type":"WebSite","@id":"https://creatememori.blog/#website","url":"https://creatememori.blog/","name":"创忆录 MEMORI","alternateName":"创忆录","inLanguage":"zh-CN","potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://creatememori.blog/library.html?q={search_term_string}"},"query-input":"required name=search_term_string"},"publisher":{"@id":"https://creatememori.blog/#organization"}},{"@type":"Article","@id":"https://creatememori.blog/items/i-otwgbj.html#article","headline":"Ooz——AI Agent 像容器一样跑、像 Git 分支一样分叉：多路并行、评测留优，免费开源","description":"12 月 8 日登 Hacker News Show HN：免费开源（Apache-2.0）的命令行工具，把 Claude Code、Codex 等编程助手装进沙箱像 Docker 容器一样…","datePublished":"2026-12-09T12:00:00+08:00","dateModified":"2026-12-09T12:00:00+08:00","author":{"@id":"https://creatememori.blog/#organization"},"publisher":{"@id":"https://creatememori.blog/#organization"},"image":"https://creatememori.blog/og-cover.png","mainEntityOfPage":"https://creatememori.blog/items/i-otwgbj.html","articleSection":"黑科技工具","keywords":["黑科技工具","GitHub 热门开源工具","高"],"isPartOf":{"@id":"https://creatememori.blog/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://creatememori.blog/"},{"@type":"ListItem","position":2,"name":"资源库","item":"https://creatememori.blog/library.html"},{"@type":"ListItem","position":3,"name":"黑科技工具","item":"https://creatememori.blog/c/tools.html"},{"@type":"ListItem","position":4,"name":"Ooz——AI Agent 像容器一样跑、像 Git 分支一样分叉：多路并行、评测留优，免费开源","item":"https://creatememori.blog/items/i-otwgbj.html"}]}]}</script>
+<meta name="twitter:description" content="免费开源的命令行工具，把编程助手装进沙箱跑，任意时刻冻结、分叉、换模型继续，最后用测试打分只留最优的一路。">
+<meta name="twitter:image" content="https://opengraph.githubassets.com/fc47fe157ce4f994b3fdccc59d1cebf299f573f357f813ca3c62b601d09018d0/jb41/ooz">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://creatememori.blog/#organization","name":"创忆录 MEMORI","alternateName":"创忆录","url":"https://creatememori.blog/","logo":{"@type":"ImageObject","url":"https://creatememori.blog/logo.png","width":128,"height":128},"sameAs":["https://github.com/creatememori/creatememori.github.io"]},{"@type":"WebSite","@id":"https://creatememori.blog/#website","url":"https://creatememori.blog/","name":"创忆录 MEMORI","alternateName":"创忆录","inLanguage":"zh-CN","potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://creatememori.blog/library.html?q={search_term_string}"},"query-input":"required name=search_term_string"},"publisher":{"@id":"https://creatememori.blog/#organization"}},{"@type":"Article","@id":"https://creatememori.blog/items/i-otwgbj.html#article","headline":"Ooz——AI Agent 像容器一样跑、像 Git 分支一样分叉：多路并行、评测留优，免费开源","description":"免费开源的命令行工具，把编程助手装进沙箱跑，任意时刻冻结、分叉、换模型继续，最后用测试打分只留最优的一路。","datePublished":"2026-12-09T12:00:00+08:00","dateModified":"2026-12-09T12:00:00+08:00","author":{"@id":"https://creatememori.blog/#organization"},"publisher":{"@id":"https://creatememori.blog/#organization"},"image":"https://opengraph.githubassets.com/fc47fe157ce4f994b3fdccc59d1cebf299f573f357f813ca3c62b601d09018d0/jb41/ooz","mainEntityOfPage":"https://creatememori.blog/items/i-otwgbj.html","articleSection":"黑科技工具","keywords":["黑科技工具","GitHub 热门开源工具","高"],"isPartOf":{"@id":"https://creatememori.blog/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://creatememori.blog/"},{"@type":"ListItem","position":2,"name":"资源库","item":"https://creatememori.blog/library.html"},{"@type":"ListItem","position":3,"name":"黑科技工具","item":"https://creatememori.blog/c/tools.html"},{"@type":"ListItem","position":4,"name":"Ooz——AI Agent 像容器一样跑、像 Git 分支一样分叉：多路并行、评测留优，免费开源","item":"https://creatememori.blog/items/i-otwgbj.html"}]}]}</script>
 </head>
 <body style="--accent:#5E6B7A">
 <a class="skip-link" href="#main">跳到正文</a>
@@ -51,7 +50,7 @@
   <header class="detail-hero">
     <div class="detail-kicker"><a href="/c/tools.html">黑科技工具</a><span>GitHub 热门开源工具</span><em>MEMORI DETAIL / 019</em></div>
     <h1>Ooz——AI Agent 像容器一样跑、像 Git 分支一样分叉：多路并行、评测留优，免费开源</h1>
-    <p class="detail-summary">12 月 8 日登 Hacker News Show HN：免费开源（Apache-2.0）的命令行工具，把 Claude Code、Codex 等编程助手装进沙箱像 Docker 容器一样…</p>
+    <p class="detail-summary">免费开源的命令行工具，把编程助手装进沙箱跑，任意时刻冻结、分叉、换模型继续，最后用测试打分只留最优的一路。</p>
     <div class="detail-meta">
       <span class="status status-ok">有效</span>
       <span>12-09 · 中午</span>
@@ -60,24 +59,27 @@
       <a href="https://github.com/jb41/ooz" target="_blank" rel="noopener noreferrer">原始来源 ↗</a>
     </div>
   </header>
-  <div class="detail-art" aria-hidden="true"><span>黑科技工具</span><b>GitHub 热门开源工具</b><small>ARCHIVE / 019</small></div>
+  <figure class="detail-cover">
+  <img src="https://opengraph.githubassets.com/fc47fe157ce4f994b3fdccc59d1cebf299f573f357f813ca3c62b601d09018d0/jb41/ooz" alt="Ooz——AI Agent 像容器一样跑、像 Git 分支一样分叉：多路并行、评测留优，免费开源 的官方预览图" loading="eager" fetchpriority="high" decoding="async" referrerpolicy="no-referrer">
+  <figcaption><span>github.com</span></figcaption>
+</figure>
   <div class="detail-columns">
-    <div class="detail-content"><p class="detail-lead">12 月 8 日登 Hacker News Show HN：免费开源（Apache-2.0）的命令行工具，把 Claude Code、Codex 等编程助手装进沙箱像 Docker 容器一样跑，任意时刻冻结成节点、分叉出多份换模型继续跑，再用测试命令打分、只留最优的一路。注意：0.x 新版，接口可能还会变；模型费用自理，需 Docker 与模型 Key。</p>
+    <div class="detail-content"><p class="detail-lead">Ooz 是 12 月 8 日登上 Hacker News Show HN 的命令行工具，免费开源（Apache-2.0）。它的想法很直观：把 Claude Code、Codex 等编程助手装进沙箱，像 Docker 容器一样跑；任意时刻把状态冻结成节点，分叉出多份、换模型继续跑；最后用测试命令打分，只留最优的一路。</p>
 <section class="detail-block detail-highlights">
       <h2>先看这几点</h2>
-      <ul><li>注意：0.x 新版，接口可能还会变；</li><li>模型费用自理，需 Docker 与模型 Key。</li><li>归类在「黑科技工具 / GitHub 热门开源工具」，12-09 中午收录。</li><li>原始入口在 github.com，收录时标记为「有效」。</li></ul>
+      <ul><li>免费开源（Apache-2.0），把编程助手装进沙箱跑</li><li>任意时刻冻结成节点，分叉多份、换模型继续跑</li><li>用测试命令打分、只留最优的一路，像 Git 分支一样管理尝试</li><li>支持 Claude Code、Codex 等编程助手</li></ul>
     </section>
-<p>“黑科技”不等于来路不明。这个分类收的是能解决具体小问题的工具：截图、搜索、窗口管理、文件处理、浏览器增强、快捷操作与自动化。 这条具体落在「GitHub 热门开源工具」，不是单独的一条链接，而是放回主题脉络里一起看。</p>
-<p>适合愿意折腾但不想踩坑的人。安装前看平台、权限、更新频率与开源情况；涉及账号、剪贴板和本地文件时，先确认数据去哪，再决定要不要长期用。</p>
+<p>让 Agent 改代码最怕两件事：一是改坏了回不去，二是不知道哪条路更好。Ooz 把“分叉试错 + 评测留优”做成固定流程，多路并行跑、自动比结果，相当于给 Agent 加了一套版本控制与评审机制，试错成本一下子降了下来。</p>
+<p>适合已经在用 Claude Code、Codex 做开发、想并行尝试多种实现方案的人；也适合对 Agent 工作流感兴趣的开发者。需要 Docker 与模型 Key，模型费用自理，对环境配置有一定要求。先从一个小需求开始试，多路并行的价值在对比中才看得出来。</p>
 <section class="detail-block detail-steps">
       <h2>怎么用</h2>
-      <ol><li>01 先确认系统、浏览器与权限要求</li><li>02 看更新频率、开源情况和数据是否出本机</li><li>03 免费版够用再考虑买断，别先绑定长期订阅</li></ol>
+      <ol><li>按仓库说明安装 Ooz，准备好 Docker 与模型 Key</li><li>在沙箱里启动编程助手，跑一个任务</li><li>在关键节点冻结、分叉，换模型或换思路继续跑</li><li>用测试命令给各路打分，保留最优的一路</li></ol>
     </section>
 <aside class="detail-callout callout-warn">
-      <small>别忽略这一条</small>
-      <p>原站的额度、截止时间、可用地区或授权条款可能随时变化。收录状态只能代表整理时的判断，正式使用前请再核对一次原始页面。</p>
+      <small>先在 side project 里试</small>
+      <p>0.x 新版，接口可能还会变；别把它用在不能丢的生产代码上，先在 side project 里试。</p>
     </aside>
-<p>如果这条和你的项目相关，建议先把它放进「黑科技工具」的待验证清单：先确认原始入口能打开，再用最小成本试一次。需要继续找同类资源时，从详情页右侧的同主题推荐或分类页继续浏览。</p></div>
+<p>要留意：模型费用自理，多路并行意味着 token 消耗成倍增加，跑之前先估算成本；沙箱与 Docker 的环境配置需要一定动手能力；0.x 阶段文档与接口都可能调整，跟着仓库更新走，别把旧版用法当成定论。接口文档以仓库当前版本为准，升级前先看 changelog 再动手。</p></div>
     <aside class="detail-aside">
       <div class="detail-aside-card">
         <small>收录信息</small>

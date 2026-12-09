@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="子分类：工具与框架动态。">
+<meta name="description" content="Chrome 159 进入稳定通道：Sanitizer API、跨源 iframe 预渲染与 AccentColor 三项前端更新，另含 273 项安全修复，分批推送中。">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="theme-color" content="#0C0B11">
 <link rel="canonical" href="https://creatememori.blog/items/i-13gpxbm.html">
@@ -16,18 +16,17 @@
 <meta property="og:site_name" content="创忆录 MEMORI">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:title" content="Chrome 159 稳定版——Sanitizer API、跨源 iframe 预渲染与 AccentColor 三项前端更新，另补 273 项安全修复｜前端·AI · 创忆录">
-<meta property="og:description" content="子分类：工具与框架动态。">
+<meta property="og:description" content="Chrome 159 进入稳定通道：Sanitizer API、跨源 iframe 预渲染与 AccentColor 三项前端更新，另含 273 项安全修复，分批推送中。">
 <meta property="og:url" content="https://creatememori.blog/items/i-13gpxbm.html">
-<meta property="og:image" content="https://creatememori.blog/og-cover.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Chrome 159 稳定版——Sanitizer API、跨源 iframe 预渲染与 AccentColor 三项前端更新，另补 273 项安全修复 预览图">
+<meta property="og:image" content="https://www.abijita.com/wp-content/uploads/2026/10/Chrome-Logo-in-a-Cybersecurity-Workspace.png">
+
+<meta property="og:image:alt" content="Chrome 159 稳定版——Sanitizer API、跨源 iframe 预渲染与 AccentColor 三项前端更新，另补 273 项安全修复 的官方预览图">
 <meta property="article:published_time" content="2026-12-09T12:00:00+08:00"><meta property="article:modified_time" content="2026-12-09T12:00:00+08:00">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Chrome 159 稳定版——Sanitizer API、跨源 iframe 预渲染与 AccentColor 三项前端更新，另补 273 项安全修复｜前端·AI · 创忆录">
-<meta name="twitter:description" content="子分类：工具与框架动态。">
-<meta name="twitter:image" content="https://creatememori.blog/og-cover.png">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://creatememori.blog/#organization","name":"创忆录 MEMORI","alternateName":"创忆录","url":"https://creatememori.blog/","logo":{"@type":"ImageObject","url":"https://creatememori.blog/logo.png","width":128,"height":128},"sameAs":["https://github.com/creatememori/creatememori.github.io"]},{"@type":"WebSite","@id":"https://creatememori.blog/#website","url":"https://creatememori.blog/","name":"创忆录 MEMORI","alternateName":"创忆录","inLanguage":"zh-CN","potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://creatememori.blog/library.html?q={search_term_string}"},"query-input":"required name=search_term_string"},"publisher":{"@id":"https://creatememori.blog/#organization"}},{"@type":"Article","@id":"https://creatememori.blog/items/i-13gpxbm.html#article","headline":"Chrome 159 稳定版——Sanitizer API、跨源 iframe 预渲染与 AccentColor 三项前端更新，另补 273 项安全修复","description":"子分类：工具与框架动态。","datePublished":"2026-12-09T12:00:00+08:00","dateModified":"2026-12-09T12:00:00+08:00","author":{"@id":"https://creatememori.blog/#organization"},"publisher":{"@id":"https://creatememori.blog/#organization"},"image":"https://creatememori.blog/og-cover.png","mainEntityOfPage":"https://creatememori.blog/items/i-13gpxbm.html","articleSection":"前端·AI","keywords":["前端·AI","工具与框架动态","高"],"isPartOf":{"@id":"https://creatememori.blog/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://creatememori.blog/"},{"@type":"ListItem","position":2,"name":"资源库","item":"https://creatememori.blog/library.html"},{"@type":"ListItem","position":3,"name":"前端·AI","item":"https://creatememori.blog/c/frontend-ai.html"},{"@type":"ListItem","position":4,"name":"Chrome 159 稳定版——Sanitizer API、跨源 iframe 预渲染与 AccentColor 三项前端更新，另补 273 项安全修复","item":"https://creatememori.blog/items/i-13gpxbm.html"}]}]}</script>
+<meta name="twitter:description" content="Chrome 159 进入稳定通道：Sanitizer API、跨源 iframe 预渲染与 AccentColor 三项前端更新，另含 273 项安全修复，分批推送中。">
+<meta name="twitter:image" content="https://www.abijita.com/wp-content/uploads/2026/10/Chrome-Logo-in-a-Cybersecurity-Workspace.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://creatememori.blog/#organization","name":"创忆录 MEMORI","alternateName":"创忆录","url":"https://creatememori.blog/","logo":{"@type":"ImageObject","url":"https://creatememori.blog/logo.png","width":128,"height":128},"sameAs":["https://github.com/creatememori/creatememori.github.io"]},{"@type":"WebSite","@id":"https://creatememori.blog/#website","url":"https://creatememori.blog/","name":"创忆录 MEMORI","alternateName":"创忆录","inLanguage":"zh-CN","potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://creatememori.blog/library.html?q={search_term_string}"},"query-input":"required name=search_term_string"},"publisher":{"@id":"https://creatememori.blog/#organization"}},{"@type":"Article","@id":"https://creatememori.blog/items/i-13gpxbm.html#article","headline":"Chrome 159 稳定版——Sanitizer API、跨源 iframe 预渲染与 AccentColor 三项前端更新，另补 273 项安全修复","description":"Chrome 159 进入稳定通道：Sanitizer API、跨源 iframe 预渲染与 AccentColor 三项前端更新，另含 273 项安全修复，分批推送中。","datePublished":"2026-12-09T12:00:00+08:00","dateModified":"2026-12-09T12:00:00+08:00","author":{"@id":"https://creatememori.blog/#organization"},"publisher":{"@id":"https://creatememori.blog/#organization"},"image":"https://www.abijita.com/wp-content/uploads/2026/10/Chrome-Logo-in-a-Cybersecurity-Workspace.png","mainEntityOfPage":"https://creatememori.blog/items/i-13gpxbm.html","articleSection":"前端·AI","keywords":["前端·AI","工具与框架动态","高"],"isPartOf":{"@id":"https://creatememori.blog/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://creatememori.blog/"},{"@type":"ListItem","position":2,"name":"资源库","item":"https://creatememori.blog/library.html"},{"@type":"ListItem","position":3,"name":"前端·AI","item":"https://creatememori.blog/c/frontend-ai.html"},{"@type":"ListItem","position":4,"name":"Chrome 159 稳定版——Sanitizer API、跨源 iframe 预渲染与 AccentColor 三项前端更新，另补 273 项安全修复","item":"https://creatememori.blog/items/i-13gpxbm.html"}]}]}</script>
 </head>
 <body style="--accent:#2F8F83">
 <a class="skip-link" href="#main">跳到正文</a>
@@ -51,7 +50,7 @@
   <header class="detail-hero">
     <div class="detail-kicker"><a href="/c/frontend-ai.html">前端·AI</a><span>工具与框架动态</span><em>MEMORI DETAIL / 024</em></div>
     <h1>Chrome 159 稳定版——Sanitizer API、跨源 iframe 预渲染与 AccentColor 三项前端更新，另补 273 项安全修复</h1>
-    <p class="detail-summary">子分类：工具与框架动态。</p>
+    <p class="detail-summary">Chrome 159 进入稳定通道：Sanitizer API、跨源 iframe 预渲染与 AccentColor 三项前端更新，另含 273 项安全修复，分批推送中。</p>
     <div class="detail-meta">
       <span class="status status-ok">有效</span>
       <span>12-09 · 中午</span>
@@ -60,24 +59,27 @@
       <a href="https://www.abijita.com/chrome-159-273-security-fixes/" target="_blank" rel="noopener noreferrer">原始来源 ↗</a>
     </div>
   </header>
-  <div class="detail-art" aria-hidden="true"><span>前端·AI</span><b>工具与框架动态</b><small>ARCHIVE / 024</small></div>
+  <figure class="detail-cover">
+  <img src="https://www.abijita.com/wp-content/uploads/2026/10/Chrome-Logo-in-a-Cybersecurity-Workspace.png" alt="Chrome 159 稳定版——Sanitizer API、跨源 iframe 预渲染与 AccentColor 三项前端更新，另补 273 项安全修复 的官方预览图" loading="eager" fetchpriority="high" decoding="async" referrerpolicy="no-referrer">
+  <figcaption><span>abijita.com</span></figcaption>
+</figure>
   <div class="detail-columns">
-    <div class="detail-content"><p class="detail-lead">子分类：工具与框架动态。12 月 8 日进入稳定通道：Chrome 159（159.0.8154.58/.59）带来 14 项默认启用的 Web 平台能力——Sanitizer API 新增 javascriptURLs 选项、跨源 iframe 预渲染、单轴滚动容器吸附，AccentColor 与 AccentColorText 改为跟随页面 accent-color；另含 273 项安全修复，分批推送中。注意：安全修复细节尚未全部公开，未说明存在在野利用。</p>
+    <div class="detail-content"><p class="detail-lead">Chrome 159 在 12 月 8 日进入稳定通道，版本号 159.0.8154.58/.59。这次带来 14 项默认启用的 Web 平台能力，其中值得前端关注的有三项：Sanitizer API 新增 javascriptURLs 选项、跨源 iframe 预渲染、单轴滚动容器吸附；AccentColor 与 AccentColorText 跟随页面 accent-color；另外还包含 273 项安全修复，正在分批推送。</p>
 <section class="detail-block detail-highlights">
       <h2>先看这几点</h2>
-      <ul><li>12 月 8 日进入稳定通道：Chrome 159（159.0.8154.58/.59）带来 14 项默认启用的 Web 平台能力——Sanitizer API 新增 javascriptURLs 选项、跨源 iframe 预渲染、单轴滚动容器吸附，AccentColor 与 AccentColorText 改为跟随页面 accent-color；</li><li>另含 273 项安全修复，分批推送中。</li><li>归类在「前端·AI / 工具与框架动态」，12-09 中午收录。</li><li>原始入口在 abijita.com，收录时标记为「有效」。</li></ul>
+      <ul><li>14 项默认启用的 Web 平台能力</li><li>Sanitizer API 新增 javascriptURLs 选项</li><li>跨源 iframe 预渲染、单轴滚动容器吸附</li><li>另含 273 项安全修复，分批推送中</li></ul>
     </section>
-<p>前端和 AI 的交叉已经不只是在编辑器里补全一行代码。这个分类关注 Agent 如何接进构建、测试、预览和部署，也关注框架、运行时与浏览器能力的新变化。 这条具体落在「工具与框架动态」，不是单独的一条链接，而是放回主题脉络里一起看。</p>
-<p>适合前端工程师、独立开发者和技术负责人。先判断它解决的是哪一段流程，再看维护成本、团队迁移代价和失败回滚；演示很顺，不等于生产可用。</p>
+<p>Sanitizer API 与跨源 iframe 预渲染这类能力，直接影响前端的安全写法与加载性能；AccentColor 跟随 accent-color 则让表单控件配色更统一。对做 Web 开发的人来说，稳定版发布就是检查兼容性与更新 polyfill 的时间点，早看早安心。这次的 14 项能力覆盖安全与性能两头，值得逐项过一遍。</p>
+<p>适合前端开发者与 Web 安全关注者。普通用户只需要知道一点：这次更新包含大量安全修复，浏览器提示更新时尽快装，不用等。企业或学校统一管理的设备，更新节奏以管理员安排为准，自己别抢跑。</p>
 <section class="detail-block detail-steps">
       <h2>怎么用</h2>
-      <ol><li>01 先定位它改变的是开发、构建、测试还是部署</li><li>02 看维护者、Issue 活跃度与最小可复现示例</li><li>03 生产接入前准备回滚、权限与成本边界</li></ol>
+      <ol><li>检查浏览器版本，确认已收到 159 稳定版推送</li><li>对照 14 项新能力，核对项目里用到的相关 API</li><li>留意 Sanitizer API 新选项与跨源预渲染的行为变化</li><li>有自定义滚动吸附或 accent-color 的页面，回归测试一次</li></ol>
     </section>
-<aside class="detail-callout callout-warn">
-      <small>别忽略这一条</small>
-      <p>原站的额度、截止时间、可用地区或授权条款可能随时变化。收录状态只能代表整理时的判断，正式使用前请再核对一次原始页面。</p>
+<aside class="detail-callout callout-info">
+      <small>分批推送中</small>
+      <p>安全修复细节尚未全部公开，也未说明是否存在在野利用；分批推送中，没收到更新提示可以再等一等。</p>
     </aside>
-<p>如果这条和你的项目相关，建议先把它放进「前端·AI」的待验证清单：先确认原始入口能打开，再用最小成本试一次。需要继续找同类资源时，从详情页右侧的同主题推荐或分类页继续浏览。</p></div>
+<p>要留意：273 项修复的细节还没全部公开，别急着下结论；分批推送意味着不同设备收到更新的时间不一样，团队内部测试时先统一版本号；新能力默认启用，依赖旧行为的代码要先验证，别等用户先踩坑。关注 Chrome 官方博客的发布说明，比第三方转载更准确。</p></div>
     <aside class="detail-aside">
       <div class="detail-aside-card">
         <small>收录信息</small>

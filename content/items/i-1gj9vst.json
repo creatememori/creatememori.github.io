@@ -1,45 +1,55 @@
 {
-  "summary": "把 Framer Motion 式声明式动效搬到 Svelte 5 的开源库，motion.div、AnimatePresence 退出动画、手势（悬停、点击、拖拽、聚焦、进入视口）、var…",
   "blocks": [
     {
-      "type": "lead",
-      "text": "把 Framer Motion 式声明式动效搬到 Svelte 5 的开源库，motion.div、AnimatePresence 退出动画、手势（悬停、点击、拖拽、聚焦、进入视口）、variants、FLIP 布局动画、共享布局过渡、弹簧物理与滚动联动全套都有，React 例子几乎能直译过来。注意：面向 Svelte/SvelteKit 项目，npm 安装 @humanspeak/svelte-motion。"
+      "text": "Framer Motion 的声明式动效是不少 React 开发者的肌肉记忆，Svelte 开发者却一直没有同款。Svelte Motion 把这套 API 搬到了 Svelte 5：motion.div、AnimatePresence 退出动画、手势（悬停、点击、拖拽、聚焦、进入视口）、variants、FLIP 布局动画、共享布局过渡、弹簧物理与滚动联动，全套都有。",
+      "type": "lead"
     },
     {
-      "type": "highlights",
+      "items": [
+        "Framer Motion 式声明式动效，Svelte 5 版",
+        "motion.div、AnimatePresence 退出动画",
+        "手势齐全：悬停、点击、拖拽、聚焦、进入视口",
+        "variants、FLIP 布局动画、共享布局过渡",
+        "弹簧物理与滚动联动",
+        "React 例子几乎能直译过来"
+      ],
       "title": "先看这几点",
+      "type": "highlights"
+    },
+    {
+      "text": "为什么值得看：动效库的价值一半在功能、一半在心智模型。Svelte 开发者不用再学一套新范式，照着熟悉的 Framer Motion 写法直译，布局动画与共享元素过渡这些难啃的部分也都有现成解法。对从 React 转 Svelte 的人来说，上手几乎零成本。",
+      "type": "paragraph"
+    },
+    {
+      "text": "适合谁：用 Svelte 或 SvelteKit 做项目、又想要 Framer Motion 式动效的开发者，以及手里有现成 React 动效例子想迁移到 Svelte 的人。React 项目直接用 Framer Motion 就行，没必要绕过来。",
+      "type": "paragraph"
+    },
+    {
+      "type": "paragraph",
+      "text": "有什么坑：这是社区移植项目，不是 Framer Motion 官方出品，API 对齐程度与更新节奏都要自己盯。React 例子能直译不等于逐行照搬，参数名与事件名仍要以 Svelte Motion 的文档为准。另外它面向 Svelte 5，旧版 Svelte 项目升级前先确认版本，别直接装。还有一点要注意：动效库的版本与 Svelte 5 的小版本要对得上，升级 Svelte 之前先看一眼兼容说明；例子跑通之后再往项目里搬，别直接把示例代码当生产代码用。先从一个小动效开始，跑顺了再铺开。"
+    },
+    {
       "items": [
-        "注意：面向 Svelte/SvelteKit 项目，npm 安装 @humanspeak/svelte-motion。",
-        "归类在「网页动效 / 动效库与组件」，12-09 中午收录。",
-        "原始入口在 motion.svelte.page，收录时标记为「有效」。"
-      ]
-    },
-    {
-      "type": "paragraph",
-      "text": "网页动效很容易停在“看起来很酷”。这个分类更关心另一件事：它能不能被拆成结构、看懂实现、放进自己的页面。包括 CSS 动画、滚动叙事、Three.js/WebGL、SVG 路径、Canvas 粒子与交互装置。 这条具体落在「动效库与组件」，不是单独的一条链接，而是放回主题脉络里一起看。"
-    },
-    {
-      "type": "paragraph",
-      "text": "适合前端、设计与创意开发一起看。先看性能与移动端降级，再决定要不要抄；商用前确认素材、字体与代码许可，别把演示当成可直接上线的成品。"
-    },
-    {
-      "type": "steps",
+        "npm 安装 @humanspeak/svelte-motion",
+        "把 motion.div 换成 Svelte 里的对应写法，先跑一个淡入淡出",
+        "需要退出动画时加上 AnimatePresence",
+        "布局变化用 FLIP 或共享布局过渡",
+        "手势与滚动联动按需加上，再调弹簧参数"
+      ],
       "title": "怎么用",
-      "items": [
-        "01 先看移动端降级、性能和减少动态效果设置",
-        "02 把视觉拆成层级、时间轴与触发条件，再谈复刻",
-        "03 商用前核对代码、字体、模型与素材授权"
-      ]
+      "type": "steps"
     },
     {
-      "type": "callout",
-      "tone": "warn",
-      "title": "别忽略这一条",
-      "text": "原站的额度、截止时间、可用地区或授权条款可能随时变化。收录状态只能代表整理时的判断，正式使用前请再核对一次原始页面。"
-    },
-    {
-      "type": "paragraph",
-      "text": "如果这条和你的项目相关，建议先把它放进「网页动效」的待验证清单：先确认原始入口能打开，再用最小成本试一次。需要继续找同类资源时，从详情页右侧的同主题推荐或分类页继续浏览。"
+      "text": "React 例子几乎能直译，但 API 细节仍以官方文档为准，照搬前先对一下参数名与事件名。",
+      "title": "提示",
+      "tone": "tip",
+      "type": "callout"
     }
-  ]
+  ],
+  "cover": {
+    "alt": "Svelte Motion——Framer Motion 的 API，终于有了 Svelte 5 版：手势、布局动画、弹簧物理全都有 的官方预览图",
+    "credit": "motion.svelte.page",
+    "src": "https://motion.svelte.page/social-cards/og-home.png"
+  },
+  "summary": "Framer Motion 的 API，终于有了 Svelte 5 版：motion.div、AnimatePresence、手势、布局动画与弹簧物理全套都有，React 例子几乎能直译。"
 }
