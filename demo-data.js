@@ -3,7 +3,7 @@ window.MEMORI_DEMO = {
     "sourceUrl": "https://creatememori.blog/library.html",
     "sourceUpdated": "2026-12-09T20:00:00+08:00",
     "total": 2515,
-    "active": 2469,
+    "active": 2464,
     "activePct": 98,
     "subCount": 154,
     "categoryCount": 12,
@@ -240,10 +240,10 @@ window.MEMORI_DEMO = {
       }
     ],
     "statusCounts": {
-      "有效": 2469,
+      "即将过期": 8,
+      "有效": 2464,
       "已过期": 32,
       "未核实": 10,
-      "即将过期": 3,
       "地区限定": 1
     },
     "demoCount": 96,
@@ -260,11 +260,11 @@ window.MEMORI_DEMO = {
       "date": "12-09",
       "period": "晚",
       "heat": "高",
-      "status": "有效",
+      "status": "即将过期",
       "desc": "子分类：效率神器。12 月 9 日 Giveaway of the Day 当日赠送：给 Windows 资源管理器加档案（工作、照片、项目各一套只显示相关文件夹）、多标签页与各类文件快速预览，赠送版解锁全部 Premium 工具：音视频处理、视频转码压缩、图片 OCR、截图隐私遮盖、完整 PDF 工具与录屏等。注意：24 小时限免，约 12 月 10 日 13:30（北京时间）截止，须在当天内安装激活；终身授权 1 台电脑、含免费更新，不含加密保险库与 AI 翻译功能",
       "url": "https://www.giveawayoftheday.com/explorerfocus-2/",
       "deadline": "2026-12-10",
-      "deadlineDays": 1,
+      "deadlineDays": 0,
       "detail": "/items/i-ci6j8f.html"
     },
     {
@@ -804,7 +804,7 @@ window.MEMORI_DEMO = {
       "desc": "子分类：效率神器。WinXDVD 圣诞大赠送第一轮：在厂商页留邮箱领码：轻量 PDF 编辑工具。注意：终身版、无免费升级；第一轮 12 月 14 日结束，须在活动期内注册激活；仅 Windows",
       "url": "https://techno360.in/winxdvd-christmas-giveaway-2026/",
       "deadline": "2026-12-14",
-      "deadlineDays": 5,
+      "deadlineDays": 4,
       "detail": "/items/i-1trl3a5.html"
     },
     {
@@ -1029,7 +1029,7 @@ window.MEMORI_DEMO = {
       "desc": "子分类：大模型发布。建议标题「Meta 最小模型再升级！终端任务跑赢 Claude Haiku 5.5，免费试用到 12 月 15 日」；12 月 8 日发布：Meta 的小模型 Muse Ember 1.1 专给 Agent 打下手——多步工具调用、批量改代码、读长文档；Terminal-Bench 4.1 得 54%（上代 41.9%、Claude Haiku 5.5 仅 33.3%），1M 上下文，API 每百万 token 输入 0.07 美元、输出 0.35 美元，比 1.0 便宜 30%，12 月 15 日前免费试用。验证步骤：打开官方公告确认能力与免费期，在 Muse Code、Meta Model API、OpenRouter 或 Vercel 等处免费试用。注意：免费期 12 月 15 日截止，之后按量计费；独立评测显示其幻觉率从 17.4% 升到 24.2%，关键事实要再核对",
       "url": "https://dev.meta.ai/resources/blog/build-with-muse-ember-1-1",
       "deadline": "2026-12-15",
-      "deadlineDays": 6,
+      "deadlineDays": 5,
       "detail": "/items/i-195d9rj.html"
     },
     {
@@ -1164,7 +1164,7 @@ window.MEMORI_DEMO = {
       "desc": "12 月 9 日 WinXDVD 圣诞大赠送第一轮：Franzis 专业照片编辑软件 COLOR projects 6 professional 终身版免费领（原价 99 美元），照片调色、滤镜与细节增强一站搞定。注意：在 Franzis 页面填邮箱领码；赠送版无免费升级，第一轮 12 月 14 日结束；仅 Windows",
       "url": "https://techno360.in/winxdvd-christmas-giveaway-2026/",
       "deadline": "2026-12-14",
-      "deadlineDays": 5,
+      "deadlineDays": 4,
       "detail": "/items/i-1hapt98.html"
     },
     {
@@ -1344,7 +1344,7 @@ window.MEMORI_DEMO = {
       "desc": "12 月 9 日 VideoProc 圣诞日历：音乐编辑工具 Ashampoo Music Studio 2027 终身版免费领（原价 30 美元），剪辑、混音、翻录 CD 与刻盘都能做。注意：在日历页填邮箱领码，12 月 27 日截止、先到先得；仅 Windows",
       "url": "https://winningpc.com/videoproc-christmas-advent-calendar-giveaway/",
       "deadline": "2026-12-27",
-      "deadlineDays": 18,
+      "deadlineDays": 17,
       "detail": "/items/i-18scsbi.html"
     },
     {
@@ -1524,7 +1524,7 @@ window.MEMORI_DEMO = {
       "desc": "12 月 7 日 KV331 Audio 圣诞赠送：旗舰混合合成器 SynthMaster 2 免费一周，虚拟模拟、加法、波表等多种合成方式加 2000 个出厂预设，VST/AU/AAX 支持 Mac 与 Windows（含 Apple Silicon），iOS 版也可免费下载。注意：免费领取截止 12 月 14 日，在官网按正常结账流程领（显示 0 美元）；SynthMaster 3 等新版不在本次赠送内",
       "url": "https://www.production-expert.com/production-expert-1/synthmaster-2-hybrid-synth-is-free-for-one-week-on-desktop-and-ios",
       "deadline": "2026-12-14",
-      "deadlineDays": 5,
+      "deadlineDays": 4,
       "detail": "/items/i-ma7z9d.html"
     },
     {
