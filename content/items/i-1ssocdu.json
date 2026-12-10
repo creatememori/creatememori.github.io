@@ -1,46 +1,47 @@
 {
-  "summary": "子分类：工具与框架动态。",
+  "summary": "Ionic 9.1 小版本升级：React 端支持 React Router 7，Angular 端支持信号表单，ion-toggle 也多了图标选项，全程零破坏性改动。",
+  "cover": {
+    "src": "https://ionic.io/blog/wp-content/uploads/2026/12/02-classic-8x-magenta-waves.png",
+    "alt": "Ionic Framework 9.1——React Router 7 支持来了，Angular 信号表单也跟上了，零破坏性改动 的官方预览图",
+    "credit": "ionic.io"
+  },
   "blocks": [
     {
       "type": "lead",
-      "text": "子分类：工具与框架动态。12 月 9 日发布：@ionic/react-router 开始支持 React Router 7.15+（导航默认走 React startTransition），Angular 端支持信号表单（signal forms），ion-toggle 新增 checkedIcon/uncheckedIcon。注意：小版本升级、无破坏性改动，直接装最新 @ionic/angular、@ionic/react 或 @ionic/vue 即可。"
+      "text": "12 月 9 日发布的 Ionic Framework 9.1：@ionic/react-router 开始支持 React Router 7.15+，导航默认走 React startTransition；Angular 端支持信号表单，ion-toggle 新增 checkedIcon 与 uncheckedIcon。这次升级的三个点分别落在 React、Angular 与组件三个地方，覆盖了 Ionic 的三条主要使用路线。"
+    },
+    {
+      "type": "paragraph",
+      "text": "这是一次小版本升级，没有破坏性改动。React 项目可以直接用上 React Router 7 的能力，导航默认走 startTransition；Angular 项目则能用上信号表单，组件层面也有小补充，各取所需，不用为了升级重写现有代码。导航默认走 React startTransition，切换页面时界面不容易卡住，体验更顺滑，对页面多的应用尤其有用。对 React 项目来说，React Router 7 的能力可以直接用上，不用等 Ionic 再发一个大版本。适合正在用 Ionic 做跨端应用、且 React Router 或 Angular 版本较新的团队。升级成本低，直接装最新包即可。平时最怕的就是小版本升级带出兼容问题，这次明确说了零破坏性改动，升级的心理负担小很多。平时最怕的就是小版本升级带出兼容问题，这次明确说了零破坏性改动，升级的心理负担小很多，升完跑一遍页面确认正常就行。"
+    },
+    {
+      "type": "paragraph",
+      "text": "ion-toggle 新增的 checkedIcon 与 uncheckedIcon 是个小改动，但对界面细节有要求的人会喜欢：开关的两种状态可以各配一个图标，状态一眼就能看出来，不用只靠颜色区分。开关的两种状态各配一个图标，状态一眼就能看出来，不用只靠颜色区分，界面细节上更讲究。"
     },
     {
       "type": "highlights",
       "title": "先看这几点",
       "items": [
-        "12 月 9 日发布：@ionic/react-router 开始支持 React Router 7.15+（导航默认走 React startTransition），Angular 端支持信号表单（signal forms），ion-toggle 新增 checkedIcon/uncheckedIcon。",
-        "注意：小版本升级、无破坏性改动，直接装最新 @ionic/angular、@ionic/react 或 @ionic/vue 即可",
-        "归类在「前端·AI / 工具与框架动态」，12-10 早收录。",
-        "原始入口在 ionic.io，收录时标记为「有效」。"
+        "支持 React Router 7.15+，导航默认走 startTransition，切换页面时界面不容易卡住",
+        "Angular 支持信号表单",
+        "ion-toggle 新增 checkedIcon 与 uncheckedIcon",
+        "零破坏性改动，直接装最新包即可"
       ]
-    },
-    {
-      "type": "paragraph",
-      "text": "前端和 AI 的交叉已经不只是在编辑器里补全一行代码。这个分类关注 Agent 如何接进构建、测试、预览和部署，也关注框架、运行时与浏览器能力的新变化。 这条具体落在「工具与框架动态」，不是单独的一条链接，而是放回主题脉络里一起看。"
-    },
-    {
-      "type": "paragraph",
-      "text": "适合前端工程师、独立开发者和技术负责人。先判断它解决的是哪一段流程，再看维护成本、团队迁移代价和失败回滚；演示很顺，不等于生产可用。"
     },
     {
       "type": "steps",
       "title": "怎么用",
       "items": [
-        "01 先定位它改变的是开发、构建、测试还是部署",
-        "02 看维护者、Issue 活跃度与最小可复现示例",
-        "03 生产接入前准备回滚、权限与成本边界"
+        "直接装最新 @ionic/angular、@ionic/react 或 @ionic/vue",
+        "按官方说明确认 React Router 版本在 7.15 以上",
+        "跑一遍现有页面，确认导航与表单正常，重点看导航与表单"
       ]
     },
     {
       "type": "callout",
-      "tone": "warn",
-      "title": "别忽略这一条",
-      "text": "原站的额度、截止时间、可用地区或授权条款可能随时变化。收录状态只能代表整理时的判断，正式使用前请再核对一次原始页面。"
-    },
-    {
-      "type": "paragraph",
-      "text": "如果这条和你的项目相关，建议先把它放进「前端·AI」的待验证清单：先确认原始入口能打开，再用最小成本试一次。需要继续找同类资源时，从详情页右侧的同主题推荐或分类页继续浏览。"
+      "tone": "tip",
+      "title": "提示",
+      "text": "React Router 7.15+ 是这次支持的起点，版本低于它时先升级路由再升级 Ionic，升级前照常备份一次项目。"
     }
   ]
 }

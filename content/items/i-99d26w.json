@@ -1,46 +1,48 @@
 {
-  "summary": "子分类：AI 工作流自动化。",
+  "summary": "Switch AI 把 Claude Code 这类 Agent 以具名成员身份接进 Slack、Teams 频道，与人共看同一份上下文、在频道里直接协作。",
+  "cover": {
+    "src": "https://opengraph.githubassets.com/081995a64eca5cd3fc5298cb7857d0b376dea3586d2caa9e029288f529821da4/sandbox-quantum/switch",
+    "alt": "Switch AI——让 Claude Code 们直接进 Slack、Teams 频道当队友：同看上下文、同聊一件事 的官方预览图",
+    "credit": "github.com"
+  },
   "blocks": [
     {
       "type": "lead",
-      "text": "子分类：AI 工作流自动化。12 月 9 日再度登上 Product Hunt 当日第 3（260 票，9 月首发曾登顶当日第 1）：SandboxAQ 开源的桥接器（Apache 2.0 + Commons Clause）：把 Claude Code、Codex、LangChain 等 Agent 以具名成员身份接进 Slack、Teams、Discord、Telegram 频道，Agent 与人看同一份上下文与历史、在频道里直接协作，不用另开窗口传话。注意：免费开源、可自托管，桌面控制台支持 Mac/Windows/Linux；不自带模型与 Agent，须接自己已有的 Agent；托管版定价尚未公布。"
+      "text": "12 月 9 日再度登上 Product Hunt 当日第 3（260 票，9 月首发曾登顶当日第 1）：SandboxAQ 开源的桥接器（Apache 2.0 + Commons Clause），把 Claude Code、Codex、LangChain 等 Agent 以具名成员身份接进 Slack、Teams、Discord、Telegram 频道。9 月首发曾登顶当日第 1，这次再度登上第 3，说明它在 Product Hunt 上持续有人关注。"
+    },
+    {
+      "type": "paragraph",
+      "text": "Agent 与人看同一份上下文与历史，在频道里直接协作，不用另开窗口传话。以前找 Agent 干活要切到另一个窗口，把背景重新讲一遍；现在它就在频道里，是具名成员，讨论与执行留在同一个地方，上下文不用反复同步。具名成员这个身份很关键：Agent 在频道里有自己的名字，发言与动作都能对应到它，出了问题也知道是谁干的，不会变成一笔糊涂账。适合团队协作场景，尤其是已经在用 Slack 或 Teams 的开发团队。免费开源、可自托管，桌面控制台支持 Mac、Windows、Linux，部署方式比较灵活，团队可以根据自己的环境来搭。团队已经在用 Slack 或 Teams 的话，接这个桥接器不用换协作工具，频道还是那个频道，只是多了一个能直接干活的成员。"
+    },
+    {
+      "type": "paragraph",
+      "text": "需要注意的是它的定位：它是个桥接器，负责把 Agent 接进频道，而不是 Agent 本身。模型与 Agent 要自己准备，它只解决连接与协作这一层，想清楚这层分工再动手。桥接器只解决连接与协作这一层，模型与 Agent 要自己准备，想清楚这层分工再动手，部署时就不会有错误的期待。"
     },
     {
       "type": "highlights",
       "title": "先看这几点",
       "items": [
-        "12 月 9 日再度登上 Product Hunt 当日第 3（260 票，9 月首发曾登顶当日第 1）：SandboxAQ 开源的桥接器（Apache 2.0 + Commons Clause）：把 Claude Code、Codex、LangChain 等 Agent 以具名成员身份接进 Slack、Teams、Discord、Telegram 频道，Agent 与人看同一份上下文与历史、在频道里直接协作，不用另开窗口传话。",
-        "注意：免费开源、可自托管，桌面控制台支持 Mac/Windows/Linux；",
-        "归类在「AI 实战 / AI 工作流自动化」，12-10 早收录。",
-        "原始入口在 github.com，收录时标记为「有效」。"
+        "Agent 以具名成员身份进频道",
+        "与人共看同一份上下文与历史",
+        "支持 Slack、Teams、Discord、Telegram",
+        "免费开源、可自托管，部署方式比较灵活",
+        "桌面控制台支持 Mac、Windows、Linux"
       ]
-    },
-    {
-      "type": "paragraph",
-      "text": "这里收的是能动手的 AI：模型、API、Agent 框架、自动化工作流、提示词方法和本地部署方案。每一条尽量保留运行条件、额度、依赖和失败边界。 这条具体落在「AI 工作流自动化」，不是单独的一条链接，而是放回主题脉络里一起看。"
-    },
-    {
-      "type": "paragraph",
-      "text": "适合独立开发者、内容创作者与小团队。先做最小验证，再谈规模化；涉及数据、隐私和付费调用时，先算清成本与权限，别让一次演示变成长期账单。"
     },
     {
       "type": "steps",
       "title": "怎么用",
       "items": [
-        "01 先用最小任务验证输入、输出和失败情况",
-        "02 核对额度、速率限制、数据去向与商用条款",
-        "03 把提示词、模型版本和依赖固定下来再复用"
+        "准备好自己已有的 Agent 与模型接入，确认模型与 Agent 都已就绪",
+        "按官方说明把桥接器接进频道",
+        "在频道里直接与 Agent 协作"
       ]
     },
     {
       "type": "callout",
       "tone": "warn",
-      "title": "别忽略这一条",
-      "text": "原站的额度、截止时间、可用地区或授权条款可能随时变化。收录状态只能代表整理时的判断，正式使用前请再核对一次原始页面。"
-    },
-    {
-      "type": "paragraph",
-      "text": "如果这条和你的项目相关，建议先把它放进「AI 实战」的待验证清单：先确认原始入口能打开，再用最小成本试一次。需要继续找同类资源时，从详情页右侧的同主题推荐或分类页继续浏览。"
+      "title": "注意",
+      "text": "不自带模型与 Agent，须接自己已有的；托管版定价尚未公布，自托管是目前明确可用的方式。"
     }
   ]
 }

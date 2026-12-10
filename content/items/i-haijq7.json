@@ -1,46 +1,47 @@
 {
-  "summary": "子分类：工具与框架动态。",
+  "summary": "React Native 0.89 让新项目默认用 Swift Package Manager 管 iOS 依赖，告别 pod install，还加了 structuredClone 与原生驱动的布局动画。",
+  "cover": {
+    "src": "https://reactnative.dev/img/logo-share.png",
+    "alt": "React Native 0.89——新项目默认走 Swift Package Manager，告别 pod install 的官方预览图",
+    "credit": "reactnative.dev"
+  },
   "blocks": [
     {
       "type": "lead",
-      "text": "子分类：工具与框架动态。12 月 9 日发布：新项目默认用 Swift Package Manager 管理 iOS 依赖，不再跑 pod install（0.87 实验性引入、0.88 打磨两版后转正）；同时新增 structuredClone 全局方法，共享动画后端默认开启，布局动画可走原生驱动。注意：仅新项目默认 SwiftPM，老项目仍用 CocoaPods、可手动迁移；CocoaPods 官方 trunk 已于 12 月 2 日冻结。"
+      "text": "12 月 9 日发布的 0.89：新项目默认用 Swift Package Manager 管理 iOS 依赖，不再跑 pod install。从 0.87 实验性引入、0.88 打磨两版后，这次正式转正，iOS 依赖管理换了一条更顺的路。"
+    },
+    {
+      "type": "paragraph",
+      "text": "同时新增 structuredClone 全局方法，共享动画后端默认开启，布局动画可以走原生驱动。对新项目来说，iOS 依赖管理少了一步 CocoaPods 的流程，初始化更顺，动画表现也有提升，几个改动都落在日常开发最常碰到的地方。对新项目来说，初始化时少了一步 CocoaPods 的流程，iOS 端的依赖管理与安卓端更接近，配置出错的环节也少了一个。适合准备开新项目、或正打算升级的 React Native 开发者。开新项目直接用 0.89，默认就是 SwiftPM；老项目不受影响，仍用 CocoaPods，也可以按官方说明手动迁移到 SwiftPM，按自己的节奏来。共享动画后端默认开启后，布局动画走原生驱动，动画跑在原生侧，流畅度与跟手性都会更好。迁移前确认依赖都支持 SwiftPM，免得迁完才发现某个依赖还不支持。"
+    },
+    {
+      "type": "paragraph",
+      "text": "这次升级的另一个信号是 CocoaPods 的变化：官方 trunk 已于 12 月 2 日冻结。结合 0.89 把 SwiftPM 扶正，新项目的依赖管理方向已经很明确了，早点切过去能少走弯路。对还在用 CocoaPods 的老项目来说，这次变化不强制迁移，可以先观望，等依赖都支持 SwiftPM 再动手也不迟。"
     },
     {
       "type": "highlights",
       "title": "先看这几点",
       "items": [
-        "12 月 9 日发布：新项目默认用 Swift Package Manager 管理 iOS 依赖，不再跑 pod install（0.87 实验性引入、0.88 打磨两版后转正）；",
-        "同时新增 structuredClone 全局方法，共享动画后端默认开启，布局动画可走原生驱动。",
-        "归类在「前端·AI / 工具与框架动态」，12-10 早收录。",
-        "原始入口在 reactnative.dev，收录时标记为「有效」。"
+        "新项目默认 SwiftPM，告别 pod install，iOS 依赖管理与安卓端更接近",
+        "新增 structuredClone 全局方法",
+        "共享动画后端默认开启，布局动画走原生驱动",
+        "CocoaPods 官方 trunk 已于 12 月 2 日冻结，新项目建议直接走 SwiftPM"
       ]
-    },
-    {
-      "type": "paragraph",
-      "text": "前端和 AI 的交叉已经不只是在编辑器里补全一行代码。这个分类关注 Agent 如何接进构建、测试、预览和部署，也关注框架、运行时与浏览器能力的新变化。 这条具体落在「工具与框架动态」，不是单独的一条链接，而是放回主题脉络里一起看。"
-    },
-    {
-      "type": "paragraph",
-      "text": "适合前端工程师、独立开发者和技术负责人。先判断它解决的是哪一段流程，再看维护成本、团队迁移代价和失败回滚；演示很顺，不等于生产可用。"
     },
     {
       "type": "steps",
       "title": "怎么用",
       "items": [
-        "01 先定位它改变的是开发、构建、测试还是部署",
-        "02 看维护者、Issue 活跃度与最小可复现示例",
-        "03 生产接入前准备回滚、权限与成本边界"
+        "新建项目时直接用 0.89，默认就是 SwiftPM",
+        "老项目想迁移时按官方迁移说明手动切换，迁完跑一遍 iOS 构建确认正常",
+        "升级前确认依赖是否都支持 SwiftPM"
       ]
     },
     {
       "type": "callout",
       "tone": "warn",
-      "title": "别忽略这一条",
-      "text": "原站的额度、截止时间、可用地区或授权条款可能随时变化。收录状态只能代表整理时的判断，正式使用前请再核对一次原始页面。"
-    },
-    {
-      "type": "paragraph",
-      "text": "如果这条和你的项目相关，建议先把它放进「前端·AI」的待验证清单：先确认原始入口能打开，再用最小成本试一次。需要继续找同类资源时，从详情页右侧的同主题推荐或分类页继续浏览。"
+      "title": "注意",
+      "text": "仅新项目默认 SwiftPM，老项目仍用 CocoaPods；CocoaPods 官方 trunk 已于 12 月 2 日冻结，新项目建议直接走 SwiftPM。"
     }
   ]
 }
