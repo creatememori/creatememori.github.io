@@ -1,46 +1,48 @@
 {
-  "summary": "12 月 9 日发布：开源编程 Agent OpenCode 的 2.5.0：远程 MCP 服务器（2026-07-28 协议）改为多目录共享一个连接，不再每个目录各开一个（开得多时能省上百…",
   "blocks": [
     {
-      "type": "lead",
-      "text": "12 月 9 日发布：开源编程 Agent OpenCode 的 2.5.0：远程 MCP 服务器（2026-07-28 协议）改为多目录共享一个连接，不再每个目录各开一个（开得多时能省上百个连接，可用 pool: false 退出）；Copilot Auto 新增 Efficiency、Balance、Intelligence 三档，COPILOT_GITHUB_TOKEN 也能正常加载模型列表。注意：plugin.use 策略收紧——Git 或 URL 插件须为确切来源写 allow 规则，通配符不再匹配，升级前先看官方更新说明。"
+      "text": "开源编程 Agent OpenCode 在 12 月 9 日发布了 2.5.0。这次最实在的改动是远程 MCP 服务器：按 2026-07-28 的协议，多个目录现在共享同一个连接，不用每个目录各开一个，目录开得多时能省上百个连接。Copilot Auto 也多了 Efficiency、Balance、Intelligence 三档选择，COPILOT_GITHUB_TOKEN 终于能正常加载模型列表了。",
+      "type": "lead"
     },
     {
-      "type": "highlights",
+      "items": [
+        "远程 MCP 服务器多目录共享一个连接",
+        "开得多时能省上百个连接，可用 pool: false 退出",
+        "Copilot Auto 新增三档：Efficiency、Balance、Intelligence",
+        "COPILOT_GITHUB_TOKEN 能正常加载模型列表"
+      ],
       "title": "先看这几点",
+      "type": "highlights"
+    },
+    {
+      "text": "MCP 连接数这件事，平时感觉不到，一旦项目多、目录多就开始拖后腿：每个目录各开一个连接，资源占用和不稳定性都跟着涨。2.5.0 把连接收成一个共享池，目录多了也不再线性膨胀，对同时开着好几个项目、每个项目都接远程 MCP 的人来说，这是个实实在在的减负，连接数降下来之后，开多个项目也不会越开越卡，日常开发的体验会稳不少。Copilot Auto 分三档之后，也能按任务在省钱、均衡、强推理之间自己选。",
+      "type": "paragraph"
+    },
+    {
+      "text": "适合已经在用 OpenCode、而且接了远程 MCP 的人，也适合用 Copilot Auto 写代码的人。这次升级的另一处变化是 Copilot 的令牌加载：以前加载模型列表可能出问题，现在能正常加载了，用 Copilot 写代码的人升级后可以顺手验证一下。升级之前必须先看一条：plugin.use 策略收紧了，Git 或 URL 插件须为确切来源写 allow 规则，通配符不再匹配。升级前先读官方更新说明，把插件规则改好再升，别升完发现插件全被拦了。",
+      "type": "paragraph"
+    },
+    {
       "items": [
-        "Copilot Auto 新增 Efficiency、Balance、Intelligence 三档，COPILOT_GITHUB_TOKEN 也能正常加载模型列表。",
-        "注意：plugin.use 策略收紧——Git 或 URL 插件须为确切来源写 allow 规则，通配符不再匹配，升级前先看官方更新说明",
-        "归类在「前端·AI / AI 编程助手」，12-10 晚收录。",
-        "原始入口在 opencode.ai，收录时标记为「有效」。"
-      ]
-    },
-    {
-      "type": "paragraph",
-      "text": "前端和 AI 的交叉已经不只是在编辑器里补全一行代码。这个分类关注 Agent 如何接进构建、测试、预览和部署，也关注框架、运行时与浏览器能力的新变化。 这条具体落在「AI 编程助手」，不是单独的一条链接，而是放回主题脉络里一起看。"
-    },
-    {
-      "type": "paragraph",
-      "text": "适合前端工程师、独立开发者和技术负责人。先判断它解决的是哪一段流程，再看维护成本、团队迁移代价和失败回滚；演示很顺，不等于生产可用。"
-    },
-    {
-      "type": "steps",
+        "先读官方更新说明，确认改动范围",
+        "检查插件的 allow 规则，确切来源逐条写好",
+        "升级到 2.5.0，确认远程 MCP 只剩一个共享连接",
+        "按任务在 Copilot Auto 三档里选一档试用"
+      ],
       "title": "怎么用",
-      "items": [
-        "01 先定位它改变的是开发、构建、测试还是部署",
-        "02 看维护者、Issue 活跃度与最小可复现示例",
-        "03 生产接入前准备回滚、权限与成本边界"
-      ]
+      "type": "steps"
     },
     {
-      "type": "callout",
-      "tone": "warn",
+      "text": "plugin.use 策略已收紧：Git 或 URL 插件须为确切来源写 allow 规则，通配符不再匹配，升级前务必先改好规则。",
       "title": "别忽略这一条",
-      "text": "原站的额度、截止时间、可用地区或授权条款可能随时变化。收录状态只能代表整理时的判断，正式使用前请再核对一次原始页面。"
-    },
-    {
-      "type": "paragraph",
-      "text": "如果这条和你的项目相关，建议先把它放进「前端·AI」的待验证清单：先确认原始入口能打开，再用最小成本试一次。需要继续找同类资源时，从详情页右侧的同主题推荐或分类页继续浏览。"
+      "tone": "warn",
+      "type": "callout"
     }
-  ]
+  ],
+  "cover": {
+    "alt": "OpenCode 2.5.0——远程 MCP 服务器终于只连一次：多目录共享连接，Copilot Auto 再分三档 的官方预览图",
+    "credit": "opencode.ai",
+    "src": "https://opencode.ai/files/site/og/changelog-a404a3db2b.png"
+  },
+  "summary": "开源编程 Agent OpenCode 的 2.5.0：远程 MCP 服务器改为多目录共享一个连接，Copilot Auto 再分 Efficiency、Balance、Intelligence 三档。"
 }

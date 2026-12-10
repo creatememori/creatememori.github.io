@@ -1,46 +1,48 @@
 {
-  "summary": "12 月 1–2 日发布：Laravel 官方推出 Laravel Rust（12 月 1 日 Beta）与 Laravel Go（12 月 2 日 Beta）：路由、类型校验、模型、队列、…",
   "blocks": [
     {
-      "type": "lead",
-      "text": "12 月 1–2 日发布：Laravel 官方推出 Laravel Rust（12 月 1 日 Beta）与 Laravel Go（12 月 2 日 Beta）：路由、类型校验、模型、队列、持久化工作流、邮件、广播、Inertia 全套搬过去，Rust 版基于 Axum/Tokio、Go 版 100% 原生 net/http；官方称与 PHP 版接近功能对等，12 月 4 日已双双更新到 0.2.0。注意：仍为 Beta，1.0 前 API 可能变；官方自测 Rust 版吞吐约 PHP 版 18 倍（1774 vs 97 RPS），为厂商自测、未经独立验证；Laravel PHP 明确继续维护。"
+      "text": "Laravel 不再只属于 PHP 了：官方 12 月 1 日推出了 Laravel Rust（Beta），12 月 2 日又推出了 Laravel Go（Beta）。路由、类型校验、模型、队列、持久化工作流、邮件、广播、Inertia 这一整套都搬了过去，Rust 版基于 Axum/Tokio，Go 版则是 100% 原生 net/http。12 月 4 日，两个版本都已更新到 0.2.0。",
+      "type": "lead"
     },
     {
-      "type": "highlights",
+      "items": [
+        "路由、模型、队列、邮件、广播、Inertia 全套搬过去",
+        "Rust 版基于 Axum/Tokio，Go 版 100% 原生 net/http",
+        "官方称与 PHP 版接近功能对等",
+        "Laravel PHP 明确继续维护"
+      ],
       "title": "先看这几点",
+      "type": "highlights"
+    },
+    {
+      "text": "对熟悉 Laravel 的人来说，这件事的吸引力不在新语言本身，而在熟悉感：写过 Laravel 的人换到 Rust 或 Go，不用重新学一套框架的约定，路由怎么写、模型怎么定义、队列怎么跑，都是原来的味道。官方称与 PHP 版接近功能对等，等于把 Laravel 的开发体验带到了另外两个生态里，想试高性能后端又不想换框架心智的人可以留意。对团队来说还有一个好处：同一种框架心智可以复用到三种语言上，招人和分工都不用重新定标准，换语言的成本主要剩下了语言本身的学习。",
+      "type": "paragraph"
+    },
+    {
+      "text": "适合熟悉 Laravel、又想试 Rust 或 Go 后端的人，也适合想对比三种语言写同一套业务是什么体验的团队。但要先看清：两者都还在 Beta，1.0 之前 API 可能变，不适合直接上生产。两个版本 12 月 4 日都已更新到 0.2.0，发布几天就推了新版，说明官方在持续打磨，尝鲜的人可以留意后续更新。官方自测 Rust 版吞吐约 PHP 版 18 倍（1774 对 97 RPS），这是厂商自测、未经独立验证，看看就好，别当成选型依据。想尝鲜的人可以先从官方博客里的示例起步，跑通一个最小应用再决定要不要深入。",
+      "type": "paragraph"
+    },
+    {
       "items": [
-        "官方称与 PHP 版接近功能对等，12 月 4 日已双双更新到 0.2.0。",
-        "注意：仍为 Beta，1.0 前 API 可能变；",
-        "归类在「前端·AI / 工具与框架动态」，12-10 晚收录。",
-        "原始入口在 laravel.com，收录时标记为「有效」。"
-      ]
-    },
-    {
-      "type": "paragraph",
-      "text": "前端和 AI 的交叉已经不只是在编辑器里补全一行代码。这个分类关注 Agent 如何接进构建、测试、预览和部署，也关注框架、运行时与浏览器能力的新变化。 这条具体落在「工具与框架动态」，不是单独的一条链接，而是放回主题脉络里一起看。"
-    },
-    {
-      "type": "paragraph",
-      "text": "适合前端工程师、独立开发者和技术负责人。先判断它解决的是哪一段流程，再看维护成本、团队迁移代价和失败回滚；演示很顺，不等于生产可用。"
-    },
-    {
-      "type": "steps",
+        "打开 Laravel 官方博客，读 Rust 与 Go 的介绍",
+        "按自己熟悉的语言选一个版本起步",
+        "照文档跑一个最小应用，对比 PHP 版的写法",
+        "只在试验项目里用，等 1.0 再考虑生产"
+      ],
       "title": "怎么用",
-      "items": [
-        "01 先定位它改变的是开发、构建、测试还是部署",
-        "02 看维护者、Issue 活跃度与最小可复现示例",
-        "03 生产接入前准备回滚、权限与成本边界"
-      ]
+      "type": "steps"
     },
     {
-      "type": "callout",
-      "tone": "warn",
+      "text": "两者仍为 Beta，1.0 前 API 可能变；吞吐 18 倍是官方自测、未经独立验证，别拿它当选型依据。",
       "title": "别忽略这一条",
-      "text": "原站的额度、截止时间、可用地区或授权条款可能随时变化。收录状态只能代表整理时的判断，正式使用前请再核对一次原始页面。"
-    },
-    {
-      "type": "paragraph",
-      "text": "如果这条和你的项目相关，建议先把它放进「前端·AI」的待验证清单：先确认原始入口能打开，再用最小成本试一次。需要继续找同类资源时，从详情页右侧的同主题推荐或分类页继续浏览。"
+      "tone": "warn",
+      "type": "callout"
     }
-  ]
+  ],
+  "cover": {
+    "alt": "Laravel Rust 与 Laravel Go——Laravel 不再只属于 PHP：官方把整套框架搬进 Rust 与 Go，Beta 已出 的官方预览图",
+    "credit": "laravel.com",
+    "src": "https://fls-9f826fcc-b2ad-40d8-813f-9cf7dac049fa.laravel.cloud/cms/posts/og-images/laravel-blog-introducing-laravel-for-rust.jpg"
+  },
+  "summary": "Laravel 官方把整套框架搬进 Rust 与 Go：路由、模型、队列、邮件、广播、Inertia 全套都有，12 月 1–2 日发布 Beta，12 月 4 日已更新到 0.2.0。"
 }
