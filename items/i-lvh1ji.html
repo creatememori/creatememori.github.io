@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="12 月 1 日首发：VS Code 1.148.0 被 AI Agent 用 573 个会话、约 9,522 美元模型费重写成 Rust 原生应用（GPUI 渲染），界面、快捷键与设置和原…">
+<meta name="description" content="VS Code 1.148 被 AI 用 Rust 重写了一遍：去掉 Electron，界面、快捷键与设置和原版一致，扩展原样能用。">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="theme-color" content="#0C0B11">
 <link rel="canonical" href="https://creatememori.blog/items/i-lvh1ji.html">
@@ -16,18 +16,17 @@
 <meta property="og:site_name" content="创忆录 MEMORI">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:title" content="VSRustium——VS Code 1.148 被 AI 用 Rust 重写了一遍：去掉 Electron，扩展原样能用，Apache 2.0 开源免费｜黑科技工具 · 创忆录">
-<meta property="og:description" content="12 月 1 日首发：VS Code 1.148.0 被 AI Agent 用 573 个会话、约 9,522 美元模型费重写成 Rust 原生应用（GPUI 渲染），界面、快捷键与设置和原…">
+<meta property="og:description" content="VS Code 1.148 被 AI 用 Rust 重写了一遍：去掉 Electron，界面、快捷键与设置和原版一致，扩展原样能用。">
 <meta property="og:url" content="https://creatememori.blog/items/i-lvh1ji.html">
-<meta property="og:image" content="https://creatememori.blog/og-cover.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="VSRustium——VS Code 1.148 被 AI 用 Rust 重写了一遍：去掉 Electron，扩展原样能用，Apache 2.0 开源免费 预览图">
+<meta property="og:image" content="https://repository-images.githubusercontent.com/1471593203/4c52a0a3-856f-46f1-88f0-b90e630cec28">
+
+<meta property="og:image:alt" content="VSRustium——VS Code 1.148 被 AI 用 Rust 重写了一遍：去掉 Electron，扩展原样能用，Apache 2.0 开源免费 的官方预览图">
 <meta property="article:published_time" content="2026-12-10T12:00:00+08:00"><meta property="article:modified_time" content="2026-12-10T12:00:00+08:00">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="VSRustium——VS Code 1.148 被 AI 用 Rust 重写了一遍：去掉 Electron，扩展原样能用，Apache 2.0 开源免费｜黑科技工具 · 创忆录">
-<meta name="twitter:description" content="12 月 1 日首发：VS Code 1.148.0 被 AI Agent 用 573 个会话、约 9,522 美元模型费重写成 Rust 原生应用（GPUI 渲染），界面、快捷键与设置和原…">
-<meta name="twitter:image" content="https://creatememori.blog/og-cover.png">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://creatememori.blog/#organization","name":"创忆录 MEMORI","alternateName":"创忆录","url":"https://creatememori.blog/","logo":{"@type":"ImageObject","url":"https://creatememori.blog/logo.png","width":128,"height":128},"sameAs":["https://github.com/creatememori/creatememori.github.io"]},{"@type":"WebSite","@id":"https://creatememori.blog/#website","url":"https://creatememori.blog/","name":"创忆录 MEMORI","alternateName":"创忆录","inLanguage":"zh-CN","potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://creatememori.blog/library.html?q={search_term_string}"},"query-input":"required name=search_term_string"},"publisher":{"@id":"https://creatememori.blog/#organization"}},{"@type":"Article","@id":"https://creatememori.blog/items/i-lvh1ji.html#article","headline":"VSRustium——VS Code 1.148 被 AI 用 Rust 重写了一遍：去掉 Electron，扩展原样能用，Apache 2.0 开源免费","description":"12 月 1 日首发：VS Code 1.148.0 被 AI Agent 用 573 个会话、约 9,522 美元模型费重写成 Rust 原生应用（GPUI 渲染），界面、快捷键与设置和原…","datePublished":"2026-12-10T12:00:00+08:00","dateModified":"2026-12-10T12:00:00+08:00","author":{"@id":"https://creatememori.blog/#organization"},"publisher":{"@id":"https://creatememori.blog/#organization"},"image":"https://creatememori.blog/og-cover.png","mainEntityOfPage":"https://creatememori.blog/items/i-lvh1ji.html","articleSection":"黑科技工具","keywords":["黑科技工具","GitHub 热门开源工具","高"],"isPartOf":{"@id":"https://creatememori.blog/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://creatememori.blog/"},{"@type":"ListItem","position":2,"name":"资源库","item":"https://creatememori.blog/library.html"},{"@type":"ListItem","position":3,"name":"黑科技工具","item":"https://creatememori.blog/c/tools.html"},{"@type":"ListItem","position":4,"name":"VSRustium——VS Code 1.148 被 AI 用 Rust 重写了一遍：去掉 Electron，扩展原样能用，Apache 2.0 开源免费","item":"https://creatememori.blog/items/i-lvh1ji.html"}]}]}</script>
+<meta name="twitter:description" content="VS Code 1.148 被 AI 用 Rust 重写了一遍：去掉 Electron，界面、快捷键与设置和原版一致，扩展原样能用。">
+<meta name="twitter:image" content="https://repository-images.githubusercontent.com/1471593203/4c52a0a3-856f-46f1-88f0-b90e630cec28">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://creatememori.blog/#organization","name":"创忆录 MEMORI","alternateName":"创忆录","url":"https://creatememori.blog/","logo":{"@type":"ImageObject","url":"https://creatememori.blog/logo.png","width":128,"height":128},"sameAs":["https://github.com/creatememori/creatememori.github.io"]},{"@type":"WebSite","@id":"https://creatememori.blog/#website","url":"https://creatememori.blog/","name":"创忆录 MEMORI","alternateName":"创忆录","inLanguage":"zh-CN","potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://creatememori.blog/library.html?q={search_term_string}"},"query-input":"required name=search_term_string"},"publisher":{"@id":"https://creatememori.blog/#organization"}},{"@type":"Article","@id":"https://creatememori.blog/items/i-lvh1ji.html#article","headline":"VSRustium——VS Code 1.148 被 AI 用 Rust 重写了一遍：去掉 Electron，扩展原样能用，Apache 2.0 开源免费","description":"VS Code 1.148 被 AI 用 Rust 重写了一遍：去掉 Electron，界面、快捷键与设置和原版一致，扩展原样能用。","datePublished":"2026-12-10T12:00:00+08:00","dateModified":"2026-12-10T12:00:00+08:00","author":{"@id":"https://creatememori.blog/#organization"},"publisher":{"@id":"https://creatememori.blog/#organization"},"image":"https://repository-images.githubusercontent.com/1471593203/4c52a0a3-856f-46f1-88f0-b90e630cec28","mainEntityOfPage":"https://creatememori.blog/items/i-lvh1ji.html","articleSection":"黑科技工具","keywords":["黑科技工具","GitHub 热门开源工具","高"],"isPartOf":{"@id":"https://creatememori.blog/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://creatememori.blog/"},{"@type":"ListItem","position":2,"name":"资源库","item":"https://creatememori.blog/library.html"},{"@type":"ListItem","position":3,"name":"黑科技工具","item":"https://creatememori.blog/c/tools.html"},{"@type":"ListItem","position":4,"name":"VSRustium——VS Code 1.148 被 AI 用 Rust 重写了一遍：去掉 Electron，扩展原样能用，Apache 2.0 开源免费","item":"https://creatememori.blog/items/i-lvh1ji.html"}]}]}</script>
 </head>
 <body style="--accent:#5E6B7A">
 <a class="skip-link" href="#main">跳到正文</a>
@@ -51,7 +50,7 @@
   <header class="detail-hero">
     <div class="detail-kicker"><a href="/c/tools.html">黑科技工具</a><span>GitHub 热门开源工具</span><em>MEMORI DETAIL / 023</em></div>
     <h1>VSRustium——VS Code 1.148 被 AI 用 Rust 重写了一遍：去掉 Electron，扩展原样能用，Apache 2.0 开源免费</h1>
-    <p class="detail-summary">12 月 1 日首发：VS Code 1.148.0 被 AI Agent 用 573 个会话、约 9,522 美元模型费重写成 Rust 原生应用（GPUI 渲染），界面、快捷键与设置和原…</p>
+    <p class="detail-summary">VS Code 1.148 被 AI 用 Rust 重写了一遍：去掉 Electron，界面、快捷键与设置和原版一致，扩展原样能用。</p>
     <div class="detail-meta">
       <span class="status status-ok">有效</span>
       <span>12-10 · 中午</span>
@@ -60,24 +59,26 @@
       <a href="https://github.com/rokartur/vsrustium" target="_blank" rel="noopener noreferrer">原始来源 ↗</a>
     </div>
   </header>
-  <div class="detail-art" aria-hidden="true"><span>黑科技工具</span><b>GitHub 热门开源工具</b><small>ARCHIVE / 023</small></div>
+  <figure class="detail-cover">
+  <img src="https://repository-images.githubusercontent.com/1471593203/4c52a0a3-856f-46f1-88f0-b90e630cec28" alt="VSRustium——VS Code 1.148 被 AI 用 Rust 重写了一遍：去掉 Electron，扩展原样能用，Apache 2.0 开源免费 的官方预览图" loading="eager" fetchpriority="high" decoding="async" referrerpolicy="no-referrer">
+  <figcaption><span>github.com</span></figcaption>
+</figure>
   <div class="detail-columns">
-    <div class="detail-content"><p class="detail-lead">12 月 1 日首发：VS Code 1.148.0 被 AI Agent 用 573 个会话、约 9,522 美元模型费重写成 Rust 原生应用（GPUI 渲染），界面、快捷键与设置和原版一致，扩展跑在 VS Code 原装扩展宿主里照常安装，macOS 签名公证版与 Linux 版可直接下载。注意：内存与速度对比为作者在 M1 Max 上自测；完成度约 84%，Windows 版还在做。</p>
+    <div class="detail-content"><p class="detail-lead">12 月 1 日首发的 VSRustium，把 VS Code 1.148.0 用 AI Agent 重写成了一个 Rust 原生应用。整个重写用了 573 个会话、约 9522 美元模型费，渲染走 GPUI，去掉了 Electron。界面、快捷键与设置和原版一致，扩展跑在 VS Code 原装扩展宿主里照常安装，macOS 签名公证版与 Linux 版可直接下载。</p>
 <section class="detail-block detail-highlights">
       <h2>先看这几点</h2>
-      <ul><li>注意：内存与速度对比为作者在 M1 Max 上自测；</li><li>完成度约 84%，Windows 版还在做。</li><li>归类在「黑科技工具 / GitHub 热门开源工具」，12-10 中午收录。</li><li>原始入口在 github.com，收录时标记为「有效」。</li></ul>
+      <ul><li>Rust 原生应用，GPUI 渲染，去掉 Electron</li><li>界面、快捷键与设置和原版一致，上手不用重新学</li><li>扩展跑在 VS Code 原装扩展宿主里，照常安装使用</li><li>macOS 签名公证版与 Linux 版可直接下载，Apache 2.0 开源免费</li></ul>
     </section>
-<p>“黑科技”不等于来路不明。这个分类收的是能解决具体小问题的工具：截图、搜索、窗口管理、文件处理、浏览器增强、快捷操作与自动化。 这条具体落在「GitHub 热门开源工具」，不是单独的一条链接，而是放回主题脉络里一起看。</p>
-<p>适合愿意折腾但不想踩坑的人。安装前看平台、权限、更新频率与开源情况；涉及账号、剪贴板和本地文件时，先确认数据去哪，再决定要不要长期用。</p>
+<p>它适合好奇 Rust 重写、又离不开 VS Code 扩展生态的人，也适合觉得 Electron 版占资源、想试试原生方案的开发者。最值得看的不是“重写”这个噱头，而是它几乎原样保留了使用体验：界面没变、快捷键没变、扩展还能装，换过去的成本很低。573 个会话、约 9522 美元模型费这个数字本身也很有意思，它给“AI 能不能重写一个大型编辑器”提供了一个真实的成本参照。</p>
+<p>573 个会话、约 9522 美元模型费，是这次重写留下的真实成本数字。对想评估“AI 重写大型项目”可行性的人来说，这个数字比任何宣传都有参考价值。Apache 2.0 开源许可也很友好，代码可以自由使用和修改。完成度约 84% 意味着它还不是全功能替代，日常主力使用前，先确认自己依赖的功能都在。</p>
 <section class="detail-block detail-steps">
       <h2>怎么用</h2>
-      <ol><li>01 先确认系统、浏览器与权限要求</li><li>02 看更新频率、开源情况和数据是否出本机</li><li>03 免费版够用再考虑买断，别先绑定长期订阅</li></ol>
+      <ol><li>按系统下载对应版本：macOS 签名公证版或 Linux 版可直接下载</li><li>安装后先确认界面、快捷键与设置和原来一致</li><li>把常用的扩展装回来，确认都能正常工作</li><li>日常使用中留意内存与速度表现，和原版做个对比</li></ol>
     </section>
 <aside class="detail-callout callout-warn">
-      <small>别忽略这一条</small>
-      <p>原站的额度、截止时间、可用地区或授权条款可能随时变化。收录状态只能代表整理时的判断，正式使用前请再核对一次原始页面。</p>
-    </aside>
-<p>如果这条和你的项目相关，建议先把它放进「黑科技工具」的待验证清单：先确认原始入口能打开，再用最小成本试一次。需要继续找同类资源时，从详情页右侧的同主题推荐或分类页继续浏览。</p></div>
+      <small>注意</small>
+      <p>内存与速度对比为作者在 M1 Max 上自测，仅供参考。项目完成度约 84%，Windows 版还在做，Windows 用户可以先观望。</p>
+    </aside></div>
     <aside class="detail-aside">
       <div class="detail-aside-card">
         <small>收录信息</small>
