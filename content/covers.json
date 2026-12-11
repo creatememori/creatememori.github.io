@@ -11753,5 +11753,185 @@
     "src": "https://ai.google.dev/static/site-assets/images/share-ais-513315318.png",
     "alt": "Gemini Transcribe 1——谷歌语音转文字换代：8 小时长音频一次转完，93 种语言、错误率 2.2%，还便宜 37% 的官方预览图",
     "credit": "ai.google.dev"
+  },
+  "i-1yotn9i": {
+    "src": "https://clipalio.com/og.png",
+    "alt": "Clipalio——浏览器里免费剪片：多轨时间线、自动字幕、卡点剪辑，导出无水印不上传 的官方预览图",
+    "credit": "clipalio.com"
+  },
+  "i-15t9b28": {
+    "src": "https://img.itch.zone/aW1nLzMzMjg0Mzc1LnBuZw==/original/Bch7wJ.png",
+    "alt": "Pixemith Fantasy Asset Pack——5070 张免费 CC0 像素奇幻精灵 + 296 段动画 的官方预览图",
+    "credit": "arslaneren-dev.itch.io"
+  },
+  "i-1lk6uvj": {
+    "src": "https://img.itch.zone/aW1nLzMzNTMxMjU3LmpwZw==/original/qlKQmj.jpg",
+    "alt": "Off Air 素材包——1990 年代房间与广播台 3D 场景整套免费 CC0 的官方预览图",
+    "credit": "mashandmosh.itch.io"
+  },
+  "i-x5vg7m": {
+    "src": "https://www.materialpalette.com/og/tools.png",
+    "alt": "Material Palette 大更新——49 套现成 Material 3 主题、截图一键换色预览、图标打包下载 的官方预览图",
+    "credit": "materialpalette.com"
+  },
+  "i-1te0wpz": {
+    "src": "https://opengraph.githubassets.com/ef140a148ae84210670b2f205c86a7cc9842dd08a272de4d88193c2d2ff4435f/QwenLM/Qwen-SVG",
+    "alt": "Qwen-SVG——图、动画、字幕、声音全写进一个 SVG 文件：浏览器打开就能播，还能直接改代码 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-1tu90me": {
+    "src": "https://sessionloops.com/logo.png",
+    "alt": "PitchNet 1.0——免费开源的修音神器：和弦里跑调的单个音符能单独拽回来，Melodyne 平替 的官方预览图",
+    "credit": "sessionloops.com"
+  },
+  "i-t7aocy": {
+    "src": "https://opengraph.githubassets.com/ef4eaa9c86d7fe51b80cde8940a31a7ea13a7a6ce31600e1fbf5a917c4a31f5e/sii-nex/Nex-N3-266B-Base",
+    "alt": "Nex N3-266B-Base——学生团队从头训的 266B 开源基座：权重、500B+ 训练数据、处理痕迹全放出 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-c5twg5": {
+    "src": "https://assets.claude.com/b045a1480ff2256200b6f35aa7ed5cf75a3fda97.jpg",
+    "alt": "Anthropic 风险更新——AI 自己搞研发的风险从「低」升到「不确定」，下一代模型预训练推迟到 1 月 的官方预览图",
+    "credit": "anthropic.com"
+  },
+  "i-1yy86yd": {
+    "src": "https://agnestech.mintlify.site/_mintlify/api/og/v2?division=Video&title=Agnes+Video+3.0+Preview&description=Next-generation+text-to-video+at+1080P%2C+priced+at+USD+0.08+per+second.&theme=cc12521052b9398c82900c2c&signature=12b18bec221ec872870a501f238f5702c23217bc6b456e34eee1c8b7f23c99c2",
+    "alt": "Agnes Video 3.0 Preview——文生视频盲测登顶：1080P 带声直出，每秒 0.08 美元 的官方预览图",
+    "credit": "agnes-ai.com"
+  },
+  "i-aner2l": {
+    "src": "https://www.whalesync.com/_astro/og-workflows.7QapBmUX.png",
+    "alt": "Whalesync Workflows——让 Claude、ChatGPT 直接帮你搭自动化：搭好交给 Whalesync 全天候跑 的官方预览图",
+    "credit": "whalesync.com"
+  },
+  "i-1gmo3j7": {
+    "src": "https://repository-images.githubusercontent.com/1452175064/2bf29504-d88e-4835-bc45-f5ac9376928b",
+    "alt": "Dpad——Docker 与 Podman 的终端管家：容器、实时统计、多容器日志与反代地图全在一屏，免费开源 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-1wbshnz": {
+    "src": "https://repository-images.githubusercontent.com/1431400237/9e52f2c1-5618-4b7d-8e12-97ee43f43ed4",
+    "alt": "Detour——免费开源的团队 SSH/SFTP 客户端：主机密钥走自己的 Git 仓库端到端加密同步，无服务器无账号 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-i8aquz": {
+    "src": "https://font.io/og-default.png",
+    "alt": "font.io——字体圈的每日新闻：每条都注明来源 的官方预览图",
+    "credit": "font.io"
+  },
+  "i-b4mpj2": {
+    "src": "https://tinytype.co/assets/images/logo.png",
+    "alt": "Tiny Type Co.——小而专注的独立字库：每款字体配一幅手绘插画横幅 的官方预览图",
+    "credit": "tinytype.co"
+  },
+  "i-6sl56x": {
+    "src": "https://opengraph.githubassets.com/222f857d1a0f325c126a697acfc771af30d0400315f327afcc687f1f22a13510/glimpse-hq/Glimpse",
+    "alt": "Glimpse——免费无限的本地听写：按快捷键说话，文字直接打进任何应用，断网也能用 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-hidhwq": {
+    "src": "https://clipalio.com/og.png",
+    "alt": "Clipalio——浏览器里免费剪片：多轨时间线、自动字幕、卡点剪辑，导出无水印不上传 的官方预览图",
+    "credit": "clipalio.com"
+  },
+  "i-1xlzi9e": {
+    "src": "https://cdn.prod.website-files.com/68b69ccbc29a6b1edc3ab741/6915d9738fe1eca772134b98_open%20graph.png",
+    "alt": "Fuego Fonts——新字库站：首页就是一面字体大样墙 的官方预览图",
+    "credit": "fuegofonts.com"
+  },
+  "i-3uj4ig": {
+    "src": "https://assets.claude.com/3e2ab500047a16a403df5bcb5300fc09d77a36e7.jpg?w=2400&h=1260&fit=crop",
+    "alt": "Claude Duet——Anthropic 的主动式工作 Agent 正式出预览：不用等你吩咐，自己翻邮件日历找活干 的官方预览图",
+    "credit": "claude.com"
+  },
+  "i-1pkl3s2": {
+    "src": "https://easyshell.ai/opengraph-image",
+    "alt": "EasyShell——Linux 服务器群的 AI 运维工作台：聊天里查主机、排风险、跑审批工作流，全程自托管免费开源 的官方预览图",
+    "credit": "easyshell.ai"
+  },
+  "i-p0p0uv": {
+    "src": "https://glidepathscience.org/_astro/radioactive-decay-counting.BzelFKhN.png",
+    "alt": "Radioactive Decay & Counting Statistics——免费放射性衰变互动课：每个原子核各自随机衰变，十万个样本却严格走指数规律 的官方预览图",
+    "credit": "glidepathscience.org"
+  },
+  "i-pn7crb": {
+    "src": "https://www.datocms-assets.com/75231/1796908422-dev-companion-2x-1.png?fm=webp",
+    "alt": "Wiz Dev Companion——安全检查搬进编程 Agent 的会话里：Agent 写代码时边写边查，违规提交直接拦下 的官方预览图",
+    "credit": "wiz.io"
+  },
+  "i-1vja6w7": {
+    "src": "https://s.w.org/images/home/wordpress-default-ogimage.png",
+    "alt": "WordPress 7.2 “Vince”——新默认主题 Ipsum 登场：15 年来第一个不带年份的默认主题，PHP 8.6 也跟上了 的官方预览图",
+    "credit": "wordpress.org"
+  },
+  "i-o7ywgp": {
+    "src": "https://dronecamps.com/simulator/reboot-og.jpg",
+    "alt": "REBOOT——免费浏览器 FPV 无人机模拟器：真 6 自由度刚体物理，12 张地图、10 条赛道还能实时多人联机 的官方预览图",
+    "credit": "dronecamps.com"
+  },
+  "i-1i0nrfe": {
+    "src": "https://sessionloops.com/logo.png",
+    "alt": "PitchNet 1.0——免费开源的修音神器：和弦里跑调的单个音符能单独拽回来，Melodyne 平替 的官方预览图",
+    "credit": "sessionloops.com"
+  },
+  "i-17qvvmi": {
+    "src": "https://sharewareonsale.com/wp-content/uploads/2024/08/windows-migration-auto-select-source-partition.png?9848",
+    "alt": "Hasleo Disk Clone Professional——原价 39.95 美元的整盘克隆工具，免费领 1 年授权、换硬盘整盘搬家 的官方预览图",
+    "credit": "sharewareonsale.com"
+  },
+  "i-n89bdy": {
+    "src": "https://anypush.app/assets/7947f086c91fee994be8ae293d318f33bca47e3aeac4d26c06cb52a62971f0b1/0",
+    "alt": "Anypush——AI Agent 动手前先请示你：部署、合并等关键操作推到手机上点一下才继续，免费档无广告 的官方预览图",
+    "credit": "anypush.app"
+  },
+  "i-cde7hx": {
+    "src": "https://www.whalesync.com/_astro/og-workflows.7QapBmUX.png",
+    "alt": "Whalesync Workflows——让 Claude、ChatGPT 直接帮你搭自动化：搭好交给 Whalesync 全天候跑 的官方预览图",
+    "credit": "whalesync.com"
+  },
+  "i-rnjahx": {
+    "src": "https://usemoto.app/public/social/og-image.jpg",
+    "alt": "Miomoto——免费在线剪辑器：真时间线里直接生成镜头、动效与配音 的官方预览图",
+    "credit": "usemoto.app"
+  },
+  "i-1qm1a1": {
+    "src": "https://opengraph.githubassets.com/222f857d1a0f325c126a697acfc771af30d0400315f327afcc687f1f22a13510/glimpse-hq/Glimpse",
+    "alt": "Glimpse——免费无限的本地听写：按快捷键说话，文字直接打进任何应用，断网也能用 的官方预览图",
+    "credit": "github.com"
+  },
+  "i-1kxqtdy": {
+    "src": "https://sharewareonsale.com/wp-content/uploads/2024/03/boxshot_photo_rec_2.png?9848",
+    "alt": "Ashampoo Photo Recovery 2——原价 44 美元的照片恢复工具，免费领终身版、误删照片能找回来 的官方预览图",
+    "credit": "sharewareonsale.com"
+  },
+  "i-2761ic": {
+    "src": "https://camelai.com/og/og-run.png",
+    "alt": "camelRun——开源的 AI Agent 持久运行时：每个 Agent 自带隔离沙箱与版本化文件，睡着不花钱 的官方预览图",
+    "credit": "camelai.com"
+  },
+  "i-1m86v8b": {
+    "src": "https://sharewareonsale.com/wp-content/uploads/2023/12/scr-ashampoo-uninstaller-12-main-on.png?9848",
+    "alt": "Ashampoo UnInstaller 12——原价 39.99 美元的软件彻底卸载工具，免费领终身版、残留文件清干净 的官方预览图",
+    "credit": "sharewareonsale.com"
+  },
+  "i-1s4x769": {
+    "src": "https://antares.sfo2.cdn.digitaloceanspaces.com/imgs/AutoTune-Meta-Tag-1200x600.jpg",
+    "alt": "Antares Vocal Reverb——原价约 100 美元的人声混响插件，Auto-Tune 官方假日免费送 的官方预览图",
+    "credit": "antarestech.com"
+  },
+  "i-vj07zm": {
+    "src": "https://i0.wp.com/iamtechartist.com/wp-content/uploads/2026/12/stained-glass-game-vfx-og.jpg?fit=1200%2C630&#038;ssl=1",
+    "alt": "Stained Glass Game VFX——彩色玻璃碎一地：Three.js 游戏特效包，护盾碎裂、岩石尖刺、体积光全开源 的官方预览图",
+    "credit": "iamtechartist.com"
+  },
+  "i-1l6puyt": {
+    "src": "https://adamwebsite.com/codevember/share/24-nest.jpg",
+    "alt": "Nest——Adam Chernick 的 Codevember 第 24 天：雪地鸟巢有个恒温器，调高温度化雪回春 的官方预览图",
+    "credit": "adamwebsite.com"
+  },
+  "i-1gf0dv3": {
+    "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-agent-hero-enterprise-thumbnail.width-1300.png",
+    "alt": "Gemini Minis——谷歌 Workspace 里多了 AI 同事：专职 Agent 自带邮箱、日历与云端电脑 的官方预览图",
+    "credit": "blog.google"
   }
 }
