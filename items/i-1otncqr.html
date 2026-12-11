@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Spline 把路径追踪搬进了浏览器标签页，配合节点式材质编辑，场景渲染和调材质都不用再导出到别处。">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#0C0B11">
+<link rel="canonical" href="https://creatememori.blog/items/i-1otncqr.html">
+<link rel="icon" href="/logo.png">
+<link rel="apple-touch-icon" href="/logo.png">
+<link rel="alternate" type="application/rss+xml" title="创忆录更新日志" href="https://creatememori.blog/feed.xml">
+<link rel="stylesheet" href="/seo.css">
+<title>Spline 2.5——浏览器里做路径追踪：Spline RT + 着色器节点图，渲染不用导出｜网页动效 · 创忆录</title>
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="创忆录 MEMORI">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:title" content="Spline 2.5——浏览器里做路径追踪：Spline RT + 着色器节点图，渲染不用导出｜网页动效 · 创忆录">
+<meta property="og:description" content="Spline 把路径追踪搬进了浏览器标签页，配合节点式材质编辑，场景渲染和调材质都不用再导出到别处。">
+<meta property="og:url" content="https://creatememori.blog/items/i-1otncqr.html">
+<meta property="og:image" content="https://cdn.spline.design/_assets/_blog/introducing-path-traced-rendering/street-og.webp">
+
+<meta property="og:image:alt" content="Spline 2.5 路径追踪渲染的示例场景图">
+<meta property="article:published_time" content="2026-12-11T20:00:00+08:00"><meta property="article:modified_time" content="2026-12-11T20:00:00+08:00">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Spline 2.5——浏览器里做路径追踪：Spline RT + 着色器节点图，渲染不用导出｜网页动效 · 创忆录">
+<meta name="twitter:description" content="Spline 把路径追踪搬进了浏览器标签页，配合节点式材质编辑，场景渲染和调材质都不用再导出到别处。">
+<meta name="twitter:image" content="https://cdn.spline.design/_assets/_blog/introducing-path-traced-rendering/street-og.webp">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://creatememori.blog/#organization","name":"创忆录 MEMORI","alternateName":"创忆录","url":"https://creatememori.blog/","logo":{"@type":"ImageObject","url":"https://creatememori.blog/logo.png","width":128,"height":128},"sameAs":["https://github.com/creatememori/creatememori.github.io"]},{"@type":"WebSite","@id":"https://creatememori.blog/#website","url":"https://creatememori.blog/","name":"创忆录 MEMORI","alternateName":"创忆录","inLanguage":"zh-CN","potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://creatememori.blog/library.html?q={search_term_string}"},"query-input":"required name=search_term_string"},"publisher":{"@id":"https://creatememori.blog/#organization"}},{"@type":"Article","@id":"https://creatememori.blog/items/i-1otncqr.html#article","headline":"Spline 2.5——浏览器里做路径追踪：Spline RT + 着色器节点图，渲染不用导出","description":"Spline 把路径追踪搬进了浏览器标签页，配合节点式材质编辑，场景渲染和调材质都不用再导出到别处。","datePublished":"2026-12-11T20:00:00+08:00","dateModified":"2026-12-11T20:00:00+08:00","author":{"@id":"https://creatememori.blog/#organization"},"publisher":{"@id":"https://creatememori.blog/#organization"},"image":"https://cdn.spline.design/_assets/_blog/introducing-path-traced-rendering/street-og.webp","mainEntityOfPage":"https://creatememori.blog/items/i-1otncqr.html","articleSection":"网页动效","keywords":["网页动效","动画与演示工具","高"],"isPartOf":{"@id":"https://creatememori.blog/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://creatememori.blog/"},{"@type":"ListItem","position":2,"name":"资源库","item":"https://creatememori.blog/library.html"},{"@type":"ListItem","position":3,"name":"网页动效","item":"https://creatememori.blog/c/web-motion.html"},{"@type":"ListItem","position":4,"name":"Spline 2.5——浏览器里做路径追踪：Spline RT + 着色器节点图，渲染不用导出","item":"https://creatememori.blog/items/i-1otncqr.html"}]}]}</script>
+</head>
+<body style="--accent:#3D7BFF">
+<a class="skip-link" href="#main">跳到正文</a>
+<header class="site-head">
+  <div class="shell head-in">
+    <a class="brand" href="/" aria-label="创忆录首页">
+      <img src="/logo.png" alt="创忆录标志" width="30" height="30">
+      <span><strong>创忆录</strong><small>MEMORI ARCHIVE</small></span>
+    </a>
+    <nav class="site-nav" aria-label="页面导航">
+      <a href="/library.html">资源库</a>
+      <a href="/c/">分类</a>
+      <a href="/updates/">更新日志</a>
+    </nav>
+    <a class="head-cta" href="/library.html">进入资源库 <span aria-hidden="true">↗</span></a>
+  </div>
+</header>
+<main id="main"><div class="shell detail-shell">
+<nav class="breadcrumbs" aria-label="面包屑"><a href="/">首页</a><span aria-hidden="true">/</span><a href="/library.html">资源库</a><span aria-hidden="true">/</span><a href="/c/web-motion.html">网页动效</a><span aria-hidden="true">/</span><a href="/items/i-1otncqr.html">Spline 2.5——浏览器里做路径追踪：Spline RT + 着色器节点图，渲染不用导出</a></nav>
+<article class="detail-wrap">
+  <header class="detail-hero">
+    <div class="detail-kicker"><a href="/c/web-motion.html">网页动效</a><span>动画与演示工具</span><em>MEMORI DETAIL / 029</em></div>
+    <h1>Spline 2.5——浏览器里做路径追踪：Spline RT + 着色器节点图，渲染不用导出</h1>
+    <p class="detail-summary">Spline 把路径追踪搬进了浏览器标签页，配合节点式材质编辑，场景渲染和调材质都不用再导出到别处。</p>
+    <div class="detail-meta">
+      <span class="status status-ok">有效</span>
+      <span>12-11 · 晚</span>
+      <span>高热度</span>
+      
+      <a href="https://spline.design/blog/introducing-spline-2-5" target="_blank" rel="noopener noreferrer">原始来源 ↗</a>
+    </div>
+  </header>
+  <figure class="detail-cover">
+  <img src="https://cdn.spline.design/_assets/_blog/introducing-path-traced-rendering/street-og.webp" alt="Spline 2.5 路径追踪渲染的示例场景图" loading="eager" fetchpriority="high" decoding="async" referrerpolicy="no-referrer">
+  <figcaption><span>原站 og:image</span></figcaption>
+</figure>
+  <div class="detail-columns">
+    <div class="detail-content"><p class="detail-lead">Spline 2.5 于 12 月 9 日发布，核心新增是 Spline RT：一套基于 WebGPU 的路径追踪渲染，用你自己的 GPU 直接在浏览器标签页里渲染当前场景。软阴影、反射、玻璃、景深和运动模糊都能在原地出图、出视频，不必把场景导出到别的渲染器里再折腾一轮，改完就能看最终质感。</p>
+<section class="detail-block detail-highlights">
+      <h2>先看这几点</h2>
+      <ul><li>Spline RT 基于 WebGPU，在浏览器标签页内用本机 GPU 路径追踪</li><li>软阴影、反射、玻璃、景深、运动模糊可直接出图出视频</li><li>Material 页把材质做成节点图，含 Noise、Voronoi、Fresnel、次表面散射等节点</li><li>连线实时预览，还能和渲染画面分屏对照</li></ul>
+    </section>
+<p>它适合在浏览器里做 3D 场景、产品展示或动效原型的人：过去编辑和高质量渲染常常是两套工具，来回导出既慢又容易对不上；现在调材质、看光影、导出成品可以在同一个地方完成。节点式材质编辑也让复杂表面效果变得可视化，拖线就能试组合。对想快速验证玻璃、反射这类难调质感的人，分屏对照尤其省时间。对经常交付视觉稿的人来说，少一次导出、多一次即时对照，省下的不只是时间，还有版本对不上的返工；材质节点图则让调效果从填参数变成搭积木，新手也更容易理解每个节点在起什么作用。</p>
+<section class="detail-block detail-steps">
+      <h2>怎么用</h2>
+      <ol><li>打开 Spline 2.5 的介绍页，先确认新功能范围</li><li>在自己的场景里启用 Spline RT，观察软阴影、反射等效果</li><li>到 Material 页用节点图调整材质，并用分屏对照渲染结果</li><li>确认效果后再导出图片或视频</li></ol>
+    </section>
+<aside class="detail-callout callout-warn">
+      <small>有什么坑</small>
+      <p>云渲染和部分 AI 功能会消耗额度，其余新功能免费，使用前先分清哪些操作在扣额度。路径追踪用的是本机 GPU，设备性能会直接影响渲染速度；老设备或集成显卡上，等待时间可能明显更长。</p>
+    </aside></div>
+    <aside class="detail-aside">
+      <div class="detail-aside-card">
+        <small>收录信息</small>
+        <strong>网页动效 · 动画与演示工具</strong>
+        <p>12-11 晚批次收录。详情页由结构化内容生成，原始入口和最新限制以来源页为准。</p>
+        <a href="https://spline.design/blog/introducing-spline-2-5" target="_blank" rel="noopener noreferrer">打开原始来源 ↗</a>
+      </div>
+      <div class="detail-aside-card">
+        <small>同主题继续看</small>
+        <div class="detail-related"><a class="detail-related-card" href="/items/i-12wsd8w.html">
+    <small>网页动效 · 互动游戏</small>
+    <strong>Sheepift——纸艺羊群模拟：拎起羊抖羊毛换升级，薅太狠的黑色幽默</strong>
+    <span>12-11 · 高热度</span>
+  </a><a class="detail-related-card" href="/items/i-1m62m42.html">
+    <small>网页动效 · 互动游戏</small>
+    <strong>KUROHANA——浏览器里的武士 1v1 决斗：神经布料物理 + AI 资产全家桶</strong>
+    <span>12-11 · 高热度</span>
+  </a><a class="detail-related-card" href="/items/i-si5kvx.html">
+    <small>网页动效 · 动画与演示工具</small>
+    <strong>Tidal Marsh——十分钟草图变 3D 潮汐湿地：图片转地形 + 定制着色器</strong>
+    <span>12-11 · 高热度</span>
+  </a><a class="detail-related-card" href="/items/i-n07h46.html">
+    <small>网页动效 · Three.js / WebGPU 场景</small>
+    <strong>SmartImposter——浏览器里种出 1600 万棵树：Rust 森林渲染跑进 WebGPU，4 百万棵树还跑 60 帧以上</strong>
+    <span>12-11 · 高热度</span>
+  </a></div>
+        <a class="all-link" href="/c/web-motion.html">回到「网页动效」分类 <span aria-hidden="true">→</span></a>
+      </div>
+    </aside>
+  </div>
+  <nav class="detail-bottom" aria-label="详情页导航">
+    <a href="/library.html">← 返回资源库</a>
+    <a href="/c/web-motion.html">继续看 网页动效 →</a>
+  </nav>
+</article>
+</div></main>
+<footer class="site-foot">
+  <div class="shell">
+    <div class="foot-main">
+      <div>
+        <div class="foot-brand">
+          <img src="/logo-light.png" alt="创忆录标志" width="46" height="46">
+          <div><strong>创忆录</strong><small>MEMORI ARCHIVE</small></div>
+        </div>
+        <p>把今天的好资源，存成明天还能用的记忆。免费额度、AI 工具、网页动效、排版、设计、视频与前沿情报，按主题持续归档。</p>
+      </div>
+      <div class="foot-links">
+        <div><strong>站内</strong><a href="/">介绍页</a><a href="/library.html">资源库</a><a href="/c/">分类索引</a><a href="/updates/">更新日志</a><a href="https://creatememori.blog/feed.xml">RSS 订阅</a></div>
+        <div><strong>热门分类</strong><a href="/c/web-motion.html">网页动效</a><a href="/c/ai-workflows.html">AI 实战</a><a href="/c/design-assets.html">设计素材</a><a href="/c/free-resources.html">免费资源</a><a href="/c/frontier.html">前沿追踪</a><a href="/c/video-creation.html">视频创作</a></div>
+        <div><strong>关于</strong><a href="https://github.com/creatememori/creatememori.github.io" target="_blank" rel="noopener noreferrer">GitHub 仓库</a><a href="/library.html#aboutHeading">关于资源库</a><a href="/library.html#allHead">全部条目</a></div>
+      </div>
+    </div>
+    <div class="foot-cats" aria-label="全部分类"><a href="/c/free-resources.html">免费资源</a><a href="/c/web-motion.html">网页动效</a><a href="/c/typography.html">网站设计</a><a href="/c/youtube-topics.html">YouTube 选题</a><a href="/c/frontend-ai.html">前端·AI</a><a href="/c/ai-workflows.html">AI 实战</a><a href="/c/tools.html">黑科技工具</a><a href="/c/video-creation.html">视频创作</a><a href="/c/sci-vis.html">科学可视化</a><a href="/c/learning.html">学习成长</a><a href="/c/design-assets.html">设计素材</a><a href="/c/frontier.html">前沿追踪</a></div>
+    <div class="foot-base"><span>© 2026 创忆录 · MEMORI ARCHIVE</span><span>数据来自资源库 · 分类页与更新日志由构建脚本生成</span></div>
+  </div>
+</footer>
+</body>
+</html>

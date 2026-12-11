@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="项目构建越来越慢的团队，可以看看这次底层打包器的提速到底有多少。">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#0C0B11">
+<link rel="canonical" href="https://creatememori.blog/items/i-1odyj86.html">
+<link rel="icon" href="/logo.png">
+<link rel="apple-touch-icon" href="/logo.png">
+<link rel="alternate" type="application/rss+xml" title="创忆录更新日志" href="https://creatememori.blog/feed.xml">
+<link rel="stylesheet" href="/seo.css">
+<title>Rolldown 1.5.0——CLI 构建快 13–20%、内存省最高 12%，Vite 构建也快最高 15%｜前端·AI · 创忆录</title>
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="创忆录 MEMORI">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:title" content="Rolldown 1.5.0——CLI 构建快 13–20%、内存省最高 12%，Vite 构建也快最高 15%｜前端·AI · 创忆录">
+<meta property="og:description" content="项目构建越来越慢的团队，可以看看这次底层打包器的提速到底有多少。">
+<meta property="og:url" content="https://creatememori.blog/items/i-1odyj86.html">
+<meta property="og:image" content="https://opengraph.githubassets.com/df226771d30fb1040e51db0bcd8fd5fb8230f4218a3c51426cb4d465bd5222ac/rolldown/rolldown/releases/tag/v1.5.0">
+
+<meta property="og:image:alt" content="Rolldown 仓库的 GitHub 社交预览图">
+<meta property="article:published_time" content="2026-12-11T20:00:00+08:00"><meta property="article:modified_time" content="2026-12-11T20:00:00+08:00">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Rolldown 1.5.0——CLI 构建快 13–20%、内存省最高 12%，Vite 构建也快最高 15%｜前端·AI · 创忆录">
+<meta name="twitter:description" content="项目构建越来越慢的团队，可以看看这次底层打包器的提速到底有多少。">
+<meta name="twitter:image" content="https://opengraph.githubassets.com/df226771d30fb1040e51db0bcd8fd5fb8230f4218a3c51426cb4d465bd5222ac/rolldown/rolldown/releases/tag/v1.5.0">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://creatememori.blog/#organization","name":"创忆录 MEMORI","alternateName":"创忆录","url":"https://creatememori.blog/","logo":{"@type":"ImageObject","url":"https://creatememori.blog/logo.png","width":128,"height":128},"sameAs":["https://github.com/creatememori/creatememori.github.io"]},{"@type":"WebSite","@id":"https://creatememori.blog/#website","url":"https://creatememori.blog/","name":"创忆录 MEMORI","alternateName":"创忆录","inLanguage":"zh-CN","potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://creatememori.blog/library.html?q={search_term_string}"},"query-input":"required name=search_term_string"},"publisher":{"@id":"https://creatememori.blog/#organization"}},{"@type":"Article","@id":"https://creatememori.blog/items/i-1odyj86.html#article","headline":"Rolldown 1.5.0——CLI 构建快 13–20%、内存省最高 12%，Vite 构建也快最高 15%","description":"项目构建越来越慢的团队，可以看看这次底层打包器的提速到底有多少。","datePublished":"2026-12-11T20:00:00+08:00","dateModified":"2026-12-11T20:00:00+08:00","author":{"@id":"https://creatememori.blog/#organization"},"publisher":{"@id":"https://creatememori.blog/#organization"},"image":"https://opengraph.githubassets.com/df226771d30fb1040e51db0bcd8fd5fb8230f4218a3c51426cb4d465bd5222ac/rolldown/rolldown/releases/tag/v1.5.0","mainEntityOfPage":"https://creatememori.blog/items/i-1odyj86.html","articleSection":"前端·AI","keywords":["前端·AI","工具与框架动态","高"],"isPartOf":{"@id":"https://creatememori.blog/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://creatememori.blog/"},{"@type":"ListItem","position":2,"name":"资源库","item":"https://creatememori.blog/library.html"},{"@type":"ListItem","position":3,"name":"前端·AI","item":"https://creatememori.blog/c/frontend-ai.html"},{"@type":"ListItem","position":4,"name":"Rolldown 1.5.0——CLI 构建快 13–20%、内存省最高 12%，Vite 构建也快最高 15%","item":"https://creatememori.blog/items/i-1odyj86.html"}]}]}</script>
+</head>
+<body style="--accent:#2F8F83">
+<a class="skip-link" href="#main">跳到正文</a>
+<header class="site-head">
+  <div class="shell head-in">
+    <a class="brand" href="/" aria-label="创忆录首页">
+      <img src="/logo.png" alt="创忆录标志" width="30" height="30">
+      <span><strong>创忆录</strong><small>MEMORI ARCHIVE</small></span>
+    </a>
+    <nav class="site-nav" aria-label="页面导航">
+      <a href="/library.html">资源库</a>
+      <a href="/c/">分类</a>
+      <a href="/updates/">更新日志</a>
+    </nav>
+    <a class="head-cta" href="/library.html">进入资源库 <span aria-hidden="true">↗</span></a>
+  </div>
+</header>
+<main id="main"><div class="shell detail-shell">
+<nav class="breadcrumbs" aria-label="面包屑"><a href="/">首页</a><span aria-hidden="true">/</span><a href="/library.html">资源库</a><span aria-hidden="true">/</span><a href="/c/frontend-ai.html">前端·AI</a><span aria-hidden="true">/</span><a href="/items/i-1odyj86.html">Rolldown 1.5.0——CLI 构建快 13–20%、内存省最高 12%，Vite 构建也快最高 15%</a></nav>
+<article class="detail-wrap">
+  <header class="detail-hero">
+    <div class="detail-kicker"><a href="/c/frontend-ai.html">前端·AI</a><span>工具与框架动态</span><em>MEMORI DETAIL / 018</em></div>
+    <h1>Rolldown 1.5.0——CLI 构建快 13–20%、内存省最高 12%，Vite 构建也快最高 15%</h1>
+    <p class="detail-summary">项目构建越来越慢的团队，可以看看这次底层打包器的提速到底有多少。</p>
+    <div class="detail-meta">
+      <span class="status status-ok">有效</span>
+      <span>12-11 · 晚</span>
+      <span>高热度</span>
+      
+      <a href="https://github.com/rolldown/rolldown/releases/tag/v1.5.0" target="_blank" rel="noopener noreferrer">原始来源 ↗</a>
+    </div>
+  </header>
+  <figure class="detail-cover">
+  <img src="https://opengraph.githubassets.com/df226771d30fb1040e51db0bcd8fd5fb8230f4218a3c51426cb4d465bd5222ac/rolldown/rolldown/releases/tag/v1.5.0" alt="Rolldown 仓库的 GitHub 社交预览图" loading="eager" fetchpriority="high" decoding="async" referrerpolicy="no-referrer">
+  <figcaption><span>原站 og:image</span></figcaption>
+</figure>
+  <div class="detail-columns">
+    <div class="detail-content"><p class="detail-lead">十二月十日发布的 Rolldown 一点五点零，是 Vite 底层所用的 Rust 打包器的一次重要更新。按官方基准，它自己的命令行构建比上一个版本快百分之十三到二十，峰值内存最多省百分之十二；连带使用它的 Vite 构建也能快最高百分之十五。除了速度，内联分块功能变为稳定版，还新增了源阶段导入的支持。也就是说，这次更新既拼性能，也把几个功能往可长期依赖的方向推了一步。</p>
+<section class="detail-block detail-highlights">
+      <h2>先看这几点</h2>
+      <ul><li>命令行构建比上一版快百分之十三到二十</li><li>峰值内存占用最多减少百分之十二</li><li>Vite 构建速度最高提升百分之十五</li><li>内联分块转稳定，并新增源阶段导入</li></ul>
+    </section>
+<p>为什么值得看？构建速度直接影响每天的开发节奏，项目越大、改动越频繁，省下的等待时间越可观；内存占用下降对配置一般的机器和持续集成环境也更友好。适合正在用 Vite 的前端团队，以及关注打包工具链演进的人。不过要把预期放对位置：这些数字来自官方在特定机器上、开启压缩与源映射的基准测试，你的项目规模和插件组合不同，实际收益可能更高也可能更低。升级前先在自己的项目上跑一遍构建对比，才知道值不值得立刻跟进。</p>
+<section class="detail-block detail-steps">
+      <h2>怎么用</h2>
+      <ol><li>查看发布说明，确认与自己项目相关的变化</li><li>在测试分支上升级并跑一次完整构建</li><li>对比升级前后的构建耗时与内存占用</li><li>确认插件兼容后再合入正式分支</li></ol>
+    </section>
+<aside class="detail-callout callout-warn">
+      <small>基准数字别照搬</small>
+      <p>官方数据是在苹果高端芯片上测得的，换到普通办公电脑或云端构建机，百分比未必一致。内联分块刚转稳定，真正要用时也建议先在非核心项目验证输出是否符合预期，遇到异常先回退版本，不要在发布当天才第一次升级。</p>
+    </aside></div>
+    <aside class="detail-aside">
+      <div class="detail-aside-card">
+        <small>收录信息</small>
+        <strong>前端·AI · 工具与框架动态</strong>
+        <p>12-11 晚批次收录。详情页由结构化内容生成，原始入口和最新限制以来源页为准。</p>
+        <a href="https://github.com/rolldown/rolldown/releases/tag/v1.5.0" target="_blank" rel="noopener noreferrer">打开原始来源 ↗</a>
+      </div>
+      <div class="detail-aside-card">
+        <small>同主题继续看</small>
+        <div class="detail-related"><a class="detail-related-card" href="/items/i-k5mafl.html">
+    <small>前端·AI · AI 编程助手</small>
+    <strong>GitHub Copilot 图片生成正式版——聊天里描述一句，图直接存进项目，还能同对话改图</strong>
+    <span>12-11 · 高热度</span>
+  </a><a class="detail-related-card" href="/items/i-v9bh9z.html">
+    <small>前端·AI · AI 编程助手</small>
+    <strong>Perplexity Agent API 浏览器工具——Agent 自己开 Chromium 点页面填表单，不再只会搜索抓取</strong>
+    <span>12-11 · 高热度</span>
+  </a><a class="detail-related-card" href="/items/i-qyohdg.html">
+    <small>前端·AI · 工具与框架动态</small>
+    <strong>GitHub Desktop 4.0——Copilot 把一堆改动拆成多个专注提交，每个账号也有自己的提交身份</strong>
+    <span>12-11 · 高热度</span>
+  </a><a class="detail-related-card" href="/items/i-3uj4ig.html">
+    <small>前端·AI · AI 编程助手</small>
+    <strong>Claude Duet——Anthropic 的主动式工作 Agent 正式出预览：不用等你吩咐，自己翻邮件日历找活干</strong>
+    <span>12-11 · 高热度</span>
+  </a></div>
+        <a class="all-link" href="/c/frontend-ai.html">回到「前端·AI」分类 <span aria-hidden="true">→</span></a>
+      </div>
+    </aside>
+  </div>
+  <nav class="detail-bottom" aria-label="详情页导航">
+    <a href="/library.html">← 返回资源库</a>
+    <a href="/c/frontend-ai.html">继续看 前端·AI →</a>
+  </nav>
+</article>
+</div></main>
+<footer class="site-foot">
+  <div class="shell">
+    <div class="foot-main">
+      <div>
+        <div class="foot-brand">
+          <img src="/logo-light.png" alt="创忆录标志" width="46" height="46">
+          <div><strong>创忆录</strong><small>MEMORI ARCHIVE</small></div>
+        </div>
+        <p>把今天的好资源，存成明天还能用的记忆。免费额度、AI 工具、网页动效、排版、设计、视频与前沿情报，按主题持续归档。</p>
+      </div>
+      <div class="foot-links">
+        <div><strong>站内</strong><a href="/">介绍页</a><a href="/library.html">资源库</a><a href="/c/">分类索引</a><a href="/updates/">更新日志</a><a href="https://creatememori.blog/feed.xml">RSS 订阅</a></div>
+        <div><strong>热门分类</strong><a href="/c/web-motion.html">网页动效</a><a href="/c/ai-workflows.html">AI 实战</a><a href="/c/design-assets.html">设计素材</a><a href="/c/free-resources.html">免费资源</a><a href="/c/frontier.html">前沿追踪</a><a href="/c/video-creation.html">视频创作</a></div>
+        <div><strong>关于</strong><a href="https://github.com/creatememori/creatememori.github.io" target="_blank" rel="noopener noreferrer">GitHub 仓库</a><a href="/library.html#aboutHeading">关于资源库</a><a href="/library.html#allHead">全部条目</a></div>
+      </div>
+    </div>
+    <div class="foot-cats" aria-label="全部分类"><a href="/c/free-resources.html">免费资源</a><a href="/c/web-motion.html">网页动效</a><a href="/c/typography.html">网站设计</a><a href="/c/youtube-topics.html">YouTube 选题</a><a href="/c/frontend-ai.html">前端·AI</a><a href="/c/ai-workflows.html">AI 实战</a><a href="/c/tools.html">黑科技工具</a><a href="/c/video-creation.html">视频创作</a><a href="/c/sci-vis.html">科学可视化</a><a href="/c/learning.html">学习成长</a><a href="/c/design-assets.html">设计素材</a><a href="/c/frontier.html">前沿追踪</a></div>
+    <div class="foot-base"><span>© 2026 创忆录 · MEMORI ARCHIVE</span><span>数据来自资源库 · 分类页与更新日志由构建脚本生成</span></div>
+  </div>
+</footer>
+</body>
+</html>

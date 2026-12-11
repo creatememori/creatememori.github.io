@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Kakao 开源的端侧全模态小模型，一个模型同时理解文本、图像和音频，附量化版，适合在手机等设备上本地跑。">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#0C0B11">
+<link rel="canonical" href="https://creatememori.blog/items/i-19i92d1.html">
+<link rel="icon" href="/logo.png">
+<link rel="apple-touch-icon" href="/logo.png">
+<link rel="alternate" type="application/rss+xml" title="创忆录更新日志" href="https://creatememori.blog/feed.xml">
+<link rel="stylesheet" href="/seo.css">
+<title>Kakao Kanana-2-o-1.3b——1.3B 端侧全模态模型开源：手机上同时看图、听音、读文，不用连服务器｜前沿追踪 · 创忆录</title>
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="创忆录 MEMORI">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:title" content="Kakao Kanana-2-o-1.3b——1.3B 端侧全模态模型开源：手机上同时看图、听音、读文，不用连服务器｜前沿追踪 · 创忆录">
+<meta property="og:description" content="Kakao 开源的端侧全模态小模型，一个模型同时理解文本、图像和音频，附量化版，适合在手机等设备上本地跑。">
+<meta property="og:url" content="https://creatememori.blog/items/i-19i92d1.html">
+<meta property="og:image" content="https://cdn-thumbnails.huggingface.co/social-thumbnails/models/kakaocorp/kanana-2-o-1.3b.png">
+
+<meta property="og:image:alt" content="Kakao Kanana-2-o-1.3b 模型页的分享封面图">
+<meta property="article:published_time" content="2026-12-11T20:00:00+08:00"><meta property="article:modified_time" content="2026-12-11T20:00:00+08:00">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Kakao Kanana-2-o-1.3b——1.3B 端侧全模态模型开源：手机上同时看图、听音、读文，不用连服务器｜前沿追踪 · 创忆录">
+<meta name="twitter:description" content="Kakao 开源的端侧全模态小模型，一个模型同时理解文本、图像和音频，附量化版，适合在手机等设备上本地跑。">
+<meta name="twitter:image" content="https://cdn-thumbnails.huggingface.co/social-thumbnails/models/kakaocorp/kanana-2-o-1.3b.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://creatememori.blog/#organization","name":"创忆录 MEMORI","alternateName":"创忆录","url":"https://creatememori.blog/","logo":{"@type":"ImageObject","url":"https://creatememori.blog/logo.png","width":128,"height":128},"sameAs":["https://github.com/creatememori/creatememori.github.io"]},{"@type":"WebSite","@id":"https://creatememori.blog/#website","url":"https://creatememori.blog/","name":"创忆录 MEMORI","alternateName":"创忆录","inLanguage":"zh-CN","potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://creatememori.blog/library.html?q={search_term_string}"},"query-input":"required name=search_term_string"},"publisher":{"@id":"https://creatememori.blog/#organization"}},{"@type":"Article","@id":"https://creatememori.blog/items/i-19i92d1.html#article","headline":"Kakao Kanana-2-o-1.3b——1.3B 端侧全模态模型开源：手机上同时看图、听音、读文，不用连服务器","description":"Kakao 开源的端侧全模态小模型，一个模型同时理解文本、图像和音频，附量化版，适合在手机等设备上本地跑。","datePublished":"2026-12-11T20:00:00+08:00","dateModified":"2026-12-11T20:00:00+08:00","author":{"@id":"https://creatememori.blog/#organization"},"publisher":{"@id":"https://creatememori.blog/#organization"},"image":"https://cdn-thumbnails.huggingface.co/social-thumbnails/models/kakaocorp/kanana-2-o-1.3b.png","mainEntityOfPage":"https://creatememori.blog/items/i-19i92d1.html","articleSection":"前沿追踪","keywords":["前沿追踪","大模型发布","高"],"isPartOf":{"@id":"https://creatememori.blog/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://creatememori.blog/"},{"@type":"ListItem","position":2,"name":"资源库","item":"https://creatememori.blog/library.html"},{"@type":"ListItem","position":3,"name":"前沿追踪","item":"https://creatememori.blog/c/frontier.html"},{"@type":"ListItem","position":4,"name":"Kakao Kanana-2-o-1.3b——1.3B 端侧全模态模型开源：手机上同时看图、听音、读文，不用连服务器","item":"https://creatememori.blog/items/i-19i92d1.html"}]}]}</script>
+</head>
+<body style="--accent:#4E5D78">
+<a class="skip-link" href="#main">跳到正文</a>
+<header class="site-head">
+  <div class="shell head-in">
+    <a class="brand" href="/" aria-label="创忆录首页">
+      <img src="/logo.png" alt="创忆录标志" width="30" height="30">
+      <span><strong>创忆录</strong><small>MEMORI ARCHIVE</small></span>
+    </a>
+    <nav class="site-nav" aria-label="页面导航">
+      <a href="/library.html">资源库</a>
+      <a href="/c/">分类</a>
+      <a href="/updates/">更新日志</a>
+    </nav>
+    <a class="head-cta" href="/library.html">进入资源库 <span aria-hidden="true">↗</span></a>
+  </div>
+</header>
+<main id="main"><div class="shell detail-shell">
+<nav class="breadcrumbs" aria-label="面包屑"><a href="/">首页</a><span aria-hidden="true">/</span><a href="/library.html">资源库</a><span aria-hidden="true">/</span><a href="/c/frontier.html">前沿追踪</a><span aria-hidden="true">/</span><a href="/items/i-19i92d1.html">Kakao Kanana-2-o-1.3b——1.3B 端侧全模态模型开源：手机上同时看图、听音、读文，不用连服务器</a></nav>
+<article class="detail-wrap">
+  <header class="detail-hero">
+    <div class="detail-kicker"><a href="/c/frontier.html">前沿追踪</a><span>大模型发布</span><em>MEMORI DETAIL / 032</em></div>
+    <h1>Kakao Kanana-2-o-1.3b——1.3B 端侧全模态模型开源：手机上同时看图、听音、读文，不用连服务器</h1>
+    <p class="detail-summary">Kakao 开源的端侧全模态小模型，一个模型同时理解文本、图像和音频，附量化版，适合在手机等设备上本地跑。</p>
+    <div class="detail-meta">
+      <span class="status status-ok">有效</span>
+      <span>12-11 · 晚</span>
+      <span>高热度</span>
+      
+      <a href="https://huggingface.co/kakaocorp/kanana-2-o-1.3b" target="_blank" rel="noopener noreferrer">原始来源 ↗</a>
+    </div>
+  </header>
+  <figure class="detail-cover">
+  <img src="https://cdn-thumbnails.huggingface.co/social-thumbnails/models/kakaocorp/kanana-2-o-1.3b.png" alt="Kakao Kanana-2-o-1.3b 模型页的分享封面图" loading="eager" fetchpriority="high" decoding="async" referrerpolicy="no-referrer">
+  <figcaption><span>原站 og:image</span></figcaption>
+</figure>
+  <div class="detail-columns">
+    <div class="detail-content"><p class="detail-lead">Kanana-2-o-1.3b 于 12 月 11 日发布，是韩国 Kakao 自研的端侧全模态模型，权重已上 Hugging Face。含视听编码器在内约 1.53B 参数，支持韩英双语；一个模型就能同时理解文本、图像与音频，并以文本作答。定位很明确：不用连服务器，在手机等端侧设备上本地完成多模态理解。</p>
+<section class="detail-block detail-highlights">
+      <h2>先看这几点</h2>
+      <ul><li>单模型同时理解文本、图像、音频，文本作答，韩英双语</li><li>附 4-bit 量化版，内存占用约降至三分之一</li><li>另附加速用的草稿模型</li><li>Kakao 自测 52 项基准中，韩语图像理解 74.1 分，高于 8B 对手 13.1 分</li></ul>
+    </section>
+<p>它适合想在端侧做多模态应用的人：拍照问答、语音加图片的混合输入、离线场景下的理解任务，都可以先拿它验证。量化版把内存压到约三分之一，加上草稿模型加速，说明团队在认真为端侧运行做优化。不过跑分是厂商自测、未经独立验证，而且中文能力没有公布评测结果，面向中文用户的场景要先自己测过再说。对开发者而言，它的意义在于把多模态理解从云端拉回设备：响应不必等网络，数据也不必出门。先用自己的真实样本跑一遍，看韩英双语之外的表现，再决定要不要把它放进产品里。</p>
+<section class="detail-block detail-steps">
+      <h2>怎么用</h2>
+      <ol><li>到 Hugging Face 模型页查看权重与说明，确认韩英双语的适用范围</li><li>先读 Kanana Open License，弄清附条件商用的具体条款</li><li>端侧部署优先试 4-bit 量化版，评估内存与速度</li><li>用自己的图片、音频样本实测，尤其补测中文输入的表现</li></ol>
+    </section>
+<aside class="detail-callout callout-warn">
+      <small>有什么坑</small>
+      <p>它采用 Kanana Open License，属于附条件可商用，并非 Apache 或 MIT，商用前务必先读许可原文。52 项基准与领先幅度都是 Kakao 自测口径，未经独立验证；中文能力未见评测，不要默认它对中文同样好用。</p>
+    </aside></div>
+    <aside class="detail-aside">
+      <div class="detail-aside-card">
+        <small>收录信息</small>
+        <strong>前沿追踪 · 大模型发布</strong>
+        <p>12-11 晚批次收录。详情页由结构化内容生成，原始入口和最新限制以来源页为准。</p>
+        <a href="https://huggingface.co/kakaocorp/kanana-2-o-1.3b" target="_blank" rel="noopener noreferrer">打开原始来源 ↗</a>
+      </div>
+      <div class="detail-aside-card">
+        <small>同主题继续看</small>
+        <div class="detail-related"><a class="detail-related-card" href="/items/i-u4jqsa.html">
+    <small>前沿追踪 · 大模型发布</small>
+    <strong>StreamDLM——首个扩散语言流式视频理解模型：首字压进百毫秒，还能主动提醒、随时打断</strong>
+    <span>12-11 · 高热度</span>
+  </a><a class="detail-related-card" href="/items/i-1py0wxm.html">
+    <small>前沿追踪 · 大模型发布</small>
+    <strong>小米 MiMiMo——700B 模型只加 0.74% 参数就把深度翻倍：循环架构在 Agent 基准上追平多加 38% 参数的方案</strong>
+    <span>12-11 · 高热度</span>
+  </a><a class="detail-related-card" href="/items/i-y086d4.html">
+    <small>前沿追踪 · AI 资讯与技术周刊</small>
+    <strong>银河通用全尺寸双足人形机器人首秀——从买宇树本体到自研整机，AstraBrain 大小脑一体</strong>
+    <span>12-11 · 高热度</span>
+  </a><a class="detail-related-card" href="/items/i-1te0wpz.html">
+    <small>前沿追踪 · 大模型发布</small>
+    <strong>Qwen-SVG——图、动画、字幕、声音全写进一个 SVG 文件：浏览器打开就能播，还能直接改代码</strong>
+    <span>12-11 · 高热度</span>
+  </a></div>
+        <a class="all-link" href="/c/frontier.html">回到「前沿追踪」分类 <span aria-hidden="true">→</span></a>
+      </div>
+    </aside>
+  </div>
+  <nav class="detail-bottom" aria-label="详情页导航">
+    <a href="/library.html">← 返回资源库</a>
+    <a href="/c/frontier.html">继续看 前沿追踪 →</a>
+  </nav>
+</article>
+</div></main>
+<footer class="site-foot">
+  <div class="shell">
+    <div class="foot-main">
+      <div>
+        <div class="foot-brand">
+          <img src="/logo-light.png" alt="创忆录标志" width="46" height="46">
+          <div><strong>创忆录</strong><small>MEMORI ARCHIVE</small></div>
+        </div>
+        <p>把今天的好资源，存成明天还能用的记忆。免费额度、AI 工具、网页动效、排版、设计、视频与前沿情报，按主题持续归档。</p>
+      </div>
+      <div class="foot-links">
+        <div><strong>站内</strong><a href="/">介绍页</a><a href="/library.html">资源库</a><a href="/c/">分类索引</a><a href="/updates/">更新日志</a><a href="https://creatememori.blog/feed.xml">RSS 订阅</a></div>
+        <div><strong>热门分类</strong><a href="/c/web-motion.html">网页动效</a><a href="/c/ai-workflows.html">AI 实战</a><a href="/c/design-assets.html">设计素材</a><a href="/c/free-resources.html">免费资源</a><a href="/c/frontier.html">前沿追踪</a><a href="/c/video-creation.html">视频创作</a></div>
+        <div><strong>关于</strong><a href="https://github.com/creatememori/creatememori.github.io" target="_blank" rel="noopener noreferrer">GitHub 仓库</a><a href="/library.html#aboutHeading">关于资源库</a><a href="/library.html#allHead">全部条目</a></div>
+      </div>
+    </div>
+    <div class="foot-cats" aria-label="全部分类"><a href="/c/free-resources.html">免费资源</a><a href="/c/web-motion.html">网页动效</a><a href="/c/typography.html">网站设计</a><a href="/c/youtube-topics.html">YouTube 选题</a><a href="/c/frontend-ai.html">前端·AI</a><a href="/c/ai-workflows.html">AI 实战</a><a href="/c/tools.html">黑科技工具</a><a href="/c/video-creation.html">视频创作</a><a href="/c/sci-vis.html">科学可视化</a><a href="/c/learning.html">学习成长</a><a href="/c/design-assets.html">设计素材</a><a href="/c/frontier.html">前沿追踪</a></div>
+    <div class="foot-base"><span>© 2026 创忆录 · MEMORI ARCHIVE</span><span>数据来自资源库 · 分类页与更新日志由构建脚本生成</span></div>
+  </div>
+</footer>
+</body>
+</html>

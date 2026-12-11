@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="为智能体准备的开源记忆层，把文件、知识和长期记忆放进同一套可追溯的存储里，重点解决跨会话遗忘与上下文塞太满的问题。">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#0C0B11">
+<link rel="canonical" href="https://creatememori.blog/items/i-1mcdizf.html">
+<link rel="icon" href="/logo.png">
+<link rel="apple-touch-icon" href="/logo.png">
+<link rel="alternate" type="application/rss+xml" title="创忆录更新日志" href="https://creatememori.blog/feed.xml">
+<link rel="stylesheet" href="/seo.css">
+<title>Mirabase——给 Agent 的开源「Dropbox」：文件、知识库、长期记忆合一，跨会话不再失忆｜AI 实战 · 创忆录</title>
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="创忆录 MEMORI">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:title" content="Mirabase——给 Agent 的开源「Dropbox」：文件、知识库、长期记忆合一，跨会话不再失忆｜AI 实战 · 创忆录">
+<meta property="og:description" content="为智能体准备的开源记忆层，把文件、知识和长期记忆放进同一套可追溯的存储里，重点解决跨会话遗忘与上下文塞太满的问题。">
+<meta property="og:url" content="https://creatememori.blog/items/i-1mcdizf.html">
+<meta property="og:image" content="https://opengraph.githubassets.com/c36d4c002458c6112ce76167d3ea8b510ce051a25808515c0c23c90cb329f3ff/mirabase/mirabase">
+
+<meta property="og:image:alt" content="Mirabase 开源仓库的分享封面图">
+<meta property="article:published_time" content="2026-12-11T20:00:00+08:00"><meta property="article:modified_time" content="2026-12-11T20:00:00+08:00">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Mirabase——给 Agent 的开源「Dropbox」：文件、知识库、长期记忆合一，跨会话不再失忆｜AI 实战 · 创忆录">
+<meta name="twitter:description" content="为智能体准备的开源记忆层，把文件、知识和长期记忆放进同一套可追溯的存储里，重点解决跨会话遗忘与上下文塞太满的问题。">
+<meta name="twitter:image" content="https://opengraph.githubassets.com/c36d4c002458c6112ce76167d3ea8b510ce051a25808515c0c23c90cb329f3ff/mirabase/mirabase">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://creatememori.blog/#organization","name":"创忆录 MEMORI","alternateName":"创忆录","url":"https://creatememori.blog/","logo":{"@type":"ImageObject","url":"https://creatememori.blog/logo.png","width":128,"height":128},"sameAs":["https://github.com/creatememori/creatememori.github.io"]},{"@type":"WebSite","@id":"https://creatememori.blog/#website","url":"https://creatememori.blog/","name":"创忆录 MEMORI","alternateName":"创忆录","inLanguage":"zh-CN","potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://creatememori.blog/library.html?q={search_term_string}"},"query-input":"required name=search_term_string"},"publisher":{"@id":"https://creatememori.blog/#organization"}},{"@type":"Article","@id":"https://creatememori.blog/items/i-1mcdizf.html#article","headline":"Mirabase——给 Agent 的开源「Dropbox」：文件、知识库、长期记忆合一，跨会话不再失忆","description":"为智能体准备的开源记忆层，把文件、知识和长期记忆放进同一套可追溯的存储里，重点解决跨会话遗忘与上下文塞太满的问题。","datePublished":"2026-12-11T20:00:00+08:00","dateModified":"2026-12-11T20:00:00+08:00","author":{"@id":"https://creatememori.blog/#organization"},"publisher":{"@id":"https://creatememori.blog/#organization"},"image":"https://opengraph.githubassets.com/c36d4c002458c6112ce76167d3ea8b510ce051a25808515c0c23c90cb329f3ff/mirabase/mirabase","mainEntityOfPage":"https://creatememori.blog/items/i-1mcdizf.html","articleSection":"AI 实战","keywords":["AI 实战","AI 搜索与知识库","高"],"isPartOf":{"@id":"https://creatememori.blog/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://creatememori.blog/"},{"@type":"ListItem","position":2,"name":"资源库","item":"https://creatememori.blog/library.html"},{"@type":"ListItem","position":3,"name":"AI 实战","item":"https://creatememori.blog/c/ai-workflows.html"},{"@type":"ListItem","position":4,"name":"Mirabase——给 Agent 的开源「Dropbox」：文件、知识库、长期记忆合一，跨会话不再失忆","item":"https://creatememori.blog/items/i-1mcdizf.html"}]}]}</script>
+</head>
+<body style="--accent:#6B5BD6">
+<a class="skip-link" href="#main">跳到正文</a>
+<header class="site-head">
+  <div class="shell head-in">
+    <a class="brand" href="/" aria-label="创忆录首页">
+      <img src="/logo.png" alt="创忆录标志" width="30" height="30">
+      <span><strong>创忆录</strong><small>MEMORI ARCHIVE</small></span>
+    </a>
+    <nav class="site-nav" aria-label="页面导航">
+      <a href="/library.html">资源库</a>
+      <a href="/c/">分类</a>
+      <a href="/updates/">更新日志</a>
+    </nav>
+    <a class="head-cta" href="/library.html">进入资源库 <span aria-hidden="true">↗</span></a>
+  </div>
+</header>
+<main id="main"><div class="shell detail-shell">
+<nav class="breadcrumbs" aria-label="面包屑"><a href="/">首页</a><span aria-hidden="true">/</span><a href="/library.html">资源库</a><span aria-hidden="true">/</span><a href="/c/ai-workflows.html">AI 实战</a><span aria-hidden="true">/</span><a href="/items/i-1mcdizf.html">Mirabase——给 Agent 的开源「Dropbox」：文件、知识库、长期记忆合一，跨会话不再失忆</a></nav>
+<article class="detail-wrap">
+  <header class="detail-hero">
+    <div class="detail-kicker"><a href="/c/ai-workflows.html">AI 实战</a><span>AI 搜索与知识库</span><em>MEMORI DETAIL / 024</em></div>
+    <h1>Mirabase——给 Agent 的开源「Dropbox」：文件、知识库、长期记忆合一，跨会话不再失忆</h1>
+    <p class="detail-summary">为智能体准备的开源记忆层，把文件、知识和长期记忆放进同一套可追溯的存储里，重点解决跨会话遗忘与上下文塞太满的问题。</p>
+    <div class="detail-meta">
+      <span class="status status-ok">有效</span>
+      <span>12-11 · 晚</span>
+      <span>高热度</span>
+      
+      <a href="https://github.com/mirabase/mirabase" target="_blank" rel="noopener noreferrer">原始来源 ↗</a>
+    </div>
+  </header>
+  <figure class="detail-cover">
+  <img src="https://opengraph.githubassets.com/c36d4c002458c6112ce76167d3ea8b510ce051a25808515c0c23c90cb329f3ff/mirabase/mirabase" alt="Mirabase 开源仓库的分享封面图" loading="eager" fetchpriority="high" decoding="async" referrerpolicy="no-referrer">
+  <figcaption><span>原站 og:image</span></figcaption>
+</figure>
+  <div class="detail-columns">
+    <div class="detail-content"><p class="detail-lead">Mirabase 于 12 月 11 日登上 Show HN 并以 Apache-2.0 开源，定位是给 Agent 用的“Dropbox”：文件、知识库和长期记忆合在一处。智能体可以通过 REST 或 MCP 把文件与对话写进来，每次写入都会版本化并建立索引；系统抽取出的记忆条目还会标注出处，之后查到某条结论时，能回头看它来自哪份材料，而不是只剩一句来历不明的摘要。</p>
+<section class="detail-block detail-highlights">
+      <h2>先看这几点</h2>
+      <ul><li>文件、知识库、长期记忆统一存放，跨会话不必从零交代背景</li><li>每次写入都版本化并建索引，记忆条目标注出处</li><li>一次调用按 token 预算返回任务所需片段，而非整段对话全塞回去</li><li>作者 LoCoMo 自测称可省 82% 输入 token，准确率达 96%</li></ul>
+    </section>
+<p>它适合正在做需要长期上下文的智能体的人：项目资料反复被引用、对话跨很多天、又希望回答能追溯来源。相比把全部历史对话塞进上下文，这种按预算挑片段的做法更省输入，也更容易控制成本。不过要注意，那组省 token 和准确率的数字来自作者自测，项目本身还很新、约 83 星，真实效果要拿自己的资料和任务去验证，不能直接当成普遍结论。</p>
+<section class="detail-block detail-steps">
+      <h2>怎么用</h2>
+      <ol><li>先看 GitHub 仓库说明，确认自托管与托管云版哪种更适合自己</li><li>自托管需准备 Docker 环境，预留约 6 GiB 内存和 12 GB 磁盘</li><li>为记忆与问答准备模型 Key，或改用本地 Ollama</li><li>先写入一小批真实文件和对话，检查版本、索引与出处标注是否符合预期，再逐步扩大</li></ol>
+    </section>
+<aside class="detail-callout callout-warn">
+      <small>有什么坑</small>
+      <p>本体免费开源，但运行并不等于零成本：自托管要占机器资源，记忆与问答还要自备模型 Key 或本地模型。项目处于早期，接口和数据格式都可能变化，重要资料接入前先保留原始备份，并用自己的场景复测作者公布的基准结果。</p>
+    </aside></div>
+    <aside class="detail-aside">
+      <div class="detail-aside-card">
+        <small>收录信息</small>
+        <strong>AI 实战 · AI 搜索与知识库</strong>
+        <p>12-11 晚批次收录。详情页由结构化内容生成，原始入口和最新限制以来源页为准。</p>
+        <a href="https://github.com/mirabase/mirabase" target="_blank" rel="noopener noreferrer">打开原始来源 ↗</a>
+      </div>
+      <div class="detail-aside-card">
+        <small>同主题继续看</small>
+        <div class="detail-related"><a class="detail-related-card" href="/items/i-2ppcss.html">
+    <small>AI 实战 · AI 绘画/视频/音乐生成</small>
+    <strong>Eye.Art——不用 API Key 就能让 Claude 生图：接上 MCP 直接出图、改图，还能出可编辑 SVG</strong>
+    <span>12-11 · 高热度</span>
+  </a><a class="detail-related-card" href="/items/i-3ocdsm.html">
+    <small>AI 实战 · 本地部署大模型</small>
+    <strong>frugl——16GB 笔记本全量微调 1B 大模型：先算内存够不够，再开训，不再训到一半崩</strong>
+    <span>12-11 · 中热度</span>
+  </a><a class="detail-related-card" href="/items/i-2761ic.html">
+    <small>AI 实战 · AI 工作流自动化</small>
+    <strong>camelRun——开源的 AI Agent 持久运行时：每个 Agent 自带隔离沙箱与版本化文件，睡着不花钱</strong>
+    <span>12-11 · 高热度</span>
+  </a><a class="detail-related-card" href="/items/i-cde7hx.html">
+    <small>AI 实战 · AI 工作流自动化</small>
+    <strong>Whalesync Workflows——让 Claude、ChatGPT 直接帮你搭自动化：搭好交给 Whalesync 全天候跑</strong>
+    <span>12-11 · 高热度</span>
+  </a></div>
+        <a class="all-link" href="/c/ai-workflows.html">回到「AI 实战」分类 <span aria-hidden="true">→</span></a>
+      </div>
+    </aside>
+  </div>
+  <nav class="detail-bottom" aria-label="详情页导航">
+    <a href="/library.html">← 返回资源库</a>
+    <a href="/c/ai-workflows.html">继续看 AI 实战 →</a>
+  </nav>
+</article>
+</div></main>
+<footer class="site-foot">
+  <div class="shell">
+    <div class="foot-main">
+      <div>
+        <div class="foot-brand">
+          <img src="/logo-light.png" alt="创忆录标志" width="46" height="46">
+          <div><strong>创忆录</strong><small>MEMORI ARCHIVE</small></div>
+        </div>
+        <p>把今天的好资源，存成明天还能用的记忆。免费额度、AI 工具、网页动效、排版、设计、视频与前沿情报，按主题持续归档。</p>
+      </div>
+      <div class="foot-links">
+        <div><strong>站内</strong><a href="/">介绍页</a><a href="/library.html">资源库</a><a href="/c/">分类索引</a><a href="/updates/">更新日志</a><a href="https://creatememori.blog/feed.xml">RSS 订阅</a></div>
+        <div><strong>热门分类</strong><a href="/c/web-motion.html">网页动效</a><a href="/c/ai-workflows.html">AI 实战</a><a href="/c/design-assets.html">设计素材</a><a href="/c/free-resources.html">免费资源</a><a href="/c/frontier.html">前沿追踪</a><a href="/c/video-creation.html">视频创作</a></div>
+        <div><strong>关于</strong><a href="https://github.com/creatememori/creatememori.github.io" target="_blank" rel="noopener noreferrer">GitHub 仓库</a><a href="/library.html#aboutHeading">关于资源库</a><a href="/library.html#allHead">全部条目</a></div>
+      </div>
+    </div>
+    <div class="foot-cats" aria-label="全部分类"><a href="/c/free-resources.html">免费资源</a><a href="/c/web-motion.html">网页动效</a><a href="/c/typography.html">网站设计</a><a href="/c/youtube-topics.html">YouTube 选题</a><a href="/c/frontend-ai.html">前端·AI</a><a href="/c/ai-workflows.html">AI 实战</a><a href="/c/tools.html">黑科技工具</a><a href="/c/video-creation.html">视频创作</a><a href="/c/sci-vis.html">科学可视化</a><a href="/c/learning.html">学习成长</a><a href="/c/design-assets.html">设计素材</a><a href="/c/frontier.html">前沿追踪</a></div>
+    <div class="foot-base"><span>© 2026 创忆录 · MEMORI ARCHIVE</span><span>数据来自资源库 · 分类页与更新日志由构建脚本生成</span></div>
+  </div>
+</footer>
+</body>
+</html>

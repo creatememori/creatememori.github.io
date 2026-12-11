@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="用循环层把约 700B 模型的有效深度翻倍、只多花 0.74% 参数的论文方案，效果对标多加 38% 参数的扩增路线。">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#0C0B11">
+<link rel="canonical" href="https://creatememori.blog/items/i-1py0wxm.html">
+<link rel="icon" href="/logo.png">
+<link rel="apple-touch-icon" href="/logo.png">
+<link rel="alternate" type="application/rss+xml" title="创忆录更新日志" href="https://creatememori.blog/feed.xml">
+<link rel="stylesheet" href="/seo.css">
+<title>小米 MiMiMo——700B 模型只加 0.74% 参数就把深度翻倍：循环架构在 Agent 基准上追平多加 38% 参数的方案｜前沿追踪 · 创忆录</title>
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="创忆录 MEMORI">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:title" content="小米 MiMiMo——700B 模型只加 0.74% 参数就把深度翻倍：循环架构在 Agent 基准上追平多加 38% 参数的方案｜前沿追踪 · 创忆录">
+<meta property="og:description" content="用循环层把约 700B 模型的有效深度翻倍、只多花 0.74% 参数的论文方案，效果对标多加 38% 参数的扩增路线。">
+<meta property="og:url" content="https://creatememori.blog/items/i-1py0wxm.html">
+<meta property="og:image" content="https://nekos.best/api/v2/neko/3ee67895-4cc4-44cf-afb8-fdac2c312af5.png">
+
+<meta property="og:image:alt" content="装饰插图">
+<meta property="article:published_time" content="2026-12-11T20:00:00+08:00"><meta property="article:modified_time" content="2026-12-11T20:00:00+08:00">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="小米 MiMiMo——700B 模型只加 0.74% 参数就把深度翻倍：循环架构在 Agent 基准上追平多加 38% 参数的方案｜前沿追踪 · 创忆录">
+<meta name="twitter:description" content="用循环层把约 700B 模型的有效深度翻倍、只多花 0.74% 参数的论文方案，效果对标多加 38% 参数的扩增路线。">
+<meta name="twitter:image" content="https://nekos.best/api/v2/neko/3ee67895-4cc4-44cf-afb8-fdac2c312af5.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://creatememori.blog/#organization","name":"创忆录 MEMORI","alternateName":"创忆录","url":"https://creatememori.blog/","logo":{"@type":"ImageObject","url":"https://creatememori.blog/logo.png","width":128,"height":128},"sameAs":["https://github.com/creatememori/creatememori.github.io"]},{"@type":"WebSite","@id":"https://creatememori.blog/#website","url":"https://creatememori.blog/","name":"创忆录 MEMORI","alternateName":"创忆录","inLanguage":"zh-CN","potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://creatememori.blog/library.html?q={search_term_string}"},"query-input":"required name=search_term_string"},"publisher":{"@id":"https://creatememori.blog/#organization"}},{"@type":"Article","@id":"https://creatememori.blog/items/i-1py0wxm.html#article","headline":"小米 MiMiMo——700B 模型只加 0.74% 参数就把深度翻倍：循环架构在 Agent 基准上追平多加 38% 参数的方案","description":"用循环层把约 700B 模型的有效深度翻倍、只多花 0.74% 参数的论文方案，效果对标多加 38% 参数的扩增路线。","datePublished":"2026-12-11T20:00:00+08:00","dateModified":"2026-12-11T20:00:00+08:00","author":{"@id":"https://creatememori.blog/#organization"},"publisher":{"@id":"https://creatememori.blog/#organization"},"image":"https://nekos.best/api/v2/neko/3ee67895-4cc4-44cf-afb8-fdac2c312af5.png","mainEntityOfPage":"https://creatememori.blog/items/i-1py0wxm.html","articleSection":"前沿追踪","keywords":["前沿追踪","大模型发布","高"],"isPartOf":{"@id":"https://creatememori.blog/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://creatememori.blog/"},{"@type":"ListItem","position":2,"name":"资源库","item":"https://creatememori.blog/library.html"},{"@type":"ListItem","position":3,"name":"前沿追踪","item":"https://creatememori.blog/c/frontier.html"},{"@type":"ListItem","position":4,"name":"小米 MiMiMo——700B 模型只加 0.74% 参数就把深度翻倍：循环架构在 Agent 基准上追平多加 38% 参数的方案","item":"https://creatememori.blog/items/i-1py0wxm.html"}]}]}</script>
+</head>
+<body style="--accent:#4E5D78">
+<a class="skip-link" href="#main">跳到正文</a>
+<header class="site-head">
+  <div class="shell head-in">
+    <a class="brand" href="/" aria-label="创忆录首页">
+      <img src="/logo.png" alt="创忆录标志" width="30" height="30">
+      <span><strong>创忆录</strong><small>MEMORI ARCHIVE</small></span>
+    </a>
+    <nav class="site-nav" aria-label="页面导航">
+      <a href="/library.html">资源库</a>
+      <a href="/c/">分类</a>
+      <a href="/updates/">更新日志</a>
+    </nav>
+    <a class="head-cta" href="/library.html">进入资源库 <span aria-hidden="true">↗</span></a>
+  </div>
+</header>
+<main id="main"><div class="shell detail-shell">
+<nav class="breadcrumbs" aria-label="面包屑"><a href="/">首页</a><span aria-hidden="true">/</span><a href="/library.html">资源库</a><span aria-hidden="true">/</span><a href="/c/frontier.html">前沿追踪</a><span aria-hidden="true">/</span><a href="/items/i-1py0wxm.html">小米 MiMiMo——700B 模型只加 0.74% 参数就把深度翻倍：循环架构在 Agent 基准上追平多加 38% 参数的方案</a></nav>
+<article class="detail-wrap">
+  <header class="detail-hero">
+    <div class="detail-kicker"><a href="/c/frontier.html">前沿追踪</a><span>大模型发布</span><em>MEMORI DETAIL / 031</em></div>
+    <h1>小米 MiMiMo——700B 模型只加 0.74% 参数就把深度翻倍：循环架构在 Agent 基准上追平多加 38% 参数的方案</h1>
+    <p class="detail-summary">用循环层把约 700B 模型的有效深度翻倍、只多花 0.74% 参数的论文方案，效果对标多加 38% 参数的扩增路线。</p>
+    <div class="detail-meta">
+      <span class="status status-ok">有效</span>
+      <span>12-11 · 晚</span>
+      <span>高热度</span>
+      
+      <a href="https://arxiv.org/html/2612.13385" target="_blank" rel="noopener noreferrer">原始来源 ↗</a>
+    </div>
+  </header>
+  <figure class="detail-cover">
+  <img src="https://nekos.best/api/v2/neko/3ee67895-4cc4-44cf-afb8-fdac2c312af5.png" alt="装饰插图" loading="eager" fetchpriority="high" decoding="async" referrerpolicy="no-referrer">
+  <figcaption><span>装饰插图（nekos.best）</span></figcaption>
+</figure>
+  <div class="detail-columns">
+    <div class="detail-content"><p class="detail-lead">这是 12 月 10 日发表的论文（arXiv 2612.13385），小米 MiMo 团队与上海交大 LUMIA 实验室把 Looped Transformer 扩展到了约 700B 参数的 MoE 模型 MiMiMo。做法听起来简单：第 2 到 23 层整块跑两遍，两遍之间只共享专家权重。等于让模型把中间层“再想一遍”，用计算换深度，而不是靠堆更多参数。</p>
+<section class="detail-block detail-highlights">
+      <h2>先看这几点</h2>
+      <ul><li>第 2–23 层整块循环两遍，两遍只共享专家权重</li><li>仅新增 0.74% 参数，就把有效深度翻倍</li><li>三大 Agent 基准上与新增 38% 参数的深度扩增方案相当</li><li>DeepSWE 达 44.0%，原版为 23.0%</li><li>重复数据训练时更抗过拟合</li></ul>
+    </section>
+<p>它值得看，是因为大模型扩容通常意味着参数和成本一起涨，而这条路线试图用极少的额外参数换来接近大幅扩增的效果，对关注模型架构和 Agent 能力的人很有参考价值。适合研究模型结构、训练策略的人细读论文，也适合关注 MiMo 后续开源动态的人：罗福莉表示会在开源 MiMo-V3 之前继续放出基础研究，这篇正是其中一环。换个角度看，这也给算力受限的团队提了个醒：深度不一定只能靠参数买，结构上的循环同样能换来更强的推理与 Agent 表现，前提是愿意为每 token 多付一些计算。</p>
+<section class="detail-block detail-steps">
+      <h2>怎么用</h2>
+      <ol><li>打开 arXiv 论文页，先看循环层的具体设计与共享方式</li><li>对照三大 Agent 基准，核对与深度扩增方案的比较口径</li><li>留意重复数据训练下抗过拟合的实验设置</li><li>关注后续 MiMo 开源动态，看该结构是否进入公开模型</li></ol>
+    </section>
+<aside class="detail-callout callout-warn">
+      <small>有什么坑</small>
+      <p>这是论文研究，权重尚未公开，现阶段无法直接下载使用。每 token 实际执行的层数变多，端到端推理延迟论文没有报告，所以“省参数”不等于“跑得快”；引用 DeepSWE 等数字时，也要注明这是论文口径而非独立复现。</p>
+    </aside></div>
+    <aside class="detail-aside">
+      <div class="detail-aside-card">
+        <small>收录信息</small>
+        <strong>前沿追踪 · 大模型发布</strong>
+        <p>12-11 晚批次收录。详情页由结构化内容生成，原始入口和最新限制以来源页为准。</p>
+        <a href="https://arxiv.org/html/2612.13385" target="_blank" rel="noopener noreferrer">打开原始来源 ↗</a>
+      </div>
+      <div class="detail-aside-card">
+        <small>同主题继续看</small>
+        <div class="detail-related"><a class="detail-related-card" href="/items/i-u4jqsa.html">
+    <small>前沿追踪 · 大模型发布</small>
+    <strong>StreamDLM——首个扩散语言流式视频理解模型：首字压进百毫秒，还能主动提醒、随时打断</strong>
+    <span>12-11 · 高热度</span>
+  </a><a class="detail-related-card" href="/items/i-19i92d1.html">
+    <small>前沿追踪 · 大模型发布</small>
+    <strong>Kakao Kanana-2-o-1.3b——1.3B 端侧全模态模型开源：手机上同时看图、听音、读文，不用连服务器</strong>
+    <span>12-11 · 高热度</span>
+  </a><a class="detail-related-card" href="/items/i-y086d4.html">
+    <small>前沿追踪 · AI 资讯与技术周刊</small>
+    <strong>银河通用全尺寸双足人形机器人首秀——从买宇树本体到自研整机，AstraBrain 大小脑一体</strong>
+    <span>12-11 · 高热度</span>
+  </a><a class="detail-related-card" href="/items/i-1te0wpz.html">
+    <small>前沿追踪 · 大模型发布</small>
+    <strong>Qwen-SVG——图、动画、字幕、声音全写进一个 SVG 文件：浏览器打开就能播，还能直接改代码</strong>
+    <span>12-11 · 高热度</span>
+  </a></div>
+        <a class="all-link" href="/c/frontier.html">回到「前沿追踪」分类 <span aria-hidden="true">→</span></a>
+      </div>
+    </aside>
+  </div>
+  <nav class="detail-bottom" aria-label="详情页导航">
+    <a href="/library.html">← 返回资源库</a>
+    <a href="/c/frontier.html">继续看 前沿追踪 →</a>
+  </nav>
+</article>
+</div></main>
+<footer class="site-foot">
+  <div class="shell">
+    <div class="foot-main">
+      <div>
+        <div class="foot-brand">
+          <img src="/logo-light.png" alt="创忆录标志" width="46" height="46">
+          <div><strong>创忆录</strong><small>MEMORI ARCHIVE</small></div>
+        </div>
+        <p>把今天的好资源，存成明天还能用的记忆。免费额度、AI 工具、网页动效、排版、设计、视频与前沿情报，按主题持续归档。</p>
+      </div>
+      <div class="foot-links">
+        <div><strong>站内</strong><a href="/">介绍页</a><a href="/library.html">资源库</a><a href="/c/">分类索引</a><a href="/updates/">更新日志</a><a href="https://creatememori.blog/feed.xml">RSS 订阅</a></div>
+        <div><strong>热门分类</strong><a href="/c/web-motion.html">网页动效</a><a href="/c/ai-workflows.html">AI 实战</a><a href="/c/design-assets.html">设计素材</a><a href="/c/free-resources.html">免费资源</a><a href="/c/frontier.html">前沿追踪</a><a href="/c/video-creation.html">视频创作</a></div>
+        <div><strong>关于</strong><a href="https://github.com/creatememori/creatememori.github.io" target="_blank" rel="noopener noreferrer">GitHub 仓库</a><a href="/library.html#aboutHeading">关于资源库</a><a href="/library.html#allHead">全部条目</a></div>
+      </div>
+    </div>
+    <div class="foot-cats" aria-label="全部分类"><a href="/c/free-resources.html">免费资源</a><a href="/c/web-motion.html">网页动效</a><a href="/c/typography.html">网站设计</a><a href="/c/youtube-topics.html">YouTube 选题</a><a href="/c/frontend-ai.html">前端·AI</a><a href="/c/ai-workflows.html">AI 实战</a><a href="/c/tools.html">黑科技工具</a><a href="/c/video-creation.html">视频创作</a><a href="/c/sci-vis.html">科学可视化</a><a href="/c/learning.html">学习成长</a><a href="/c/design-assets.html">设计素材</a><a href="/c/frontier.html">前沿追踪</a></div>
+    <div class="foot-base"><span>© 2026 创忆录 · MEMORI ARCHIVE</span><span>数据来自资源库 · 分类页与更新日志由构建脚本生成</span></div>
+  </div>
+</footer>
+</body>
+</html>

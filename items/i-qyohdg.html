@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="一堆改动挤在一个提交里很难回看，新版本让助手帮你拆成几个专注提交。">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#0C0B11">
+<link rel="canonical" href="https://creatememori.blog/items/i-qyohdg.html">
+<link rel="icon" href="/logo.png">
+<link rel="apple-touch-icon" href="/logo.png">
+<link rel="alternate" type="application/rss+xml" title="创忆录更新日志" href="https://creatememori.blog/feed.xml">
+<link rel="stylesheet" href="/seo.css">
+<title>GitHub Desktop 4.0——Copilot 把一堆改动拆成多个专注提交，每个账号也有自己的提交身份｜前端·AI · 创忆录</title>
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="创忆录 MEMORI">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:title" content="GitHub Desktop 4.0——Copilot 把一堆改动拆成多个专注提交，每个账号也有自己的提交身份｜前端·AI · 创忆录">
+<meta property="og:description" content="一堆改动挤在一个提交里很难回看，新版本让助手帮你拆成几个专注提交。">
+<meta property="og:url" content="https://creatememori.blog/items/i-qyohdg.html">
+<meta property="og:image" content="https://blog.github.com/media/changelog/github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/header.png">
+
+<meta property="og:image:alt" content="GitHub Desktop 4.0 更新日志头图">
+<meta property="article:published_time" content="2026-12-11T20:00:00+08:00"><meta property="article:modified_time" content="2026-12-11T20:00:00+08:00">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="GitHub Desktop 4.0——Copilot 把一堆改动拆成多个专注提交，每个账号也有自己的提交身份｜前端·AI · 创忆录">
+<meta name="twitter:description" content="一堆改动挤在一个提交里很难回看，新版本让助手帮你拆成几个专注提交。">
+<meta name="twitter:image" content="https://blog.github.com/media/changelog/github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/header.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://creatememori.blog/#organization","name":"创忆录 MEMORI","alternateName":"创忆录","url":"https://creatememori.blog/","logo":{"@type":"ImageObject","url":"https://creatememori.blog/logo.png","width":128,"height":128},"sameAs":["https://github.com/creatememori/creatememori.github.io"]},{"@type":"WebSite","@id":"https://creatememori.blog/#website","url":"https://creatememori.blog/","name":"创忆录 MEMORI","alternateName":"创忆录","inLanguage":"zh-CN","potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://creatememori.blog/library.html?q={search_term_string}"},"query-input":"required name=search_term_string"},"publisher":{"@id":"https://creatememori.blog/#organization"}},{"@type":"Article","@id":"https://creatememori.blog/items/i-qyohdg.html#article","headline":"GitHub Desktop 4.0——Copilot 把一堆改动拆成多个专注提交，每个账号也有自己的提交身份","description":"一堆改动挤在一个提交里很难回看，新版本让助手帮你拆成几个专注提交。","datePublished":"2026-12-11T20:00:00+08:00","dateModified":"2026-12-11T20:00:00+08:00","author":{"@id":"https://creatememori.blog/#organization"},"publisher":{"@id":"https://creatememori.blog/#organization"},"image":"https://blog.github.com/media/changelog/github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/header.png","mainEntityOfPage":"https://creatememori.blog/items/i-qyohdg.html","articleSection":"前端·AI","keywords":["前端·AI","工具与框架动态","高"],"isPartOf":{"@id":"https://creatememori.blog/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://creatememori.blog/"},{"@type":"ListItem","position":2,"name":"资源库","item":"https://creatememori.blog/library.html"},{"@type":"ListItem","position":3,"name":"前端·AI","item":"https://creatememori.blog/c/frontend-ai.html"},{"@type":"ListItem","position":4,"name":"GitHub Desktop 4.0——Copilot 把一堆改动拆成多个专注提交，每个账号也有自己的提交身份","item":"https://creatememori.blog/items/i-qyohdg.html"}]}]}</script>
+</head>
+<body style="--accent:#2F8F83">
+<a class="skip-link" href="#main">跳到正文</a>
+<header class="site-head">
+  <div class="shell head-in">
+    <a class="brand" href="/" aria-label="创忆录首页">
+      <img src="/logo.png" alt="创忆录标志" width="30" height="30">
+      <span><strong>创忆录</strong><small>MEMORI ARCHIVE</small></span>
+    </a>
+    <nav class="site-nav" aria-label="页面导航">
+      <a href="/library.html">资源库</a>
+      <a href="/c/">分类</a>
+      <a href="/updates/">更新日志</a>
+    </nav>
+    <a class="head-cta" href="/library.html">进入资源库 <span aria-hidden="true">↗</span></a>
+  </div>
+</header>
+<main id="main"><div class="shell detail-shell">
+<nav class="breadcrumbs" aria-label="面包屑"><a href="/">首页</a><span aria-hidden="true">/</span><a href="/library.html">资源库</a><span aria-hidden="true">/</span><a href="/c/frontend-ai.html">前端·AI</a><span aria-hidden="true">/</span><a href="/items/i-qyohdg.html">GitHub Desktop 4.0——Copilot 把一堆改动拆成多个专注提交，每个账号也有自己的提交身份</a></nav>
+<article class="detail-wrap">
+  <header class="detail-hero">
+    <div class="detail-kicker"><a href="/c/frontend-ai.html">前端·AI</a><span>工具与框架动态</span><em>MEMORI DETAIL / 020</em></div>
+    <h1>GitHub Desktop 4.0——Copilot 把一堆改动拆成多个专注提交，每个账号也有自己的提交身份</h1>
+    <p class="detail-summary">一堆改动挤在一个提交里很难回看，新版本让助手帮你拆成几个专注提交。</p>
+    <div class="detail-meta">
+      <span class="status status-ok">有效</span>
+      <span>12-11 · 晚</span>
+      <span>高热度</span>
+      
+      <a href="https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/" target="_blank" rel="noopener noreferrer">原始来源 ↗</a>
+    </div>
+  </header>
+  <figure class="detail-cover">
+  <img src="https://blog.github.com/media/changelog/github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/header.png" alt="GitHub Desktop 4.0 更新日志头图" loading="eager" fetchpriority="high" decoding="async" referrerpolicy="no-referrer">
+  <figcaption><span>原站 og:image</span></figcaption>
+</figure>
+  <div class="detail-columns">
+    <div class="detail-content"><p class="detail-lead">十二月九日发布的 GitHub Desktop 四点零，十二月十日有了官方公告，核心是两个变化。第一是智能体辅助提交：你选中一堆改动后，它会先规划，再把改动拆分、创建成多个专注的提交，每个提交都有生成的说明，不再只是帮你写一条提交信息。第二是账号感知的提交身份：每个账号可以设置自己的提交姓名与邮箱，绑定的仓库会自动按对应身份提交，工作账号和个人账号不容易再串到一起。</p>
+<section class="detail-block detail-highlights">
+      <h2>先看这几点</h2>
+      <ul><li>选中改动后可规划拆分成多个专注提交</li><li>每个提交都会生成对应的说明文字</li><li>每个账号可设置自己的提交姓名与邮箱</li><li>绑定仓库后自动按该身份完成提交</li></ul>
+    </section>
+<p>为什么值得看？提交拆得清楚，之后查历史、回退某处改动、请同事评审都会轻松很多；身份自动切换则解决了双账号用户最常见的尴尬，省得提交完才发现用了公司邮箱。适合经常用桌面客户端提交代码、同时维护工作与个人项目的人。费用方面，桌面应用本身免费，辅助提交需要相应的智能体套餐，而且覆盖全部套餐档位。把身份共享给外部工具是可选开关且默认关闭，隐私口径相对保守，不需要时保持默认即可。</p>
+<section class="detail-block detail-steps">
+      <h2>怎么用</h2>
+      <ol><li>升级到四点零版本后打开你的仓库</li><li>选中一批改动，尝试辅助提交的拆分规划</li><li>检查每个提交的范围与说明是否合理</li><li>为不同账号分别设置提交姓名与邮箱</li></ol>
+    </section>
+<aside class="detail-callout callout-warn">
+      <small>拆分结果仍要人工把关</small>
+      <p>生成的提交划分与说明只是建议，正式推送前要逐个确认有没有把无关改动混在一起、说明是否准确。双账号用户升级后也先做一次小提交验证身份是否正确，确认无误再处理重要仓库，避免把错误身份写进项目历史。</p>
+    </aside></div>
+    <aside class="detail-aside">
+      <div class="detail-aside-card">
+        <small>收录信息</small>
+        <strong>前端·AI · 工具与框架动态</strong>
+        <p>12-11 晚批次收录。详情页由结构化内容生成，原始入口和最新限制以来源页为准。</p>
+        <a href="https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/" target="_blank" rel="noopener noreferrer">打开原始来源 ↗</a>
+      </div>
+      <div class="detail-aside-card">
+        <small>同主题继续看</small>
+        <div class="detail-related"><a class="detail-related-card" href="/items/i-k5mafl.html">
+    <small>前端·AI · AI 编程助手</small>
+    <strong>GitHub Copilot 图片生成正式版——聊天里描述一句，图直接存进项目，还能同对话改图</strong>
+    <span>12-11 · 高热度</span>
+  </a><a class="detail-related-card" href="/items/i-1odyj86.html">
+    <small>前端·AI · 工具与框架动态</small>
+    <strong>Rolldown 1.5.0——CLI 构建快 13–20%、内存省最高 12%，Vite 构建也快最高 15%</strong>
+    <span>12-11 · 高热度</span>
+  </a><a class="detail-related-card" href="/items/i-v9bh9z.html">
+    <small>前端·AI · AI 编程助手</small>
+    <strong>Perplexity Agent API 浏览器工具——Agent 自己开 Chromium 点页面填表单，不再只会搜索抓取</strong>
+    <span>12-11 · 高热度</span>
+  </a><a class="detail-related-card" href="/items/i-3uj4ig.html">
+    <small>前端·AI · AI 编程助手</small>
+    <strong>Claude Duet——Anthropic 的主动式工作 Agent 正式出预览：不用等你吩咐，自己翻邮件日历找活干</strong>
+    <span>12-11 · 高热度</span>
+  </a></div>
+        <a class="all-link" href="/c/frontend-ai.html">回到「前端·AI」分类 <span aria-hidden="true">→</span></a>
+      </div>
+    </aside>
+  </div>
+  <nav class="detail-bottom" aria-label="详情页导航">
+    <a href="/library.html">← 返回资源库</a>
+    <a href="/c/frontend-ai.html">继续看 前端·AI →</a>
+  </nav>
+</article>
+</div></main>
+<footer class="site-foot">
+  <div class="shell">
+    <div class="foot-main">
+      <div>
+        <div class="foot-brand">
+          <img src="/logo-light.png" alt="创忆录标志" width="46" height="46">
+          <div><strong>创忆录</strong><small>MEMORI ARCHIVE</small></div>
+        </div>
+        <p>把今天的好资源，存成明天还能用的记忆。免费额度、AI 工具、网页动效、排版、设计、视频与前沿情报，按主题持续归档。</p>
+      </div>
+      <div class="foot-links">
+        <div><strong>站内</strong><a href="/">介绍页</a><a href="/library.html">资源库</a><a href="/c/">分类索引</a><a href="/updates/">更新日志</a><a href="https://creatememori.blog/feed.xml">RSS 订阅</a></div>
+        <div><strong>热门分类</strong><a href="/c/web-motion.html">网页动效</a><a href="/c/ai-workflows.html">AI 实战</a><a href="/c/design-assets.html">设计素材</a><a href="/c/free-resources.html">免费资源</a><a href="/c/frontier.html">前沿追踪</a><a href="/c/video-creation.html">视频创作</a></div>
+        <div><strong>关于</strong><a href="https://github.com/creatememori/creatememori.github.io" target="_blank" rel="noopener noreferrer">GitHub 仓库</a><a href="/library.html#aboutHeading">关于资源库</a><a href="/library.html#allHead">全部条目</a></div>
+      </div>
+    </div>
+    <div class="foot-cats" aria-label="全部分类"><a href="/c/free-resources.html">免费资源</a><a href="/c/web-motion.html">网页动效</a><a href="/c/typography.html">网站设计</a><a href="/c/youtube-topics.html">YouTube 选题</a><a href="/c/frontend-ai.html">前端·AI</a><a href="/c/ai-workflows.html">AI 实战</a><a href="/c/tools.html">黑科技工具</a><a href="/c/video-creation.html">视频创作</a><a href="/c/sci-vis.html">科学可视化</a><a href="/c/learning.html">学习成长</a><a href="/c/design-assets.html">设计素材</a><a href="/c/frontier.html">前沿追踪</a></div>
+    <div class="foot-base"><span>© 2026 创忆录 · MEMORI ARCHIVE</span><span>数据来自资源库 · 分类页与更新日志由构建脚本生成</span></div>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="把扩散语言模型用进流式视频理解，首字延迟压进百毫秒量级，卖点是能主动提醒、随时打断并记住长程上下文。">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#0C0B11">
+<link rel="canonical" href="https://creatememori.blog/items/i-u4jqsa.html">
+<link rel="icon" href="/logo.png">
+<link rel="apple-touch-icon" href="/logo.png">
+<link rel="alternate" type="application/rss+xml" title="创忆录更新日志" href="https://creatememori.blog/feed.xml">
+<link rel="stylesheet" href="/seo.css">
+<title>StreamDLM——首个扩散语言流式视频理解模型：首字压进百毫秒，还能主动提醒、随时打断｜前沿追踪 · 创忆录</title>
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="创忆录 MEMORI">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:title" content="StreamDLM——首个扩散语言流式视频理解模型：首字压进百毫秒，还能主动提醒、随时打断｜前沿追踪 · 创忆录">
+<meta property="og:description" content="把扩散语言模型用进流式视频理解，首字延迟压进百毫秒量级，卖点是能主动提醒、随时打断并记住长程上下文。">
+<meta property="og:url" content="https://creatememori.blog/items/i-u4jqsa.html">
+<meta property="og:image" content="https://nekos.best/api/v2/neko/b33654f4-b069-4574-842c-7e9b1e53b6f3.png">
+
+<meta property="og:image:alt" content="装饰插图">
+<meta property="article:published_time" content="2026-12-11T20:00:00+08:00"><meta property="article:modified_time" content="2026-12-11T20:00:00+08:00">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="StreamDLM——首个扩散语言流式视频理解模型：首字压进百毫秒，还能主动提醒、随时打断｜前沿追踪 · 创忆录">
+<meta name="twitter:description" content="把扩散语言模型用进流式视频理解，首字延迟压进百毫秒量级，卖点是能主动提醒、随时打断并记住长程上下文。">
+<meta name="twitter:image" content="https://nekos.best/api/v2/neko/b33654f4-b069-4574-842c-7e9b1e53b6f3.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://creatememori.blog/#organization","name":"创忆录 MEMORI","alternateName":"创忆录","url":"https://creatememori.blog/","logo":{"@type":"ImageObject","url":"https://creatememori.blog/logo.png","width":128,"height":128},"sameAs":["https://github.com/creatememori/creatememori.github.io"]},{"@type":"WebSite","@id":"https://creatememori.blog/#website","url":"https://creatememori.blog/","name":"创忆录 MEMORI","alternateName":"创忆录","inLanguage":"zh-CN","potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://creatememori.blog/library.html?q={search_term_string}"},"query-input":"required name=search_term_string"},"publisher":{"@id":"https://creatememori.blog/#organization"}},{"@type":"Article","@id":"https://creatememori.blog/items/i-u4jqsa.html#article","headline":"StreamDLM——首个扩散语言流式视频理解模型：首字压进百毫秒，还能主动提醒、随时打断","description":"把扩散语言模型用进流式视频理解，首字延迟压进百毫秒量级，卖点是能主动提醒、随时打断并记住长程上下文。","datePublished":"2026-12-11T20:00:00+08:00","dateModified":"2026-12-11T20:00:00+08:00","author":{"@id":"https://creatememori.blog/#organization"},"publisher":{"@id":"https://creatememori.blog/#organization"},"image":"https://nekos.best/api/v2/neko/b33654f4-b069-4574-842c-7e9b1e53b6f3.png","mainEntityOfPage":"https://creatememori.blog/items/i-u4jqsa.html","articleSection":"前沿追踪","keywords":["前沿追踪","大模型发布","高"],"isPartOf":{"@id":"https://creatememori.blog/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://creatememori.blog/"},{"@type":"ListItem","position":2,"name":"资源库","item":"https://creatememori.blog/library.html"},{"@type":"ListItem","position":3,"name":"前沿追踪","item":"https://creatememori.blog/c/frontier.html"},{"@type":"ListItem","position":4,"name":"StreamDLM——首个扩散语言流式视频理解模型：首字压进百毫秒，还能主动提醒、随时打断","item":"https://creatememori.blog/items/i-u4jqsa.html"}]}]}</script>
+</head>
+<body style="--accent:#4E5D78">
+<a class="skip-link" href="#main">跳到正文</a>
+<header class="site-head">
+  <div class="shell head-in">
+    <a class="brand" href="/" aria-label="创忆录首页">
+      <img src="/logo.png" alt="创忆录标志" width="30" height="30">
+      <span><strong>创忆录</strong><small>MEMORI ARCHIVE</small></span>
+    </a>
+    <nav class="site-nav" aria-label="页面导航">
+      <a href="/library.html">资源库</a>
+      <a href="/c/">分类</a>
+      <a href="/updates/">更新日志</a>
+    </nav>
+    <a class="head-cta" href="/library.html">进入资源库 <span aria-hidden="true">↗</span></a>
+  </div>
+</header>
+<main id="main"><div class="shell detail-shell">
+<nav class="breadcrumbs" aria-label="面包屑"><a href="/">首页</a><span aria-hidden="true">/</span><a href="/library.html">资源库</a><span aria-hidden="true">/</span><a href="/c/frontier.html">前沿追踪</a><span aria-hidden="true">/</span><a href="/items/i-u4jqsa.html">StreamDLM——首个扩散语言流式视频理解模型：首字压进百毫秒，还能主动提醒、随时打断</a></nav>
+<article class="detail-wrap">
+  <header class="detail-hero">
+    <div class="detail-kicker"><a href="/c/frontier.html">前沿追踪</a><span>大模型发布</span><em>MEMORI DETAIL / 030</em></div>
+    <h1>StreamDLM——首个扩散语言流式视频理解模型：首字压进百毫秒，还能主动提醒、随时打断</h1>
+    <p class="detail-summary">把扩散语言模型用进流式视频理解，首字延迟压进百毫秒量级，卖点是能主动提醒、随时打断并记住长程上下文。</p>
+    <div class="detail-meta">
+      <span class="status status-ok">有效</span>
+      <span>12-11 · 晚</span>
+      <span>高热度</span>
+      
+      <a href="https://streamdlm.github.io/" target="_blank" rel="noopener noreferrer">原始来源 ↗</a>
+    </div>
+  </header>
+  <figure class="detail-cover">
+  <img src="https://nekos.best/api/v2/neko/b33654f4-b069-4574-842c-7e9b1e53b6f3.png" alt="装饰插图" loading="eager" fetchpriority="high" decoding="async" referrerpolicy="no-referrer">
+  <figcaption><span>装饰插图（nekos.best）</span></figcaption>
+</figure>
+  <div class="detail-columns">
+    <div class="detail-content"><p class="detail-lead">StreamDLM 于 12 月 11 日发布，由智源研究院联合北京大学推出，包含 4B 和 8B 两个规模，被称为业内首个基于扩散语言的流式视频理解模型。它把“观测历史”和“回答历史”解耦，目标是让模型一边看视频一边说话：能主动响应、能被实时打断、还能保持长程记忆，而不是等整段视频播完再一次性作答。</p>
+<section class="detail-block detail-highlights">
+      <h2>先看这几点</h2>
+      <ul><li>解耦观测历史与回答历史，打通主动响应、实时打断与长程记忆</li><li>五大公开流式视频基准多项第一</li><li>未量化 BF16 单卡实测：4B 首字延迟 97.5ms、吞吐 194.4 tokens/s、峰值显存 19.0GB</li><li>8B 首字延迟 100.9ms、吞吐 139.1 tokens/s</li><li>已完成 9 款芯片的 Day 0 适配，含华为昇腾 910B/910C</li></ul>
+    </section>
+<p>它适合关注 AI 眼镜、车载和边缘部署方向的人，因为这些场景恰恰需要模型盯着持续流入的画面、及时开口又能被打断。首字延迟压进百毫秒量级，是它最值得盯的指标；多芯片 Day 0 适配则说明团队在认真考虑落地硬件。不过这些数字都是团队自测，基准名次和延迟表现都需要在独立环境里复现后，才能判断真实水平。从应用角度看，能主动开口、能被打断、记得住长程上下文，这三点凑齐，才谈得上像一个陪在身边的助手；缺了任何一点，流式理解都容易退化成普通的视频问答。</p>
+<section class="detail-block detail-steps">
+      <h2>怎么用</h2>
+      <ol><li>先打开项目主页，了解模型结构和公开基准的口径</li><li>重点看首字延迟、吞吐与显存三项指标的测试条件</li><li>结合自己的硬件，确认是否在已适配的 9 款芯片范围内</li><li>如需评估落地，拿真实流式视频场景做打断与长程记忆的实测</li></ol>
+    </section>
+<aside class="detail-callout callout-warn">
+      <small>有什么坑</small>
+      <p>公布的延迟、吞吐和基准成绩均为团队自测，未量化 BF16 单卡条件与实际部署环境可能不同。4B 版本峰值显存也要 19.0GB，边缘设备能否跑得动要按具体硬件核算，不要只看首字延迟一个数字就下结论。</p>
+    </aside></div>
+    <aside class="detail-aside">
+      <div class="detail-aside-card">
+        <small>收录信息</small>
+        <strong>前沿追踪 · 大模型发布</strong>
+        <p>12-11 晚批次收录。详情页由结构化内容生成，原始入口和最新限制以来源页为准。</p>
+        <a href="https://streamdlm.github.io/" target="_blank" rel="noopener noreferrer">打开原始来源 ↗</a>
+      </div>
+      <div class="detail-aside-card">
+        <small>同主题继续看</small>
+        <div class="detail-related"><a class="detail-related-card" href="/items/i-1py0wxm.html">
+    <small>前沿追踪 · 大模型发布</small>
+    <strong>小米 MiMiMo——700B 模型只加 0.74% 参数就把深度翻倍：循环架构在 Agent 基准上追平多加 38% 参数的方案</strong>
+    <span>12-11 · 高热度</span>
+  </a><a class="detail-related-card" href="/items/i-19i92d1.html">
+    <small>前沿追踪 · 大模型发布</small>
+    <strong>Kakao Kanana-2-o-1.3b——1.3B 端侧全模态模型开源：手机上同时看图、听音、读文，不用连服务器</strong>
+    <span>12-11 · 高热度</span>
+  </a><a class="detail-related-card" href="/items/i-y086d4.html">
+    <small>前沿追踪 · AI 资讯与技术周刊</small>
+    <strong>银河通用全尺寸双足人形机器人首秀——从买宇树本体到自研整机，AstraBrain 大小脑一体</strong>
+    <span>12-11 · 高热度</span>
+  </a><a class="detail-related-card" href="/items/i-1te0wpz.html">
+    <small>前沿追踪 · 大模型发布</small>
+    <strong>Qwen-SVG——图、动画、字幕、声音全写进一个 SVG 文件：浏览器打开就能播，还能直接改代码</strong>
+    <span>12-11 · 高热度</span>
+  </a></div>
+        <a class="all-link" href="/c/frontier.html">回到「前沿追踪」分类 <span aria-hidden="true">→</span></a>
+      </div>
+    </aside>
+  </div>
+  <nav class="detail-bottom" aria-label="详情页导航">
+    <a href="/library.html">← 返回资源库</a>
+    <a href="/c/frontier.html">继续看 前沿追踪 →</a>
+  </nav>
+</article>
+</div></main>
+<footer class="site-foot">
+  <div class="shell">
+    <div class="foot-main">
+      <div>
+        <div class="foot-brand">
+          <img src="/logo-light.png" alt="创忆录标志" width="46" height="46">
+          <div><strong>创忆录</strong><small>MEMORI ARCHIVE</small></div>
+        </div>
+        <p>把今天的好资源，存成明天还能用的记忆。免费额度、AI 工具、网页动效、排版、设计、视频与前沿情报，按主题持续归档。</p>
+      </div>
+      <div class="foot-links">
+        <div><strong>站内</strong><a href="/">介绍页</a><a href="/library.html">资源库</a><a href="/c/">分类索引</a><a href="/updates/">更新日志</a><a href="https://creatememori.blog/feed.xml">RSS 订阅</a></div>
+        <div><strong>热门分类</strong><a href="/c/web-motion.html">网页动效</a><a href="/c/ai-workflows.html">AI 实战</a><a href="/c/design-assets.html">设计素材</a><a href="/c/free-resources.html">免费资源</a><a href="/c/frontier.html">前沿追踪</a><a href="/c/video-creation.html">视频创作</a></div>
+        <div><strong>关于</strong><a href="https://github.com/creatememori/creatememori.github.io" target="_blank" rel="noopener noreferrer">GitHub 仓库</a><a href="/library.html#aboutHeading">关于资源库</a><a href="/library.html#allHead">全部条目</a></div>
+      </div>
+    </div>
+    <div class="foot-cats" aria-label="全部分类"><a href="/c/free-resources.html">免费资源</a><a href="/c/web-motion.html">网页动效</a><a href="/c/typography.html">网站设计</a><a href="/c/youtube-topics.html">YouTube 选题</a><a href="/c/frontend-ai.html">前端·AI</a><a href="/c/ai-workflows.html">AI 实战</a><a href="/c/tools.html">黑科技工具</a><a href="/c/video-creation.html">视频创作</a><a href="/c/sci-vis.html">科学可视化</a><a href="/c/learning.html">学习成长</a><a href="/c/design-assets.html">设计素材</a><a href="/c/frontier.html">前沿追踪</a></div>
+    <div class="foot-base"><span>© 2026 创忆录 · MEMORI ARCHIVE</span><span>数据来自资源库 · 分类页与更新日志由构建脚本生成</span></div>
+  </div>
+</footer>
+</body>
+</html>
