@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="12 月 10 日发布：Zyphra 开源的自推测扩散语言模型，8.8B 总参数、每次只激活 1.3B，同一组权重边起草边验证、单次前向完成，最快比自回归解码快 2.1 倍；">
+<meta name="description" content="Zyphra 开源的扩散式写代码模型，8.8B 参数只激活 1.3B，SWE-bench 61.1%，解码速度比自回归方式更快。">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="theme-color" content="#0C0B11">
 <link rel="canonical" href="https://creatememori.blog/items/i-1iz4g7c.html">
@@ -16,7 +16,7 @@
 <meta property="og:site_name" content="创忆录 MEMORI">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:title" content="ZAYA1.5-8B-Diffusion——扩散式写代码模型：8.8B 参数只激活 1.3B，SWE-bench 61.1%，解码最快 2.1 倍｜前沿追踪 · 创忆录">
-<meta property="og:description" content="12 月 10 日发布：Zyphra 开源的自推测扩散语言模型，8.8B 总参数、每次只激活 1.3B，同一组权重边起草边验证、单次前向完成，最快比自回归解码快 2.1 倍；">
+<meta property="og:description" content="Zyphra 开源的扩散式写代码模型，8.8B 参数只激活 1.3B，SWE-bench 61.1%，解码速度比自回归方式更快。">
 <meta property="og:url" content="https://creatememori.blog/items/i-1iz4g7c.html">
 <meta property="og:image" content="https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Zyphra/ZAYA1.5-8B-Diffusion.png">
 
@@ -24,9 +24,9 @@
 <meta property="article:published_time" content="2026-12-11T08:00:00+08:00"><meta property="article:modified_time" content="2026-12-11T08:00:00+08:00">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="ZAYA1.5-8B-Diffusion——扩散式写代码模型：8.8B 参数只激活 1.3B，SWE-bench 61.1%，解码最快 2.1 倍｜前沿追踪 · 创忆录">
-<meta name="twitter:description" content="12 月 10 日发布：Zyphra 开源的自推测扩散语言模型，8.8B 总参数、每次只激活 1.3B，同一组权重边起草边验证、单次前向完成，最快比自回归解码快 2.1 倍；">
+<meta name="twitter:description" content="Zyphra 开源的扩散式写代码模型，8.8B 参数只激活 1.3B，SWE-bench 61.1%，解码速度比自回归方式更快。">
 <meta name="twitter:image" content="https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Zyphra/ZAYA1.5-8B-Diffusion.png">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://creatememori.blog/#organization","name":"创忆录 MEMORI","alternateName":"创忆录","url":"https://creatememori.blog/","logo":{"@type":"ImageObject","url":"https://creatememori.blog/logo.png","width":128,"height":128},"sameAs":["https://github.com/creatememori/creatememori.github.io"]},{"@type":"WebSite","@id":"https://creatememori.blog/#website","url":"https://creatememori.blog/","name":"创忆录 MEMORI","alternateName":"创忆录","inLanguage":"zh-CN","potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://creatememori.blog/library.html?q={search_term_string}"},"query-input":"required name=search_term_string"},"publisher":{"@id":"https://creatememori.blog/#organization"}},{"@type":"Article","@id":"https://creatememori.blog/items/i-1iz4g7c.html#article","headline":"ZAYA1.5-8B-Diffusion——扩散式写代码模型：8.8B 参数只激活 1.3B，SWE-bench 61.1%，解码最快 2.1 倍","description":"12 月 10 日发布：Zyphra 开源的自推测扩散语言模型，8.8B 总参数、每次只激活 1.3B，同一组权重边起草边验证、单次前向完成，最快比自回归解码快 2.1 倍；","datePublished":"2026-12-11T08:00:00+08:00","dateModified":"2026-12-11T08:00:00+08:00","author":{"@id":"https://creatememori.blog/#organization"},"publisher":{"@id":"https://creatememori.blog/#organization"},"image":"https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Zyphra/ZAYA1.5-8B-Diffusion.png","mainEntityOfPage":"https://creatememori.blog/items/i-1iz4g7c.html","articleSection":"前沿追踪","keywords":["前沿追踪","大模型发布","高"],"isPartOf":{"@id":"https://creatememori.blog/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://creatememori.blog/"},{"@type":"ListItem","position":2,"name":"资源库","item":"https://creatememori.blog/library.html"},{"@type":"ListItem","position":3,"name":"前沿追踪","item":"https://creatememori.blog/c/frontier.html"},{"@type":"ListItem","position":4,"name":"ZAYA1.5-8B-Diffusion——扩散式写代码模型：8.8B 参数只激活 1.3B，SWE-bench 61.1%，解码最快 2.1 倍","item":"https://creatememori.blog/items/i-1iz4g7c.html"}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://creatememori.blog/#organization","name":"创忆录 MEMORI","alternateName":"创忆录","url":"https://creatememori.blog/","logo":{"@type":"ImageObject","url":"https://creatememori.blog/logo.png","width":128,"height":128},"sameAs":["https://github.com/creatememori/creatememori.github.io"]},{"@type":"WebSite","@id":"https://creatememori.blog/#website","url":"https://creatememori.blog/","name":"创忆录 MEMORI","alternateName":"创忆录","inLanguage":"zh-CN","potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://creatememori.blog/library.html?q={search_term_string}"},"query-input":"required name=search_term_string"},"publisher":{"@id":"https://creatememori.blog/#organization"}},{"@type":"Article","@id":"https://creatememori.blog/items/i-1iz4g7c.html#article","headline":"ZAYA1.5-8B-Diffusion——扩散式写代码模型：8.8B 参数只激活 1.3B，SWE-bench 61.1%，解码最快 2.1 倍","description":"Zyphra 开源的扩散式写代码模型，8.8B 参数只激活 1.3B，SWE-bench 61.1%，解码速度比自回归方式更快。","datePublished":"2026-12-11T08:00:00+08:00","dateModified":"2026-12-11T08:00:00+08:00","author":{"@id":"https://creatememori.blog/#organization"},"publisher":{"@id":"https://creatememori.blog/#organization"},"image":"https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Zyphra/ZAYA1.5-8B-Diffusion.png","mainEntityOfPage":"https://creatememori.blog/items/i-1iz4g7c.html","articleSection":"前沿追踪","keywords":["前沿追踪","大模型发布","高"],"isPartOf":{"@id":"https://creatememori.blog/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://creatememori.blog/"},{"@type":"ListItem","position":2,"name":"资源库","item":"https://creatememori.blog/library.html"},{"@type":"ListItem","position":3,"name":"前沿追踪","item":"https://creatememori.blog/c/frontier.html"},{"@type":"ListItem","position":4,"name":"ZAYA1.5-8B-Diffusion——扩散式写代码模型：8.8B 参数只激活 1.3B，SWE-bench 61.1%，解码最快 2.1 倍","item":"https://creatememori.blog/items/i-1iz4g7c.html"}]}]}</script>
 </head>
 <body style="--accent:#4E5D78">
 <a class="skip-link" href="#main">跳到正文</a>
@@ -50,7 +50,7 @@
   <header class="detail-hero">
     <div class="detail-kicker"><a href="/c/frontier.html">前沿追踪</a><span>大模型发布</span><em>MEMORI DETAIL / 007</em></div>
     <h1>ZAYA1.5-8B-Diffusion——扩散式写代码模型：8.8B 参数只激活 1.3B，SWE-bench 61.1%，解码最快 2.1 倍</h1>
-    <p class="detail-summary">12 月 10 日发布：Zyphra 开源的自推测扩散语言模型，8.8B 总参数、每次只激活 1.3B，同一组权重边起草边验证、单次前向完成，最快比自回归解码快 2.1 倍；</p>
+    <p class="detail-summary">Zyphra 开源的扩散式写代码模型，8.8B 参数只激活 1.3B，SWE-bench 61.1%，解码速度比自回归方式更快。</p>
     <div class="detail-meta">
       <span class="status status-ok">有效</span>
       <span>12-11 · 早</span>
@@ -64,22 +64,21 @@
   <figcaption><span>huggingface.co</span></figcaption>
 </figure>
   <div class="detail-columns">
-    <div class="detail-content"><p class="detail-lead">12 月 10 日发布：Zyphra 开源的自推测扩散语言模型，8.8B 总参数、每次只激活 1.3B，同一组权重边起草边验证、单次前向完成，最快比自回归解码快 2.1 倍；SWE-bench Verified 61.1%，16 项编程、Agent 与推理榜单平均 49.5%，追平 3 倍大的 Nemotron 3.5 Lightning。注意：成绩均为厂商自测、无第三方复现；扩散解码加速要走 vLLM 专用镜像，Transformers 只能自回归加载。</p>
+    <div class="detail-content"><p class="detail-lead">ZAYA1.5-8B-Diffusion 是 Zyphra 在 12 月 10 日开源的自推测扩散语言模型。它总共有 8.8B 参数，但每次推理只激活 1.3B，同一组权重一边起草一边验证，单次前向就能完成，思路和常见的自回归生成不太一样。</p>
+<p>在速度上，它最快比自回归解码快 2.1 倍。在成绩上，SWE-bench Verified 为 61.1%，16 项编程、Agent 与推理榜单平均 49.5%，追平了 3 倍大的 Nemotron 3.5 Lightning。参数更小但成绩相当，是它值得留意的地方。</p>
 <section class="detail-block detail-highlights">
       <h2>先看这几点</h2>
-      <ul><li>SWE-bench Verified 61.1%，16 项编程、Agent 与推理榜单平均 49.5%，追平 3 倍大的 Nemotron 3.5 Lightning。</li><li>注意：成绩均为厂商自测、无第三方复现；</li><li>归类在「前沿追踪 / 大模型发布」，12-11 早收录。</li><li>原始入口在 huggingface.co，收录时标记为「有效」。</li></ul>
+      <ul><li>8.8B 总参数，每次只激活 1.3B</li><li>同一组权重边起草边验证，单次前向完成</li><li>解码最快比自回归快 2.1 倍</li><li>SWE-bench Verified 61.1%，16 项榜单平均 49.5%</li></ul>
     </section>
-<p>前沿更新最容易被“首发”“最强”“颠覆”带走。这个分类保留发布日期、来源和官方口径，把“已经发生的事实”和“厂商自报的数字”分开写。 这条具体落在「大模型发布」，不是单独的一条链接，而是放回主题脉络里一起看。</p>
-<p>适合开发者、研究者与内容创作者做趋势判断。先看论文、代码和可复现实验，再看二手解读；涉及跑分、价格和可用范围时，回到原始页面核对。</p>
 <section class="detail-block detail-steps">
       <h2>怎么用</h2>
-      <ol><li>01 先看原始论文、仓库或官方博客，不看二手摘要</li><li>02 区分厂商自报、第三方复现与社区反馈</li><li>03 记录发布日期与版本，避免旧闻当新闻</li></ol>
+      <ol><li>到 Hugging Face 模型页查看权重与使用说明</li><li>想体验扩散解码加速，走 vLLM 专用镜像</li><li>只想快速加载试用，可用 Transformers 以自回归方式加载</li><li>跑自己的代码任务做对比，再决定是否采用</li></ol>
     </section>
 <aside class="detail-callout callout-warn">
-      <small>别忽略这一条</small>
-      <p>原站的额度、截止时间、可用地区或授权条款可能随时变化。收录状态只能代表整理时的判断，正式使用前请再核对一次原始页面。</p>
+      <small>注意</small>
+      <p>成绩均为厂商自测，没有第三方复现，引用时要说明这一点。扩散解码的加速需要走 vLLM 专用镜像，用 Transformers 只能以自回归方式加载，拿不到加速效果。</p>
     </aside>
-<p>如果这条和你的项目相关，建议先把它放进「前沿追踪」的待验证清单：先确认原始入口能打开，再用最小成本试一次。需要继续找同类资源时，从详情页右侧的同主题推荐或分类页继续浏览。</p></div>
+<p>扩散式生成的思路和传统写法有个根本区别：自回归模型是一个词一个词往后写，扩散模型则是先起草一个整体，再反复打磨修正。ZAYA1.5 的自推测设计让同一组权重既负责起草又负责验证，单次前向就能完成一轮，这也是它能把解码速度提上去的原因。8.8B 总参数只激活 1.3B 的设计，则让它在推理时的计算开销比同等规模的模型更小。61.1% 的 SWE-bench 成绩与 49.5% 的平均分，说明它在编程任务上的表现已经可以和大得多的模型放在一起比较。适合关注模型推理效率与代码生成的研究者与工程师，也适合想尝试扩散式语言模型的技术读者。如果只是想找一个现成好用的代码模型，先看清两种加载方式的区别再动手，能少走弯路。</p></div>
     <aside class="detail-aside">
       <div class="detail-aside-card">
         <small>收录信息</small>
@@ -90,11 +89,11 @@
       <div class="detail-aside-card">
         <small>同主题继续看</small>
         <div class="detail-related"><a class="detail-related-card" href="/items/i-18pjak6.html">
-    <small>前沿追踪 · AI 资讯与技术周刊</small>
+    <small>前沿追踪 · 大模型发布</small>
     <strong>Meta Universal Brain Model——一个编码器读五种脑记录：113,000 小时脑信号训出的脑科学基础模型，NeuralBench 每种设备都排第一</strong>
     <span>12-11 · 高热度</span>
   </a><a class="detail-related-card" href="/items/i-9wfaqn.html">
-    <small>前沿追踪 · Hugging Face 论文速递</small>
+    <small>前沿追踪 · 大模型发布</small>
     <strong>AlphaFold Kinome——细胞信号的“接线图”来了：预测哪种激酶给蛋白打标签，1.5 亿条预测免费开放</strong>
     <span>12-11 · 高热度</span>
   </a><a class="detail-related-card" href="/items/i-rw8z5u.html">
