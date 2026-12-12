@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="12 月 9 日开放早期体验：JetBrains Air 平台的 Slack Agent，读团队代码、频道与工单学习约定，在 Slack 线程里接活、派给 Junie/Claude Code…">
+<meta name="description" content="JetBrains 把编程 Agent 放进 Slack 线程里接活并开 PR，适合已在用其企业版与 Slack 协作的团队评估。">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="theme-color" content="#0C0B11">
 <link rel="canonical" href="https://creatememori.blog/items/i-1hm6eyy.html">
@@ -16,18 +16,17 @@
 <meta property="og:site_name" content="创忆录 MEMORI">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:title" content="JetBrains Kite——住在 Slack 里的编程 Agent：@一下就从查问题一路做到开 PR｜前端·AI · 创忆录">
-<meta property="og:description" content="12 月 9 日开放早期体验：JetBrains Air 平台的 Slack Agent，读团队代码、频道与工单学习约定，在 Slack 线程里接活、派给 Junie/Claude Code…">
+<meta property="og:description" content="JetBrains 把编程 Agent 放进 Slack 线程里接活并开 PR，适合已在用其企业版与 Slack 协作的团队评估。">
 <meta property="og:url" content="https://creatememori.blog/items/i-1hm6eyy.html">
-<meta property="og:image" content="https://creatememori.blog/og-cover.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="JetBrains Kite——住在 Slack 里的编程 Agent：@一下就从查问题一路做到开 PR 预览图">
+<meta property="og:image" content="https://blog.jetbrains.com/wp-content/uploads/2026/12/kite_team_blog-_cover_share_1.png">
+
+<meta property="og:image:alt" content="JetBrains Kite——住在 Slack 里的编程 Agent：@一下就从查问题一路做到开 PR 的官方预览图">
 <meta property="article:published_time" content="2026-12-12T12:00:00+08:00"><meta property="article:modified_time" content="2026-12-12T12:00:00+08:00">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="JetBrains Kite——住在 Slack 里的编程 Agent：@一下就从查问题一路做到开 PR｜前端·AI · 创忆录">
-<meta name="twitter:description" content="12 月 9 日开放早期体验：JetBrains Air 平台的 Slack Agent，读团队代码、频道与工单学习约定，在 Slack 线程里接活、派给 Junie/Claude Code…">
-<meta name="twitter:image" content="https://creatememori.blog/og-cover.png">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://creatememori.blog/#organization","name":"创忆录 MEMORI","alternateName":"创忆录","url":"https://creatememori.blog/","logo":{"@type":"ImageObject","url":"https://creatememori.blog/logo.png","width":128,"height":128},"sameAs":["https://github.com/creatememori/creatememori.github.io"]},{"@type":"WebSite","@id":"https://creatememori.blog/#website","url":"https://creatememori.blog/","name":"创忆录 MEMORI","alternateName":"创忆录","inLanguage":"zh-CN","potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://creatememori.blog/library.html?q={search_term_string}"},"query-input":"required name=search_term_string"},"publisher":{"@id":"https://creatememori.blog/#organization"}},{"@type":"Article","@id":"https://creatememori.blog/items/i-1hm6eyy.html#article","headline":"JetBrains Kite——住在 Slack 里的编程 Agent：@一下就从查问题一路做到开 PR","description":"12 月 9 日开放早期体验：JetBrains Air 平台的 Slack Agent，读团队代码、频道与工单学习约定，在 Slack 线程里接活、派给 Junie/Claude Code…","datePublished":"2026-12-12T12:00:00+08:00","dateModified":"2026-12-12T12:00:00+08:00","author":{"@id":"https://creatememori.blog/#organization"},"publisher":{"@id":"https://creatememori.blog/#organization"},"image":"https://creatememori.blog/og-cover.png","mainEntityOfPage":"https://creatememori.blog/items/i-1hm6eyy.html","articleSection":"前端·AI","keywords":["前端·AI","AI 编程助手","高"],"isPartOf":{"@id":"https://creatememori.blog/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://creatememori.blog/"},{"@type":"ListItem","position":2,"name":"资源库","item":"https://creatememori.blog/library.html"},{"@type":"ListItem","position":3,"name":"前端·AI","item":"https://creatememori.blog/c/frontend-ai.html"},{"@type":"ListItem","position":4,"name":"JetBrains Kite——住在 Slack 里的编程 Agent：@一下就从查问题一路做到开 PR","item":"https://creatememori.blog/items/i-1hm6eyy.html"}]}]}</script>
+<meta name="twitter:description" content="JetBrains 把编程 Agent 放进 Slack 线程里接活并开 PR，适合已在用其企业版与 Slack 协作的团队评估。">
+<meta name="twitter:image" content="https://blog.jetbrains.com/wp-content/uploads/2026/12/kite_team_blog-_cover_share_1.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://creatememori.blog/#organization","name":"创忆录 MEMORI","alternateName":"创忆录","url":"https://creatememori.blog/","logo":{"@type":"ImageObject","url":"https://creatememori.blog/logo.png","width":128,"height":128},"sameAs":["https://github.com/creatememori/creatememori.github.io"]},{"@type":"WebSite","@id":"https://creatememori.blog/#website","url":"https://creatememori.blog/","name":"创忆录 MEMORI","alternateName":"创忆录","inLanguage":"zh-CN","potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://creatememori.blog/library.html?q={search_term_string}"},"query-input":"required name=search_term_string"},"publisher":{"@id":"https://creatememori.blog/#organization"}},{"@type":"Article","@id":"https://creatememori.blog/items/i-1hm6eyy.html#article","headline":"JetBrains Kite——住在 Slack 里的编程 Agent：@一下就从查问题一路做到开 PR","description":"JetBrains 把编程 Agent 放进 Slack 线程里接活并开 PR，适合已在用其企业版与 Slack 协作的团队评估。","datePublished":"2026-12-12T12:00:00+08:00","dateModified":"2026-12-12T12:00:00+08:00","author":{"@id":"https://creatememori.blog/#organization"},"publisher":{"@id":"https://creatememori.blog/#organization"},"image":"https://blog.jetbrains.com/wp-content/uploads/2026/12/kite_team_blog-_cover_share_1.png","mainEntityOfPage":"https://creatememori.blog/items/i-1hm6eyy.html","articleSection":"前端·AI","keywords":["前端·AI","AI 编程助手","高"],"isPartOf":{"@id":"https://creatememori.blog/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://creatememori.blog/"},{"@type":"ListItem","position":2,"name":"资源库","item":"https://creatememori.blog/library.html"},{"@type":"ListItem","position":3,"name":"前端·AI","item":"https://creatememori.blog/c/frontend-ai.html"},{"@type":"ListItem","position":4,"name":"JetBrains Kite——住在 Slack 里的编程 Agent：@一下就从查问题一路做到开 PR","item":"https://creatememori.blog/items/i-1hm6eyy.html"}]}]}</script>
 </head>
 <body style="--accent:#2F8F83">
 <a class="skip-link" href="#main">跳到正文</a>
@@ -51,7 +50,7 @@
   <header class="detail-hero">
     <div class="detail-kicker"><a href="/c/frontend-ai.html">前端·AI</a><span>AI 编程助手</span><em>MEMORI DETAIL / 026</em></div>
     <h1>JetBrains Kite——住在 Slack 里的编程 Agent：@一下就从查问题一路做到开 PR</h1>
-    <p class="detail-summary">12 月 9 日开放早期体验：JetBrains Air 平台的 Slack Agent，读团队代码、频道与工单学习约定，在 Slack 线程里接活、派给 Junie/Claude Code…</p>
+    <p class="detail-summary">JetBrains 把编程 Agent 放进 Slack 线程里接活并开 PR，适合已在用其企业版与 Slack 协作的团队评估。</p>
     <div class="detail-meta">
       <span class="status status-ok">有效</span>
       <span>12-12 · 中午</span>
@@ -60,24 +59,26 @@
       <a href="https://blog.jetbrains.com/air/2026/12/air-kite-agent/" target="_blank" rel="noopener noreferrer">原始来源 ↗</a>
     </div>
   </header>
-  <div class="detail-art" aria-hidden="true"><span>前端·AI</span><b>AI 编程助手</b><small>ARCHIVE / 026</small></div>
+  <figure class="detail-cover">
+  <img src="https://blog.jetbrains.com/wp-content/uploads/2026/12/kite_team_blog-_cover_share_1.png" alt="JetBrains Kite——住在 Slack 里的编程 Agent：@一下就从查问题一路做到开 PR 的官方预览图" loading="eager" fetchpriority="high" decoding="async" referrerpolicy="no-referrer">
+  <figcaption><span>blog.jetbrains.com</span></figcaption>
+</figure>
   <div class="detail-columns">
-    <div class="detail-content"><p class="detail-lead">12 月 9 日开放早期体验：JetBrains Air 平台的 Slack Agent，读团队代码、频道与工单学习约定，在 Slack 线程里接活、派给 Junie/Claude Code/Codex 干活并开 PR；官方称其自身仓库五分之一的已合并 PR 由 Kite 独立完成，已在内部 500 多个频道使用。注意：仅面向 JetBrains 企业客户早期体验，用量按 JetBrains AI credits 计费（1 credit=1 美元），非免费。</p>
+    <div class="detail-content"><p class="detail-lead">Kite 是 JetBrains Air 平台推出的 Slack 编程 Agent，十二月九日开放早期体验。它的工作方式是住在团队的 Slack 里：读取团队代码、频道讨论和工单，学习大家的约定，然后在 Slack 线程里接活，把具体执行派给 Junie、Claude Code 或 Codex 等工具，最后开出 PR。官方称其自身仓库五分之一的已合并 PR 由 Kite 独立完成，内部已在五百多个频道使用。</p>
 <section class="detail-block detail-highlights">
       <h2>先看这几点</h2>
-      <ul><li>官方称其自身仓库五分之一的已合并 PR 由 Kite 独立完成，已在内部 500 多个频道使用。</li><li>注意：仅面向 JetBrains 企业客户早期体验，用量按 JetBrains AI credits 计费（1 credit=1 美元），非免费</li><li>归类在「前端·AI / AI 编程助手」，12-12 中午收录。</li><li>原始入口在 blog.jetbrains.com，收录时标记为「有效」。</li></ul>
+      <ul><li>在 Slack 线程里接活，从查问题一路做到开 PR</li><li>读代码、频道与工单，学习团队已有约定</li><li>可派活给 Junie、Claude Code、Codex 等执行工具</li><li>官方称自家仓库五分之一已合并 PR 由其独立完成</li></ul>
     </section>
-<p>前端和 AI 的交叉已经不只是在编辑器里补全一行代码。这个分类关注 Agent 如何接进构建、测试、预览和部署，也关注框架、运行时与浏览器能力的新变化。 这条具体落在「AI 编程助手」，不是单独的一条链接，而是放回主题脉络里一起看。</p>
-<p>适合前端工程师、独立开发者和技术负责人。先判断它解决的是哪一段流程，再看维护成本、团队迁移代价和失败回滚；演示很顺，不等于生产可用。</p>
+<p>它值得看，是因为把派活入口放到了团队本来就在讨论的地方：不用切工具、在线程里 @ 一下就能启动，过程和结果也回到线程，天然适合异步协作。适合已经使用 JetBrains 企业版、又以 Slack 为沟通中心的研发团队，用来处理边界清楚的小任务和常规改动。官方内部的使用规模也说明这不是纯演示，而是真在自家流程里跑。</p>
 <section class="detail-block detail-steps">
       <h2>怎么用</h2>
-      <ol><li>01 先定位它改变的是开发、构建、测试还是部署</li><li>02 看维护者、Issue 活跃度与最小可复现示例</li><li>03 生产接入前准备回滚、权限与成本边界</li></ol>
+      <ol><li>先确认团队是否具备 JetBrains 企业客户资格</li><li>申请早期体验后，把 Kite 加入试点频道</li><li>从边界清楚的小任务开始，在线程里 @ 它派活</li><li>审查它开出的 PR，逐步摸清适合交给它的任务类型</li></ol>
     </section>
 <aside class="detail-callout callout-warn">
-      <small>别忽略这一条</small>
-      <p>原站的额度、截止时间、可用地区或授权条款可能随时变化。收录状态只能代表整理时的判断，正式使用前请再核对一次原始页面。</p>
+      <small>有什么坑</small>
+      <p>门槛和费用要看清：目前仅面向 JetBrains 企业客户早期体验，普通个人用户用不上；用量按 JetBrains AI credits 计费，一 credit 等于一美元，并非免费。官方的 PR 占比是其内部数据，换到自己团队的效果要实测，别直接按这个比例做人力规划。</p>
     </aside>
-<p>如果这条和你的项目相关，建议先把它放进「前端·AI」的待验证清单：先确认原始入口能打开，再用最小成本试一次。需要继续找同类资源时，从详情页右侧的同主题推荐或分类页继续浏览。</p></div>
+<p>建议有资格的团队先小范围试点，统计它完成任务的成功率和实际花费，再决定是否推广。没有企业版的读者先收藏观察即可，等它扩大开放或公布更明确的定价再说。从团队管理角度看，线程里派活还有一个好处：任务背景、讨论过程和最终 PR 都能互相追溯，新人接手时不用四处打听。试点期间建议固定记录每类任务的耗时与返工次数，用真实数据判断它到底适合承接哪些工作。</p></div>
     <aside class="detail-aside">
       <div class="detail-aside-card">
         <small>收录信息</small>

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="12 月 9 日发布稳定版：一个 Agents 窗口会话可跨多个本地文件夹与 Git 仓库（实验性），本地 Copilot 会话在编辑器重启后自动恢复；">
+<meta name="description" content="VS Code 稳定版让一个 Agent 会话跨多个本地仓库，还能扫码在手机上续看，适合同时维护多个项目的人。">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="theme-color" content="#0C0B11">
 <link rel="canonical" href="https://creatememori.blog/items/i-l7yhkv.html">
@@ -16,18 +16,17 @@
 <meta property="og:site_name" content="创忆录 MEMORI">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:title" content="VS Code 1.150——一个 Agent 会话跨多个仓库，还能扫码在手机上接着看｜前端·AI · 创忆录">
-<meta property="og:description" content="12 月 9 日发布稳定版：一个 Agents 窗口会话可跨多个本地文件夹与 Git 仓库（实验性），本地 Copilot 会话在编辑器重启后自动恢复；">
+<meta property="og:description" content="VS Code 稳定版让一个 Agent 会话跨多个本地仓库，还能扫码在手机上续看，适合同时维护多个项目的人。">
 <meta property="og:url" content="https://creatememori.blog/items/i-l7yhkv.html">
-<meta property="og:image" content="https://creatememori.blog/og-cover.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="VS Code 1.150——一个 Agent 会话跨多个仓库，还能扫码在手机上接着看 预览图">
+<meta property="og:image" content="https://code.visualstudio.com/assets/updates/1_150/release-highlights.webp">
+
+<meta property="og:image:alt" content="VS Code 1.150——一个 Agent 会话跨多个仓库，还能扫码在手机上接着看 的官方预览图">
 <meta property="article:published_time" content="2026-12-12T12:00:00+08:00"><meta property="article:modified_time" content="2026-12-12T12:00:00+08:00">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="VS Code 1.150——一个 Agent 会话跨多个仓库，还能扫码在手机上接着看｜前端·AI · 创忆录">
-<meta name="twitter:description" content="12 月 9 日发布稳定版：一个 Agents 窗口会话可跨多个本地文件夹与 Git 仓库（实验性），本地 Copilot 会话在编辑器重启后自动恢复；">
-<meta name="twitter:image" content="https://creatememori.blog/og-cover.png">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://creatememori.blog/#organization","name":"创忆录 MEMORI","alternateName":"创忆录","url":"https://creatememori.blog/","logo":{"@type":"ImageObject","url":"https://creatememori.blog/logo.png","width":128,"height":128},"sameAs":["https://github.com/creatememori/creatememori.github.io"]},{"@type":"WebSite","@id":"https://creatememori.blog/#website","url":"https://creatememori.blog/","name":"创忆录 MEMORI","alternateName":"创忆录","inLanguage":"zh-CN","potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://creatememori.blog/library.html?q={search_term_string}"},"query-input":"required name=search_term_string"},"publisher":{"@id":"https://creatememori.blog/#organization"}},{"@type":"Article","@id":"https://creatememori.blog/items/i-l7yhkv.html#article","headline":"VS Code 1.150——一个 Agent 会话跨多个仓库，还能扫码在手机上接着看","description":"12 月 9 日发布稳定版：一个 Agents 窗口会话可跨多个本地文件夹与 Git 仓库（实验性），本地 Copilot 会话在编辑器重启后自动恢复；","datePublished":"2026-12-12T12:00:00+08:00","dateModified":"2026-12-12T12:00:00+08:00","author":{"@id":"https://creatememori.blog/#organization"},"publisher":{"@id":"https://creatememori.blog/#organization"},"image":"https://creatememori.blog/og-cover.png","mainEntityOfPage":"https://creatememori.blog/items/i-l7yhkv.html","articleSection":"前端·AI","keywords":["前端·AI","工具与框架动态","高"],"isPartOf":{"@id":"https://creatememori.blog/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://creatememori.blog/"},{"@type":"ListItem","position":2,"name":"资源库","item":"https://creatememori.blog/library.html"},{"@type":"ListItem","position":3,"name":"前端·AI","item":"https://creatememori.blog/c/frontend-ai.html"},{"@type":"ListItem","position":4,"name":"VS Code 1.150——一个 Agent 会话跨多个仓库，还能扫码在手机上接着看","item":"https://creatememori.blog/items/i-l7yhkv.html"}]}]}</script>
+<meta name="twitter:description" content="VS Code 稳定版让一个 Agent 会话跨多个本地仓库，还能扫码在手机上续看，适合同时维护多个项目的人。">
+<meta name="twitter:image" content="https://code.visualstudio.com/assets/updates/1_150/release-highlights.webp">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://creatememori.blog/#organization","name":"创忆录 MEMORI","alternateName":"创忆录","url":"https://creatememori.blog/","logo":{"@type":"ImageObject","url":"https://creatememori.blog/logo.png","width":128,"height":128},"sameAs":["https://github.com/creatememori/creatememori.github.io"]},{"@type":"WebSite","@id":"https://creatememori.blog/#website","url":"https://creatememori.blog/","name":"创忆录 MEMORI","alternateName":"创忆录","inLanguage":"zh-CN","potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://creatememori.blog/library.html?q={search_term_string}"},"query-input":"required name=search_term_string"},"publisher":{"@id":"https://creatememori.blog/#organization"}},{"@type":"Article","@id":"https://creatememori.blog/items/i-l7yhkv.html#article","headline":"VS Code 1.150——一个 Agent 会话跨多个仓库，还能扫码在手机上接着看","description":"VS Code 稳定版让一个 Agent 会话跨多个本地仓库，还能扫码在手机上续看，适合同时维护多个项目的人。","datePublished":"2026-12-12T12:00:00+08:00","dateModified":"2026-12-12T12:00:00+08:00","author":{"@id":"https://creatememori.blog/#organization"},"publisher":{"@id":"https://creatememori.blog/#organization"},"image":"https://code.visualstudio.com/assets/updates/1_150/release-highlights.webp","mainEntityOfPage":"https://creatememori.blog/items/i-l7yhkv.html","articleSection":"前端·AI","keywords":["前端·AI","工具与框架动态","高"],"isPartOf":{"@id":"https://creatememori.blog/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://creatememori.blog/"},{"@type":"ListItem","position":2,"name":"资源库","item":"https://creatememori.blog/library.html"},{"@type":"ListItem","position":3,"name":"前端·AI","item":"https://creatememori.blog/c/frontend-ai.html"},{"@type":"ListItem","position":4,"name":"VS Code 1.150——一个 Agent 会话跨多个仓库，还能扫码在手机上接着看","item":"https://creatememori.blog/items/i-l7yhkv.html"}]}]}</script>
 </head>
 <body style="--accent:#2F8F83">
 <a class="skip-link" href="#main">跳到正文</a>
@@ -51,7 +50,7 @@
   <header class="detail-hero">
     <div class="detail-kicker"><a href="/c/frontend-ai.html">前端·AI</a><span>工具与框架动态</span><em>MEMORI DETAIL / 025</em></div>
     <h1>VS Code 1.150——一个 Agent 会话跨多个仓库，还能扫码在手机上接着看</h1>
-    <p class="detail-summary">12 月 9 日发布稳定版：一个 Agents 窗口会话可跨多个本地文件夹与 Git 仓库（实验性），本地 Copilot 会话在编辑器重启后自动恢复；</p>
+    <p class="detail-summary">VS Code 稳定版让一个 Agent 会话跨多个本地仓库，还能扫码在手机上续看，适合同时维护多个项目的人。</p>
     <div class="detail-meta">
       <span class="status status-ok">有效</span>
       <span>12-12 · 中午</span>
@@ -60,24 +59,26 @@
       <a href="https://code.visualstudio.com/updates/v1_150" target="_blank" rel="noopener noreferrer">原始来源 ↗</a>
     </div>
   </header>
-  <div class="detail-art" aria-hidden="true"><span>前端·AI</span><b>工具与框架动态</b><small>ARCHIVE / 025</small></div>
+  <figure class="detail-cover">
+  <img src="https://code.visualstudio.com/assets/updates/1_150/release-highlights.webp" alt="VS Code 1.150——一个 Agent 会话跨多个仓库，还能扫码在手机上接着看 的官方预览图" loading="eager" fetchpriority="high" decoding="async" referrerpolicy="no-referrer">
+  <figcaption><span>code.visualstudio.com</span></figcaption>
+</figure>
   <div class="detail-columns">
-    <div class="detail-content"><p class="detail-lead">12 月 9 日发布稳定版：一个 Agents 窗口会话可跨多个本地文件夹与 Git 仓库（实验性），本地 Copilot 会话在编辑器重启后自动恢复；还能在浏览器或 GitHub Mobile 里继续会话、自带模型 Key 与模型路由器可带到远程 Agent 主机，调试会话上下文可直接挂到聊天里让 Agent 诊断。注意：多根工作区仅限本地会话，远程/Dev Container/云会话不支持；多项新功能仍为实验性。</p>
+    <div class="detail-content"><p class="detail-lead">VS Code 1.150 于十二月九日发布稳定版，这次的重点是让 Agent 干活的范围变大：一个 Agents 窗口会话可以跨多个本地文件夹与 Git 仓库，改动涉及几个项目时不用在窗口之间来回切换。本地 Copilot 会话在编辑器重启后会自动恢复，不怕关掉重开丢上下文。会话还能在浏览器或 GitHub Mobile 里继续，相当于扫码就能在手机上接着看进度。</p>
 <section class="detail-block detail-highlights">
       <h2>先看这几点</h2>
-      <ul><li>还能在浏览器或 GitHub Mobile 里继续会话、自带模型 Key 与模型路由器可带到远程 Agent 主机，调试会话上下文可直接挂到聊天里让 Agent 诊断。</li><li>注意：多根工作区仅限本地会话，远程/Dev Container/云会话不支持；</li><li>归类在「前端·AI / 工具与框架动态」，12-12 中午收录。</li><li>原始入口在 code.visualstudio.com，收录时标记为「有效」。</li></ul>
+      <ul><li>一个 Agent 会话跨多个本地文件夹与 Git 仓库</li><li>本地 Copilot 会话在编辑器重启后自动恢复</li><li>可在浏览器或 GitHub Mobile 里继续会话</li><li>自带模型 Key 与模型路由器可带到远程 Agent 主机</li></ul>
     </section>
-<p>前端和 AI 的交叉已经不只是在编辑器里补全一行代码。这个分类关注 Agent 如何接进构建、测试、预览和部署，也关注框架、运行时与浏览器能力的新变化。 这条具体落在「工具与框架动态」，不是单独的一条链接，而是放回主题脉络里一起看。</p>
-<p>适合前端工程师、独立开发者和技术负责人。先判断它解决的是哪一段流程，再看维护成本、团队迁移代价和失败回滚；演示很顺，不等于生产可用。</p>
+<p>它值得看，是因为多仓库协作是很多开发者的日常：前端、后端、共享库分开存放，Agent 却只能盯着一个仓库时很容易顾此失彼。适合同时维护多个本地项目、想让 Agent 理解跨仓库关系的人；调试会话上下文能直接挂到聊天里让 Agent 诊断，也省去手动复制报错的步骤。手机上续看则方便离开工位时跟进长任务。</p>
 <section class="detail-block detail-steps">
       <h2>怎么用</h2>
-      <ol><li>01 先定位它改变的是开发、构建、测试还是部署</li><li>02 看维护者、Issue 活跃度与最小可复现示例</li><li>03 生产接入前准备回滚、权限与成本边界</li></ol>
+      <ol><li>升级到 1.150 稳定版，先确认现有扩展兼容</li><li>把相关的多个本地文件夹加入同一工作区</li><li>在 Agents 窗口发起跨仓库任务，观察改动范围</li><li>重启编辑器验证会话恢复，再试手机端续看</li></ol>
     </section>
 <aside class="detail-callout callout-warn">
-      <small>别忽略这一条</small>
-      <p>原站的额度、截止时间、可用地区或授权条款可能随时变化。收录状态只能代表整理时的判断，正式使用前请再核对一次原始页面。</p>
+      <small>有什么坑</small>
+      <p>坑在适用范围：多根工作区仅限本地会话，远程、Dev Container 和云会话都不支持，习惯远程开发的人暂时用不上这一项。而且多项新功能仍是实验性，行为和界面后续可能调整，重要项目里使用前先在小任务上验证，别一上来就让它跨仓库大改。</p>
     </aside>
-<p>如果这条和你的项目相关，建议先把它放进「前端·AI」的待验证清单：先确认原始入口能打开，再用最小成本试一次。需要继续找同类资源时，从详情页右侧的同主题推荐或分类页继续浏览。</p></div>
+<p>建议先拿一个低风险的跨仓库小任务试水，确认 Agent 的理解和改动边界符合预期，再逐步放大使用范围。实验性功能尝鲜可以，但要保留随时手动接管的习惯。对经常在多个仓库之间修同一个问题的人，这次更新的方向很对：上下文不再被单个仓库切碎，排查和改动都能放在一条会话里完成。升级后先观察扩展与工作区配置是否正常，再把跨仓库任务纳入日常，稳妥比抢先更重要。</p></div>
     <aside class="detail-aside">
       <div class="detail-aside-card">
         <small>收录信息</small>

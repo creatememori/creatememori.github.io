@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="12 月 11 日发布：免费开源（MIT、零依赖）的本地 CLI，把 Claude Code、Codex、Antigravity、OpenCode（本地模型也可）组队：领队拆任务分派、写代码…">
+<meta name="description" content="把几家编程智能体编成一支队伍分工协作，写代码和审代码由不同模型把关，减少人工搬运上下文的麻烦。">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="theme-color" content="#0C0B11">
 <link rel="canonical" href="https://creatememori.blog/items/i-mva1el.html">
@@ -16,18 +16,17 @@
 <meta property="og:site_name" content="创忆录 MEMORI">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:title" content="headagent——Claude 写、Codex 审不用再当剪贴板：一个领队带多个编程 Agent 组队干活｜AI 实战 · 创忆录">
-<meta property="og:description" content="12 月 11 日发布：免费开源（MIT、零依赖）的本地 CLI，把 Claude Code、Codex、Antigravity、OpenCode（本地模型也可）组队：领队拆任务分派、写代码…">
+<meta property="og:description" content="把几家编程智能体编成一支队伍分工协作，写代码和审代码由不同模型把关，减少人工搬运上下文的麻烦。">
 <meta property="og:url" content="https://creatememori.blog/items/i-mva1el.html">
-<meta property="og:image" content="https://creatememori.blog/og-cover.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="headagent——Claude 写、Codex 审不用再当剪贴板：一个领队带多个编程 Agent 组队干活 预览图">
+<meta property="og:image" content="https://repository-images.githubusercontent.com/1489304200/7ad734f2-1277-4971-b191-78a23dc92724">
+
+<meta property="og:image:alt" content="headagent——Claude 写、Codex 审不用再当剪贴板：一个领队带多个编程 Agent 组队干活 的官方预览图">
 <meta property="article:published_time" content="2026-12-12T12:00:00+08:00"><meta property="article:modified_time" content="2026-12-12T12:00:00+08:00">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="headagent——Claude 写、Codex 审不用再当剪贴板：一个领队带多个编程 Agent 组队干活｜AI 实战 · 创忆录">
-<meta name="twitter:description" content="12 月 11 日发布：免费开源（MIT、零依赖）的本地 CLI，把 Claude Code、Codex、Antigravity、OpenCode（本地模型也可）组队：领队拆任务分派、写代码…">
-<meta name="twitter:image" content="https://creatememori.blog/og-cover.png">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://creatememori.blog/#organization","name":"创忆录 MEMORI","alternateName":"创忆录","url":"https://creatememori.blog/","logo":{"@type":"ImageObject","url":"https://creatememori.blog/logo.png","width":128,"height":128},"sameAs":["https://github.com/creatememori/creatememori.github.io"]},{"@type":"WebSite","@id":"https://creatememori.blog/#website","url":"https://creatememori.blog/","name":"创忆录 MEMORI","alternateName":"创忆录","inLanguage":"zh-CN","potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://creatememori.blog/library.html?q={search_term_string}"},"query-input":"required name=search_term_string"},"publisher":{"@id":"https://creatememori.blog/#organization"}},{"@type":"Article","@id":"https://creatememori.blog/items/i-mva1el.html#article","headline":"headagent——Claude 写、Codex 审不用再当剪贴板：一个领队带多个编程 Agent 组队干活","description":"12 月 11 日发布：免费开源（MIT、零依赖）的本地 CLI，把 Claude Code、Codex、Antigravity、OpenCode（本地模型也可）组队：领队拆任务分派、写代码…","datePublished":"2026-12-12T12:00:00+08:00","dateModified":"2026-12-12T12:00:00+08:00","author":{"@id":"https://creatememori.blog/#organization"},"publisher":{"@id":"https://creatememori.blog/#organization"},"image":"https://creatememori.blog/og-cover.png","mainEntityOfPage":"https://creatememori.blog/items/i-mva1el.html","articleSection":"AI 实战","keywords":["AI 实战","AI 编程助手","高"],"isPartOf":{"@id":"https://creatememori.blog/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://creatememori.blog/"},{"@type":"ListItem","position":2,"name":"资源库","item":"https://creatememori.blog/library.html"},{"@type":"ListItem","position":3,"name":"AI 实战","item":"https://creatememori.blog/c/ai-workflows.html"},{"@type":"ListItem","position":4,"name":"headagent——Claude 写、Codex 审不用再当剪贴板：一个领队带多个编程 Agent 组队干活","item":"https://creatememori.blog/items/i-mva1el.html"}]}]}</script>
+<meta name="twitter:description" content="把几家编程智能体编成一支队伍分工协作，写代码和审代码由不同模型把关，减少人工搬运上下文的麻烦。">
+<meta name="twitter:image" content="https://repository-images.githubusercontent.com/1489304200/7ad734f2-1277-4971-b191-78a23dc92724">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://creatememori.blog/#organization","name":"创忆录 MEMORI","alternateName":"创忆录","url":"https://creatememori.blog/","logo":{"@type":"ImageObject","url":"https://creatememori.blog/logo.png","width":128,"height":128},"sameAs":["https://github.com/creatememori/creatememori.github.io"]},{"@type":"WebSite","@id":"https://creatememori.blog/#website","url":"https://creatememori.blog/","name":"创忆录 MEMORI","alternateName":"创忆录","inLanguage":"zh-CN","potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://creatememori.blog/library.html?q={search_term_string}"},"query-input":"required name=search_term_string"},"publisher":{"@id":"https://creatememori.blog/#organization"}},{"@type":"Article","@id":"https://creatememori.blog/items/i-mva1el.html#article","headline":"headagent——Claude 写、Codex 审不用再当剪贴板：一个领队带多个编程 Agent 组队干活","description":"把几家编程智能体编成一支队伍分工协作，写代码和审代码由不同模型把关，减少人工搬运上下文的麻烦。","datePublished":"2026-12-12T12:00:00+08:00","dateModified":"2026-12-12T12:00:00+08:00","author":{"@id":"https://creatememori.blog/#organization"},"publisher":{"@id":"https://creatememori.blog/#organization"},"image":"https://repository-images.githubusercontent.com/1489304200/7ad734f2-1277-4971-b191-78a23dc92724","mainEntityOfPage":"https://creatememori.blog/items/i-mva1el.html","articleSection":"AI 实战","keywords":["AI 实战","AI 编程助手","高"],"isPartOf":{"@id":"https://creatememori.blog/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://creatememori.blog/"},{"@type":"ListItem","position":2,"name":"资源库","item":"https://creatememori.blog/library.html"},{"@type":"ListItem","position":3,"name":"AI 实战","item":"https://creatememori.blog/c/ai-workflows.html"},{"@type":"ListItem","position":4,"name":"headagent——Claude 写、Codex 审不用再当剪贴板：一个领队带多个编程 Agent 组队干活","item":"https://creatememori.blog/items/i-mva1el.html"}]}]}</script>
 </head>
 <body style="--accent:#6B5BD6">
 <a class="skip-link" href="#main">跳到正文</a>
@@ -51,7 +50,7 @@
   <header class="detail-hero">
     <div class="detail-kicker"><a href="/c/ai-workflows.html">AI 实战</a><span>AI 编程助手</span><em>MEMORI DETAIL / 035</em></div>
     <h1>headagent——Claude 写、Codex 审不用再当剪贴板：一个领队带多个编程 Agent 组队干活</h1>
-    <p class="detail-summary">12 月 11 日发布：免费开源（MIT、零依赖）的本地 CLI，把 Claude Code、Codex、Antigravity、OpenCode（本地模型也可）组队：领队拆任务分派、写代码…</p>
+    <p class="detail-summary">把几家编程智能体编成一支队伍分工协作，写代码和审代码由不同模型把关，减少人工搬运上下文的麻烦。</p>
     <div class="detail-meta">
       <span class="status status-ok">有效</span>
       <span>12-12 · 中午</span>
@@ -60,24 +59,26 @@
       <a href="https://github.com/furkanyesildag/headagent" target="_blank" rel="noopener noreferrer">原始来源 ↗</a>
     </div>
   </header>
-  <div class="detail-art" aria-hidden="true"><span>AI 实战</span><b>AI 编程助手</b><small>ARCHIVE / 035</small></div>
+  <figure class="detail-cover">
+  <img src="https://repository-images.githubusercontent.com/1489304200/7ad734f2-1277-4971-b191-78a23dc92724" alt="headagent——Claude 写、Codex 审不用再当剪贴板：一个领队带多个编程 Agent 组队干活 的官方预览图" loading="eager" fetchpriority="high" decoding="async" referrerpolicy="no-referrer">
+  <figcaption><span>github.com</span></figcaption>
+</figure>
   <div class="detail-columns">
-    <div class="detail-content"><p class="detail-lead">12 月 11 日发布：免费开源（MIT、零依赖）的本地 CLI，把 Claude Code、Codex、Antigravity、OpenCode（本地模型也可）组队：领队拆任务分派、写代码的各占独立 git worktree 并行干、另一家厂商的模型当审计员复核；relay 命令自动跑「写→审→修」循环，规则只写一份 .headagent/ 再渲染成各 Agent 的 CLAUDE.md/AGENTS.md 等格式，也带 MCP server。注意：免费开源、本机运行、用你自己已登录的 CLI、无需 API Key，模型用量按各自账号计；项目很新（12 月 9 日建仓），Codex 会话格式未公开、交接解析可能随其改版降级；可先 npx headagent team --demo 模拟试玩、不耗 token。</p>
+    <div class="detail-content"><p class="detail-lead">headagent 是 12 月 11 日发布的免费开源本地命令行工具，MIT 协议、零依赖。它解决的痛点很真实：很多人同时用 Claude Code、Codex 等多个编程智能体，却只能自己在窗口之间复制粘贴、当传话筒。headagent 的做法是设一个领队来拆任务和分派，让写代码的智能体各占一个独立的 git worktree 并行干活，再请另一家厂商的模型当审计员复核，整个过程在本机运行。</p>
 <section class="detail-block detail-highlights">
       <h2>先看这几点</h2>
-      <ul><li>relay 命令自动跑「写→审→修」循环，规则只写一份 .headagent/ 再渲染成各 Agent 的 CLAUDE.md/AGENTS.md 等格式，也带 MCP server。</li><li>注意：免费开源、本机运行、用你自己已登录的 CLI、无需 API Key，模型用量按各自账号计；</li><li>归类在「AI 实战 / AI 编程助手」，12-12 中午收录。</li><li>原始入口在 github.com，收录时标记为「有效」。</li></ul>
+      <ul><li>支持 Claude Code、Codex、Antigravity、OpenCode 等，本地模型也可参与。</li><li>领队拆任务，写代码的各占独立 git worktree 并行推进。</li><li>relay 命令自动跑完写、审、修的循环，审计由异厂商模型担任。</li><li>规则只写一份在 .headagent 目录，再渲染成各智能体的规则文件。</li></ul>
     </section>
-<p>这里收的是能动手的 AI：模型、API、Agent 框架、自动化工作流、提示词方法和本地部署方案。每一条尽量保留运行条件、额度、依赖和失败边界。 这条具体落在「AI 编程助手」，不是单独的一条链接，而是放回主题脉络里一起看。</p>
-<p>适合独立开发者、内容创作者与小团队。先做最小验证，再谈规模化；涉及数据、隐私和付费调用时，先算清成本与权限，别让一次演示变成长期账单。</p>
+<p>它适合已经在重度使用多个编程智能体、且项目规模大到需要并行分工的开发者。异厂商审计这个设计尤其有意思：让写代码的模型自己审自己，容易放过自己的盲区，换一家模型复核，挑错的概率更高。它还带 MCP server，规则文件统一维护也省了在 CLAUDE.md、AGENTS.md 之间来回同步的功夫。只用单个智能体、任务也不复杂的用户，则没必要引入这层编排。</p>
 <section class="detail-block detail-steps">
       <h2>怎么用</h2>
-      <ol><li>01 先用最小任务验证输入、输出和失败情况</li><li>02 核对额度、速率限制、数据去向与商用条款</li><li>03 把提示词、模型版本和依赖固定下来再复用</li></ol>
+      <ol><li>先运行 npx headagent team --demo 模拟试玩，不消耗任何 token。</li><li>确认本机已登录要用的各家 CLI，工具直接复用现有登录状态。</li><li>在 .headagent 目录写好统一规则，让它渲染成各格式文件。</li><li>用 relay 跑写、审、修循环，观察分派与审计是否符合预期。</li></ol>
     </section>
 <aside class="detail-callout callout-warn">
-      <small>别忽略这一条</small>
-      <p>原站的额度、截止时间、可用地区或授权条款可能随时变化。收录状态只能代表整理时的判断，正式使用前请再核对一次原始页面。</p>
+      <small>新项目，先小范围试</small>
+      <p>它免费开源、本机运行、用你自己已登录的 CLI，无需 API Key，但模型用量仍按各账号计费。项目 12 月 9 日才建仓，非常新；Codex 会话格式未公开，交接解析可能随其改版而降级。建议先在非关键项目上试，别一上来就托付核心仓库。</p>
     </aside>
-<p>如果这条和你的项目相关，建议先把它放进「AI 实战」的待验证清单：先确认原始入口能打开，再用最小成本试一次。需要继续找同类资源时，从详情页右侧的同主题推荐或分类页继续浏览。</p></div>
+<p>多智能体协作是正在成形的方向，headagent 提供了一个轻量、可本地掌控的试验场。先用演示模式摸清它的分工逻辑，再决定要不要把真实项目交进去，试错成本很低。等它在小项目里跑顺了，再逐步把更复杂的并行任务交过去，节奏会稳妥得多。</p></div>
     <aside class="detail-aside">
       <div class="detail-aside-card">
         <small>收录信息</small>
