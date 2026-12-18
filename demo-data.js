@@ -262,9 +262,9 @@ window.MEMORI_DEMO = {
     ],
     "statusCounts": {
       "有效": 2777,
-      "已过期": 58,
-      "即将过期": 5,
+      "已过期": 60,
       "未核实": 10,
+      "即将过期": 3,
       "地区限定": 1
     },
     "demoCount": 96,
@@ -465,7 +465,7 @@ window.MEMORI_DEMO = {
       "desc": "激活码 m-swifdoo-xmas26，在 SwifDoo PDF 内登录后 Help > Activate License 激活，Pro 免费 6 个月，6 个月后回免费版、非永久。注意：12 月 1-21 日每天解锁一款伙伴软件（多为终身授权），全部须在 2026-12-28 前领取。",
       "url": "https://techno360.in/swifdoo-pdf-christmas-2026-giveaway/",
       "deadline": "2026-12-28",
-      "deadlineDays": 11,
+      "deadlineDays": 10,
       "detail": "/items/i-8oh0m5.html"
     },
     {
@@ -510,7 +510,7 @@ window.MEMORI_DEMO = {
       "desc": "建议标题「圣诞白嫖包：PDF Pro 半年加 21 款伙伴软件，12 月 28 日前领」；用兑换码 m-swifdoo-xmas26 领取 Pro 6 个月，另有 21 款伙伴软件，12-28 前领取；注意这是 6 个月限时赠送、不是永久免费，拍时把到期口径讲清。",
       "url": "https://techno360.in/swifdoo-pdf-christmas-2026-giveaway/",
       "deadline": "2026-12-28",
-      "deadlineDays": 11,
+      "deadlineDays": 10,
       "detail": "/items/i-u4tpbb.html"
     },
     {
@@ -825,7 +825,7 @@ window.MEMORI_DEMO = {
       "desc": "Techland 35 周年赠送：Steam/Epic 免费入库保留。注意：必须已有消逝的光芒本体才能玩，北京时间 12 月 13 日 19:00（11:00 UTC）前领取。",
       "url": "https://pantspantsrevolution.com/december-11th-free-games-roundup/",
       "deadline": "2026-12-13",
-      "deadlineDays": -4,
+      "deadlineDays": -5,
       "detail": "/items/i-l4bvfs.html"
     },
     {
@@ -1185,7 +1185,7 @@ window.MEMORI_DEMO = {
       "desc": "像素风 2D 生存建造：空降末日小岛收集资源、建堡垒打 Boss，可单人、合作或氏族混战，支持 Windows 与 Linux。12 月 14 日 Steam 转为付费（1.0 版 12 月 15 日上架、售价 6.99 美元），官方确认转付费前领到的玩家永久免费保留。注意：稳妥起见 12 月 13 日前在 Steam 商店页加入库并至少启动运行一次（官方两种口径都满足）；化妆 DLC Survivor's Pack 仍单独售卖、不含在内；无需绑卡",
       "url": "https://store.steampowered.com/app/2585860/Ruins_To_Fortress/",
       "deadline": "2026-12-13",
-      "deadlineDays": -4,
+      "deadlineDays": -5,
       "detail": "/items/i-1r78pa8.html"
     },
     {
@@ -1365,7 +1365,7 @@ window.MEMORI_DEMO = {
       "desc": "Epic 商店隐藏赠送（不在每周免费游戏栏里）：程序化生成的无边太空沙盒射手，自己在建造台拼飞船的引擎、武器与装甲，三档难度。注意：登录 Epic 在商店搜索 Julai 打开页面点 Get 完成 0 元订单即可，不用马上下载，领到永久入库；北京时间 12 月 15 日凌晨 3:00（12 月 14 日 19:00 UTC）截止；仅 Windows，英文/俄文文本，无需绑卡",
       "url": "https://gamenotif.com/en/news/zi-and-julai-free-on-epic/",
       "deadline": "2026-12-14",
-      "deadlineDays": -3,
+      "deadlineDays": -4,
       "detail": "/items/i-1955dh6.html"
     },
     {
@@ -1410,7 +1410,7 @@ window.MEMORI_DEMO = {
       "desc": "建议标题「Steam 免费送西部射手！今晚凌晨 2 点前领了永久入库」；Techland 35 周年庆：12 月 9 日起在 Steam 免费送西部射手《Call of Juarez: Gunslinger》（原价 $14.99），北京时间 12 月 12 日凌晨 2:00 截止，领到就永久入库、不是试玩，之后可随时卸载重装。验证步骤：登录 Steam 打开商店页点 Add to account，确认入库后再拍领取画面。注意：数量有限可能提前结束；含暴力血腥内容，仅 PC",
       "url": "https://store.steampowered.com/app/204450/",
       "deadline": "2026-12-12",
-      "deadlineDays": -5,
+      "deadlineDays": -6,
       "detail": "/items/i-1lxzy4w.html"
     },
     {
@@ -1545,7 +1545,7 @@ window.MEMORI_DEMO = {
       "desc": "与 Julai 同一工作室的 Epic 隐藏赠送：俯视角 3D 物理坦克射手，55 张内置任务地图、Boss 战、坦克升级，还带地图编辑器自制关卡，含简体中文文本。注意：登录 Epic 在商店搜索 Zi 打开页面点 Get 完成 0 元订单即可，与 Julai 分开各领一次，不用马上下载，领到永久入库；北京时间 12 月 15 日凌晨 3:00（12 月 14 日 19:00 UTC）截止；仅 Windows，无需绑卡",
       "url": "https://gamenotif.com/en/news/zi-and-julai-free-on-epic/",
       "deadline": "2026-12-14",
-      "deadlineDays": -3,
+      "deadlineDays": -4,
       "detail": "/items/i-4izrwh.html"
     },
     {
