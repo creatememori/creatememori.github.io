@@ -1,6 +1,6 @@
 # 创忆录 MEMORI · 统一站点
 
-`https://creatememori.blog/` 是创忆录唯一对外站点：首页是介绍页，`/library.html` 是可检索的每日资源库；每条资源有独立详情页 `/items/<id>.html`；12 个分类页、更新日志与每日页、RSS、sitemap 由同一份数据自动构建。
+`https://creatememori.github.io/` 是创忆录唯一对外站点：首页是介绍页，`/library.html` 是可检索的每日资源库；每条资源有独立详情页 `/items/<id>.html`；12 个分类页、更新日志与每日页、RSS、sitemap 由同一份数据自动构建。
 
 ## 目录
 
@@ -22,7 +22,7 @@
 - `scripts/indexnow.mjs`：把 sitemap 中的 URL 提交给 IndexNow（Bing 等）
 - `MUSE_UPDATE_RULES.md`：内容更新边界
 - `DETAILS_WRITING_RULES.md`：详情页写作标准
-- `CNAME`：`creatememori.blog`
+- 无 `CNAME`：不再绑定自定义域，使用 GitHub Pages 免费域名 `creatememori.github.io`
 
 ## 日常更新
 
@@ -52,10 +52,10 @@ node scripts/audit-data.mjs --links
 
 发布后建议：
 
-1. 打开 `https://creatememori.blog/sitemap.xml`、`robots.txt`、`feed.xml` 确认 200；
+1. 打开 `https://creatememori.github.io/sitemap.xml`、`robots.txt`、`feed.xml` 确认 200；
 2. 在 Google Search Console / Bing Webmaster 重新提交 sitemap，并对首页、资源库、更新日志请求抓取；
-3. 需要时用 IndexNow 推送 `https://creatememori.blog/` 与 `/library.html`；工作流在 push 和定时任务成功构建后会调用 `scripts/indexnow.mjs`，自动提交 sitemap 里的 976 个 URL（Google 不使用 IndexNow，仍需在 Search Console 提交 sitemap）。
+3. 需要时用 IndexNow 推送 `https://creatememori.github.io/` 与 `/library.html`；工作流在 push 和定时任务成功构建后会调用 `scripts/indexnow.mjs`，自动提交 sitemap 里的 976 个 URL（Google 不使用 IndexNow，仍需在 Search Console 提交 sitemap）。
 
 ## 域名说明
 
-`creatememori.github.io` 是 GitHub 用户站点仓库；自定义域绑定后，Pages 会把 `creatememori.github.io` 的请求统一跳到 `creatememori.blog`，不要在两个域各放一套 canonical。旧的 `creatememori-landing` 仓库只作为历史备份，不再承担发布。
+`creatememori.github.io` 是 GitHub Pages 的免费默认域名，也是本仓库（用户站点仓库）的正式地址：仓库根目录不放 `CNAME`，全站 canonical、sitemap、RSS、IndexNow 统一指向 `https://creatememori.github.io/`。`creatememori.blog` 自定义域已解绑，不要再在任何页面、脚本或文档里引用它，也不要新增第二个 canonical / 自定义域。旧的 `creatememori-landing` 仓库只作为历史备份，不再承担发布。

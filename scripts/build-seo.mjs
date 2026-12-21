@@ -21,7 +21,7 @@ import vm from 'node:vm';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const SITE = 'https://creatememori.blog';
+const SITE = 'https://creatememori.github.io';
 const LIBRARY_FILE = path.join(ROOT, 'library.html');
 const LANDING_FILE = path.join(ROOT, 'index.html');
 const ITEMS_DIR = path.join(ROOT, 'items');
@@ -1404,14 +1404,14 @@ const updateLanding = (data) => {
   const navNode = [
     '    {',
     '      "@type": "ItemList",',
-    '      "@id": "https://creatememori.blog/#sitenav",',
+    '      "@id": "https://creatememori.github.io/#sitenav",',
     '      "name": "创忆录站内导航",',
     '      "itemListElement": [',
     ...navEntries.map((entry, index) => `        { "@type": "SiteNavigationElement", "position": ${index + 1}, "name": "${entry.name}", "url": "${entry.url}" }${index + 1 < navEntries.length ? ',' : ''}`),
     '      ]',
     '    }',
   ].join('\n');
-  updated = updated.replace(/    \{\n      "@type": "ItemList",\n      "@id": "https:\/\/creatememori\.blog\/#sitenav",[\s\S]*?\n    \},\n/, '');
+  updated = updated.replace(/    \{\n      "@type": "ItemList",\n      "@id": "https:\/\/creatememori\.github\.io\/#sitenav",[\s\S]*?\n    \},\n/, '');
   updated = updated.replace(
     /(    \{\n      "@type": "FAQPage",)/,
     `${navNode},\n$1`,

@@ -10,7 +10,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const SITE = 'https://creatememori.blog';
+const SITE = 'https://creatememori.github.io';
 const keyName = 'a3d282fd8fba43b3967247aa12d24f33';
 const keyFile = `${keyName}.txt`;
 const key = fs.readFileSync(path.join(ROOT, keyFile), 'utf8').trim();
@@ -21,7 +21,7 @@ if (key !== keyName) throw new Error('IndexNow key 内容不匹配');
 if (!urls.length) throw new Error('sitemap 没有 URL');
 
 const payload = {
-  host: 'creatememori.blog',
+  host: 'creatememori.github.io',
   key,
   keyLocation: `${SITE}/${keyFile}`,
   urlList: urls,

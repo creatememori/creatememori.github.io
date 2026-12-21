@@ -1,6 +1,6 @@
 # Muse 更新守则（统一站点 + 详情页版）
 
-> 本文件约束 `https://creatememori.blog/` 的日常内容更新。Muse 或任何自动更新在改文件前必须先读本文件，并同时读 `DETAILS_WRITING_RULES.md`。
+> 本文件约束 `https://creatememori.github.io/` 的日常内容更新。Muse 或任何自动更新在改文件前必须先读本文件，并同时读 `DETAILS_WRITING_RULES.md`。
 >
 > 站点结构：`index.html` 是介绍页，`library.html` 是资源库与**唯一事实源**；`content/items/<id>.json` 是每条资源的详情内容；`items/<id>.html`、`c/`、`updates/`、`feed.xml`、`sitemap.xml`、`demo-data.js`、`#viewRoot` 静态卡片全部由 `scripts/build-seo.mjs` 生成，不要手改。
 
@@ -31,8 +31,8 @@
 
 - 不要整份重写 `library.html` 或 `index.html`，不要“重构”“统一格式”“精简模板”“重排代码”。
 - 不要手改 `items/`、`c/`、`updates/`、`feed.xml`、`sitemap.xml`、`demo-data.js`；它们会被下一次构建覆盖。
-- 不要改 canonical 到 `creatememori.github.io`，不要再引入第二个规范域。唯一 canonical 是 `https://creatememori.blog/`。
-- 不要删除 `index.html` 的介绍页定位、`library.html` 的资源库定位、详情页、分类页、更新日志、RSS、sitemap、404、CNAME 或 `.nojekyll`。
+- 不要把 canonical 改到其他域名，也不要新增自定义域 / `CNAME`。唯一 canonical 是 `https://creatememori.github.io/`（GitHub Pages 免费域名）；旧域名 `creatememori.blog` 已解绑，不得再引用。
+- 不要删除 `index.html` 的介绍页定位、`library.html` 的资源库定位、详情页、分类页、更新日志、RSS、sitemap、404 或 `.nojekyll`；不要新增 `CNAME`。
 - 不要把 `var TODAY=new Date(); TODAY.setHours(0,0,0,0);` 改成固定日期；日期筛选、日历“今天”、到期状态必须运行时计算。
 - 不要把 `memori-dimensions.css` / `memori-dimensions.js` 内联成 `data:` 或 base64；不要移除外部 CSS/JS 引用。
 - 不要删除关于、FAQ、12 类范围、skip link、筛选面板焦点管理、aria 属性、`scroll-margin-top`。

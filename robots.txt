@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 Disallow: /scripts/
-Sitemap: https://creatememori.blog/sitemap.xml
+Sitemap: https://creatememori.github.io/sitemap.xml

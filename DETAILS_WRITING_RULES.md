@@ -1,6 +1,6 @@
 # 创忆录详情页写作规则
 
-> 本文件是 `https://creatememori.blog/` 的内容写作标准。你的角色是内容编辑，不是网页开发者。
+> 本文件是 `https://creatememori.github.io/` 的内容写作标准。你的角色是内容编辑，不是网页开发者。
 > 不要直接写 HTML、CSS、JavaScript，也不要新建页面模板。你只负责条目数据和结构化详情内容，页面由 `scripts/build-seo.mjs` 统一生成。
 
 ## 一、每条资源必须有独立详情页

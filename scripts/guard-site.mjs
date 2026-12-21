@@ -5,7 +5,7 @@
  * 检查范围：
  *   - library.html 是唯一数据源，静态卡片与 ITEMS 数量一致
  *   - 首页、资源库、分类页、更新页、RSS、sitemap 的 canonical / 内链 / 文件齐全
- *   - 不允许回到 github.io 双 canonical
+ *   - 不允许残留旧自定义域 creatememori.blog（站点统一使用 GitHub Pages 免费域名 creatememori.github.io）
  *
  * 运行：node scripts/guard-site.mjs
  */
@@ -15,7 +15,7 @@ import vm from 'node:vm';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const SITE = 'https://creatememori.blog';
+const SITE = 'https://creatememori.github.io';
 const filePath = (name) => path.join(ROOT, name);
 const exists = (name) => fs.existsSync(filePath(name));
 const read = (name) => fs.readFileSync(filePath(name), 'utf8');
@@ -36,7 +36,6 @@ const required = [
   'sitemap.xml',
   'feed.xml',
   '404.html',
-  'CNAME',
   'demo-data.js',
   '.nojekyll',
   'README.md',
@@ -62,7 +61,8 @@ const robots = read('robots.txt');
 const sitemap = read('sitemap.xml');
 const feed = read('feed.xml');
 const demo = read('demo-data.js');
-const cname = read('CNAME').trim();
+const hasCname = exists('CNAME');
+const cname = hasCname ? read('CNAME').trim() : '';
 const readme = read('README.md');
 const rules = read('MUSE_UPDATE_RULES.md');
 
@@ -105,17 +105,17 @@ check('数据源：静态卡片与 ITEMS 一致', staticCards === total, `cards=
 check('数据源：唯一事实源标记', library.includes('MUSE:DATA-SOURCE'), 'MUSE:DATA-SOURCE');
 check('数据源：使用 DATA-ONLY 边界', library.includes('MUSE:DATA-ONLY'), 'MUSE:DATA-ONLY');
 
-check('资源库 canonical', library.includes('<link rel="canonical" href="https://creatememori.blog/library.html">'));
+check('资源库 canonical', library.includes('<link rel="canonical" href="https://creatememori.github.io/library.html">'));
 check('资源库 H1 含创忆录', /<h1 class="brand-name">创忆录/.test(library));
 check('资源库标题含资源库', /<title>创忆录资源库｜\d+ 条/.test(library), 'title');
 check('资源库主题索引', library.includes('id="topicIndex"') && library.includes('BUILD:TOPIC-GRID:START'));
 check('资源库分类入口 12 个', count(library, /<a class="topic-card"/g) === 12, `count=${count(library, /<a class="topic-card"/g)}`);
 check('资源库 RSS 发现链接', library.includes('rel="alternate" type="application/rss+xml"'));
 
-check('介绍页 canonical', landing.includes('<link rel="canonical" href="https://creatememori.blog/">'));
+check('介绍页 canonical', landing.includes('<link rel="canonical" href="https://creatememori.github.io/">'));
 check('介绍页标题', /<title>创忆录 MEMORI｜免费资源、AI 工具与设计灵感库<\/title>/.test(landing));
 check('介绍页类别入口 12 个', count(landing, /<div class="feature-proof category-proof"[\s\S]*?<\/div>/g) === 1 && count(landing, /<a href="\/c\/[^"]+">/g) >= 12, `count=${count(landing, /<a href="\/c\/[^"]+">/g)}`);
-check('介绍页不把 github.io 当入口', !landing.includes('href="https://creatememori.github.io/'), 'old entry link');
+check('介绍页不含旧域名 creatememori.blog', !landing.includes('creatememori.blog'), 'old domain link');
 check('介绍页 RSS 发现链接', landing.includes('rel="alternate" type="application/rss+xml"'));
 
 const categoryFiles = categories.map((name) => {
@@ -132,7 +132,7 @@ categoryFiles.forEach((name) => {
   check(`分类页：${name}`, exists(name));
   if (exists(name)) {
     const page = read(name);
-    check(`分类页 canonical：${name}`, page.includes('<link rel="canonical" href="https://creatememori.blog/'));
+    check(`分类页 canonical：${name}`, page.includes('<link rel="canonical" href="https://creatememori.github.io/'));
   }
 });
 check('分类索引页', exists('c/index.html'));
@@ -145,14 +145,15 @@ const updateFiles = [...new Set(items.map((item) => {
 updateFiles.forEach((name) => check(`更新日页：${name}`, exists(name)));
 check('更新日志索引', exists('updates/index.html'));
 
-check('CNAME', cname === 'creatememori.blog', `value=${cname}`);
-check('robots 指向 blog sitemap', robots.includes('Sitemap: https://creatememori.blog/sitemap.xml'));
-check('robots 不再指向 github.io', !robots.includes('creatememori.github.io'));
+check('未绑定自定义域（无 CNAME）', !hasCname, hasCname ? `value=${cname}` : '');
+check('robots 指向站点 sitemap', robots.includes('Sitemap: https://creatememori.github.io/sitemap.xml'));
+check('robots 不再指向旧域名', !robots.includes('creatememori.blog'));
+check('站点未残留旧域名 creatememori.blog', ![landing, library, robots, sitemap, feed].some((text) => text.includes('creatememori.blog')));
 check('sitemap 是 urlset', sitemap.includes('<urlset') && sitemap.includes('</urlset>'));
-check('sitemap 含首页和资源库', sitemap.includes('<loc>https://creatememori.blog/</loc>') && sitemap.includes('<loc>https://creatememori.blog/library.html</loc>'));
-check('sitemap 含分类索引和更新日志', sitemap.includes('<loc>https://creatememori.blog/c/</loc>') && sitemap.includes('<loc>https://creatememori.blog/updates/</loc>'));
-check('sitemap 含 12 个分类', categoryFiles.filter(Boolean).every((name) => sitemap.includes(`<loc>https://creatememori.blog/${name}</loc>`)), `files=${categoryFiles.length}`);
-check('sitemap 含全部更新日', updateFiles.every((name) => sitemap.includes(`<loc>https://creatememori.blog/${name}</loc>`)), `days=${updateFiles.length}`);
+check('sitemap 含首页和资源库', sitemap.includes('<loc>https://creatememori.github.io/</loc>') && sitemap.includes('<loc>https://creatememori.github.io/library.html</loc>'));
+check('sitemap 含分类索引和更新日志', sitemap.includes('<loc>https://creatememori.github.io/c/</loc>') && sitemap.includes('<loc>https://creatememori.github.io/updates/</loc>'));
+check('sitemap 含 12 个分类', categoryFiles.filter(Boolean).every((name) => sitemap.includes(`<loc>https://creatememori.github.io/${name}</loc>`)), `files=${categoryFiles.length}`);
+check('sitemap 含全部更新日', updateFiles.every((name) => sitemap.includes(`<loc>https://creatememori.github.io/${name}</loc>`)), `days=${updateFiles.length}`);
 check('sitemap URL 数 >= 27', count(sitemap, /<url>/g) >= 27, `count=${count(sitemap, /<url>/g)}`);
 const latestDate = items.reduce((latest, item) => {
   const match = String(item[2]).match(/^(\d{1,2})-(\d{1,2})$/);
@@ -164,7 +165,7 @@ check('sitemap 含最新数据日期', sitemap.includes(`<lastmod>${latestDate}<
 
 check('RSS 根节点', feed.startsWith('<?xml') && feed.includes('<rss version="2.0"'));
 check('RSS 条目 50 条', count(feed, /<item>/g) === Math.min(50, total), `count=${count(feed, /<item>/g)}`);
-check('RSS 指向更新日志', feed.includes('<link>https://creatememori.blog/updates/</link>'));
+check('RSS 指向更新日志', feed.includes('<link>https://creatememori.github.io/updates/</link>'));
 check('RSS 含 atom:self', feed.includes('rel="self"'));
 
 let demoMeta = null;
@@ -197,7 +198,7 @@ check('介绍页与资源库模板不含旧分类关键词排版字体', !landin
 let fragmentItemLists = 0;
 for (const dir of ['c', 'updates']) {
   for (const name of fs.readdirSync(filePath(dir)).filter((entry) => entry.endsWith('.html'))) {
-    if (/"url":"https:\/\/creatememori\.blog\/(c|updates)\/[^"]*#i-/.test(read(`${dir}/${name}`))) fragmentItemLists += 1;
+    if (/"url":"https:\/\/creatememori\.github\.io\/(c|updates)\/[^"]*#i-/.test(read(`${dir}/${name}`))) fragmentItemLists += 1;
   }
 }
 check('分类/每日页 ItemList 指向详情页而非页面锚点', fragmentItemLists === 0, `bad=${fragmentItemLists}`);
@@ -225,7 +226,7 @@ for (const id of detailIds) {
     continue;
   }
   const page = read(`items/${id}.html`);
-  if (!page.includes(`<link rel="canonical" href="https://creatememori.blog/items/${id}.html">`)) badDetailCanonical += 1;
+  if (!page.includes(`<link rel="canonical" href="https://creatememori.github.io/items/${id}.html">`)) badDetailCanonical += 1;
   if (!page.includes('"@type":"Article"') || !page.includes('<h1>')) badDetailArticle += 1;
   if (page.includes('当前详情内容尚未补充')) fallbackDetailPages += 1;
   if (!page.includes(`"dateModified":"${expectedModified.get(id)}"`)) badDetailModified += 1;
@@ -235,9 +236,9 @@ check('详情页 canonical 全部正确', badDetailCanonical === 0, `bad=${badDe
 check('详情页 Article 结构化数据全部存在', badDetailArticle === 0, `bad=${badDetailArticle}`);
 check('详情页 dateModified 为条目自身收录时间', badDetailModified === 0, `bad=${badDetailModified}`);
 check('详情页没有退化为占位页', fallbackDetailPages === 0, `fallback=${fallbackDetailPages}`);
-check('sitemap 含全部详情页', count(sitemap, /<loc>https:\/\/creatememori\.blog\/items\//g) === total, `count=${count(sitemap, /<loc>https:\/\/creatememori\.blog\/items\//g)}`);
+check('sitemap 含全部详情页', count(sitemap, /<loc>https:\/\/creatememori\.github\.io\/items\//g) === total, `count=${count(sitemap, /<loc>https:\/\/creatememori\.github\.io\/items\//g)}`);
 check('sitemap URL 数 >= 976', count(sitemap, /<url>/g) >= 976, `count=${count(sitemap, /<url>/g)}`);
-check('RSS 条目指向详情页', count(feed, /<link>https:\/\/creatememori\.blog\/items\//g) === Math.min(50, total), `count=${count(feed, /<link>https:\/\/creatememori\.blog\/items\//g)}`);
+check('RSS 条目指向详情页', count(feed, /<link>https:\/\/creatememori\.github\.io\/items\//g) === Math.min(50, total), `count=${count(feed, /<link>https:\/\/creatememori\.github\.io\/items\//g)}`);
 check('资源库静态卡片链接详情页', count(library, /<a class="item-desc-link" href="\/items\//g) === total, `count=${count(library, /<a class="item-desc-link" href="\/items\//g)}`);
 check('资源库 JS 详情映射', library.includes('id:itemIdFromItem') && library.includes('function detailHref'), 'detailHref');
 check('介绍页演示卡链接详情页', landing.includes('item.detail') && landing.includes('archive-desc"><a href='), 'landing detail');
